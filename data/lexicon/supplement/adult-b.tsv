@@ -1,0 +1,12 @@
+slp1	iast	deva	pos	gender	gloss	source	status
+vidyAlaya	vidyālaya	विद्यालय	noun	m	school	modern Sanskrit (vidyā + ālaya, "abode of learning"); standard Samskrita Bharati usage	draft
+granTAlaya	granthālaya	ग्रन्थालय	noun	m	library	modern Sanskrit (grantha + ālaya); Samskrita Bharati usage	draft
+kAryAlaya	kāryālaya	कार्यालय	noun	m	office	modern Sanskrit (kārya + ālaya); also standard Hindi	draft
+cikitsAlaya	cikitsālaya	चिकित्सालय	noun	m	hospital	modern Sanskrit (cikitsā + ālaya); also standard Hindi	draft
+pAkaSAlA	pākaśālā	पाकशाला	noun	f	kitchen	MW (pāka-śālā, kitchen); common modern usage	draft
+mIrA	mīrā	मीरा	noun	f	Meera (a woman's name)	personal name, common in modern India	draft
+paYcavAdana	pañcavādana	पञ्चवादन	noun	n	five o'clock	Samskrita Bharati clock time: number + vādana ("sounding, striking" of the hour); nom. pañcavādanam "it is five o'clock", loc. pañcavādane "at five o'clock"	draft
+zaqvAdana	ṣaḍvādana	षड्वादन	noun	n	six o'clock	Samskrita Bharati clock time (ṣaṣ + vādana; ṣ → ḍ at the end of the first member, 8.2.39 jhalāṃ jaśo 'nte); loc. ṣaḍvādane "at six o'clock"	draft
+saptavAdana	saptavādana	सप्तवादन	noun	n	seven o'clock	Samskrita Bharati clock time (sapta + vādana); loc. saptavādane "at seven o'clock"	draft
+navavAdana	navavādana	नववादन	noun	n	nine o'clock	Samskrita Bharati clock time (nava + vādana); loc. navavādane "at nine o'clock"	draft
+daSavAdana	daśavādana	दशवादन	noun	n	ten o'clock	Samskrita Bharati clock time (daśa + vādana); loc. daśavādane "at ten o'clock"	draft

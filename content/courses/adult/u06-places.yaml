@@ -1,0 +1,591 @@
+unit: adult-u06
+course: adult
+section: 1
+order: 6
+title: {en: "Places", hi: "स्थान"}
+goal:
+  en: "Say where someone or something is, ask कुत्र? 'where?', and answer with अत्र 'here' and तत्र 'there'."
+  hi: "कोई व्यक्ति या वस्तु कहाँ है, बताएँ; कुत्र? 'कहाँ?' पूछें और अत्र 'यहाँ', तत्र 'वहाँ' से उत्तर दें।"
+tip:
+  en: "To say 'in' or 'at' a place, Sanskrit changes the ending of the place word (the locative, सप्तमी). Words in -अ take -ए: गृहम् → गृहे 'at home', विद्यालयः → विद्यालये 'at school'. Feminine words in -आ take -आयाम्: पाकशाला → पाकशालायाम् 'in the kitchen'; नदी → नद्याम् 'in the river'. कुत्र? = 'where?', अत्र = 'here', तत्र = 'there'. Going TO a place uses the object ending from Unit 5: विद्यालयं गच्छति 'goes to school'."
+  hi: "किसी स्थान 'में' या 'पर' कहने के लिए स्थान-शब्द का अंत बदलता है (सप्तमी विभक्ति)। -अ वाले शब्द -ए लेते हैं: गृहम् → गृहे 'घर में', विद्यालयः → विद्यालये 'विद्यालय में'। -आ वाले स्त्रीलिंग शब्द -आयाम् लेते हैं: पाकशाला → पाकशालायाम् 'रसोई में'; नदी → नद्याम् 'नदी में'। कुत्र? = 'कहाँ?', अत्र = 'यहाँ', तत्र = 'वहाँ'। किसी स्थान 'को' जाने के लिए इकाई 5 वाली कर्म-विभक्ति: विद्यालयं गच्छति 'विद्यालय जाता है'।"
+items:
+  - id: adult-u06-001
+    type: picture_choice
+    picture: "🏠"
+    sa: "गृहम्"
+    en: ["house", "home"]
+    hi: ["घर", "गृह"]
+    words:
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-002
+    type: picture_choice
+    picture: "🏫"
+    sa: "विद्यालयः"
+    en: ["school"]
+    hi: ["विद्यालय", "स्कूल"]
+    words:
+      - {w: विद्यालयः, stem: vidyAlaya, g: m, case: 1, num: 1, hint: {en: "school", hi: "विद्यालय"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-003
+    type: picture_choice
+    picture: "🏙️"
+    sa: "नगरम्"
+    en: ["city", "town"]
+    hi: ["नगर", "शहर"]
+    words:
+      - {w: नगरम्, stem: nagara, g: n, case: 1, num: 1, hint: {en: "city, town", hi: "नगर, शहर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-004
+    type: picture_choice
+    picture: "🏥"
+    sa: "चिकित्सालयः"
+    en: ["hospital"]
+    hi: ["चिकित्सालय", "अस्पताल"]
+    words:
+      - {w: चिकित्सालयः, stem: cikitsAlaya, g: m, case: 1, num: 1, hint: {en: "hospital", hi: "चिकित्सालय, अस्पताल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-005
+    type: picture_choice
+    picture: "🏪"
+    sa: "आपणः"
+    en: ["shop", "store", "market"]
+    hi: ["दुकान", "बाज़ार", "बाजार"]
+    words:
+      - {w: आपणः, stem: ApaRa, g: m, case: 1, num: 1, hint: {en: "shop, market", hi: "दुकान, बाज़ार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-006
+    type: translate
+    sa: "रामः गृहे अस्ति।"
+    en: ["Rāma is at home.", "Rama is at home.", "Rama is in the house.", "Rāma is in the house."]
+    hi: ["राम घर पर है।", "राम घर में है।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma", hi: "राम"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home, in the house (place)", hi: "घर में, घर पर (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-007
+    type: translate
+    sa: "सीता विद्यालये अस्ति।"
+    en: ["Sītā is at school.", "Sita is at school.", "Sita is in the school.", "Sītā is in the school."]
+    hi: ["सीता विद्यालय में है।", "सीता स्कूल में है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā", hi: "सीता"}}
+      - {w: विद्यालये, stem: vidyAlaya, g: m, case: 7, num: 1, hint: {en: "at school, in the school (place)", hi: "विद्यालय में (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-008
+    type: translate
+    sa: "कुत्र?"
+    en: ["Where?"]
+    hi: ["कहाँ?"]
+    word_order: fixed
+    words:
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-009
+    type: translate
+    sa: "रामः कुत्र अस्ति?"
+    en: ["Where is Rāma?", "Where is Rama?"]
+    hi: ["राम कहाँ है?"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma", hi: "राम"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-010
+    type: translate
+    sa: "सः उद्याने अस्ति।"
+    en: ["He is in the garden.", "He is in the park."]
+    hi: ["वह उद्यान में है।", "वह बगीचे में है।", "वह पार्क में है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-011
+    type: translate
+    sa: "बालिका उद्याने क्रीडति।"
+    en: ["The girl plays in the garden.", "The girl is playing in the garden.", "The girl plays in the park.", "The girl is playing in the park.", "A girl plays in the park."]
+    hi: ["लड़की बगीचे में खेलती है।", "लड़की उद्यान में खेलती है।", "लड़की पार्क में खेलती है।", "लड़की बगीचे में खेल रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-012
+    type: translate
+    sa: "गीता ग्रन्थालये पठति।"
+    en: ["Gītā reads in the library.", "Gita reads in the library.", "Gita is reading in the library.", "Gita studies in the library."]
+    hi: ["गीता पुस्तकालय में पढ़ती है।", "गीता ग्रन्थालय में पढ़ती है।", "गीता पुस्तकालय में पढ़ रही है।"]
+    word_order: free
+    words:
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: ग्रन्थालये, stem: granTAlaya, g: m, case: 7, num: 1, hint: {en: "in the library (place)", hi: "पुस्तकालय में (स्थान)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads, studies", hi: "पढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-013
+    type: translate
+    sa: "पुस्तकं कुत्र अस्ति?"
+    en: ["Where is the book?"]
+    hi: ["पुस्तक कहाँ है?", "किताब कहाँ है?"]
+    word_order: free
+    words:
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-014
+    type: translate
+    sa: "पुस्तकम् अत्र अस्ति।"
+    en: ["The book is here.", "Here is the book."]
+    hi: ["पुस्तक यहाँ है।", "किताब यहाँ है।"]
+    word_order: free
+    words:
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-015
+    type: translate
+    sa: "विद्यालयः कुत्र अस्ति?"
+    en: ["Where is the school?"]
+    hi: ["विद्यालय कहाँ है?", "स्कूल कहाँ है?"]
+    word_order: free
+    words:
+      - {w: विद्यालयः, stem: vidyAlaya, g: m, case: 1, num: 1, hint: {en: "school", hi: "विद्यालय"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-016
+    type: translate
+    sa: "विद्यालयः तत्र अस्ति।"
+    en: ["The school is there.", "The school is over there.", "There is the school."]
+    hi: ["विद्यालय वहाँ है।", "स्कूल वहाँ है।"]
+    word_order: free
+    words:
+      - {w: विद्यालयः, stem: vidyAlaya, g: m, case: 1, num: 1, hint: {en: "school", hi: "विद्यालय"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-017
+    type: translate
+    sa: "भवान् कुत्र वसति?"
+    en: ["Where do you live?"]
+    hi: ["आप कहाँ रहते हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "live(s) (with भवान्)", hi: "रहते हैं (भवान् के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-018
+    type: translate
+    sa: "अहं नगरे वसामि।"
+    en: ["I live in the city.", "I live in a city.", "I live in the town.", "I live in town."]
+    hi: ["मैं नगर में रहता हूँ।", "मैं शहर में रहता हूँ।", "मैं नगर में रहती हूँ।", "मैं शहर में रहती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: नगरे, stem: nagara, g: n, case: 7, num: 1, hint: {en: "in the city (place)", hi: "नगर में, शहर में (स्थान)"}}
+      - {w: वसामि, dhatu: "01.1160", lakara: lat, person: 1, num: 1, hint: {en: "(I) live", hi: "रहता/रहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-019
+    type: translate
+    sa: "भवती कुत्र वसति?"
+    en: ["Where do you live?"]
+    hi: ["आप कहाँ रहती हैं?"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "live(s) (with भवती)", hi: "रहती हैं (भवती के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-020
+    type: translate
+    sa: "अहं ग्रामे वसामि।"
+    en: ["I live in a village.", "I live in the village."]
+    hi: ["मैं गाँव में रहती हूँ।", "मैं गाँव में रहता हूँ।", "मैं ग्राम में रहती हूँ।", "मैं ग्राम में रहता हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+      - {w: वसामि, dhatu: "01.1160", lakara: lat, person: 1, num: 1, hint: {en: "(I) live", hi: "रहता/रहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-021
+    type: translate
+    sa: "मम गृहं ग्रामे अस्ति।"
+    en: ["My house is in the village.", "My home is in the village.", "My house is in a village."]
+    hi: ["मेरा घर गाँव में है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+      - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-022
+    type: translate
+    sa: "भवतः गृहं कुत्र अस्ति?"
+    en: ["Where is your house?", "Where is your home?"]
+    hi: ["आपका घर कहाँ है?"]
+    word_order: free
+    words:
+      - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-023
+    type: translate
+    sa: "मम गृहम् अत्र अस्ति।"
+    en: ["My house is here.", "My home is here.", "Here is my house."]
+    hi: ["मेरा घर यहाँ है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-024
+    type: translate
+    sa: "अर्जुनः आपणे फलं क्रीणाति।"
+    en: ["Arjuna buys a fruit at the shop.", "Arjuna is buying a fruit at the shop.", "Arjuna buys fruit at the shop.", "Arjuna buys fruit in the market.", "Arjuna is buying fruit in the market."]
+    hi: ["अर्जुन दुकान पर फल खरीदता है।", "अर्जुन दुकान में फल खरीदता है।", "अर्जुन बाज़ार में फल खरीदता है।", "अर्जुन बाज़ार में फल खरीद रहा है।"]
+    word_order: free
+    words:
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: आपणे, stem: ApaRa, g: m, case: 7, num: 1, hint: {en: "at the shop, in the market (place)", hi: "दुकान पर, बाज़ार में (स्थान)"}}
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+      - {w: क्रीणाति, dhatu: "09.0001", lakara: lat, person: 3, num: 1, hint: {en: "buys", hi: "खरीदता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-025
+    type: translate
+    sa: "पिता कार्यालये अस्ति।"
+    en: ["Father is at the office.", "Father is in the office.", "Dad is at the office.", "The father is in the office."]
+    hi: ["पिताजी कार्यालय में हैं।", "पिता कार्यालय में हैं।", "पिताजी दफ़्तर में हैं।", "पिता कार्यालय में है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: कार्यालये, stem: kAryAlaya, g: m, case: 7, num: 1, hint: {en: "at the office (place)", hi: "कार्यालय में (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है/हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-026
+    type: translate
+    sa: "माता कार्यालयं गच्छति।"
+    en: ["Mother goes to the office.", "Mother is going to the office.", "Mom goes to the office.", "The mother goes to the office."]
+    hi: ["माँ कार्यालय जाती है।", "माताजी कार्यालय जाती हैं।", "माँ दफ़्तर जाती है।", "माँ कार्यालय जा रही है।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माता, माँ"}}
+      - {w: कार्यालयम्, stem: kAryAlaya, g: m, case: 2, num: 1, hint: {en: "(to) the office (goal)", hi: "कार्यालय (को)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-027
+    type: translate
+    sa: "पिता पाकशालायां पचति।"
+    en: ["Father cooks in the kitchen.", "Father is cooking in the kitchen.", "Dad is cooking in the kitchen.", "The father cooks in the kitchen."]
+    hi: ["पिताजी रसोई में खाना बनाते हैं।", "पिता रसोई में पकाते हैं।", "पिताजी रसोई में खाना बना रहे हैं।", "पिता रसोई में खाना पकाता है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: पाकशालायाम्, stem: pAkaSAlA, g: f, case: 7, num: 1, hint: {en: "in the kitchen (place)", hi: "रसोई में (स्थान)"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-028
+    type: translate
+    sa: "वैद्यः चिकित्सालये अस्ति।"
+    en: ["The doctor is in the hospital.", "The doctor is at the hospital."]
+    hi: ["डॉक्टर अस्पताल में है।", "वैद्य चिकित्सालय में है।", "डॉक्टर अस्पताल में हैं।", "वैद्य अस्पताल में हैं।"]
+    word_order: free
+    words:
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+      - {w: चिकित्सालये, stem: cikitsAlaya, g: m, case: 7, num: 1, hint: {en: "in the hospital (place)", hi: "अस्पताल में (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-029
+    type: translate
+    sa: "चिकित्सालयः कुत्र अस्ति?"
+    en: ["Where is the hospital?"]
+    hi: ["अस्पताल कहाँ है?", "चिकित्सालय कहाँ है?"]
+    word_order: free
+    words:
+      - {w: चिकित्सालयः, stem: cikitsAlaya, g: m, case: 1, num: 1, hint: {en: "hospital", hi: "चिकित्सालय, अस्पताल"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-030
+    type: translate
+    sa: "मत्स्यः नद्याम् अस्ति।"
+    en: ["The fish is in the river.", "A fish is in the river.", "There is a fish in the river."]
+    hi: ["मछली नदी में है।", "नदी में मछली है।"]
+    word_order: free
+    words:
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-031
+    type: translate
+    sa: "रविः वने धावति।"
+    en: ["Ravi runs in the forest.", "Ravi is running in the forest.", "Ravi runs in the woods."]
+    hi: ["रवि जंगल में दौड़ता है।", "रवि वन में दौड़ता है।", "रवि जंगल में दौड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs", hi: "दौड़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-032
+    type: translate
+    sa: "उषा गृहे लिखति।"
+    en: ["Uṣā writes at home.", "Usha writes at home.", "Usha is writing at home.", "Usha writes in the house."]
+    hi: ["उषा घर पर लिखती है।", "उषा घर में लिखती है।", "उषा घर पर लिख रही है।"]
+    word_order: free
+    words:
+      - {w: उषा, stem: uzA, g: f, case: 1, num: 1, hint: {en: "Uṣā (a name)", hi: "उषा"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home, in the house (place)", hi: "घर में, घर पर (स्थान)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-033
+    type: translate
+    sa: "भवती कुत्र अस्ति?"
+    en: ["Where are you?"]
+    hi: ["आप कहाँ हैं?"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "are (with भवती)", hi: "हैं (भवती के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-034
+    type: translate
+    sa: "अहम् आपणे अस्मि।"
+    en: ["I am at the shop.", "I am in the market.", "I'm at the shop."]
+    hi: ["मैं दुकान पर हूँ।", "मैं बाज़ार में हूँ।", "मैं दुकान में हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: आपणे, stem: ApaRa, g: m, case: 7, num: 1, hint: {en: "at the shop, in the market (place)", hi: "दुकान पर, बाज़ार में (स्थान)"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-035
+    type: translate
+    sa: "अहं गृहे अस्मि।"
+    en: ["I am at home.", "I'm at home.", "I am in the house."]
+    hi: ["मैं घर पर हूँ।", "मैं घर में हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home, in the house (place)", hi: "घर में, घर पर (स्थान)"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-036
+    type: translate
+    sa: "तत्र किम् अस्ति?"
+    en: ["What is there?", "What is over there?"]
+    hi: ["वहाँ क्या है?"]
+    word_order: free
+    words:
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-037
+    type: translate
+    sa: "तत्र उद्यानम् अस्ति।"
+    en: ["There is a garden there.", "There is a park there.", "A park is there.", "A garden is over there."]
+    hi: ["वहाँ उद्यान है।", "वहाँ बगीचा है।", "वहाँ पार्क है।"]
+    word_order: free
+    words:
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: उद्यानम्, stem: udyAna, g: n, case: 1, num: 1, hint: {en: "garden, park", hi: "उद्यान, बगीचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-038
+    type: translate
+    sa: "मीरा नगरे वसति।"
+    en: ["Meera lives in the city.", "Mīrā lives in the city.", "Meera lives in a city.", "Meera lives in the town."]
+    hi: ["मीरा नगर में रहती है।", "मीरा शहर में रहती है।"]
+    word_order: free
+    words:
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: नगरे, stem: nagara, g: n, case: 7, num: 1, hint: {en: "in the city (place)", hi: "नगर में, शहर में (स्थान)"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-039
+    type: translate
+    sa: "कृष्णः कुत्र गच्छति?"
+    en: ["Where is Kṛṣṇa going?", "Where is Krishna going?", "Where does Krishna go?"]
+    hi: ["कृष्ण कहाँ जाता है?", "कृष्ण कहाँ जा रहा है?"]
+    word_order: free
+    words:
+      - {w: कृष्णः, stem: kfzRa, g: m, case: 1, num: 1, hint: {en: "Kṛṣṇa (a name)", hi: "कृष्ण"}}
+      - {w: कुत्र, ind: true, hint: {en: "where (to)?", hi: "कहाँ?"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-040
+    type: translate
+    sa: "सः विद्यालयं गच्छति।"
+    en: ["He goes to school.", "He is going to school.", "He goes to the school."]
+    hi: ["वह विद्यालय जाता है।", "वह स्कूल जाता है।", "वह विद्यालय जा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "(to) school (goal)", hi: "विद्यालय (को)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-041
+    type: translate
+    sa: "भवान् कुत्र पठति?"
+    en: ["Where do you study?", "Where do you read?"]
+    hi: ["आप कहाँ पढ़ते हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "study, read (with भवान्)", hi: "पढ़ते हैं (भवान् के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u06-042
+    type: translate
+    sa: "अहं विद्यालये पठामि।"
+    en: ["I study at school.", "I study in a school.", "I read at school."]
+    hi: ["मैं विद्यालय में पढ़ता हूँ।", "मैं विद्यालय में पढ़ती हूँ।", "मैं स्कूल में पढ़ता हूँ।", "मैं स्कूल में पढ़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: विद्यालये, stem: vidyAlaya, g: m, case: 7, num: 1, hint: {en: "at school, in the school (place)", hi: "विद्यालय में (स्थान)"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
