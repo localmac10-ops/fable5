@@ -3,16 +3,17 @@ import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 
 import { colors } from '@/components/ui';
-import { StoreProvider } from '@/lib/store';
+import { AppProvider } from '@/lib/progress/store';
 
 export default function RootLayout() {
   // Bundled Noto Sans Devanagari: conjuncts and mātrās render the same on every device (PRD §11).
-  const [loaded] = useFonts({ NotoSansDevanagari_400Regular, NotoSansDevanagari_700Bold });
-  if (!loaded) return null;
+  // If the font fails to load, render anyway with the system font rather than a blank screen.
+  const [loaded, error] = useFonts({ NotoSansDevanagari_400Regular, NotoSansDevanagari_700Bold });
+  if (!loaded && !error) return null;
   return (
-    <StoreProvider>
+    <AppProvider>
       <StatusBar style="dark" />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.bg } }} />
-    </StoreProvider>
+      <Stack screenOptions={{ headerShown: false, title: 'Shuka', contentStyle: { backgroundColor: colors.bg } }} />
+    </AppProvider>
   );
 }

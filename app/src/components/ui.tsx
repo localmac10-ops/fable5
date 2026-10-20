@@ -32,14 +32,17 @@ type ButtonProps = {
   disabled?: boolean;
   tone?: 'green' | 'red' | 'plain';
   style?: ViewStyle;
+  /** Screen-reader name; defaults to the label. */
+  accessibilityLabel?: string;
 };
 
-export function Button({ label, onPress, disabled, tone = 'green', style }: ButtonProps) {
+export function Button({ label, onPress, disabled, tone = 'green', style, accessibilityLabel }: ButtonProps) {
   const bg = disabled ? colors.line : tone === 'red' ? colors.red : tone === 'plain' ? colors.bg : colors.green;
   const edge = disabled ? '#D1D5DB' : tone === 'red' ? '#B4282E' : tone === 'plain' ? colors.line : colors.greenDark;
   return (
     <Pressable
       accessibilityRole="button"
+      accessibilityLabel={accessibilityLabel ?? label}
       accessibilityState={{ disabled }}
       disabled={disabled}
       onPress={onPress}
