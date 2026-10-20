@@ -225,7 +225,7 @@ Hindi speakers already read Devanagari and know thousands of tatsama words (ज�
 |---|---|---|
 | Path | ✓ | Same model |
 | XP and daily goal | ✓ | Goal options 1/3/5/10 min |
-| Streak | ✓ | Streak freezes are earned, not bought; "weekend off" option; streak repair once a month free |
+| Streak | ✓ | Freezes are never sold for money: earned at every 7-day milestone or bought with earned gems (max 2). Later: "weekend off" option; free streak repair once a month |
 | Hearts / energy | **✗** | Mistakes never block learning |
 | Gems / currency | Earned only ("*Ratna*") | Spent on cosmetics, streak freezes, avatar items. No IAP |
 | Leagues | ✓ opt-in for adults | Default **off**; never for kids |

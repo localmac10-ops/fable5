@@ -6,6 +6,7 @@ A free, nonprofit, Duolingo-style app for learning Sanskrit, for adults and kids
 |---|---|
 | Product spec | [docs/PRD.md](docs/PRD.md) |
 | Pronunciation standard | [docs/pronunciation.md](docs/pronunciation.md) |
+| v1 build status | [docs/v1-status.md](docs/v1-status.md) |
 | Phase 0 status | [docs/phase0/status.md](docs/phase0/status.md) |
 | Base lexicon (50,000 words) | [data/lexicon](data/lexicon/README.md) |
 | Course content and format | [content](content/README.md) |

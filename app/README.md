@@ -1,35 +1,88 @@
-# Shuka app (Phase 0 prototype)
+# Shuka app (v1)
 
-Expo SDK 58 + Expo Router + TypeScript. One codebase for Android, iOS and Web.
+Expo SDK 58 + Expo Router + TypeScript. One codebase for Android, iOS and Web. Local-first: all learner data stays on the device, and no account is needed.
 
 ```bash
 npm install
-npm run web          # or: npm run android / npm run ios (Expo Go)
+npm run web            # or: npm run android / npm run ios (Expo Go)
 npm run typecheck
-npm test             # answer checking, lesson building, explanations
-npm run build:web    # static site in dist/ (deployable to GitHub Pages / Cloudflare Pages)
+npm test               # all src/**/*.test.ts: engines, answer checking, builders, kids logic
+npm run build:web      # static site in dist/ (deployable to GitHub Pages / Cloudflare Pages)
 npm run build:preview  # one self-contained HTML file in dist-preview/ (shareable as a Claude Artifact)
 ```
 
-## What the prototype does
+## What the app does
 
-- **Home:** pick a course (Sanskrit for Everyone, Akṣara script path, Kids World). Switch the UI between English and Hindi. Toggle IAST romanization; kids never see it by default.
-- **Path:** the course's units, each with its "Before you start" tip.
-- **Lessons:** built from `src/content/pack.json`.
-  - Exercises: letter intro, letter quiz, sound contrast, picture choice, read-Sanskrit → build English/Hindi, read English/Hindi → build Sanskrit.
-  - Sanskrit answers accept **any word order** when the item is `word_order: free`. A wrong ending is always wrong, never a "typo".
-  - Tap any Sanskrit word to see its meaning and grammar.
-  - After answering, **Why?** explains every word: gender, case, number; tense, person.
-  - Mistakes come back at the end of the lesson. There are no hearts or energy.
-- A "Sample content · not yet reviewed" label shows on any lesson containing unapproved items.
+- **Onboarding:**
+  - instruction language (English or Hindi);
+  - a learner for me, or for my child;
+  - can you read Devanagari? (if not, you start on the Akṣara script path);
+  - daily goal.
+- **Learn:** courses are Sanskrit for Everyone (10 units) and Akṣara (10 units). Each unit has a guidebook, and its levels are zig-zag nodes (done / current / locked). You can also:
+  - **Jump here?** (test out) to skip ahead;
+  - try an optional **unit challenge**;
+  - take a **checkpoint** at the end of a section.
+- **Lessons:** 11 exercise kinds:
+  - letters, sound contrasts and syllables;
+  - pictures and match pairs;
+  - building a translation with word tiles, in both directions;
+  - typing English or Hindi (one typo tolerated);
+  - typing Sanskrit, on the on-screen Devanagari keyboard or in IAST/ITRANS/Harvard-Kyoto;
+  - fill in the right ending.
 
-## Not in the prototype yet
+  Answer checking knows Sanskrit:
+  - free word order is accepted;
+  - म्/ं at a word end count as the same;
+  - an ending is never treated as a typo;
+  - equally-right answers for an ambiguous prompt are accepted (भवान् / भवती);
+  - common name spellings are accepted (Ram/Rāma).
 
-- Audio: waiting on volunteer recordings or a TTS that passes the listening test.
-- Speech exercises.
-- Saved progress and accounts (state is in memory).
-- Spaced repetition.
-- Streak logic beyond a placeholder.
+  "Why?" explains each word's grammar. Missed exercises come back once, and there are no hearts. Every exercise has "Report a problem".
+- **Practice:**
+  - spaced-repetition review (FSRS) of every word, word form and letter learned, plus recent mistakes;
+  - a **Words** list with a strength meter.
+- **Quests and badges:** three daily quests that earn gems; 14 badges.
+- **Profile:**
+  - XP, streak and longest streak;
+  - streak freezes, earned at 7-day milestones or bought with earned gems (never money);
+  - words and letters learned;
+  - a 7-day XP chart and a days-learned calendar.
+- **Settings:** language, romanization, daily goal, report history, reset, licenses.
+- **Kids World** (ages 5–10):
+  - a playful path of 8 units;
+  - a sticker for every level and a sticker book;
+  - days learned instead of a streak number;
+  - a break suggestion after 15 minutes;
+  - no typing, no romanization by default, no social features, no tracking.
+- **Grown-ups:** a parent gate (PIN or a times-table question) leads to:
+  - a dashboard for each child (time, words, letters, units, stickers, recent mistakes);
+  - child settings;
+  - adding a child;
+  - the PIN;
+  - switching or deleting profiles.
+- **Persistence:** saved to AsyncStorage (localStorage on web), versioned, with field-level recovery from corrupt data.
+
+All lesson content is a **draft** until human Sanskrit reviewers approve it. Lessons show a "Sample content · not yet reviewed" label until then.
+
+## Not built yet
+
+- **Audio:** waiting on volunteer recordings or a TTS that passes the listening test.
+- **Speech exercises** (ASR).
+- **Accounts and cloud sync:** needs a backend decision.
+- **Daily reminder notifications:** needs a device build.
+- **Hindi-medium sequencing:** a cognate-based fast track that skips the script path for Hindi readers.
+- **Later PRD items:** leagues, friends, stories, the Śloka track, sandhi exercises, the dictionary.
+
+## Code map
+
+| Path | What |
+|---|---|
+| `src/app/` | Routes (Expo Router), see `docs/app-architecture.md` |
+| `src/lib/progress/` | Learner state: engine, FSRS, streaks, quests, badges, persistence, React store |
+| `src/lib/lesson/`, `src/lib/answer.ts` | Exercise builders, session logic, answer checking |
+| `src/components/lesson/` | Lesson player, exercise views, Sanskrit keyboard |
+| `src/components/screens/`, `src/components/kids/` | Learner screens; kids and parent screens |
+| `src/content/pack.json` | Generated content pack (don't edit) |
 
 ## Content
 

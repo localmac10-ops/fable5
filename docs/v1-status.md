@@ -1,0 +1,53 @@
+# v1 build status
+
+**Date:** 2026-10-20. All of this is in PR #1. The app is feature-complete for v1 (except the items marked not built below). All course content is AI-drafted and engine-checked, and waits for human review.
+
+## What exists
+
+| Area | State |
+|---|---|
+| Content | **28 units, 662 items**: Akṣara script path 10 units (161 items); Sanskrit for Everyone, Section 1, 10 units (~400 items); Kids World 8 units (~110 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
+| Base lexicon | 50,000 lemmas from the Digital Corpus of Sanskrit plus the Cologne dictionaries; small reviewed supplements for modern words |
+| App | Onboarding, Learn path (levels, test-out, unit challenge, checkpoint), lesson player (11 exercise kinds), FSRS review, Words list, quests and badges, profile stats, settings, Kids World with stickers, parent gate and dashboard, multiple profiles, local persistence. English and Hindi UI. |
+| Quality | Unit tests for engines, answer checking and builders; content validator tests; browser end-to-end runs of every flow (see the PR) |
+
+## Built by parallel agents
+
+| Wave | Agents | Output |
+|---|---|---|
+| 0 | lead | Shared contracts: content schema, app module interfaces, curriculum guide |
+| 1 | 5 content authors, progress engine, lesson engine | Units, `src/lib/progress`, `src/lib/lesson` + player |
+| 1b | 2 content reviewers | Meaning/translation fixes; judgment calls listed below |
+| 2 | learner screens, kids + parent screens | All routes |
+| 3 | QA (browser end to end + fixes), code reviewer | Bug fixes |
+
+## Not built (needs a decision, money or volunteers)
+
+- **Audio:** no Sanskrit TTS passed the bar, and there's no budget for voices. Needs volunteer recordings (`CONTRIBUTING.md`).
+- **Accounts and cloud sync:** needs a backend decision. A Supabase free tier fits the plan, but creating it is an external action.
+- **Daily reminder notifications:** need a device build (expo-notifications).
+- **Speech scoring (P1):** needs on-device ASR or donated compute.
+- **Store listings:** need the Google Play (US$25) and Apple (US$99/yr or nonprofit waiver) accounts.
+- **Hindi-medium fast track:** sequencing that skips the script path and uses cognates.
+
+## Questions for human Sanskrit reviewers
+
+These come from the AI review passes. All items stay `draft` until a human approves them.
+
+1. **Grammar ahead of where it's taught:**
+   - adult-u07 numbers use plurals (taught in u08);
+   - adult-u03 uses neuter objects (taught in u05);
+   - adult-u01 uses तस्य/तस्याः before u02.
+   Keep these as previews, or move the items?
+2. **Word choices:**
+   - आसन्दः (chair), a supplement word; the lexicon has आसन्दी;
+   - सखा vs मित्रम्;
+   - चमसः for spoon;
+   - नीललोहितवर्णः for purple;
+   - विपणिः vs आपणः for market;
+   - अध्यापकः vs शिक्षकः;
+   - modern coinages: clock times -वादनम्, नारङ्गवर्णः, द्विचक्रिका, लोकयानम्.
+3. **Genders:** ओदनः/ओदनम्, चायम्/चायः, नारिकेलम्/नारिकेलः.
+4. **Script path:** units 3–7 picture words carry ः/म् before unit 9 teaches the signs; reading drills use bare stems (गज, नगर). Some spellings use anusvāra (संतोष) where सन्तोष is the classical spelling.
+5. **Kids pictures:** brother/sister share the boy/girl emoji; 🏞️ for river; 🫓 needs newer devices.
+6. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति. Each needs a reviewer to confirm its derivation.
