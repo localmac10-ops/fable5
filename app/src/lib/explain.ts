@@ -1,27 +1,37 @@
-// "Explain my answer": a plain-language grammar label for each word, from its analysis.
+// "Explain my answer" (PRD §6.6.6): plain-language grammar for each word, from its analysis.
 
-import type { Lang, Word } from './types.ts';
+import { alignWords, sameSanskrit, tokens } from './answer.ts';
+import type { Lang, SentenceItem, Word } from './types.ts';
 
 const L = {
   en: {
     g: { m: 'masculine', f: 'feminine', n: 'neuter' },
     case: ['', 'nominative (doer)', 'accusative (object)', 'instrumental (by/with)', 'dative (to/for)',
       'ablative (from)', 'genitive (of)', 'locative (in/at)', 'vocative (calling)'],
+    role: ['', 'the doer of the action', 'the object of the verb', 'the means or companion (by/with)',
+      'the one it is for (to/for)', 'where it comes from (from)', 'whose it is (of)', 'where or when (in/at)',
+      'the one being called'],
     num: ['', 'singular', 'dual', 'plural'],
     person: ['', '1st person (I/we)', '2nd person (you)', '3rd person (he/she/it/they)'],
     lakara: { lat: 'present', lrt: 'future', lot: 'imperative', lan: 'past', vidhilin: 'optative' } as Record<string, string>,
     ind: 'indeclinable (never changes)',
     fixed: 'fixed form',
+    verbRole: 'the verb agrees with its doer',
+    indRole: 'this word never changes',
   },
   hi: {
     g: { m: 'पुंलिंग', f: 'स्त्रीलिंग', n: 'नपुंसकलिंग' },
     case: ['', 'प्रथमा (कर्ता)', 'द्वितीया (कर्म)', 'तृतीया (करण)', 'चतुर्थी (सम्प्रदान)', 'पञ्चमी (अपादान)',
       'षष्ठी (सम्बन्ध)', 'सप्तमी (अधिकरण)', 'सम्बोधन'],
+    role: ['', 'काम करने वाला (कर्ता)', 'क्रिया का कर्म', 'जिससे या जिसके साथ (करण)', 'जिसके लिए (सम्प्रदान)',
+      'जहाँ से (अपादान)', 'किसका (सम्बन्ध)', 'जहाँ या जब (अधिकरण)', 'जिसे पुकारा जाए (सम्बोधन)'],
     num: ['', 'एकवचन', 'द्विवचन', 'बहुवचन'],
     person: ['', 'उत्तम पुरुष (मैं/हम)', 'मध्यम पुरुष (तुम)', 'प्रथम पुरुष (वह/वे)'],
     lakara: { lat: 'लट् (वर्तमान)', lrt: 'लृट् (भविष्य)', lot: 'लोट् (आज्ञा)', lan: 'लङ् (भूत)', vidhilin: 'विधिलिङ्' } as Record<string, string>,
     ind: 'अव्यय (अपरिवर्तनीय)',
     fixed: 'नियत रूप',
+    verbRole: 'क्रिया अपने कर्ता के अनुसार बदलती है',
+    indRole: 'यह शब्द कभी नहीं बदलता',
   },
 };
 
@@ -38,4 +48,50 @@ export function grammar(word: Word, lang: Lang): string {
   }
   if (word.g && word.case && word.num) return [t.g[word.g], t.case[word.case], t.num[word.num]].join(', ');
   return '';
+}
+
+/** What the word does in the sentence ("the object of the verb"), or '' if unknown. */
+export function role(word: Word, lang: Lang): string {
+  const t = L[lang];
+  if (word.ind) return t.indRole;
+  if (word.dhatu && word.lakara) return t.verbRole;
+  if (word.case) return t.role[word.case] ?? '';
+  return '';
+}
+
+/**
+ * Why this form is right: "the object of the verb → neuter, accusative (object), singular → फलम्".
+ * Empty when the word has no analysis.
+ */
+export function whyForm(word: Word, lang: Lang): string {
+  const g = grammar(word, lang);
+  if (!g) return '';
+  const r = role(word, lang);
+  return [r, g, word.w].filter(Boolean).join(' → ');
+}
+
+export type WordNote = { w: string; iast: string; meaning: string; grammar: string; why: string };
+
+export function wordNote(word: Word, lang: Lang): WordNote {
+  return { w: word.w, iast: word.iast, meaning: meaning(word, lang), grammar: grammar(word, lang), why: whyForm(word, lang) };
+}
+
+/** One note per word of the sentence, in sentence order (for the "Why?" panel). */
+export function explainSentence(item: SentenceItem, lang: Lang): WordNote[] {
+  return item.words.map((w) => wordNote(w, lang));
+}
+
+/** The sentence split into displayable words, each with its analysis when known (tap a word). */
+export function sentenceWords(item: SentenceItem): { text: string; word?: Word }[] {
+  const words = alignWords(item);
+  return tokens(item.sa).map((text, i) => ({ text, word: words[i] }));
+}
+
+/** Finds the analysis of a Sanskrit word form anywhere in the given items (म्/ं-insensitive). */
+export function findWord(form: string, items: SentenceItem[]): Word | undefined {
+  for (const it of items) {
+    const w = it.words.find((x) => sameSanskrit(x.w, form));
+    if (w) return w;
+  }
+  return undefined;
 }

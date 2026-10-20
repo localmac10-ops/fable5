@@ -1,5 +1,7 @@
 /// <reference types="node" />
 import assert from 'node:assert/strict';
+
+import { levelCount } from '../plan.ts';
 import { test } from 'node:test';
 
 import type { SessionResult } from '../lesson/result.ts';
@@ -181,10 +183,15 @@ test('unit progress: levelsDone = max(levelsDone, k + 1); completed at levelCoun
   assert.equal(r.summary.unitCompleted, undefined);
 });
 
-test('unit progress with the real pack: adult-u03 has a single level', () => {
-  const { progress, summary } = run(newProfileProgress(), session({ kind: 'level', unit: 'adult-u03', level: 0 }), adult, NOW, packUnits);
-  assert.deepEqual(progress.units['adult-u03'], { levelsDone: 1, completed: true });
-  assert.equal(summary.unitCompleted, 'adult-u03');
+test('unit progress with the real pack: adult-u03 completes after its last level', () => {
+  const n = levelCount(packUnits.find((u) => u.unit === 'adult-u03')!);
+  let p = newProfileProgress();
+  for (let level = 0; level < n; level++) {
+    const { progress, summary } = run(p, session({ kind: 'level', unit: 'adult-u03', level }), adult, NOW, packUnits);
+    p = progress;
+    assert.equal(summary.unitCompleted, level === n - 1 ? 'adult-u03' : undefined);
+  }
+  assert.deepEqual(p.units['adult-u03'], { levelsDone: n, completed: true });
 });
 
 test('levelState: done / current / locked', () => {
