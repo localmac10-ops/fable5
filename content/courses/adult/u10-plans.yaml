@@ -293,7 +293,7 @@ items:
     words:
       - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
       - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
-      - {w: ओदनम्, stem: odana, g: n, case: 2, num: 1, hint: {en: "rice, cooked rice (object)", hi: "भात, चावल (कर्म)"}}
+      - {w: ओदनम्, stem: odana, g: m, case: 2, num: 1, hint: {en: "rice, cooked rice (object)", hi: "भात, चावल (कर्म)"}}
       - {w: पक्ष्यति, dhatu: "01.1151", lakara: lrt, person: 3, num: 1, hint: {en: "will cook", hi: "पकाएगा"}}
     source: drafted
     status: draft

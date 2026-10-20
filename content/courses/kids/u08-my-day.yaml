@@ -60,12 +60,12 @@ items:
     reviewers: []
   - id: kids-u08-015
     type: translate
-    sa: "इदं मम गृहम्।"
+    sa: "एतत् मम गृहम्।"
     en: ["This is my home.", "This is my house."]
     hi: ["यह मेरा घर है।"]
     word_order: free
     words:
-      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
       - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
       - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "home, house", hi: "घर"}}
     source: drafted

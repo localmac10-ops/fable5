@@ -4,8 +4,8 @@ section: 1
 order: 1
 title: {en: "Animals", hi: "पशु-पक्षी"}
 goal:
-  en: "Name ten animals and say 'This is a …'."
-  hi: "दस पशु-पक्षियों के नाम और 'यह … है' कहना।"
+  en: "Name nine animals and say 'This is a …'."
+  hi: "नौ पशु-पक्षियों के नाम और 'यह … है' कहना।"
 tip:
   en: "एषः means 'this' for most animal words: एषः गजः — 'This is an elephant.' For a cow (धेनुः) say एषा."
   hi: "अधिकतर पशु-शब्दों के लिए 'यह' = एषः: एषः गजः — 'यह हाथी है।' गाय (धेनुः) के लिए एषा कहते हैं।"

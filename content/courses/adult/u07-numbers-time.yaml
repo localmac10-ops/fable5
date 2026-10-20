@@ -275,7 +275,7 @@ items:
     sa: "कः समयः?"
     en: ["What is the time?", "What time is it?"]
     hi: ["क्या समय है?", "समय क्या है?", "कितने बजे हैं?"]
-    word_order: fixed
+    word_order: free
     words:
       - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "what? (with समयः)", hi: "क्या? (समयः के साथ)"}}
       - {w: समयः, stem: samaya, g: m, case: 1, num: 1, hint: {en: "time", hi: "समय"}}

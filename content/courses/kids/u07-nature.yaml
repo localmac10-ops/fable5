@@ -47,12 +47,12 @@ items:
     reviewers: []
   - id: kids-u07-014
     type: translate
-    sa: "इदं पुष्पम्।"
+    sa: "एतत् पुष्पम्।"
     en: ["This is a flower."]
     hi: ["यह फूल है।"]
     word_order: free
     words:
-      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
       - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
     source: drafted
     status: draft

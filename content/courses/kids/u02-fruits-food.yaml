@@ -7,8 +7,8 @@ goal:
   en: "Name fruits and foods and say 'This is a …'."
   hi: "फलों और खाने की चीज़ों के नाम, और 'यह … है' कहना।"
 tip:
-  en: "Many food words end in -म् (फलम्, जलम्). For them, 'this' is इदम्: इदं फलम् — 'This is a fruit.' (इदम् is written इदं before a consonant.) For द्राक्षा say एषा."
-  hi: "खाने के कई शब्द -म् पर ख़त्म होते हैं (फलम्, जलम्)। उनके लिए 'यह' = इदम्: इदं फलम् — 'यह फल है।' (व्यंजन से पहले इदम् को इदं लिखते हैं।) द्राक्षा के लिए एषा कहते हैं।"
+  en: "Many food words end in -म् (फलम्, जलम्). For them, 'this' is एतत्: एतत् फलम् — 'This is a fruit.' For द्राक्षा say एषा."
+  hi: "खाने के कई शब्द -म् पर ख़त्म होते हैं (फलम्, जलम्)। उनके लिए 'यह' = एतत्: एतत् फलम् — 'यह फल है।' द्राक्षा के लिए एषा कहते हैं।"
 items:
   - {id: kids-u02-001, type: picture_choice, picture: "🥭", sa: "आम्रम्", en: ["mango"], hi: ["आम"], words: [{w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}], source: drafted, status: draft, reviewers: []}
   - {id: kids-u02-002, type: picture_choice, picture: "🍌", sa: "कदलीफलम्", en: ["banana"], hi: ["केला"], words: [{w: कदलीफलम्, stem: kadalIPala, g: n, case: 1, num: 1, hint: {en: "banana", hi: "केला"}}], source: drafted, status: draft, reviewers: []}
@@ -23,24 +23,24 @@ items:
   - {id: kids-u02-011, type: picture_choice, picture: "🍯", sa: "मधु", en: ["honey"], hi: ["शहद", "मधु"], words: [{w: मधु, stem: maDu, g: n, case: 1, num: 1, hint: {en: "honey", hi: "शहद"}}], source: drafted, status: draft, reviewers: []}
   - id: kids-u02-012
     type: translate
-    sa: "इदं फलम्।"
+    sa: "एतत् फलम्।"
     en: ["This is a fruit."]
     hi: ["यह फल है।"]
     word_order: free
     words:
-      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
       - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
     source: drafted
     status: draft
     reviewers: []
   - id: kids-u02-013
     type: translate
-    sa: "इदम् आम्रम्।"
+    sa: "एतत् आम्रम्।"
     en: ["This is a mango."]
     hi: ["यह आम है।"]
     word_order: free
     words:
-      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
       - {w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}
     source: drafted
     status: draft
@@ -59,12 +59,12 @@ items:
     reviewers: []
   - id: kids-u02-015
     type: translate
-    sa: "इदं दुग्धम्।"
+    sa: "एतत् दुग्धम्।"
     en: ["This is milk."]
     hi: ["यह दूध है।"]
     word_order: free
     words:
-      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
       - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
     source: drafted
     status: draft

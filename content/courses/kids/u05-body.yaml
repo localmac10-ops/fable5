@@ -7,8 +7,8 @@ goal:
   en: "Name parts of the body and say 'This is my …'."
   hi: "शरीर के अंगों के नाम, और 'यह मेरा/मेरी … है' कहना।"
 tip:
-  en: "Point and say it! एषः मम हस्तः — 'This is my hand.' Words ending in -म् take इदम्: इदं मम मुखम्. नासिका, जिह्वा and अङ्गुलिः take एषा."
-  hi: "अंग को छूकर बोलें! एषः मम हस्तः — 'यह मेरा हाथ है।' -म् वाले शब्दों के साथ इदम्: इदं मम मुखम्। नासिका, जिह्वा और अङ्गुलिः के साथ एषा।"
+  en: "Point and say it! एषः मम हस्तः — 'This is my hand.' Words ending in -म् take एतत्: एतत् मम मुखम्. नासिका, जिह्वा and अङ्गुलिः take एषा."
+  hi: "अंग को छूकर बोलें! एषः मम हस्तः — 'यह मेरा हाथ है।' -म् वाले शब्दों के साथ एतत्: एतत् मम मुखम्। नासिका, जिह्वा और अङ्गुलिः के साथ एषा।"
 items:
   - {id: kids-u05-001, type: picture_choice, picture: "✋", sa: "हस्तः", en: ["hand"], hi: ["हाथ"], words: [{w: हस्तः, stem: hasta, g: m, case: 1, num: 1, hint: {en: "hand", hi: "हाथ"}}], source: drafted, status: draft, reviewers: []}
   - {id: kids-u05-002, type: picture_choice, picture: "🦶", sa: "पादः", en: ["foot"], hi: ["पैर", "पाँव"], words: [{w: पादः, stem: pAda, g: m, case: 1, num: 1, hint: {en: "foot", hi: "पैर"}}], source: drafted, status: draft, reviewers: []}
@@ -48,12 +48,12 @@ items:
     reviewers: []
   - id: kids-u05-013
     type: translate
-    sa: "इदं मम मुखम्।"
+    sa: "एतत् मम मुखम्।"
     en: ["This is my mouth."]
     hi: ["यह मेरा मुँह है।"]
     word_order: free
     words:
-      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
       - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
       - {w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "mouth", hi: "मुँह"}}
     source: drafted

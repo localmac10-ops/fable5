@@ -7,8 +7,8 @@ goal:
   en: "Say where someone or something is, ask कुत्र? 'where?', and answer with अत्र 'here' and तत्र 'there'."
   hi: "कोई व्यक्ति या वस्तु कहाँ है, बताएँ; कुत्र? 'कहाँ?' पूछें और अत्र 'यहाँ', तत्र 'वहाँ' से उत्तर दें।"
 tip:
-  en: "To say 'in' or 'at' a place, Sanskrit changes the ending of the place word (the locative, सप्तमी). Words in -अ take -ए: गृहम् → गृहे 'at home', विद्यालयः → विद्यालये 'at school'. Feminine words in -आ take -आयाम्: पाकशाला → पाकशालायाम् 'in the kitchen'; नदी → नद्याम् 'in the river'. कुत्र? = 'where?', अत्र = 'here', तत्र = 'there'. Going TO a place uses the object ending from Unit 5: विद्यालयं गच्छति 'goes to school'."
-  hi: "किसी स्थान 'में' या 'पर' कहने के लिए स्थान-शब्द का अंत बदलता है (सप्तमी विभक्ति)। -अ वाले शब्द -ए लेते हैं: गृहम् → गृहे 'घर में', विद्यालयः → विद्यालये 'विद्यालय में'। -आ वाले स्त्रीलिंग शब्द -आयाम् लेते हैं: पाकशाला → पाकशालायाम् 'रसोई में'; नदी → नद्याम् 'नदी में'। कुत्र? = 'कहाँ?', अत्र = 'यहाँ', तत्र = 'वहाँ'। किसी स्थान 'को' जाने के लिए इकाई 5 वाली कर्म-विभक्ति: विद्यालयं गच्छति 'विद्यालय जाता है'।"
+  en: "To say 'in' or 'at' a place, Sanskrit changes the ending of the place word (the locative, सप्तमी). Words in -अ take -ए: गृहम् → गृहे 'at home', विद्यालयः → विद्यालये 'at school'. Feminine words in -आ take -आयाम्: पाकशाला → पाकशालायाम् 'in the kitchen'; feminine words in -ई take -याम्: नदी → नद्याम् 'in the river'. कुत्र? = 'where?', अत्र = 'here', तत्र = 'there'. Going TO a place uses the object ending from Unit 5: विद्यालयं गच्छति 'goes to school'."
+  hi: "किसी स्थान 'में' या 'पर' कहने के लिए स्थान-शब्द का अंत बदलता है (सप्तमी विभक्ति)। -अ वाले शब्द -ए लेते हैं: गृहम् → गृहे 'घर में', विद्यालयः → विद्यालये 'विद्यालय में'। -आ वाले स्त्रीलिंग शब्द -आयाम् लेते हैं: पाकशाला → पाकशालायाम् 'रसोई में'; -ई वाले स्त्रीलिंग शब्द -याम्: नदी → नद्याम् 'नदी में'। कुत्र? = 'कहाँ?', अत्र = 'यहाँ', तत्र = 'वहाँ'। किसी स्थान 'को' जाने के लिए इकाई 5 वाली कर्म-विभक्ति: विद्यालयं गच्छति 'विद्यालय जाता है'।"
 items:
   - id: adult-u06-001
     type: picture_choice
@@ -225,7 +225,7 @@ items:
   - id: adult-u06-017
     type: translate
     sa: "भवान् कुत्र वसति?"
-    en: ["Where do you live?"]
+    en: ["Where do you live?", "Where do you stay?"]
     hi: ["आप कहाँ रहते हैं?"]
     word_order: free
     words:
@@ -253,7 +253,7 @@ items:
   - id: adult-u06-019
     type: translate
     sa: "भवती कुत्र वसति?"
-    en: ["Where do you live?"]
+    en: ["Where do you live?", "Where do you stay?"]
     hi: ["आप कहाँ रहती हैं?"]
     word_order: free
     words:
