@@ -1,5 +1,6 @@
 unit: adult-u01
 course: adult
+section: 1
 order: 1
 title: {en: "Greetings", hi: "अभिवादन"}
 goal:

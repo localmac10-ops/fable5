@@ -13,6 +13,7 @@ python tools/content/validate.py --export app/src/content/pack.json  # + rebuild
 ```yaml
 unit: adult-u03            # every item id starts with this
 course: adult              # akshara | adult | kids
+section: 1                 # Section 1 ≈ Pre-A1 → A1; a checkpoint closes each section
 order: 3
 title: {en: "What people do", hi: "कौन क्या करता है"}
 goal:  {en: "...", hi: "..."}
@@ -28,6 +29,7 @@ items: [...]
 | `picture_choice` | `sa`, `en`, `hi`, `words`, `picture` |
 | `letter` | `letter`, `iast` (checked against the letter), `en`, `hi` (pronunciation hints) |
 | `sound_contrast` | `pair` (two letters), `en`, `hi` |
+| `syllable` | `parts` (letters/signs that join into it, e.g. `[क, ा]`), `sa` (the result, `का`), `iast` (checked), optional `en`/`hi` |
 
 Every item also needs:
 
@@ -43,18 +45,19 @@ Every word in `sa` needs an analysis in `words`, in order. The validator re-deri
 # noun / pronoun / adjective: stem in SLP1, gender m|f|n, case 1–8 (8 = vocative), number 1|2|3
 - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
 # verb: dhātupāṭha code (data/grammar/dhatupatha.tsv), lakara lat|lrt|lot|lan|vidhilin, person 1=I 2=you 3=he/she
-- {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1}
+- {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
 # indeclinable: must be an `ind` in the lexicon
-- {w: पुनः, ind: true}
-# correct form the engine can't derive yet: reviewed entry in exceptions.yaml
-- {w: भवान्, exception: bhavan}
+- {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+# correct form the engine can't derive yet: reviewed entry in content/exceptions/*.yaml
+- {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
 ```
 
 More rules:
 
-- Each stem or root must be in the base lexicon (`data/lexicon/lexicon.tsv`) or the reviewed supplement (`data/lexicon/supplement.tsv`). Add modern words to the supplement.
+- Each stem or root must be in the base lexicon (`data/lexicon/lexicon.tsv`) or a reviewed supplement (`data/lexicon/supplement/*.tsv`). Add modern words to a supplement file.
 - **Spacing and sandhi (Section 1):** words are written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
-- `hint` is the word-tap gloss in the app. Without it, the app falls back to the lexicon gloss.
+- Every word needs `hint.en` and `hint.hi`: the word-tap meaning in the app, in both instruction languages.
+- The export adds `distractors` to each word: other forms of the same stem/root from the grammar engine, used for "pick the right ending" exercises.
 
 ## License
 

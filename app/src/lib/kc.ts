@@ -1,0 +1,30 @@
+// Knowledge components (PRD §6.4): the units of mastery that spaced repetition schedules.
+//   lex:<stem|dhatu|word>  a lexeme (knowing the word at all)
+//   form:<word>            a specific inflected form (knowing गजम्, not just गजः)
+//   gr:<akshara>           a letter, sign or syllable
+
+import type { Item, Word } from './types.ts';
+
+export function lexeme(word: Word): string {
+  return `lex:${word.stem ?? word.dhatu ?? word.w}`;
+}
+
+export function kcsForWord(word: Word): string[] {
+  const kcs = [lexeme(word)];
+  if (word.stem || word.dhatu) kcs.push(`form:${word.w}`);
+  return kcs;
+}
+
+export function kcsForItem(item: Item): string[] {
+  switch (item.type) {
+    case 'letter':
+      return [`gr:${item.letter}`];
+    case 'syllable':
+      return [`gr:${item.sa}`];
+    case 'sound_contrast':
+      return item.pair.map((l) => `gr:${l}`);
+    case 'translate':
+    case 'picture_choice':
+      return [...new Set(item.words.flatMap(kcsForWord))];
+  }
+}

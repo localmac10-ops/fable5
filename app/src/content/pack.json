@@ -3,6 +3,7 @@
   {
    "unit": "akshara-u01",
    "course": "akshara",
+   "section": 1,
    "order": 1,
    "title": {
     "en": "Vowels",
@@ -182,6 +183,7 @@
   {
    "unit": "adult-u01",
    "course": "adult",
+   "section": 1,
    "order": 1,
    "title": {
     "en": "Greetings",
@@ -222,7 +224,22 @@
         "hi": "नमस्कार"
        },
        "iast": "namaḥ",
-       "gloss": "bowing, obeisance, adoration; - utter ‘namas.’ make obeisance, to"
+       "gloss": "bowing, obeisance, adoration; - utter ‘namas.’ make obeisance, to",
+       "distractors": [
+        "नमःसु",
+        "नमसः",
+        "नमसा",
+        "नमसाम्",
+        "नमसि",
+        "नमसी",
+        "नमसे",
+        "नमसोः",
+        "नमस्सु",
+        "नमांसि",
+        "नमोभिः",
+        "नमोभ्यः",
+        "नमोभ्याम्"
+       ]
       }
      ],
      "source": "drafted",
@@ -250,7 +267,8 @@
         "en": "hello (to you)",
         "hi": "नमस्ते"
        },
-       "iast": "namaste"
+       "iast": "namaste",
+       "distractors": []
       }
      ],
      "source": "drafted",
@@ -281,7 +299,23 @@
         "hi": "सुप्रभात"
        },
        "iast": "suprabhātam",
-       "gloss": "good morning (greeting)"
+       "gloss": "good morning (greeting)",
+       "distractors": [
+        "सुप्रभात",
+        "सुप्रभातयोः",
+        "सुप्रभातस्य",
+        "सुप्रभातात्",
+        "सुप्रभाताद्",
+        "सुप्रभातानाम्",
+        "सुप्रभातानि",
+        "सुप्रभाताभ्याम्",
+        "सुप्रभाताय",
+        "सुप्रभाते",
+        "सुप्रभातेन",
+        "सुप्रभातेभ्यः",
+        "सुप्रभातेषु",
+        "सुप्रभातैः"
+       ]
       }
      ],
      "source": "drafted",
@@ -312,7 +346,8 @@
         "hi": "आपका (पुरुष से)"
        },
        "iast": "bhavataḥ",
-       "gloss": "being; present"
+       "gloss": "being; present",
+       "distractors": []
       },
       {
        "w": "नाम",
@@ -325,7 +360,24 @@
         "hi": "नाम"
        },
        "iast": "nāma",
-       "gloss": "mark, token; form, manner; name, application"
+       "gloss": "mark, token; form, manner; name, application",
+       "distractors": [
+        "नामनि",
+        "नामनी",
+        "नामन्",
+        "नामभिः",
+        "नामभ्यः",
+        "नामभ्याम्",
+        "नामसु",
+        "नामानि",
+        "नाम्नः",
+        "नाम्ना",
+        "नाम्नाम्",
+        "नाम्नि",
+        "नाम्नी",
+        "नाम्ने",
+        "नाम्नोः"
+       ]
       },
       {
        "w": "किम्",
@@ -338,7 +390,23 @@
         "hi": "क्या?"
        },
        "iast": "kim",
-       "gloss": "who?; what?"
+       "gloss": "who?; what?",
+       "distractors": [
+        "कयोः",
+        "कस्मात्",
+        "कस्माद्",
+        "कस्मिन्",
+        "कस्मै",
+        "कस्य",
+        "कानि",
+        "काभ्याम्",
+        "के",
+        "केन",
+        "केभ्यः",
+        "केषाम्",
+        "केषु",
+        "कैः"
+       ]
       }
      ],
      "source": "drafted",
@@ -370,7 +438,28 @@
         "hi": "मेरा"
        },
        "iast": "mama",
-       "gloss": "I; we"
+       "gloss": "I; we",
+       "distractors": [
+        "अस्मत्",
+        "अस्मद्",
+        "अस्मभ्यम्",
+        "अस्माकम्",
+        "अस्मान्",
+        "अस्माभिः",
+        "अस्मासु",
+        "अह",
+        "अहम्",
+        "आवयोः",
+        "आवाभ्याम्",
+        "आवाम्",
+        "मत्",
+        "मद्",
+        "मया",
+        "मयि",
+        "मह्यम्",
+        "माम्",
+        "वयम्"
+       ]
       },
       {
        "w": "नाम",
@@ -383,7 +472,24 @@
         "hi": "नाम"
        },
        "iast": "nāma",
-       "gloss": "mark, token; form, manner; name, application"
+       "gloss": "mark, token; form, manner; name, application",
+       "distractors": [
+        "नामनि",
+        "नामनी",
+        "नामन्",
+        "नामभिः",
+        "नामभ्यः",
+        "नामभ्याम्",
+        "नामसु",
+        "नामानि",
+        "नाम्नः",
+        "नाम्ना",
+        "नाम्नाम्",
+        "नाम्नि",
+        "नाम्नी",
+        "नाम्ने",
+        "नाम्नोः"
+       ]
       },
       {
        "w": "रामः",
@@ -396,7 +502,26 @@
         "hi": "राम"
        },
        "iast": "rāmaḥ",
-       "gloss": "dark-coloured, black; pleasing, delightful, charming, lovely; Bala-rāma or Halā…"
+       "gloss": "dark-coloured, black; pleasing, delightful, charming, lovely; Bala-rāma or Halā…",
+       "distractors": [
+        "राम",
+        "रामम्",
+        "रामयोः",
+        "रामस्य",
+        "रामाः",
+        "रामाणाम्",
+        "रामात्",
+        "रामाद्",
+        "रामान्",
+        "रामाभ्याम्",
+        "रामाय",
+        "रामे",
+        "रामेण",
+        "रामेभ्यः",
+        "रामेषु",
+        "रामैः",
+        "रामौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -427,7 +552,24 @@
         "hi": "आपका (स्त्री से)"
        },
        "iast": "bhavatyāḥ",
-       "gloss": "a particular kind of poisoned arrow; You (fem.)"
+       "gloss": "a particular kind of poisoned arrow; You (fem.)",
+       "distractors": [
+        "भवति",
+        "भवती",
+        "भवतीः",
+        "भवतीनाम्",
+        "भवतीभिः",
+        "भवतीभ्यः",
+        "भवतीभ्याम्",
+        "भवतीम्",
+        "भवतीषु",
+        "भवत्यः",
+        "भवत्या",
+        "भवत्याम्",
+        "भवत्यै",
+        "भवत्योः",
+        "भवत्यौ"
+       ]
       },
       {
        "w": "नाम",
@@ -440,7 +582,24 @@
         "hi": "नाम"
        },
        "iast": "nāma",
-       "gloss": "mark, token; form, manner; name, application"
+       "gloss": "mark, token; form, manner; name, application",
+       "distractors": [
+        "नामनि",
+        "नामनी",
+        "नामन्",
+        "नामभिः",
+        "नामभ्यः",
+        "नामभ्याम्",
+        "नामसु",
+        "नामानि",
+        "नाम्नः",
+        "नाम्ना",
+        "नाम्नाम्",
+        "नाम्नि",
+        "नाम्नी",
+        "नाम्ने",
+        "नाम्नोः"
+       ]
       },
       {
        "w": "किम्",
@@ -453,7 +612,23 @@
         "hi": "क्या?"
        },
        "iast": "kim",
-       "gloss": "who?; what?"
+       "gloss": "who?; what?",
+       "distractors": [
+        "कयोः",
+        "कस्मात्",
+        "कस्माद्",
+        "कस्मिन्",
+        "कस्मै",
+        "कस्य",
+        "कानि",
+        "काभ्याम्",
+        "के",
+        "केन",
+        "केभ्यः",
+        "केषाम्",
+        "केषु",
+        "कैः"
+       ]
       }
      ],
      "source": "drafted",
@@ -485,7 +660,28 @@
         "hi": "मेरा"
        },
        "iast": "mama",
-       "gloss": "I; we"
+       "gloss": "I; we",
+       "distractors": [
+        "अस्मत्",
+        "अस्मद्",
+        "अस्मभ्यम्",
+        "अस्माकम्",
+        "अस्मान्",
+        "अस्माभिः",
+        "अस्मासु",
+        "अह",
+        "अहम्",
+        "आवयोः",
+        "आवाभ्याम्",
+        "आवाम्",
+        "मत्",
+        "मद्",
+        "मया",
+        "मयि",
+        "मह्यम्",
+        "माम्",
+        "वयम्"
+       ]
       },
       {
        "w": "नाम",
@@ -498,7 +694,24 @@
         "hi": "नाम"
        },
        "iast": "nāma",
-       "gloss": "mark, token; form, manner; name, application"
+       "gloss": "mark, token; form, manner; name, application",
+       "distractors": [
+        "नामनि",
+        "नामनी",
+        "नामन्",
+        "नामभिः",
+        "नामभ्यः",
+        "नामभ्याम्",
+        "नामसु",
+        "नामानि",
+        "नाम्नः",
+        "नाम्ना",
+        "नाम्नाम्",
+        "नाम्नि",
+        "नाम्नी",
+        "नाम्ने",
+        "नाम्नोः"
+       ]
       },
       {
        "w": "सीता",
@@ -511,7 +724,22 @@
         "hi": "सीता"
        },
        "iast": "sītā",
-       "gloss": "furrow; Sītā, personified as wife of Indra and of Rāma; agricultural implements…"
+       "gloss": "furrow; Sītā, personified as wife of Indra and of Rāma; agricultural implements…",
+       "distractors": [
+        "सीतया",
+        "सीतयोः",
+        "सीताः",
+        "सीतानाम्",
+        "सीताभिः",
+        "सीताभ्यः",
+        "सीताभ्याम्",
+        "सीताम्",
+        "सीतायाः",
+        "सीतायाम्",
+        "सीतायै",
+        "सीतासु",
+        "सीते"
+       ]
       }
      ],
      "source": "drafted",
@@ -538,7 +766,8 @@
         "en": "you (to a man, polite)",
         "hi": "आप (पुरुष)"
        },
-       "iast": "bhavān"
+       "iast": "bhavān",
+       "distractors": []
       },
       {
        "w": "कः",
@@ -551,7 +780,26 @@
         "hi": "कौन? (पुं.)"
        },
        "iast": "kaḥ",
-       "gloss": "who?; what?"
+       "gloss": "who?; what?",
+       "distractors": [
+        "क",
+        "कम्",
+        "कयोः",
+        "कस्मात्",
+        "कस्माद्",
+        "कस्मिन्",
+        "कस्मै",
+        "कस्य",
+        "कान्",
+        "काभ्याम्",
+        "के",
+        "केन",
+        "केभ्यः",
+        "केषाम्",
+        "केषु",
+        "कैः",
+        "कौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -582,7 +830,28 @@
         "hi": "मैं"
        },
        "iast": "aham",
-       "gloss": "I; we"
+       "gloss": "I; we",
+       "distractors": [
+        "अस्मत्",
+        "अस्मद्",
+        "अस्मभ्यम्",
+        "अस्माकम्",
+        "अस्मान्",
+        "अस्माभिः",
+        "अस्मासु",
+        "अह",
+        "आवयोः",
+        "आवाभ्याम्",
+        "आवाम्",
+        "मत्",
+        "मद्",
+        "मम",
+        "मया",
+        "मयि",
+        "मह्यम्",
+        "माम्",
+        "वयम्"
+       ]
       },
       {
        "w": "छात्रः",
@@ -595,7 +864,26 @@
         "hi": "छात्र"
        },
        "iast": "chātraḥ",
-       "gloss": "student, pupil"
+       "gloss": "student, pupil",
+       "distractors": [
+        "छात्र",
+        "छात्रम्",
+        "छात्रयोः",
+        "छात्रस्य",
+        "छात्राः",
+        "छात्राणाम्",
+        "छात्रात्",
+        "छात्राद्",
+        "छात्रान्",
+        "छात्राभ्याम्",
+        "छात्राय",
+        "छात्रे",
+        "छात्रेण",
+        "छात्रेभ्यः",
+        "छात्रेषु",
+        "छात्रैः",
+        "छात्रौ"
+       ]
       },
       {
        "w": "अस्मि",
@@ -608,7 +896,17 @@
         "hi": "हूँ"
        },
        "iast": "asmi",
-       "gloss": "be, exist; happen, take place; dwell, be found in"
+       "gloss": "be, exist; happen, take place; dwell, be found in",
+       "distractors": [
+        "असि",
+        "अस्ति",
+        "सन्ति",
+        "स्तः",
+        "स्थ",
+        "स्थः",
+        "स्मः",
+        "स्वः"
+       ]
       }
      ],
      "source": "drafted",
@@ -640,7 +938,26 @@
         "hi": "धन्यवाद"
        },
        "iast": "dhanyavādaḥ",
-       "gloss": "thanks, thank you"
+       "gloss": "thanks, thank you",
+       "distractors": [
+        "धन्यवाद",
+        "धन्यवादम्",
+        "धन्यवादयोः",
+        "धन्यवादस्य",
+        "धन्यवादाः",
+        "धन्यवादात्",
+        "धन्यवादाद्",
+        "धन्यवादानाम्",
+        "धन्यवादान्",
+        "धन्यवादाभ्याम्",
+        "धन्यवादाय",
+        "धन्यवादे",
+        "धन्यवादेन",
+        "धन्यवादेभ्यः",
+        "धन्यवादेषु",
+        "धन्यवादैः",
+        "धन्यवादौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -668,7 +985,8 @@
         "en": "again",
         "hi": "फिर"
        },
-       "iast": "punaḥ"
+       "iast": "punaḥ",
+       "distractors": []
       },
       {
        "w": "मिलामः",
@@ -681,7 +999,17 @@
         "hi": "(हम) मिलते हैं"
        },
        "iast": "milāmaḥ",
-       "gloss": "associate oneself, join, meet, fall in with; turn up, appear; to be met with"
+       "gloss": "associate oneself, join, meet, fall in with; turn up, appear; to be met with",
+       "distractors": [
+        "मिलतः",
+        "मिलति",
+        "मिलथ",
+        "मिलथः",
+        "मिलन्ति",
+        "मिलसि",
+        "मिलामि",
+        "मिलावः"
+       ]
       }
      ],
      "source": "drafted",
@@ -712,7 +1040,27 @@
         "hi": "शुभ रात्रि"
        },
        "iast": "śubharātriḥ",
-       "gloss": "good night (greeting)"
+       "gloss": "good night (greeting)",
+       "distractors": [
+        "शुभरात्रयः",
+        "शुभरात्रये",
+        "शुभरात्रिभिः",
+        "शुभरात्रिभ्यः",
+        "शुभरात्रिभ्याम्",
+        "शुभरात्रिम्",
+        "शुभरात्रिषु",
+        "शुभरात्री",
+        "शुभरात्रीः",
+        "शुभरात्रीणाम्",
+        "शुभरात्रे",
+        "शुभरात्रेः",
+        "शुभरात्रौ",
+        "शुभरात्र्या",
+        "शुभरात्र्याः",
+        "शुभरात्र्याम्",
+        "शुभरात्र्यै",
+        "शुभरात्र्योः"
+       ]
       }
      ],
      "source": "drafted",
@@ -725,6 +1073,7 @@
   {
    "unit": "adult-u03",
    "course": "adult",
+   "section": 1,
    "order": 3,
    "title": {
     "en": "What people do",
@@ -767,7 +1116,26 @@
         "hi": "लड़का"
        },
        "iast": "bālakaḥ",
-       "gloss": "young, childish, not yet full-grown; child, boy; young of an animal"
+       "gloss": "young, childish, not yet full-grown; child, boy; young of an animal",
+       "distractors": [
+        "बालक",
+        "बालकम्",
+        "बालकयोः",
+        "बालकस्य",
+        "बालकाः",
+        "बालकात्",
+        "बालकाद्",
+        "बालकानाम्",
+        "बालकान्",
+        "बालकाभ्याम्",
+        "बालकाय",
+        "बालके",
+        "बालकेन",
+        "बालकेभ्यः",
+        "बालकेषु",
+        "बालकैः",
+        "बालकौ"
+       ]
       },
       {
        "w": "पठति",
@@ -780,7 +1148,17 @@
         "hi": "पढ़ता है"
        },
        "iast": "paṭhati",
-       "gloss": "recite aloud; repeat to oneself, study, read; propound, mention, or quote, desi…"
+       "gloss": "recite aloud; repeat to oneself, study, read; propound, mention, or quote, desi…",
+       "distractors": [
+        "पठतः",
+        "पठथ",
+        "पठथः",
+        "पठन्ति",
+        "पठसि",
+        "पठामः",
+        "पठामि",
+        "पठावः"
+       ]
       }
      ],
      "source": "drafted",
@@ -815,7 +1193,22 @@
         "hi": "लड़की"
        },
        "iast": "bālikā",
-       "gloss": "girl"
+       "gloss": "girl",
+       "distractors": [
+        "बालिकया",
+        "बालिकयोः",
+        "बालिकाः",
+        "बालिकानाम्",
+        "बालिकाभिः",
+        "बालिकाभ्यः",
+        "बालिकाभ्याम्",
+        "बालिकाम्",
+        "बालिकायाः",
+        "बालिकायाम्",
+        "बालिकायै",
+        "बालिकासु",
+        "बालिके"
+       ]
       },
       {
        "w": "गच्छति",
@@ -828,7 +1221,17 @@
         "hi": "जाती/जाता है"
        },
        "iast": "gacchati",
-       "gloss": "go, move, walk; depart; die"
+       "gloss": "go, move, walk; depart; die",
+       "distractors": [
+        "गच्छतः",
+        "गच्छथ",
+        "गच्छथः",
+        "गच्छन्ति",
+        "गच्छसि",
+        "गच्छामः",
+        "गच्छामि",
+        "गच्छावः"
+       ]
       }
      ],
      "source": "drafted",
@@ -862,7 +1265,26 @@
         "hi": "राम"
        },
        "iast": "rāmaḥ",
-       "gloss": "dark-coloured, black; pleasing, delightful, charming, lovely; Bala-rāma or Halā…"
+       "gloss": "dark-coloured, black; pleasing, delightful, charming, lovely; Bala-rāma or Halā…",
+       "distractors": [
+        "राम",
+        "रामम्",
+        "रामयोः",
+        "रामस्य",
+        "रामाः",
+        "रामाणाम्",
+        "रामात्",
+        "रामाद्",
+        "रामान्",
+        "रामाभ्याम्",
+        "रामाय",
+        "रामे",
+        "रामेण",
+        "रामेभ्यः",
+        "रामेषु",
+        "रामैः",
+        "रामौ"
+       ]
       },
       {
        "w": "खादति",
@@ -875,7 +1297,17 @@
         "hi": "खाता है"
        },
        "iast": "khādati",
-       "gloss": "chew, eat, gnaw; devour; destroy"
+       "gloss": "chew, eat, gnaw; devour; destroy",
+       "distractors": [
+        "खादतः",
+        "खादथ",
+        "खादथः",
+        "खादन्ति",
+        "खादसि",
+        "खादामः",
+        "खादामि",
+        "खादावः"
+       ]
       }
      ],
      "source": "drafted",
@@ -909,7 +1341,22 @@
         "hi": "सीता"
        },
        "iast": "sītā",
-       "gloss": "furrow; Sītā, personified as wife of Indra and of Rāma; agricultural implements…"
+       "gloss": "furrow; Sītā, personified as wife of Indra and of Rāma; agricultural implements…",
+       "distractors": [
+        "सीतया",
+        "सीतयोः",
+        "सीताः",
+        "सीतानाम्",
+        "सीताभिः",
+        "सीताभ्यः",
+        "सीताभ्याम्",
+        "सीताम्",
+        "सीतायाः",
+        "सीतायाम्",
+        "सीतायै",
+        "सीतासु",
+        "सीते"
+       ]
       },
       {
        "w": "लिखति",
@@ -922,7 +1369,17 @@
         "hi": "लिखती है"
        },
        "iast": "likhati",
-       "gloss": "scratch, scrape, furrow, tear; peck; draw a line"
+       "gloss": "scratch, scrape, furrow, tear; peck; draw a line",
+       "distractors": [
+        "लिखतः",
+        "लिखथ",
+        "लिखथः",
+        "लिखन्ति",
+        "लिखसि",
+        "लिखामः",
+        "लिखामि",
+        "लिखावः"
+       ]
       }
      ],
      "source": "drafted",
@@ -956,7 +1413,26 @@
         "hi": "वह (पुं.)"
        },
        "iast": "saḥ",
-       "gloss": "this"
+       "gloss": "this",
+       "distractors": [
+        "तम्",
+        "तयोः",
+        "तस्मात्",
+        "तस्माद्",
+        "तस्मिन्",
+        "तस्मै",
+        "तस्य",
+        "तान्",
+        "ताभ्याम्",
+        "ते",
+        "तेन",
+        "तेभ्यः",
+        "तेषाम्",
+        "तेषु",
+        "तैः",
+        "तौ",
+        "स"
+       ]
       },
       {
        "w": "वदति",
@@ -969,7 +1445,26 @@
         "hi": "बोलता है"
        },
        "iast": "vadati",
-       "gloss": "speak, utter, say, that, whether, to any one; say to any one; tell, announce, c…"
+       "gloss": "speak, utter, say, that, whether, to any one; say to any one; tell, announce, c…",
+       "distractors": [
+        "वदतः",
+        "वदते",
+        "वदथ",
+        "वदथः",
+        "वदध्वे",
+        "वदन्ति",
+        "वदन्ते",
+        "वदसि",
+        "वदसे",
+        "वदामः",
+        "वदामहे",
+        "वदामि",
+        "वदावः",
+        "वदावहे",
+        "वदे",
+        "वदेते",
+        "वदेथे"
+       ]
       }
      ],
      "source": "drafted",
@@ -1002,7 +1497,23 @@
         "hi": "वह (स्त्री.)"
        },
        "iast": "sā",
-       "gloss": "this"
+       "gloss": "this",
+       "distractors": [
+        "तया",
+        "तयोः",
+        "तस्याः",
+        "तस्याम्",
+        "तस्यै",
+        "ताः",
+        "ताभिः",
+        "ताभ्यः",
+        "ताभ्याम्",
+        "ताम्",
+        "तासाम्",
+        "तासु",
+        "ते",
+        "से"
+       ]
       },
       {
        "w": "धावति",
@@ -1015,7 +1526,26 @@
         "hi": "दौड़ती है"
        },
        "iast": "dhāvati",
-       "gloss": "flow; run, about, up; into, after"
+       "gloss": "flow; run, about, up; into, after",
+       "distractors": [
+        "धावतः",
+        "धावते",
+        "धावथ",
+        "धावथः",
+        "धावध्वे",
+        "धावन्ति",
+        "धावन्ते",
+        "धावसि",
+        "धावसे",
+        "धावामः",
+        "धावामहे",
+        "धावामि",
+        "धावावः",
+        "धावावहे",
+        "धावे",
+        "धावेते",
+        "धावेथे"
+       ]
       }
      ],
      "source": "drafted",
@@ -1050,7 +1580,26 @@
         "hi": "लड़का"
        },
        "iast": "bālakaḥ",
-       "gloss": "young, childish, not yet full-grown; child, boy; young of an animal"
+       "gloss": "young, childish, not yet full-grown; child, boy; young of an animal",
+       "distractors": [
+        "बालक",
+        "बालकम्",
+        "बालकयोः",
+        "बालकस्य",
+        "बालकाः",
+        "बालकात्",
+        "बालकाद्",
+        "बालकानाम्",
+        "बालकान्",
+        "बालकाभ्याम्",
+        "बालकाय",
+        "बालके",
+        "बालकेन",
+        "बालकेभ्यः",
+        "बालकेषु",
+        "बालकैः",
+        "बालकौ"
+       ]
       },
       {
        "w": "फलम्",
@@ -1063,7 +1612,23 @@
         "hi": "फल (कर्म)"
        },
        "iast": "phalam",
-       "gloss": "fruit; kernel of a fruit; fruit = consequence, effect, result"
+       "gloss": "fruit; kernel of a fruit; fruit = consequence, effect, result",
+       "distractors": [
+        "फल",
+        "फलयोः",
+        "फलस्य",
+        "फलात्",
+        "फलाद्",
+        "फलानाम्",
+        "फलानि",
+        "फलाभ्याम्",
+        "फलाय",
+        "फले",
+        "फलेन",
+        "फलेभ्यः",
+        "फलेषु",
+        "फलैः"
+       ]
       },
       {
        "w": "खादति",
@@ -1076,7 +1641,17 @@
         "hi": "खाता है"
        },
        "iast": "khādati",
-       "gloss": "chew, eat, gnaw; devour; destroy"
+       "gloss": "chew, eat, gnaw; devour; destroy",
+       "distractors": [
+        "खादतः",
+        "खादथ",
+        "खादथः",
+        "खादन्ति",
+        "खादसि",
+        "खादामः",
+        "खादामि",
+        "खादावः"
+       ]
       }
      ],
      "source": "drafted",
@@ -1109,7 +1684,26 @@
         "hi": "कौन?"
        },
        "iast": "kaḥ",
-       "gloss": "who?; what?"
+       "gloss": "who?; what?",
+       "distractors": [
+        "क",
+        "कम्",
+        "कयोः",
+        "कस्मात्",
+        "कस्माद्",
+        "कस्मिन्",
+        "कस्मै",
+        "कस्य",
+        "कान्",
+        "काभ्याम्",
+        "के",
+        "केन",
+        "केभ्यः",
+        "केषाम्",
+        "केषु",
+        "कैः",
+        "कौ"
+       ]
       },
       {
        "w": "पठति",
@@ -1122,7 +1716,17 @@
         "hi": "पढ़ता है"
        },
        "iast": "paṭhati",
-       "gloss": "recite aloud; repeat to oneself, study, read; propound, mention, or quote, desi…"
+       "gloss": "recite aloud; repeat to oneself, study, read; propound, mention, or quote, desi…",
+       "distractors": [
+        "पठतः",
+        "पठथ",
+        "पठथः",
+        "पठन्ति",
+        "पठसि",
+        "पठामः",
+        "पठामि",
+        "पठावः"
+       ]
       }
      ],
      "source": "drafted",
@@ -1135,6 +1739,7 @@
   {
    "unit": "kids-u01",
    "course": "kids",
+   "section": 1,
    "order": 1,
    "title": {
     "en": "Animals",
@@ -1167,8 +1772,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "elephant",
+        "hi": "हाथी"
+       },
        "iast": "gajaḥ",
-       "gloss": "elephant; female elephant"
+       "gloss": "elephant; female elephant",
+       "distractors": [
+        "गज",
+        "गजम्",
+        "गजयोः",
+        "गजस्य",
+        "गजाः",
+        "गजात्",
+        "गजाद्",
+        "गजानाम्",
+        "गजान्",
+        "गजाभ्याम्",
+        "गजाय",
+        "गजे",
+        "गजेन",
+        "गजेभ्यः",
+        "गजेषु",
+        "गजैः",
+        "गजौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1195,8 +1823,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "lion",
+        "hi": "शेर"
+       },
        "iast": "siṃhaḥ",
-       "gloss": "lion; Leo; lion-like = chief or best of, pre-eminent"
+       "gloss": "lion; Leo; lion-like = chief or best of, pre-eminent",
+       "distractors": [
+        "सिंह",
+        "सिंहम्",
+        "सिंहयोः",
+        "सिंहस्य",
+        "सिंहाः",
+        "सिंहात्",
+        "सिंहाद्",
+        "सिंहानाम्",
+        "सिंहान्",
+        "सिंहाभ्याम्",
+        "सिंहाय",
+        "सिंहे",
+        "सिंहेन",
+        "सिंहेभ्यः",
+        "सिंहेषु",
+        "सिंहैः",
+        "सिंहौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1222,8 +1873,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "parrot",
+        "hi": "तोता"
+       },
        "iast": "śukaḥ",
-       "gloss": "parrot; poet; of a son of Vyāsa"
+       "gloss": "parrot; poet; of a son of Vyāsa",
+       "distractors": [
+        "शुक",
+        "शुकम्",
+        "शुकयोः",
+        "शुकस्य",
+        "शुकाः",
+        "शुकात्",
+        "शुकाद्",
+        "शुकानाम्",
+        "शुकान्",
+        "शुकाभ्याम्",
+        "शुकाय",
+        "शुके",
+        "शुकेन",
+        "शुकेभ्यः",
+        "शुकेषु",
+        "शुकैः",
+        "शुकौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1249,8 +1923,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "cat",
+        "hi": "बिल्ली"
+       },
        "iast": "mārjāraḥ",
-       "gloss": "cat; pole-cat; having the characteristics of cats"
+       "gloss": "cat; pole-cat; having the characteristics of cats",
+       "distractors": [
+        "मार्जार",
+        "मार्जारम्",
+        "मार्जारयोः",
+        "मार्जारस्य",
+        "मार्जाराः",
+        "मार्जाराणाम्",
+        "मार्जारात्",
+        "मार्जाराद्",
+        "मार्जारान्",
+        "मार्जाराभ्याम्",
+        "मार्जाराय",
+        "मार्जारे",
+        "मार्जारेण",
+        "मार्जारेभ्यः",
+        "मार्जारेषु",
+        "मार्जारैः",
+        "मार्जारौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1276,8 +1973,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "dog",
+        "hi": "कुत्ता"
+       },
        "iast": "kukkuraḥ",
-       "gloss": "dog; bitch"
+       "gloss": "dog; bitch",
+       "distractors": [
+        "कुक्कुर",
+        "कुक्कुरम्",
+        "कुक्कुरयोः",
+        "कुक्कुरस्य",
+        "कुक्कुराः",
+        "कुक्कुराणाम्",
+        "कुक्कुरात्",
+        "कुक्कुराद्",
+        "कुक्कुरान्",
+        "कुक्कुराभ्याम्",
+        "कुक्कुराय",
+        "कुक्कुरे",
+        "कुक्कुरेण",
+        "कुक्कुरेभ्यः",
+        "कुक्कुरेषु",
+        "कुक्कुरैः",
+        "कुक्कुरौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1303,8 +2023,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "fish",
+        "hi": "मछली"
+       },
        "iast": "matsyaḥ",
-       "gloss": "fish; of a people; king of the Matsyas"
+       "gloss": "fish; of a people; king of the Matsyas",
+       "distractors": [
+        "मत्स्य",
+        "मत्स्यम्",
+        "मत्स्ययोः",
+        "मत्स्यस्य",
+        "मत्स्याः",
+        "मत्स्यात्",
+        "मत्स्याद्",
+        "मत्स्यानाम्",
+        "मत्स्यान्",
+        "मत्स्याभ्याम्",
+        "मत्स्याय",
+        "मत्स्ये",
+        "मत्स्येन",
+        "मत्स्येभ्यः",
+        "मत्स्येषु",
+        "मत्स्यैः",
+        "मत्स्यौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1330,8 +2073,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "horse",
+        "hi": "घोड़ा"
+       },
        "iast": "aśvaḥ",
-       "gloss": "horse; stable; skilled in horses"
+       "gloss": "horse; stable; skilled in horses",
+       "distractors": [
+        "अश्व",
+        "अश्वम्",
+        "अश्वयोः",
+        "अश्वस्य",
+        "अश्वाः",
+        "अश्वात्",
+        "अश्वाद्",
+        "अश्वानाम्",
+        "अश्वान्",
+        "अश्वाभ्याम्",
+        "अश्वाय",
+        "अश्वे",
+        "अश्वेन",
+        "अश्वेभ्यः",
+        "अश्वेषु",
+        "अश्वैः",
+        "अश्वौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1357,8 +2123,32 @@
        "g": "f",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "cow",
+        "hi": "गाय"
+       },
        "iast": "dhenuḥ",
-       "gloss": "yielding milk; milch cow, cow; earth"
+       "gloss": "yielding milk; milch cow, cow; earth",
+       "distractors": [
+        "धेनवः",
+        "धेनवे",
+        "धेनुभिः",
+        "धेनुभ्यः",
+        "धेनुभ्याम्",
+        "धेनुम्",
+        "धेनुषु",
+        "धेनू",
+        "धेनूः",
+        "धेनूनाम्",
+        "धेनो",
+        "धेनोः",
+        "धेनौ",
+        "धेन्वा",
+        "धेन्वाः",
+        "धेन्वाम्",
+        "धेन्वै",
+        "धेन्वोः"
+       ]
       }
      ],
      "source": "drafted",
@@ -1384,8 +2174,31 @@
        "g": "m",
        "case": 1,
        "num": 1,
+       "hint": {
+        "en": "monkey",
+        "hi": "बंदर"
+       },
        "iast": "vānaraḥ",
-       "gloss": "monkey, ape; belonging or peculiar to the monkey"
+       "gloss": "monkey, ape; belonging or peculiar to the monkey",
+       "distractors": [
+        "वानर",
+        "वानरम्",
+        "वानरयोः",
+        "वानरस्य",
+        "वानराः",
+        "वानराणाम्",
+        "वानरात्",
+        "वानराद्",
+        "वानरान्",
+        "वानराभ्याम्",
+        "वानराय",
+        "वानरे",
+        "वानरेण",
+        "वानरेभ्यः",
+        "वानरेषु",
+        "वानरैः",
+        "वानरौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1416,7 +2229,26 @@
         "hi": "यह"
        },
        "iast": "eṣaḥ",
-       "gloss": "this; [gramm.] the pronoun etad"
+       "gloss": "this; [gramm.] the pronoun etad",
+       "distractors": [
+        "एतम्",
+        "एतयोः",
+        "एतस्मात्",
+        "एतस्माद्",
+        "एतस्मिन्",
+        "एतस्मै",
+        "एतस्य",
+        "एतान्",
+        "एताभ्याम्",
+        "एते",
+        "एतेन",
+        "एतेभ्यः",
+        "एतेषाम्",
+        "एतेषु",
+        "एतैः",
+        "एतौ",
+        "एष"
+       ]
       },
       {
        "w": "गजः",
@@ -1429,7 +2261,26 @@
         "hi": "हाथी"
        },
        "iast": "gajaḥ",
-       "gloss": "elephant; female elephant"
+       "gloss": "elephant; female elephant",
+       "distractors": [
+        "गज",
+        "गजम्",
+        "गजयोः",
+        "गजस्य",
+        "गजाः",
+        "गजात्",
+        "गजाद्",
+        "गजानाम्",
+        "गजान्",
+        "गजाभ्याम्",
+        "गजाय",
+        "गजे",
+        "गजेन",
+        "गजेभ्यः",
+        "गजेषु",
+        "गजैः",
+        "गजौ"
+       ]
       }
      ],
      "source": "drafted",
@@ -1460,7 +2311,23 @@
         "hi": "यह"
        },
        "iast": "eṣā",
-       "gloss": "this; [gramm.] the pronoun etad"
+       "gloss": "this; [gramm.] the pronoun etad",
+       "distractors": [
+        "एतया",
+        "एतयोः",
+        "एतस्याः",
+        "एतस्याम्",
+        "एतस्यै",
+        "एताः",
+        "एताभिः",
+        "एताभ्यः",
+        "एताभ्याम्",
+        "एताम्",
+        "एतासाम्",
+        "एतासु",
+        "एते",
+        "एषे"
+       ]
       },
       {
        "w": "धेनुः",
@@ -1473,7 +2340,27 @@
         "hi": "गाय"
        },
        "iast": "dhenuḥ",
-       "gloss": "yielding milk; milch cow, cow; earth"
+       "gloss": "yielding milk; milch cow, cow; earth",
+       "distractors": [
+        "धेनवः",
+        "धेनवे",
+        "धेनुभिः",
+        "धेनुभ्यः",
+        "धेनुभ्याम्",
+        "धेनुम्",
+        "धेनुषु",
+        "धेनू",
+        "धेनूः",
+        "धेनूनाम्",
+        "धेनो",
+        "धेनोः",
+        "धेनौ",
+        "धेन्वा",
+        "धेन्वाः",
+        "धेन्वाम्",
+        "धेन्वै",
+        "धेन्वोः"
+       ]
       }
      ],
      "source": "drafted",

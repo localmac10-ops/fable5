@@ -49,6 +49,8 @@ export function buildLesson(unit: Unit, lang: Lang): Exercise[] {
       }
       case 'sound_contrast':
         return [{ kind: 'contrast', item }];
+      case 'syllable':
+        return [];
       case 'picture_choice': {
         const others = shuffle(pictures.filter((p) => p.id !== item.id), item.id).slice(0, 3);
         return [{ kind: 'picture_pick', item, options: shuffle([item, ...others], item.id + 'o') }];

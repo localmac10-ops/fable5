@@ -36,9 +36,9 @@ Every contributor is credited in the app and the repository.
 - [ ] Content is inclusive and appropriate for all learners. It isn't sectarian or political; devotional content belongs only in the opt-in Śloka track.
 - [ ] Pronunciation notes follow the [Pronunciation Standard](docs/pronunciation.md).
 
-**Exceptions:** `content/exceptions.yaml` lists correct forms the grammar engine can't derive yet. Each needs a reviewer to confirm the derivation before items using it can be approved.
+**Exceptions:** `content/exceptions/*.yaml` list correct forms the grammar engine can't derive yet. Each needs a reviewer to confirm the derivation before items using it can be approved.
 
-**Lexicon:** `data/lexicon/supplement.tsv` holds modern words missing from the classical corpus (e.g., धन्यवाद). New entries need a source note and a reviewer.
+**Lexicon:** `data/lexicon/supplement/*.tsv` hold modern words missing from the classical corpus (e.g., धन्यवाद). New entries need a source note and a reviewer.
 
 ## 2. Voice volunteers
 

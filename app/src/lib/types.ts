@@ -18,12 +18,14 @@ export type Word = {
   person?: number;
   ind?: boolean;
   exception?: string;
+  distractors?: string[]; // other forms of the same stem/root (engine-generated), wrong in this sentence
 };
 
 type Common = { id: string; source: string; status: 'draft' | 'reviewed' | 'approved' };
 
 export type LetterItem = Common & { type: 'letter'; letter: string; iast: string; en: string; hi: string };
 export type ContrastItem = Common & { type: 'sound_contrast'; pair: [string, string]; en: string; hi: string };
+export type SyllableItem = Common & { type: 'syllable'; parts: string[]; sa: string; iast: string; en?: string; hi?: string };
 export type SentenceItem = Common & {
   type: 'translate' | 'picture_choice';
   sa: string;
@@ -34,11 +36,12 @@ export type SentenceItem = Common & {
   word_order?: 'free' | 'fixed';
   picture?: string;
 };
-export type Item = LetterItem | ContrastItem | SentenceItem;
+export type Item = LetterItem | ContrastItem | SyllableItem | SentenceItem;
 
 export type Unit = {
   unit: string;
   course: Course;
+  section: number;
   order: number;
   title: Localized;
   goal: Localized;

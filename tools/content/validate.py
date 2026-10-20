@@ -4,9 +4,13 @@ For every unit file under content/courses/ it checks:
   - schema: required fields, allowed values, unique ids;
   - grammar: every Sanskrit word is derived by vidyut-prakriya from its stated analysis
     (stem + gender/case/number, or dhatu code + lakara/person/number), or is a listed exception;
-  - vocabulary: every stem/root is in the base lexicon or the reviewed supplement;
+  - vocabulary: every stem/root is in the base lexicon or a reviewed supplement
+    (data/lexicon/supplement/*.tsv);
   - spelling: the sentence equals its words, with म् written as ं before a consonant;
+  - hints: every analysed word has an English and a Hindi hint;
   - review status: approved items need reviewers (two for kids).
+The export adds IAST, lexicon glosses, and engine-generated wrong forms of each word
+(`distractors`, for "pick the right ending" exercises).
 
 Usage:
     python tools/content/validate.py [--export app/src/content/pack.json]
@@ -33,6 +37,7 @@ TYPE_FIELDS = {
     "picture_choice": ("sa", "en", "hi", "words", "picture"),
     "letter": ("letter", "iast", "en", "hi"),
     "sound_contrast": ("pair", "en", "hi"),
+    "syllable": ("parts", "sa", "iast"),
 }
 GENDERS = {"m": Linga.Pum, "f": Linga.Stri, "n": Linga.Napumsaka}
 CASES = {1: Vibhakti.Prathama, 2: Vibhakti.Dvitiya, 3: Vibhakti.Trtiya, 4: Vibhakti.Caturthi,
@@ -45,6 +50,9 @@ GANAS = [Gana.Bhvadi, Gana.Adadi, Gana.Juhotyadi, Gana.Divadi, Gana.Svadi, Gana.
          Gana.Rudhadi, Gana.Tanadi, Gana.Kryadi, Gana.Curadi]
 # Grammar-engine stems whose DCS lemma is spelled differently.
 LEXICON_ALIASES = {"asmad": "mad", "yuzmad": "tvad", "kim": "ka"}
+# Stems whose full paradigm vidyut 0.4.0 derives wrongly from a simple analysis (e.g. *Bavatam for
+# Bavantam); no distractors are exported for them so learners never see a non-word.
+NO_DISTRACTORS = {"Bavat"}
 PUNCT = "?!.,।॥"
 
 
@@ -63,17 +71,24 @@ class Validator:
         self.errors = []
         self.lexicon = {}  # slp1 -> first (most frequent) row
         self.dhatu_in_lexicon = set()
-        for path in ("data/lexicon/lexicon.tsv", "data/lexicon/supplement.tsv"):
-            with open(os.path.join(root, path), encoding="utf-8") as f:
+        supplements = sorted(glob.glob(os.path.join(root, "data/lexicon/supplement/*.tsv")))
+        for path in [os.path.join(root, "data/lexicon/lexicon.tsv")] + supplements:
+            with open(path, encoding="utf-8") as f:
                 for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
-                    if path.endswith("supplement.tsv") and slp1(row["deva"]) != row["slp1"]:
-                        self.error(path, f"{row['deva']} is {slp1(row['deva'])} in SLP1, not {row['slp1']}")
+                    if path in supplements and slp1(row["deva"]) != row["slp1"]:
+                        self.error(os.path.relpath(path, root),
+                                   f"{row['deva']} is {slp1(row['deva'])} in SLP1, not {row['slp1']}")
                     self.lexicon.setdefault(row["slp1"], row)
                     self.dhatu_in_lexicon.update(filter(None, row.get("dhatu", "").split(",")))
         with open(os.path.join(root, "data/grammar/dhatupatha.tsv"), encoding="utf-8") as f:
             self.dhatupatha = {r["code"]: r["dhatu"] for r in csv.DictReader(f, delimiter="\t")}
-        with open(os.path.join(root, "content/exceptions.yaml"), encoding="utf-8") as f:
-            self.exceptions = yaml.safe_load(f) or {}
+        self.exceptions = {}
+        for path in sorted(glob.glob(os.path.join(root, "content/exceptions/*.yaml"))):
+            with open(path, encoding="utf-8") as f:
+                for key, exc in (yaml.safe_load(f) or {}).items():
+                    if key in self.exceptions:
+                        self.error(os.path.relpath(path, root), f"exception {key!r} defined twice")
+                    self.exceptions[key] = exc
 
     def error(self, where, msg):
         self.errors.append(f"{where}: {msg}")
@@ -98,6 +113,9 @@ class Validator:
         w = word.get("w")
         if not w:
             return self.error(where, "word without `w`")
+        hint = word.get("hint") or {}
+        if not (hint.get("en") and hint.get("hi")):
+            self.error(where, f"{w}: needs hint.en and hint.hi")
         form = slp1(w)
         if "exception" in word:
             exc = self.exceptions.get(word["exception"])
@@ -158,7 +176,7 @@ class Validator:
 
     def check_unit(self, path, unit, seen_ids):
         where = os.path.relpath(path, self.root)
-        for key in ("unit", "course", "order", "title", "items"):
+        for key in ("unit", "course", "section", "order", "title", "items"):
             if key not in unit:
                 self.error(where, f"missing {key}")
         if unit.get("course") not in COURSES:
@@ -190,6 +208,12 @@ class Validator:
                 self.error(at, "missing source")
             if item.get("word_order") not in (None, "free", "fixed"):
                 self.error(at, "word_order must be free or fixed")
+            if item.get("type") == "syllable" and item.get("parts") and item.get("sa"):
+                if "".join(item["parts"]) != item["sa"]:
+                    self.error(at, f"parts {item['parts']} do not join to {item['sa']}")
+                iast = transliterate(item["sa"], Scheme.Devanagari, Scheme.Iast)
+                if iast != item.get("iast"):
+                    self.error(at, f"{item['sa']} is {iast!r} in IAST, not {item.get('iast')!r}")
             if item.get("type") == "letter" and item.get("letter"):
                 iast = transliterate(item["letter"], Scheme.Devanagari, Scheme.Iast)
                 if iast != item.get("iast"):
@@ -209,8 +233,24 @@ class Validator:
             units.append(unit)
         return units
 
+    def distractors(self, word):
+        """Other forms of the same stem/root, all wrong in this sentence (for "pick the ending")."""
+        forms = set()
+        if word.get("stem") in NO_DISTRACTORS:
+            return []
+        if "stem" in word:
+            for case in CASES:
+                for num in NUMBERS:
+                    forms |= self.derive_nominal(word["stem"], word["g"], case, num)
+        elif "dhatu" in word:
+            for person in PERSONS:
+                for num in NUMBERS:
+                    forms |= self.derive_verb(word["dhatu"], word["lakara"], person, num)
+        forms.discard(slp1(word["w"]))
+        return sorted(transliterate(f, Scheme.Slp1, Scheme.Devanagari) for f in forms)
+
     def export(self, units, out):
-        """Write the app content pack: units plus IAST and lexicon glosses for display."""
+        """Write the app content pack: units plus IAST, lexicon glosses and distractor forms."""
         for unit in units:
             for item in unit["items"]:
                 if item.get("sa"):
@@ -224,7 +264,8 @@ class Validator:
                     row = self.lexicon.get(LEXICON_ALIASES.get(key, key))
                     if row and "gloss" not in word:
                         word["gloss"] = row["gloss"]
-        units.sort(key=lambda u: (COURSES.index(u["course"]), u["order"]))
+                    word["distractors"] = self.distractors(word)
+        units.sort(key=lambda u: (COURSES.index(u["course"]), u["section"], u["order"]))
         os.makedirs(os.path.dirname(out), exist_ok=True)
         with open(out, "w", encoding="utf-8") as f:
             json.dump({"units": units}, f, ensure_ascii=False, indent=1)

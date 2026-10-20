@@ -1,5 +1,6 @@
 unit: kids-u01
 course: kids
+section: 1
 order: 1
 title: {en: "Animals", hi: "पशु-पक्षी"}
 goal:
@@ -9,15 +10,15 @@ tip:
   en: "एषः means 'this' for most animal words: एषः गजः — 'This is an elephant.' For a cow (धेनुः) say एषा."
   hi: "अधिकतर पशु-शब्दों के लिए 'यह' = एषः: एषः गजः — 'यह हाथी है।' गाय (धेनुः) के लिए एषा कहते हैं।"
 items:
-  - {id: kids-u01-001, type: picture_choice, picture: "🐘", sa: "गजः", en: ["elephant"], hi: ["हाथी"], words: [{w: गजः, stem: gaja, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-002, type: picture_choice, picture: "🦁", sa: "सिंहः", en: ["lion"], hi: ["शेर", "सिंह"], words: [{w: सिंहः, stem: siMha, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-003, type: picture_choice, picture: "🦜", sa: "शुकः", en: ["parrot"], hi: ["तोता"], words: [{w: शुकः, stem: Suka, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-004, type: picture_choice, picture: "🐈", sa: "मार्जारः", en: ["cat"], hi: ["बिल्ली"], words: [{w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-005, type: picture_choice, picture: "🐕", sa: "कुक्कुरः", en: ["dog"], hi: ["कुत्ता"], words: [{w: कुक्कुरः, stem: kukkura, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-006, type: picture_choice, picture: "🐟", sa: "मत्स्यः", en: ["fish"], hi: ["मछली"], words: [{w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-007, type: picture_choice, picture: "🐎", sa: "अश्वः", en: ["horse"], hi: ["घोड़ा"], words: [{w: अश्वः, stem: aSva, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-008, type: picture_choice, picture: "🐄", sa: "धेनुः", en: ["cow"], hi: ["गाय"], words: [{w: धेनुः, stem: Denu, g: f, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
-  - {id: kids-u01-009, type: picture_choice, picture: "🐒", sa: "वानरः", en: ["monkey"], hi: ["बंदर"], words: [{w: वानरः, stem: vAnara, g: m, case: 1, num: 1}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-001, type: picture_choice, picture: "🐘", sa: "गजः", en: ["elephant"], hi: ["हाथी"], words: [{w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-002, type: picture_choice, picture: "🦁", sa: "सिंहः", en: ["lion"], hi: ["शेर", "सिंह"], words: [{w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-003, type: picture_choice, picture: "🦜", sa: "शुकः", en: ["parrot"], hi: ["तोता"], words: [{w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-004, type: picture_choice, picture: "🐈", sa: "मार्जारः", en: ["cat"], hi: ["बिल्ली"], words: [{w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-005, type: picture_choice, picture: "🐕", sa: "कुक्कुरः", en: ["dog"], hi: ["कुत्ता"], words: [{w: कुक्कुरः, stem: kukkura, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-006, type: picture_choice, picture: "🐟", sa: "मत्स्यः", en: ["fish"], hi: ["मछली"], words: [{w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-007, type: picture_choice, picture: "🐎", sa: "अश्वः", en: ["horse"], hi: ["घोड़ा"], words: [{w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-008, type: picture_choice, picture: "🐄", sa: "धेनुः", en: ["cow"], hi: ["गाय"], words: [{w: धेनुः, stem: Denu, g: f, case: 1, num: 1, hint: {en: "cow", hi: "गाय"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u01-009, type: picture_choice, picture: "🐒", sa: "वानरः", en: ["monkey"], hi: ["बंदर"], words: [{w: वानरः, stem: vAnara, g: m, case: 1, num: 1, hint: {en: "monkey", hi: "बंदर"}}], source: drafted, status: draft, reviewers: []}
   - id: kids-u01-010
     type: translate
     sa: "एषः गजः।"

@@ -19,6 +19,7 @@ class ValidatorTest(unittest.TestCase):
         self.v = self.base
 
     def word(self, **w):
+        w.setdefault("hint", {"en": "x", "hi": "x"})
         self.v.check_word("t", w)
         return self.v.errors
 
@@ -48,6 +49,27 @@ class ValidatorTest(unittest.TestCase):
         self.assertEqual(self.word(w="भवान्", exception="bhavan"), [])
         self.assertEqual(len(self.word(w="भवन्", exception="bhavan")), 1)
 
+    def test_hints_required(self):
+        self.v.check_word("t", {"w": "रामः", "stem": "rAma", "g": "m", "case": 1, "num": 1})
+        self.assertTrue(any("hint" in e for e in self.v.errors))
+
+    def test_syllable(self):
+        unit = {"unit": "akshara-u99", "course": "akshara", "section": 1, "order": 99,
+                "title": {"en": "x", "hi": "x"},
+                "items": [{"id": "akshara-u99-001", "type": "syllable", "parts": ["क", "ा"], "sa": "का",
+                           "iast": "kā", "source": "drafted", "status": "draft"},
+                          {"id": "akshara-u99-002", "type": "syllable", "parts": ["क", "ि"], "sa": "की",
+                           "iast": "kī", "source": "drafted", "status": "draft"}]}
+        self.v.check_unit("t.yaml", unit, set())
+        self.assertEqual(len(self.v.errors), 1)
+        self.assertIn("do not join", self.v.errors[0])
+
+    def test_distractors_are_other_forms(self):
+        d = self.v.distractors({"w": "फलम्", "stem": "Pala", "g": "n", "case": 2, "num": 1})
+        self.assertIn("फलस्य", d)
+        self.assertNotIn("फलम्", d)
+        self.assertEqual(self.v.distractors({"w": "भवतः", "stem": "Bavat", "g": "m", "case": 6, "num": 1}), [])
+
     def test_word_without_analysis(self):
         self.assertEqual(len(self.word(w="रामः")), 1)
 
@@ -63,10 +85,11 @@ class ValidatorTest(unittest.TestCase):
         self.assertEqual(self.v.errors, [])
 
     def test_approved_needs_reviewers(self):
-        unit = {"unit": "kids-u99", "course": "kids", "order": 99, "title": {"en": "x", "hi": "x"},
+        unit = {"unit": "kids-u99", "course": "kids", "section": 1, "order": 99, "title": {"en": "x", "hi": "x"},
                 "items": [{"id": "kids-u99-001", "type": "picture_choice", "picture": "🐘", "sa": "गजः",
                            "en": ["elephant"], "hi": ["हाथी"], "source": "drafted",
-                           "words": [{"w": "गजः", "stem": "gaja", "g": "m", "case": 1, "num": 1}],
+                           "words": [{"w": "गजः", "stem": "gaja", "g": "m", "case": 1, "num": 1,
+                                      "hint": {"en": "elephant", "hi": "हाथी"}}],
                            "status": "approved", "reviewers": ["r1"]}]}
         self.v.check_unit("t.yaml", unit, set())
         self.assertTrue(any("2 reviewer" in e for e in self.v.errors))

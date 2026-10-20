@@ -1,5 +1,6 @@
 unit: adult-u03
 course: adult
+section: 1
 order: 3
 title: {en: "What people do", hi: "कौन क्या करता है"}
 goal:
