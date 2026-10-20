@@ -1,0 +1,32 @@
+unit: akshara-u07
+course: akshara
+section: 1
+order: 7
+title: {en: "Semivowels and sibilants", hi: "अन्तःस्थ और ऊष्म"}
+goal:
+  en: "Read and say य र ल व, the three sibilants श ष स, and ह."
+  hi: "य र ल व, तीन ऊष्म श ष स, और ह पढ़ना-बोलना।"
+tip:
+  en: "र is one quick tap of the tongue, not English r. व is between English v and w. Sanskrit has three separate hissing sounds: श (palatal 'sh'), ष ('sh' with the tongue curled back) and स (s). ष is never 'kh'."
+  hi: "र जीभ का एक हल्का स्पर्श है। व अंग्रेज़ी v और w के बीच है। तीनों ऊष्म अलग-अलग हैं: श (तालव्य), ष (मूर्धन्य — जीभ उलटकर) और स (दन्त्य)। ष को 'ख' न पढ़ें।"
+items:
+  - {id: akshara-u07-001, type: letter, letter: य, iast: ya, en: "y as in 'yes'", hi: "य — तालव्य; 'यात्रा' का य", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-002, type: letter, letter: र, iast: ra, en: "r: one quick tap of the tongue (as in Spanish 'pero'), not English r", hi: "र — जीभ का एक हल्का स्पर्श", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-003, type: letter, letter: ल, iast: la, en: "l: a clear l, tongue tip on the upper teeth", hi: "ल — जीभ की नोक दाँतों पर; दन्त्य", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-004, type: letter, letter: व, iast: va, en: "v: lower lip lightly touches the upper teeth; between English v and w", hi: "व — निचला होंठ ऊपर के दाँतों को हल्का छूए; अंग्रेज़ी v और w के बीच", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-005, type: letter, letter: श, iast: śa, en: "ś: 'sh' as in 'ship', middle of the tongue near the hard palate", hi: "श — तालव्य; 'शेर' का श", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-006, type: letter, letter: ष, iast: ṣa, en: "ṣ: 'sh' with the tongue tip curled back (retroflex); never 'kh'", hi: "ष — मूर्धन्य: जीभ उलटकर 'श'; 'ख' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-007, type: letter, letter: स, iast: sa, en: "s as in 'sun', tongue tip near the upper teeth", hi: "स — दन्त्य; 'सरल' का स", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-008, type: sound_contrast, pair: [श, ष], en: "palatal ś vs retroflex ṣ (tongue curled back). Many speakers merge them, but they are separate sounds", hi: "तालव्य श और मूर्धन्य ष — कई लोग इन्हें एक जैसा बोलते हैं, पर ये अलग ध्वनियाँ हैं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-009, type: sound_contrast, pair: [ष, स], en: "retroflex ṣ vs dental s", hi: "मूर्धन्य ष और दन्त्य स", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-010, type: sound_contrast, pair: [श, स], en: "ś ('sh') vs s", hi: "तालव्य श और दन्त्य स", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-011, type: sound_contrast, pair: [ष, ख], en: "ṣ is a hissing 'sh' sound; never read it as 'kh'", hi: "ष ऊष्म है (जीभ उलटकर 'श'); इसे 'ख' न पढ़ें", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-012, type: letter, letter: ह, iast: ha, en: "h: a voiced, breathy h, as in 'ahead'", hi: "ह — घोष ह; 'हम' का ह", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-013, type: syllable, parts: ["इ", "व"], sa: इव, iast: iva, en: "i + va = iva ('like, as'): a whole word", hi: "इ + व = इव (की तरह) — पूरा शब्द", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-014, type: syllable, parts: ["ए", "व"], sa: एव, iast: eva, en: "e + va = eva ('only, just'): say the final a", hi: "ए + व = एव (ही) — 'एव्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-015, type: syllable, parts: ["इ", "ह"], sa: इह, iast: iha, en: "i + ha = iha ('here')", hi: "इ + ह = इह (यहाँ)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-016, type: syllable, parts: ["न", "ग", "र"], sa: नगर, iast: nagara, en: "na + ga + ra = nagara ('city'): three syllables, not 'nagar'", hi: "न + ग + र = नगर — तीन अक्षर; 'नगर्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-017, type: picture_choice, picture: "🏙️", sa: "नगरम्", en: ["city", "town"], hi: ["नगर", "शहर"], words: [{w: नगरम्, stem: nagara, g: n, case: 1, num: 1, hint: {en: "city, town", hi: "नगर, शहर"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-018, type: picture_choice, picture: "💧", sa: "जलम्", en: ["water"], hi: ["पानी", "जल"], words: [{w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-019, type: picture_choice, picture: "🪷", sa: "कमलम्", en: ["lotus"], hi: ["कमल"], words: [{w: कमलम्, stem: kamala, g: n, case: 1, num: 1, hint: {en: "lotus", hi: "कमल"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u07-020, type: picture_choice, picture: "🐇", sa: "शशकः", en: ["rabbit", "hare"], hi: ["खरगोश"], words: [{w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}], source: drafted, status: draft, reviewers: []}

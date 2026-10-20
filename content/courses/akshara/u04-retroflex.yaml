@@ -1,0 +1,25 @@
+unit: akshara-u04
+course: akshara
+section: 1
+order: 4
+title: {en: "Retroflex (the ṭ-row)", hi: "टवर्ग (मूर्धन्य)"}
+goal:
+  en: "Read and say ट ठ ड ढ ण with the tongue curled back."
+  hi: "जीभ उलटकर ट ठ ड ढ ण पढ़ना-बोलना।"
+tip:
+  en: "For this row, curl the tip of your tongue back and touch the roof of your mouth, behind the gum ridge. In IAST the dot under ṭ ḍ ṇ marks these sounds. ड and ढ are always full stops, not the flapped sounds of Hindi ड़ and ढ़."
+  hi: "इस वर्ग में जीभ की नोक उलटकर मुँह की छत (मूर्धा) को छूती है। IAST में ṭ ḍ ṇ के नीचे का बिंदु यही बताता है। संस्कृत में ड और ढ सदा स्पर्श-ध्वनि हैं, ड़ और ढ़ नहीं।"
+items:
+  - {id: akshara-u04-001, type: letter, letter: ट, iast: ṭa, en: "ṭ: tongue tip curled back to the roof of the mouth; no puff", hi: "ट — जीभ की नोक उलटकर मूर्धा पर; अल्पप्राण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-002, type: letter, letter: ठ, iast: ṭha, en: "ṭh: ṭ with a puff of air, tongue curled back", hi: "ठ — ट के साथ साँस का झोंका (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-003, type: sound_contrast, pair: [ट, ठ], en: "plain ṭ vs aspirated ṭh", hi: "ट (अल्पप्राण) और ठ (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-004, type: letter, letter: ड, iast: ḍa, en: "ḍ: voiced, tongue curled back; a full stop, not a flap", hi: "ड — जीभ उलटकर, घोष; 'डमरू' का ड, ड़ नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-005, type: letter, letter: ढ, iast: ḍha, en: "ḍh: ḍ with a breathy puff, tongue curled back", hi: "ढ — ड के साथ साँस का झोंका; 'ढोल' का ढ, ढ़ नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-006, type: sound_contrast, pair: [ड, ढ], en: "plain ḍ vs breathy ḍh", hi: "ड (अल्पप्राण) और ढ (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-007, type: sound_contrast, pair: [ट, ड], en: "ṭ vs ḍ: same tongue position; ड is voiced", hi: "ट (अघोष) और ड (घोष) — जीभ की स्थिति एक", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-008, type: letter, letter: ण, iast: ṇa, en: "ṇ: an n with the tongue tip curled back", hi: "ण — जीभ उलटकर बोला गया न; 'बाण' का ण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-009, type: syllable, parts: ["घ", "ट"], sa: घट, iast: ghaṭa, en: "gha + ṭa = ghaṭa ('pot'): say both a's", hi: "घ + ट = घट — 'घ-ट' बोलें, 'घट्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-010, type: syllable, parts: ["ग", "ण"], sa: गण, iast: gaṇa, en: "ga + ṇa = gaṇa ('group'), with a curled-back ṇ", hi: "ग + ण = गण — ण जीभ उलटकर", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-011, type: picture_choice, picture: "🏺", sa: "घटः", en: ["pot", "pitcher", "jar"], hi: ["घड़ा", "घट"], words: [{w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot, pitcher", hi: "घड़ा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-012, type: picture_choice, picture: "🦌", sa: "एणः", en: ["antelope", "deer"], hi: ["हिरण", "मृग"], words: [{w: एणः, stem: eRa, g: m, case: 1, num: 1, hint: {en: "antelope", hi: "हिरण"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u04-013, type: picture_choice, picture: "🛖", sa: "उटजः", en: ["hut", "hut of leaves"], hi: ["कुटिया", "झोपड़ी"], words: [{w: उटजः, stem: uwaja, g: m, case: 1, num: 1, hint: {en: "hut (of leaves)", hi: "कुटिया"}}], source: drafted, status: draft, reviewers: []}

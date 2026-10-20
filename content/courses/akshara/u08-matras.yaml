@@ -1,0 +1,33 @@
+unit: akshara-u08
+course: akshara
+section: 1
+order: 8
+title: {en: "Vowel signs (mātrās)", hi: "मात्राएँ"}
+goal:
+  en: "Read a consonant with any vowel sign: का कि की कु कू कृ के कै को कौ."
+  hi: "व्यंजन पर कोई भी मात्रा पढ़ना: का कि की कु कू कृ के कै को कौ।"
+tip:
+  en: "After a consonant, a vowel is written as a sign (mātrā), not as a full letter: क + ा = का. Only short a has no sign, because it is already inside every consonant. The sign ि is written before the consonant but said after it."
+  hi: "व्यंजन के बाद स्वर पूरे अक्षर के बजाय मात्रा के रूप में लिखा जाता है: क + ा = का। केवल ह्रस्व अ की मात्रा नहीं होती, क्योंकि वह हर व्यंजन में पहले से है। ि व्यंजन से पहले लिखी जाती है, पर बोली बाद में जाती है।"
+items:
+  - {id: akshara-u08-001, type: syllable, parts: ["क", "ा"], sa: का, iast: kā, en: "ā-sign ा, written after the consonant: kā (long)", hi: "आ की मात्रा ा — व्यंजन के बाद: का", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-002, type: syllable, parts: ["क", "ि"], sa: कि, iast: ki, en: "i-sign ि: written before the consonant, said after it: ki", hi: "इ की मात्रा ि — पहले लिखी जाती है, बाद में बोली जाती है: कि", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-003, type: syllable, parts: ["क", "ी"], sa: की, iast: kī, en: "ī-sign ी, written after: kī (long)", hi: "ई की मात्रा ी — व्यंजन के बाद: की", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-004, type: sound_contrast, pair: [कि, की], en: "short ki vs long kī: hold kī twice as long", hi: "ह्रस्व कि और दीर्घ की — की को दुगुना लंबा बोलें", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-005, type: syllable, parts: ["क", "ु"], sa: कु, iast: ku, en: "u-sign ु, written below: ku", hi: "उ की मात्रा ु — नीचे: कु", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-006, type: syllable, parts: ["क", "ू"], sa: कू, iast: kū, en: "ū-sign ू, written below: kū (long)", hi: "ऊ की मात्रा ू — नीचे: कू", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-007, type: sound_contrast, pair: [कु, कू], en: "short ku vs long kū", hi: "ह्रस्व कु और दीर्घ कू", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-008, type: syllable, parts: ["र", "ु"], sa: रु, iast: ru, en: "with र the u-sign sits at its side, not below: ru", hi: "र + ु = रु — मात्रा र के बगल में लगती है, नीचे नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-009, type: syllable, parts: ["र", "ू"], sa: रू, iast: rū, en: "र + ू = rū: another special shape", hi: "र + ू = रू — विशेष आकार", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-010, type: syllable, parts: ["क", "ृ"], sa: कृ, iast: kṛ, en: "ṛ-sign ृ, written below: kṛ (k + the vowel ṛ)", hi: "ऋ की मात्रा ृ — नीचे: कृ", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-011, type: sound_contrast, pair: [ऋ, रि], en: "the vowel ṛ vs ri (r + i). Saying ṛ like 'ri' is accepted, but ऋ is one vowel", hi: "स्वर ऋ और रि (र् + इ) — ऋ को 'रि' बोलना स्वीकार्य है, पर ऋ एक स्वर है", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-012, type: syllable, parts: ["क", "े"], sa: के, iast: ke, en: "e-sign े, one stroke on top: ke (always long)", hi: "ए की मात्रा े — ऊपर एक रेखा: के", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-013, type: syllable, parts: ["क", "ै"], sa: कै, iast: kai, en: "ai-sign ै, two strokes on top: kai", hi: "ऐ की मात्रा ै — ऊपर दो रेखाएँ: कै", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-014, type: sound_contrast, pair: [के, कै], en: "ke vs kai: in कै you hear a + i, as in 'kite'", hi: "के और कै — आदर्श उच्चारण में कै = अ + इ", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-015, type: syllable, parts: ["क", "ो"], sa: को, iast: ko, en: "o-sign ो, the ā-bar with one stroke on top: ko (always long)", hi: "ओ की मात्रा ो: को", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-016, type: syllable, parts: ["क", "ौ"], sa: कौ, iast: kau, en: "au-sign ौ, the ā-bar with two strokes on top: kau", hi: "औ की मात्रा ौ: कौ", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-017, type: sound_contrast, pair: [को, कौ], en: "ko vs kau: in कौ you hear a + u, as in 'cow'", hi: "को और कौ — आदर्श उच्चारण में कौ = अ + उ", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-018, type: picture_choice, picture: "🍯", sa: "मधु", en: ["honey"], hi: ["शहद", "मधु"], words: [{w: मधु, stem: maDu, g: n, case: 1, num: 1, hint: {en: "honey", hi: "शहद"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-019, type: picture_choice, picture: "🐜", sa: "पिपीलिका", en: ["ant"], hi: ["चींटी"], words: [{w: पिपीलिका, stem: pipIlikA, g: f, case: 1, num: 1, hint: {en: "ant", hi: "चींटी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-020, type: picture_choice, picture: "👧", sa: "बालिका", en: ["girl"], hi: ["लड़की", "बालिका"], words: [{w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u08-021, type: picture_choice, picture: "👃", sa: "नासिका", en: ["nose"], hi: ["नाक"], words: [{w: नासिका, stem: nAsikA, g: f, case: 1, num: 1, hint: {en: "nose", hi: "नाक"}}], source: drafted, status: draft, reviewers: []}

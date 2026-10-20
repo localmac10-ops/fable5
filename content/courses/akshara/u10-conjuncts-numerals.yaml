@@ -1,0 +1,36 @@
+unit: akshara-u10
+course: akshara
+section: 1
+order: 10
+title: {en: "Conjuncts and numerals", hi: "संयुक्ताक्षर और अंक"}
+goal:
+  en: "Read common conjuncts such as क्ष त्र ज्ञ, and the Devanagari digits ० to ९."
+  hi: "क्ष त्र ज्ञ जैसे संयुक्ताक्षर और देवनागरी अंक ० से ९ पढ़ना।"
+tip:
+  en: "When two consonants meet with no vowel between them, they join into one shape: क् + ष = क्ष. Say both consonants: क्ष is k + ṣ. A double consonant is held: कक्षा = kak-ṣā."
+  hi: "जब दो व्यंजनों के बीच स्वर नहीं होता, वे जुड़कर एक आकार बनाते हैं: क् + ष = क्ष। दोनों व्यंजन बोलें: क्ष = क् + ष। द्वित्व व्यंजन रोककर बोला जाता है: कक्षा = कक्-षा।"
+items:
+  - {id: akshara-u10-001, type: syllable, parts: ["क", "्", "ष"], sa: क्ष, iast: kṣa, en: "k + ṣ = kṣa: say both, k then a retroflex 'sh'", hi: "क् + ष = क्ष — दोनों बोलें: क्, फिर मूर्धन्य ष", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-002, type: syllable, parts: ["त", "्", "र"], sa: त्र, iast: tra, en: "t + r = tra: r after a consonant becomes a small slanted stroke", hi: "त् + र = त्र — व्यंजन के बाद र छोटी तिरछी रेखा बन जाता है", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-003, type: syllable, parts: ["ज", "्", "ञ"], sa: ज्ञ, iast: jña, en: "j + ñ = jña (model sound). Regional 'gya'/'gnya' and 'dnya' are also accepted", hi: "ज् + ञ = ज्ञ (jña) — क्षेत्रीय 'ग्य'/'ग्न्य' और 'द्न्य' उच्चारण भी स्वीकार्य", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-004, type: syllable, parts: ["श", "्", "र"], sa: श्र, iast: śra, en: "ś + r = śra: श takes a new shape", hi: "श् + र = श्र — श का आकार बदल जाता है", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-005, type: syllable, parts: ["द", "्", "य"], sa: द्य, iast: dya, en: "d + y = dya", hi: "द् + य = द्य", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-006, type: syllable, parts: ["स", "्", "व"], sa: स्व, iast: sva, en: "s + v = sva (after a consonant, व may sound like w)", hi: "स् + व = स्व — व्यंजन के बाद व 'w' जैसा भी सुनाई देता है", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-007, type: syllable, parts: ["क", "्", "र"], sa: क्र, iast: kra, en: "k + r = kra: r after a consonant is a slanted stroke below", hi: "क् + र = क्र — बाद वाला र नीचे तिरछी रेखा", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-008, type: syllable, parts: ["र", "्", "म"], sa: र्म, iast: rma, en: "r + m = rma: r before a consonant is a hook (repha) on top", hi: "र् + म = र्म — पहले वाला र ऊपर रेफ (हुक) बन जाता है", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-009, type: syllable, parts: ["त", "्", "त"], sa: त्त, iast: tta, en: "t + t = tta: a double consonant is held, as in 'cat-tail'", hi: "त् + त = त्त — द्वित्व: त को रोककर बोलें", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-010, type: sound_contrast, pair: [कृ, क्र], en: "kṛ (k + the vowel ṛ) vs kra (k + r + a)", hi: "कृ (क् + ऋ) और क्र (क् + र)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-011, type: sound_contrast, pair: [र्क, क्र], en: "rka (hook on top: r comes first) vs kra (stroke below: r comes after)", hi: "र्क (रेफ: र पहले) और क्र (र बाद में)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-012, type: letter, letter: "०", iast: "0", en: "0, zero: śūnyam", hi: "० — शून्य (शून्यम्)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-013, type: letter, letter: "१", iast: "1", en: "1, one: ekam", hi: "१ — एक (एकम्)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-014, type: letter, letter: "२", iast: "2", en: "2, two: dve", hi: "२ — दो (द्वे)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-015, type: letter, letter: "३", iast: "3", en: "3, three: trīṇi", hi: "३ — तीन (त्रीणि)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-016, type: letter, letter: "४", iast: "4", en: "4, four: catvāri", hi: "४ — चार (चत्वारि)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-017, type: letter, letter: "५", iast: "5", en: "5, five: pañca", hi: "५ — पाँच (पञ्च)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-018, type: letter, letter: "६", iast: "6", en: "6, six: ṣaṭ", hi: "६ — छह (षट्)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-019, type: letter, letter: "७", iast: "7", en: "7, seven: sapta", hi: "७ — सात (सप्त)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-020, type: letter, letter: "८", iast: "8", en: "8, eight: aṣṭa", hi: "८ — आठ (अष्ट)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-021, type: letter, letter: "९", iast: "9", en: "9, nine: nava", hi: "९ — नौ (नव)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-022, type: picture_choice, picture: "🌳", sa: "वृक्षः", en: ["tree"], hi: ["पेड़", "वृक्ष"], words: [{w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-023, type: picture_choice, picture: "🌾", sa: "क्षेत्रम्", en: ["field"], hi: ["खेत"], words: [{w: क्षेत्रम्, stem: kzetra, g: n, case: 1, num: 1, hint: {en: "field", hi: "खेत"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u10-024, type: picture_choice, picture: "👁️", sa: "नेत्रम्", en: ["eye"], hi: ["आँख", "नेत्र"], words: [{w: नेत्रम्, stem: netra, g: n, case: 1, num: 1, hint: {en: "eye", hi: "आँख"}}], source: drafted, status: draft, reviewers: []}
