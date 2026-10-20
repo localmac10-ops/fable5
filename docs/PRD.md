@@ -2,14 +2,16 @@
 
 | | |
 |---|---|
-| **Status** | Draft v0.1 — for review |
+| **Status** | Draft v0.2 — owner decisions applied; Phase 0 in progress |
 | **Date** | 2026-10-20 |
-| **Working name** | *Shuka* (शुकः, "parrot") — placeholder, see [Open questions](#16-open-questions) |
+| **Name** | *Shuka* (शुकः, "parrot"), with a parrot mascot. Pending trademark/store-name check |
 | **Price** | Free for everyone, forever. No ads, no paywalls, no in-app purchases. |
 | **Platforms** | Android, iOS, Web — one codebase |
 | **v1 audiences** | Adult beginners · Kids 5–10 |
 | **v1 instruction languages** | English · Hindi |
-| **Content model (launch)** | AI-drafted, grammar-engine-checked, **paid Sanskrit experts verify every item**. Later: open to volunteer scholars and partner institutions. |
+| **Organization** | Nonprofit. **Zero budget**: no paid staff, experts, or voice talent |
+| **License** | Code: MIT. Data and course content: CC BY-NC-SA (inherited from source dictionaries, see §14) |
+| **Content model (launch)** | Sources first: ~50,000-word base lexicon built from existing scholarly dictionaries and the Digital Corpus of Sanskrit. Lessons are AI-drafted and grammar-engine-checked, then human-reviewed. Reviewers: volunteer scholars and partner institutions. |
 
 ---
 
@@ -17,7 +19,7 @@
 
 Build the best Sanskrit learning app in the world: the habit-forming, bite-sized, gamified experience of Duolingo, applied to Sanskrit, with three things Duolingo-style apps do not have for Sanskrit today:
 
-1. **Correctness you can trust.** Every Sanskrit form is checked by a Pāṇinian grammar engine and signed off by a human expert before any learner sees it.
+1. **Correctness you can trust.** Every word traces to a scholarly dictionary or corpus. Every Sanskrit form is checked by a Pāṇinian grammar engine. Every drafted sentence is reviewed by a human Sanskrit reviewer before any learner sees it.
 2. **Sanskrit-aware teaching.** Script on-ramp, sound-system drills, flexible word order, sandhi handled properly, and "why is this right?" explanations derived from the grammar itself.
 3. **Free without compromise.** Nothing that helps you learn is ever locked, rationed, or sold — including the kinds of features Duolingo puts in paid tiers (mistake explanations, unlimited practice).
 
@@ -45,15 +47,16 @@ Build the best Sanskrit learning app in the world: the habit-forming, bite-sized
 | Sandhi hides word boundaries | Sandhi taught as its own skill (join / split exercises); answer checker accepts sandhi and non-sandhi (pada) forms unless sandhi is the thing being tested. |
 | Slow "first win" vs. Spanish | Conversation-first, Samskrita-Bharati-style: learner says real sentences (भवतः नाम किम्? मम नाम …) in lesson 1. |
 | Sounds English/Hindi speakers merge (dental vs. retroflex, aspirated vs. plain, short vs. long vowels; Hindi schwa deletion, श/ष merger) | Minimal-pair listening drills targeted by the learner's instruction language. |
-| Few good audio resources | Human-recorded audio for all core content; TTS only where it passes an expert quality bar. |
+| Few good audio resources | Volunteer-recorded human audio for core content; TTS only where it passes a reviewer listening test. |
 
 ### 2.3 Why now
 
 - **Grammar engine:** `vidyut-prakriya` (Ambuda, MIT) implements ~2,000 Aṣṭādhyāyī rules, generates nominal and verbal forms with full derivations, and compiles to WebAssembly.
 - **Speech recognition:** AI4Bharat IndicConformer has a dedicated Sanskrit model (≈120M params, MIT). Community fine-tunes (e.g., Su-śrotā) report further gains on recitation.
 - **Open speech data:** Vāksañcayaḥ — 78+ h, ~46k Sanskrit sentences, listed CC0 on AIKosh.
+- **Open lexical data:** the Digital Corpus of Sanskrit (DCS) has ~180k lemmas over 16k annotated chapters (lemma, morphology, gloss for every token). The Cologne Digital Sanskrit Dictionaries (Monier-Williams, Apte, Macdonell) are open for non-commercial use. Together they give a frequency-ranked base vocabulary at zero cost.
 - **Scheduling:** FSRS (open source) beats SM-2 in public benchmarks and is used in Anki.
-- **LLMs** can now draft lesson content at scale — *only* safe when paired with the grammar engine and expert review (Sanskrit is low-resource; unverified LLM Sanskrit is often wrong).
+- **LLMs** can now draft lesson content at scale — *only* safe when paired with the grammar engine and human review (Sanskrit is low-resource; unverified LLM Sanskrit is often wrong).
 
 ## 3. Goals and non-goals
 
@@ -64,6 +67,7 @@ Build the best Sanskrit learning app in the world: the habit-forming, bite-sized
 3. Duolingo-grade engagement **without** dark patterns: retention targets in §12.
 4. **Content error rate below 1 confirmed error per 1,000 learner-facing items.**
 5. Runs well on a ₹8,000 Android phone and offline.
+6. **Base lexicon first:** a ~50,000-word, frequency-ranked lexicon built from existing sources before course authoring. Every course item draws from it.
 
 ### 3.2 Non-goals (v1)
 
@@ -118,7 +122,7 @@ Course → Section (≈ CEFR band) → Unit (theme + grammar goal) → Level (no
 
 Each unit ends with a review level and a *Unit Challenge* (harder, optional, cosmetic reward). Each section ends with a *Checkpoint*. Learners can test out of any unit or section ("jump ahead").
 
-### 6.3 v1 content scope (draft — to be finalized by lead Sanskrit expert)
+### 6.3 v1 content scope (draft — to be finalized by the content lead and volunteer reviewers)
 
 **A. Akṣara (script path) — for non-Devanagari learners; skippable**
 
@@ -199,17 +203,16 @@ Every exercise has a "can't listen now" / "can't speak now" escape that skips au
 ### 6.6 Answer checking (Sanskrit-specific — a key quality bar)
 
 1. **Normalize input:** transliterate any accepted scheme → SLP1; Unicode-normalize (NFC); strip punctuation/daṇḍa.
-2. **Free word order:** each sentence item carries a `word_order: free | fixed` flag set by experts. If free, any permutation of the accepted tokens is correct (case endings carry the grammar). Show the most natural order as "Another correct answer".
+2. **Free word order:** each sentence item carries a `word_order: free | fixed` flag set by reviewers. If free, any permutation of the accepted tokens is correct (case endings carry the grammar). Show the most natural order as "Another correct answer".
 3. **Sandhi:** accept both sandhi (saṃhitā) and split (pada) forms unless the exercise is testing sandhi.
 4. **Typos:** tolerate 1 edit on long stems with a "watch your spelling" note — **never** on endings. रामः vs रामम् is a grammar error, not a typo.
-5. **Alternates:** experts list acceptable translations; learners' frequently-rejected answers surface in a review queue (§9.2) so valid alternatives get added.
+5. **Alternates:** reviewers list acceptable translations; learners' frequently-rejected answers surface in a review queue (§9.2) so valid alternatives get added.
 6. **Explain my answer (free):** on a wrong answer, show what differs and why — e.g., "*object of the verb → accusative → गजम्*", with the derivation from the grammar engine rendered in plain English/Hindi.
 
 ### 6.7 Pronunciation and audio
 
-- **Standard:** classical pronunciation as commonly taught (ऋ as syllabic *r̥*, distinct श/ष/स, full schwa, visarga echo). Accepted regional variants (e.g., ज्ञ as *jña*/*gya*/*dnya*, व as *v*/*w*) documented and accepted by the speech scorer. Final standard decided by the expert panel (§16).
-- **Human audio** for all core sentences, words, and stories: at least one male and one female adult voice, plus a child voice for Kids World. Slow-speed versions for every sentence.
-- **TTS** only for generated drills and only after passing an expert listening test (target ≥ 4.0/5 MOS from 5 Sanskrit experts). Note: this research found no Sanskrit voice in Google Cloud TTS; Indic TTS options must be evaluated in Phase 0; the CC0 Vāksañcayaḥ corpus is a fine-tuning option.
+- **Standard:** decided — see [Pronunciation Standard v1](pronunciation.md). Classical letter values, regional variants accepted by the speech scorer.
+- **Audio sources (zero budget):** (1) volunteer recordings by trained speakers through the contributor portal, each checked by a second listener; (2) open-source Sanskrit TTS, but only if it passes a listening test (target ≥ 4.0/5 MOS from 5 Sanskrit reviewers); (3) the CC0 Vāksañcayaḥ corpus for TTS/ASR training and evaluation, not as lesson audio. Target: one male and one female adult voice, a child voice for Kids World, and a slow version of every sentence. Note: this research found no Sanskrit voice in Google Cloud TTS, and IndicF5 does not cover Sanskrit.
 - **Instruction-language-specific drills:** English speakers get dental/retroflex, aspiration, and vowel-length drills; Hindi speakers get schwa (रामः not "Rām"), श/ष, and ऋ drills.
 
 ### 6.8 Hindi-medium track is a different course, not a translation
@@ -246,33 +249,47 @@ Kids get a sticker book, a gentle "days learned" calendar instead of a streak co
 
 ## 9. Content operations
 
-### 9.1 Launch pipeline (AI-drafted, expert-verified)
+### 9.0 Base lexicon (Phase 0, before authoring)
+
+A ~50,000-word lexicon built only from existing sources ([data/lexicon](../data/lexicon/README.md)):
+
+- **Ranking:** real usage frequency, counted over every annotated chapter of the Digital Corpus of Sanskrit (DCS).
+- **Per word:** Devanagari, IAST and SLP1 spellings, part of speech/gender, DCS gloss, frequency rank, and which scholarly dictionaries (Monier-Williams, Apte, Macdonell) list it.
+- **Known gap:** DCS is pre-modern literature, so modern everyday words (bus, phone, school subjects) are thin. A curated modern-vocabulary supplement is added during authoring.
+- **Hindi glosses** for the core vocabulary are added during authoring and reviewed like any other content.
+
+### 9.1 Launch pipeline (zero budget: sources first, AI-drafted, volunteer-verified)
 
 ```
-Curriculum spec (expert)  →  LLM draft  →  Automatic checks  →  Expert review (2 reviewers)  →  Audio recording  →  QA  →  Live
+Curriculum spec  →  Draft (from sources or LLM)  →  Automatic checks  →  Human review  →  Audio  →  QA  →  Live
 ```
 
-1. **Curriculum spec:** lead Sanskrit expert defines each unit's target lemmas, forms, grammar, and themes.
-2. **LLM draft:** sentences, translations (En + Hi), hints, distractors — constrained to the unit's allowed vocabulary and grammar.
+1. **Curriculum spec:** the content lead defines each unit's target lemmas (from the base lexicon), forms, grammar, and themes.
+2. **Draft:** prefer material that already exists — public-domain textbooks and readers (e.g., Perry's *Sanskrit Primer*, Lanman's *Sanskrit Reader*), public-domain texts (Pañcatantra, Hitopadeśa) and DCS example sentences. The LLM fills gaps: sentences, translations (En + Hi), hints and distractors, constrained to the unit's allowed vocabulary and grammar. LLM drafting happens in maintainer sessions, so there is no paid API cost.
 3. **Automatic checks (block on failure):**
-   - every Sanskrit word form must be generated by `vidyut-prakriya` from a known stem/root or be on an expert-approved exceptions list;
-   - every lemma must exist in the course lexicon (seeded from Cologne dictionaries, §13);
+   - every Sanskrit word form must be generated by `vidyut-prakriya` from a known stem/root or be on a reviewer-approved exceptions list;
+   - every lemma must exist in the base lexicon (§9.0) or an approved supplement;
    - sandhi consistency check; transliteration round-trip check;
    - vocabulary/grammar must not exceed what the learner has been taught (unit-level "allowed set");
    - back-translation check for En/Hi glosses.
-4. **Expert review:** two independent reviewers per sentence (one for single words). Disagreement → lead expert decides. Reviewers also set `word_order` flag and accepted alternates.
-5. **Audio:** trained speakers record from approved scripts; second listener QA.
+4. **Human review (volunteers):**
+   - LLM-drafted sentences: at least one reviewer each.
+   - Kids World and checkpoint items: two reviewers each.
+   - Items taken verbatim from scholarly sources, and forms generated by the grammar engine: no per-item review, but a 5% random spot-check per unit.
+   - Disagreements: the lead reviewer decides.
+   - Reviewers also set the `word_order` flag and the accepted alternates.
+5. **Audio:** volunteer speakers record from approved scripts; a second listener checks each recording.
 6. **Provenance:** every item stores who/what drafted it, check results, reviewers, approval date. **No AI-generated content reaches learners without human approval.**
 
 ### 9.2 Live quality loop
 
 - "Report a problem" on every exercise (wrong answer accepted/rejected, audio issue, translation issue).
 - Reports + top rejected learner answers → triage queue. Target: confirmed errors fixed within 7 days; content hot-patched without an app release.
-- Per-item analytics (error rate, time) flag confusing items for expert review.
+- Per-item analytics (error rate, time) flag confusing items for reviewer attention.
 
-### 9.3 Post-launch: community contributors
+### 9.3 Community contributors (needed from Phase 0 — zero budget)
 
-- Open contribution portal for vetted volunteer scholars, teachers, and partner institutions (universities, Sanskrit organizations).
+- Contribution workflow (git-based first, then a review portal) for vetted volunteer scholars, teachers, and partner institutions (universities, Sanskrit organizations). See [CONTRIBUTING](../CONTRIBUTING.md).
 - Same pipeline; volunteers join as reviewers first, authors later; reputation-based permissions.
 - Runtime AI features (free-form conversation practice, open-ended "ask a question") only after offline evaluation shows expert-level accuracy on a held-out Sanskrit test set; always labeled as AI.
 
@@ -345,7 +362,8 @@ Engagement metrics are never optimized at the cost of learning metrics; any expe
 | Scheduling | FSRS, client-side | Works offline; server stores review log for sync/backup |
 | Grammar | `vidyut-prakriya` at **build time** (Python bindings) to generate/verify forms and explanation traces; tables shipped in content packs | No heavy runtime engine on low-end phones |
 | Transliteration | `vidyut-lipi` (WASM) or `sanscript` JS — pick in Phase 0 | Accept Devanagari/IAST/ITRANS/HK input |
-| Backend | Managed Postgres + Auth + Storage (e.g., Supabase) with row-level security; append-only review-event sync | Low ops, cheap at scale for a free app |
+| Backend | Managed Postgres + Auth + Storage (e.g., Supabase free tier) with row-level security; append-only review-event sync. Sync is optional: the app is fully usable without an account | Zero cost at launch scale; no lock-in |
+| Hosting | Web app, content packs and audio as static files (GitHub Pages / Cloudflare Pages + free object storage) | Zero cost; cacheable |
 | Audio | Opus/AAC files on CDN; downloaded with unit packs | Offline, low data |
 | ASR | IndicConformer Sanskrit model on a server endpoint (P1); evaluate on-device (quantized) later | Free for learners; cost controlled by rate limits |
 | Analytics | Privacy-respecting, consented, adults only; **none** in kid profiles | Trust, legal |
@@ -377,35 +395,60 @@ provenance: {drafted_by: llm, checks: passed, reviewers: [rev-07, rev-12], appro
 
 ## 14. Sustainability (how "free forever" stays true)
 
-- **Structure:** nonprofit entity (e.g., Section 8 company or trust in India) — to be decided.
-- **Funding:** optional, non-nagging donations; institutional grants (education / Indian knowledge systems programs); CSR funding (education is an eligible CSR activity in India); university and foundation partnerships.
-- **Cost control:** static content on CDN, client-side scheduling, build-time grammar generation, ASR rate-limited, no runtime LLM calls in v1.
-- **Licensing:**
-  - App code: open source (license TBD — AGPL-3.0 keeps forks open; MIT/Apache maximizes reuse).
-  - Original course content: CC BY-SA 4.0.
-  - Monier-Williams and other Cologne (CDSL) dictionary data are CC BY-NC-SA — fine for a free, non-commercial app, but kept as a **separate dataset** with its own attribution and license so course content licensing stays clean.
-  - Third-party models/data used only under compatible licenses (vidyut: MIT; IndicConformer: MIT; Vāksañcayaḥ: CC0 — verify each before use).
+- **Structure:** nonprofit. Legal form (e.g., Section 8 company or trust in India) to be set up when funds or partners require it.
+- **Budget: zero.** No paid staff, experts, voice talent, or APIs. Content comes from existing scholarly sources, maintainer-session drafting, and volunteers.
+- **Funding later (optional):** non-nagging donations, education/Indian-knowledge-systems grants, CSR (education is an eligible CSR activity in India), university partnerships.
+- **Cost control:** static hosting, client-side scheduling, build-time grammar generation, no runtime LLM calls, ASR deferred until it can run on-device or on donated compute.
+
+**Unavoidable or near-unavoidable costs** (everything else fits free tiers):
+
+| Item | Cost | Zero-budget path |
+|---|---|---|
+| Google Play developer account | US$25 one-time | Needed for Play Store. Until paid, Android users get the installable web app (PWA) |
+| Apple Developer Program | US$99/year | Apple offers fee waivers to eligible nonprofits (check eligibility). Until then, iOS users get the web app |
+| Domain name | ~US$10/year | Optional; a free subdomain works |
+| Speech recognition server | Compute | Deferred (P1). Explore on-device/in-browser models or donated compute |
+
+**Licensing:**
+
+| What | License | Why |
+|---|---|---|
+| App and tool code | **MIT** | Owner decision; maximum reuse |
+| Base lexicon (`data/lexicon`) | **CC BY-NC-SA 3.0** | Inherited: the Cologne dictionary digitizations (MW, Apte, Macdonell) are CC BY-NC-SA 3.0. DCS data is reported as CC BY (version to verify) |
+| Original course content | **CC BY-NC-SA 4.0** | Draws on the lexicon, so it must stay share-alike and non-commercial (BY-NC-SA 3.0 permits adaptations under 4.0). Non-commercial suits a free nonprofit app |
+| Grammar engine and dhātupāṭha | MIT (vidyut) | Upstream license |
+| Speech models/data | MIT (IndicConformer), CC0 (Vāksañcayaḥ) | Verify each before use |
 
 ## 15. Roadmap
 
 | Phase | Duration (est.) | Exit criteria |
 |---|---|---|
-| **0 — Foundations** | 6–8 weeks | Expert panel hired; pronunciation standard set; content schema + pipeline + review tool working; grammar-engine validation running in CI; TTS/ASR evaluation report; clickable prototype tested with 10 adults + 5 kids |
+| **0 — Foundations** | 6–8 weeks | ~50k base lexicon built from existing sources; pronunciation standard set; content schema + validator + grammar-engine checks in CI; sample units; clickable prototype; speech (TTS/ASR) evaluation; volunteer reviewer group formed (≥ 5); prototype tested with 10 adults + 5 kids |
 | **1 — MVP build** | 10–12 weeks | Akṣara path, Section 1 Units 1–5, Kids World 1 Units 1–4, all P0 features; closed alpha (100 learners) |
 | **2 — Beta** | 6–8 weeks | Section 1 complete; pre/post learning study; error rate < 1/1,000; open beta (1,000–5,000 learners), En + Hi |
 | **3 — Public launch** | — | All P0 metrics instrumented; store listings; launch partners |
 | **4 — Grow** | ongoing | P1 features; Section 2; community contributor portal; then school-board track and regional languages |
 
-## 16. Open questions
+## 16. Decisions and open questions
 
-1. **Name and mascot** — keep *Shuka*/parrot? Run a naming check (trademarks, app stores, domains).
-2. **Pronunciation standard** — confirm with expert panel (ऋ, ज्ञ, व, visarga, anusvāra before various consonants).
-3. **Budget** — expert reviewers, voice talent, illustration, legal, hosting. Needed to size Phase 0 hiring.
-4. **Legal entity** — nonprofit structure and jurisdiction; who owns the content license.
-5. **Devotional content** — confirm it stays opt-in (Śloka track) and out of the core path.
-6. **Code license** — AGPL-3.0 vs. MIT/Apache-2.0.
-7. **Romanization default** — IAST everywhere, or simplified romanization for kids?
-8. **Account requirement for kids** — allow fully local child profiles without any parent account?
+### 16.1 Decided (2026-10-20)
+
+| # | Question | Decision |
+|---|---|---|
+| 1 | Name and mascot | *Shuka* + parrot (owner) |
+| 2 | Pronunciation standard | [Standard v1](pronunciation.md) (delegated to product) |
+| 3 | Budget | **Zero.** Build a ~50,000-word base from existing books and sources first (owner) |
+| 4 | Legal entity / code license | Nonprofit; **MIT** for code (owner). Data/content stay CC BY-NC-SA because of source licenses (§14) |
+| 5 | Devotional content | Opt-in Śloka track, outside the core path (owner) |
+| 6 | Romanization | IAST; kids see no romanization by default (product) |
+| 7 | Kids accounts | Child profiles can be fully local with no parent account; a parent account is needed only for sync and the dashboard (product) |
+
+### 16.2 Still open
+
+1. **Store fees:** US$25 (Google Play) and US$99/yr (Apple). Who pays, or do we launch web-first and apply for Apple's nonprofit fee waiver?
+2. **Name check:** trademark and store-name search for *Shuka*.
+3. **Volunteer outreach:** OK to approach Sanskrit departments, Samskrita Bharati chapters, Ambuda and online communities for reviewers and voice volunteers? Who sends it?
+4. **DCS license version:** confirm with the DCS maintainer (reported as CC BY).
 
 ## 17. Risks and mitigations
 
@@ -413,13 +456,15 @@ provenance: {drafted_by: llm, checks: passed, reviewers: [rev-07, rev-12], appro
 |---|---|---|---|
 | AI-drafted Sanskrit contains errors | High | High | Grammar-engine gate + 2 human reviewers + report loop; error-rate SLO |
 | Correct answers rejected (free word order, sandhi, alternates) → frustration | High | High | `word_order` flag, sandhi-aware checker, rejected-answer mining, fast hot-patches |
-| Poor Sanskrit TTS/ASR quality | Medium | Medium | Human audio for core; ASR is P1 and optional; expert MOS gate for TTS |
+| Poor Sanskrit TTS/ASR quality, no paid voice talent | High | Medium | Volunteer recordings for core; listening-test gate for TTS; ASR is P1 and optional |
 | Scope creep ("all learners" at once) | High | High | v1 locked to adults + kids, En + Hi; other audiences sequenced in roadmap |
 | Perceived as sectarian or political | Medium | High | Language-first, inclusive content guidelines and review; devotional opt-in |
 | Child privacy / legal non-compliance | Low | Very high | No tracking in kid profiles; parental consent flow; legal review before launch |
+| Zero budget → too few reviewers to keep up | High | High | Sources-first content needs less review; engine-generated forms need none; spot-checks; recruit volunteers from Phase 0; launch scope sized to reviewer capacity |
+| Store fees unpaid → no store listing | Medium | Medium | Web/PWA launch first; Apple nonprofit fee waiver |
 | Funding runs out | Medium | High | Low-cost architecture; diversified funding; open source so it can outlive the team |
 | Devanagari rendering bugs on some Android devices | Medium | Medium | Bundled Noto fonts; device-matrix testing |
-| Expert disagreement on "correct" forms | Medium | Low | Lead expert decides; accept documented variants |
+| Reviewer disagreement on "correct" forms | Medium | Low | Lead reviewer decides; accept documented variants |
 
 ## 18. Sources (research for this draft)
 
@@ -429,6 +474,7 @@ provenance: {drafted_by: llm, checks: passed, reviewers: [rev-07, rev-12], appro
 - Samskrita Bharati method: [Wikipedia](https://en.wikipedia.org/wiki/Samskrita_Bharati), [Sambhashana Shibiram](https://pmh.samskritabharati.in/spoken_samskrit_class), [IIT Madras event](https://www.iitm.ac.in/happenings/events/samskruta-sambhashana-shibhira)
 - Grammar engine: [Vidyut docs](https://vidyut.readthedocs.io/en/latest/introduction.html), [vidyut-prakriya crate](https://docs.rs/vidyut-prakriya), [ISCLS 2024 paper](https://aclanthology.org/2024.iscls-1.7.pdf), [Ambuda](https://ambuda.org/about/mission)
 - Speech: [IndicConformer Sanskrit model](https://huggingface.co/ai4bharat/indicconformer_stt_sa_hybrid_ctc_rnnt_large), [IndicConformerASR](https://github.com/AI4Bharat/IndicConformerASR), [Su-śrotā Sanskrit ASR](https://huggingface.co/prathoshap/sushrota-sanskrit-asr), [IndicF5 (no Sanskrit)](https://huggingface.co/ai4bharat/IndicF5), [Vāksañcayaḥ corpus (AIKosh)](https://aikosh.indiaai.gov.in/home/datasets/details/v_ksa_caya_sanskrit_asr_corpus.html), [sanskrit-tts (Google TTS lacks Sanskrit)](https://pypi.org/project/sanskrit-tts)
-- Dictionaries: [Cologne Digital Sanskrit Dictionaries](https://www.sanskrit-lexicon.uni-koeln.de/), [MW license header](https://sanskrit.uohyd.ac.in/SKT/MW/MWHeader.html)
+- Dictionaries: [Cologne Digital Sanskrit Dictionaries](https://www.sanskrit-lexicon.uni-koeln.de/), [csl-orig source texts](https://github.com/sanskrit-lexicon/csl-orig), [MW license header](https://sanskrit.uohyd.ac.in/SKT/MW/MWHeader.html)
+- Corpus: [Digital Corpus of Sanskrit (DCS) data](https://github.com/OliverHellwig/sanskrit)
 - Learning science: [Settles & Meeder 2016, half-life regression](https://preview.aclanthology.org/fix_video/P16-1174.pdf), [Duolingo blog: how we learn](https://blog.duolingo.com/how-we-learn-how-you-learn), [Anki: FSRS](https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm), [Gamification misuse case study](https://arxiv.org/pdf/2203.16175)
 - Open-source precedent: [LibreLingo (YAML courses)](https://awesome.ecosyste.ms/projects/github.com%2Fkantord%2Flibrelingo)
