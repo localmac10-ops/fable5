@@ -33,11 +33,11 @@ export function newProfileId(now: number, random: () => number = Math.random): s
 }
 
 /** Add a profile with fresh progress and make it active. */
-export function addProfile(s: AppState, profile: Profile): AppState {
+export function addProfile(s: AppState, profile: Profile, activate = true): AppState {
   return {
     ...s,
     profiles: [...s.profiles.filter((p) => p.id !== profile.id), profile],
-    activeId: profile.id,
+    activeId: activate || !s.activeId ? profile.id : s.activeId,
     progress: { ...s.progress, [profile.id]: newProfileProgress() },
   };
 }
@@ -48,12 +48,16 @@ export function switchProfile(s: AppState, id: string): AppState {
 
 /** Patch the active profile (id and createdAt cannot change; kid profiles stay on the Kids course). */
 export function updateActiveProfile(s: AppState, patch: Partial<Profile>): AppState {
-  if (!s.activeId) return s;
+  return s.activeId ? updateProfileById(s, s.activeId, patch) : s;
+}
+
+/** Patch any profile; the active profile does not change. */
+export function updateProfileById(s: AppState, id: string, patch: Partial<Profile>): AppState {
   const { id: _id, createdAt: _c, ...rest } = patch;
   return {
     ...s,
     profiles: s.profiles.map((p) => {
-      if (p.id !== s.activeId) return p;
+      if (p.id !== id) return p;
       const next = { ...p, ...rest };
       if (next.kind === 'kid') next.course = 'kids';
       return next;

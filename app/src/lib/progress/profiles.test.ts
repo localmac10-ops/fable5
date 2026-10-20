@@ -14,6 +14,7 @@ import {
   switchProfile,
   updateActiveProfile,
   updateActiveProgress,
+  updateProfileById,
 } from './profiles.ts';
 
 test('makeProfile: kid defaults (no romanization, Kids course)', () => {
@@ -103,4 +104,16 @@ test('newProfileId: unique-ish and stable format', () => {
   const ids = new Set(Array.from({ length: 50 }, () => newProfileId(1_700_000_000_000)));
   assert.ok(ids.size > 45);
   assert.match(newProfileId(1, () => 0.5), /^p-1-[0-9a-z]+$/);
+});
+
+test('addProfile can keep the active profile; updateProfileById edits any profile', () => {
+  let s = addProfile(newAppState(), makeProfile({ name: 'Asha', kind: 'adult', lang: 'en' }, 'a', 1));
+  s = addProfile(s, makeProfile({ name: 'Ravi', kind: 'kid', lang: 'hi' }, 'k', 2), false);
+  assert.equal(s.activeId, 'a');
+  assert.ok(s.progress.k);
+  s = updateProfileById(s, 'k', { romanize: true, course: 'adult' });
+  assert.equal(s.activeId, 'a');
+  const kid = s.profiles.find((p) => p.id === 'k')!;
+  assert.equal(kid.romanize, true);
+  assert.equal(kid.course, 'kids'); // kids stay on the Kids course
 });

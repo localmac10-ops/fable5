@@ -24,6 +24,7 @@ import {
   switchProfile as switchProfileIn,
   updateActiveProfile,
   updateActiveProgress,
+  updateProfileById as updateProfileByIdIn,
   type NewProfile,
 } from './profiles.ts';
 
@@ -35,10 +36,12 @@ export type AppApi = {
   state: AppState;
   profile: Profile | null; // active profile
   progress: ProfileProgress | null; // active profile's progress
-  /** Returns the new id and makes it active. Accepts a full Profile minus id/createdAt; kid defaults: romanize off, Kids course. */
-  createProfile(p: NewProfile): string;
+  /** Returns the new id and makes it active (unless `activate: false` and another profile is active).
+   * Accepts a full Profile minus id/createdAt; kid defaults: romanize off, Kids course. */
+  createProfile(p: NewProfile, opts?: { activate?: boolean }): string;
   switchProfile(id: string): void;
   updateProfile(patch: Partial<Profile>): void; // active profile
+  updateProfileById(id: string, patch: Partial<Profile>): void; // any profile; active one unchanged
   deleteProfile(id: string): void;
   setParentPin(pin: string | null): void; // 4 digits, or null to clear
   recordSession(result: SessionResult): SessionSummary;
@@ -122,10 +125,10 @@ export function AppProvider({ children, units = DEFAULT_UNITS }: { children: Rea
   }, [flush]);
 
   const createProfile = useCallback(
-    (input: NewProfile) => {
+    (input: NewProfile, opts?: { activate?: boolean }) => {
       const now = Date.now();
       const profile = makeProfile(input, newProfileId(now), now);
-      commit(addProfile(stateRef.current, profile));
+      commit(addProfile(stateRef.current, profile, opts?.activate ?? true));
       return profile.id;
     },
     [commit],
@@ -133,6 +136,10 @@ export function AppProvider({ children, units = DEFAULT_UNITS }: { children: Rea
 
   const switchProfile = useCallback((id: string) => commit(switchProfileIn(stateRef.current, id)), [commit]);
   const updateProfile = useCallback((patch: Partial<Profile>) => commit(updateActiveProfile(stateRef.current, patch)), [commit]);
+  const updateProfileById = useCallback(
+    (id: string, patch: Partial<Profile>) => commit(updateProfileByIdIn(stateRef.current, id, patch)),
+    [commit],
+  );
   const deleteProfile = useCallback((id: string) => commit(deleteProfileIn(stateRef.current, id)), [commit]);
   const setParentPin = useCallback((pin: string | null) => commit(setParentPinIn(stateRef.current, pin)), [commit]);
 
@@ -185,6 +192,7 @@ export function AppProvider({ children, units = DEFAULT_UNITS }: { children: Rea
       createProfile,
       switchProfile,
       updateProfile,
+      updateProfileById,
       deleteProfile,
       setParentPin,
       recordSession,
@@ -192,7 +200,7 @@ export function AppProvider({ children, units = DEFAULT_UNITS }: { children: Rea
       report,
       resetProgress,
     }),
-    [ready, state, createProfile, switchProfile, updateProfile, deleteProfile, setParentPin, recordSession, buyFreeze, report, resetProgress],
+    [ready, state, createProfile, switchProfile, updateProfile, updateProfileById, deleteProfile, setParentPin, recordSession, buyFreeze, report, resetProgress],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

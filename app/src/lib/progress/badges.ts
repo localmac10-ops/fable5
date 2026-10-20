@@ -94,7 +94,7 @@ export const BADGES: Badge[] = [
   {
     id: 'akshara-complete',
     icon: '✍️',
-    audience: 'all',
+    audience: 'adult', // the kids course has no Akṣara path
     name: { en: 'Akṣara master', hi: 'अक्षर-पारंगत' },
     desc: { en: 'Finish the Akṣara (script) course.', hi: 'अक्षर (लिपि) पाठ्यक्रम पूरा करें।' },
   },
