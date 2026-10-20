@@ -1,0 +1,90 @@
+"""Tests for the content validator. Run: python -m unittest discover -s tools/content"""
+
+import csv
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(__file__))
+from validate import ROOT, Validator  # noqa: E402
+
+
+class ValidatorTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.base = Validator()
+
+    def setUp(self):
+        self.base.errors = []
+        self.v = self.base
+
+    def word(self, **w):
+        self.v.check_word("t", w)
+        return self.v.errors
+
+    def test_correct_nominal_passes(self):
+        self.assertEqual(self.word(w="रामः", stem="rAma", g="m", case=1, num=1), [])
+
+    def test_wrong_case_ending_is_caught(self):
+        errors = self.word(w="रामम्", stem="rAma", g="m", case=1, num=1)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("rAmaH", errors[0])  # tells the author what the engine expects
+
+    def test_feminine_aa_stem(self):
+        self.assertEqual(self.word(w="बालिका", stem="bAlikA", g="f", case=1, num=1), [])
+
+    def test_verb_and_wrong_person(self):
+        self.assertEqual(self.word(w="गच्छति", dhatu="01.1137", lakara="lat", person=3, num=1), [])
+        self.assertEqual(len(self.word(w="गच्छति", dhatu="01.1137", lakara="lat", person=1, num=1)), 1)
+
+    def test_unknown_stem_is_caught(self):
+        errors = self.word(w="कखगः", stem="kaKaga", g="m", case=1, num=1)
+        self.assertTrue(any("not in the lexicon" in e for e in errors))
+
+    def test_indeclinable_with_visarga(self):
+        self.assertEqual(self.word(w="पुनः", ind=True), [])
+
+    def test_exception_must_match_form(self):
+        self.assertEqual(self.word(w="भवान्", exception="bhavan"), [])
+        self.assertEqual(len(self.word(w="भवन्", exception="bhavan")), 1)
+
+    def test_word_without_analysis(self):
+        self.assertEqual(len(self.word(w="रामः")), 1)
+
+    def test_anusvara_before_consonant_required(self):
+        words = [{"w": "बालकः"}, {"w": "फलम्"}, {"w": "खादति"}]
+        self.v.check_sentence("t", "बालकः फलं खादति।", words)
+        self.assertEqual(self.v.errors, [])
+        self.v.check_sentence("t", "बालकः फलम् खादति।", words)
+        self.assertEqual(len(self.v.errors), 1)
+
+    def test_final_m_stays_at_sentence_end(self):
+        self.v.check_sentence("t", "सुप्रभातम्।", [{"w": "सुप्रभातम्"}])
+        self.assertEqual(self.v.errors, [])
+
+    def test_approved_needs_reviewers(self):
+        unit = {"unit": "kids-u99", "course": "kids", "order": 99, "title": {"en": "x", "hi": "x"},
+                "items": [{"id": "kids-u99-001", "type": "picture_choice", "picture": "🐘", "sa": "गजः",
+                           "en": ["elephant"], "hi": ["हाथी"], "source": "drafted",
+                           "words": [{"w": "गजः", "stem": "gaja", "g": "m", "case": 1, "num": 1}],
+                           "status": "approved", "reviewers": ["r1"]}]}
+        self.v.check_unit("t.yaml", unit, set())
+        self.assertTrue(any("2 reviewer" in e for e in self.v.errors))
+
+    def test_sample_content_is_valid(self):
+        v = Validator()
+        v.run()
+        self.assertEqual(v.errors, [])
+
+
+class LexiconTest(unittest.TestCase):
+    def test_shape(self):
+        with open(os.path.join(ROOT, "data/lexicon/lexicon.tsv"), encoding="utf-8") as f:
+            rows = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+        self.assertEqual(len(rows), 50000)
+        self.assertEqual([int(r["rank"]) for r in rows], list(range(1, 50001)))
+        self.assertTrue(all(r["gloss"] and r["deva"] and r["slp1"] for r in rows))
+
+
+if __name__ == "__main__":
+    unittest.main()

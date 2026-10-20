@@ -1,0 +1,1487 @@
+{
+ "units": [
+  {
+   "unit": "akshara-u01",
+   "course": "akshara",
+   "order": 1,
+   "title": {
+    "en": "Vowels",
+    "hi": "स्वर"
+   },
+   "goal": {
+    "en": "Recognize and say the vowels, and hear the difference between short and long.",
+    "hi": "स्वर पहचानें, बोलें, और ह्रस्व-दीर्घ का अंतर सुनें।"
+   },
+   "tip": {
+    "en": "Sanskrit vowels come in short/long pairs: अ/आ, इ/ई, उ/ऊ. A long vowel is held about twice as long. ए and ओ are always long.",
+    "hi": "संस्कृत में स्वर ह्रस्व-दीर्घ जोड़ों में आते हैं: अ/आ, इ/ई, उ/ऊ। दीर्घ स्वर लगभग दुगुना लंबा बोला जाता है। ए और ओ सदा दीर्घ होते हैं।"
+   },
+   "items": [
+    {
+     "id": "akshara-u01-001",
+     "type": "letter",
+     "letter": "अ",
+     "iast": "a",
+     "en": "short a, as in 'up'",
+     "hi": "ह्रस्व अ — 'अब' जैसा",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-002",
+     "type": "letter",
+     "letter": "आ",
+     "iast": "ā",
+     "en": "long a, as in 'father'",
+     "hi": "दीर्घ आ — 'आम' जैसा",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-003",
+     "type": "sound_contrast",
+     "pair": [
+      "अ",
+      "आ"
+     ],
+     "en": "short vs long a",
+     "hi": "ह्रस्व अ और दीर्घ आ",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-004",
+     "type": "letter",
+     "letter": "इ",
+     "iast": "i",
+     "en": "short i, as in 'sit'",
+     "hi": "ह्रस्व इ",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-005",
+     "type": "letter",
+     "letter": "ई",
+     "iast": "ī",
+     "en": "long i, as in 'seed'",
+     "hi": "दीर्घ ई",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-006",
+     "type": "sound_contrast",
+     "pair": [
+      "इ",
+      "ई"
+     ],
+     "en": "short vs long i",
+     "hi": "ह्रस्व इ और दीर्घ ई",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-007",
+     "type": "letter",
+     "letter": "उ",
+     "iast": "u",
+     "en": "short u, as in 'put'",
+     "hi": "ह्रस्व उ",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-008",
+     "type": "letter",
+     "letter": "ऊ",
+     "iast": "ū",
+     "en": "long u, as in 'rule'",
+     "hi": "दीर्घ ऊ",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-009",
+     "type": "sound_contrast",
+     "pair": [
+      "उ",
+      "ऊ"
+     ],
+     "en": "short vs long u",
+     "hi": "ह्रस्व उ और दीर्घ ऊ",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-010",
+     "type": "letter",
+     "letter": "ऋ",
+     "iast": "ṛ",
+     "en": "vowel r — a rolled r that acts as a vowel",
+     "hi": "स्वर ऋ — 'रि' नहीं, स्वर के रूप में र्",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-011",
+     "type": "letter",
+     "letter": "ए",
+     "iast": "e",
+     "en": "long e, as in 'they' (always long)",
+     "hi": "ए — सदा दीर्घ",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-012",
+     "type": "letter",
+     "letter": "ऐ",
+     "iast": "ai",
+     "en": "ai, as in 'aisle'",
+     "hi": "ऐ — 'अइ' जैसा संयुक्त स्वर",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-013",
+     "type": "letter",
+     "letter": "ओ",
+     "iast": "o",
+     "en": "long o, as in 'go' (always long)",
+     "hi": "ओ — सदा दीर्घ",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-014",
+     "type": "letter",
+     "letter": "औ",
+     "iast": "au",
+     "en": "au, as in 'loud'",
+     "hi": "औ — 'अउ' जैसा संयुक्त स्वर",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    }
+   ]
+  },
+  {
+   "unit": "adult-u01",
+   "course": "adult",
+   "order": 1,
+   "title": {
+    "en": "Greetings",
+    "hi": "अभिवादन"
+   },
+   "goal": {
+    "en": "Greet people, ask a name, and say your own.",
+    "hi": "अभिवादन करें, नाम पूछें और अपना नाम बताएँ।"
+   },
+   "tip": {
+    "en": "Sanskrit has a polite 'you': भवान् for a man, भवती for a woman. 'Your name' is भवतः नाम (to a man) or भवत्याः नाम (to a woman).",
+    "hi": "संस्कृत में आदरसूचक 'आप' है: पुरुष के लिए भवान्, स्त्री के लिए भवती। 'आपका नाम' = भवतः नाम (पुरुष से) या भवत्याः नाम (स्त्री से)।"
+   },
+   "items": [
+    {
+     "id": "adult-u01-001",
+     "type": "translate",
+     "sa": "नमः।",
+     "en": [
+      "Hello.",
+      "Greetings.",
+      "Salutations."
+     ],
+     "hi": [
+      "नमस्ते।",
+      "नमस्कार।"
+     ],
+     "word_order": "fixed",
+     "words": [
+      {
+       "w": "नमः",
+       "stem": "namas",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "salutation, hello",
+        "hi": "नमस्कार"
+       },
+       "iast": "namaḥ",
+       "gloss": "bowing, obeisance, adoration; - utter ‘namas.’ make obeisance, to"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "namaḥ."
+    },
+    {
+     "id": "adult-u01-002",
+     "type": "translate",
+     "sa": "नमस्ते।",
+     "en": [
+      "Hello.",
+      "Greetings to you."
+     ],
+     "hi": [
+      "नमस्ते।"
+     ],
+     "word_order": "fixed",
+     "words": [
+      {
+       "w": "नमस्ते",
+       "exception": "namaste",
+       "hint": {
+        "en": "hello (to you)",
+        "hi": "नमस्ते"
+       },
+       "iast": "namaste"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "namaste."
+    },
+    {
+     "id": "adult-u01-003",
+     "type": "translate",
+     "sa": "सुप्रभातम्।",
+     "en": [
+      "Good morning."
+     ],
+     "hi": [
+      "सुप्रभात।"
+     ],
+     "word_order": "fixed",
+     "words": [
+      {
+       "w": "सुप्रभातम्",
+       "stem": "supraBAta",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "good morning",
+        "hi": "सुप्रभात"
+       },
+       "iast": "suprabhātam",
+       "gloss": "good morning (greeting)"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "suprabhātam."
+    },
+    {
+     "id": "adult-u01-004",
+     "type": "translate",
+     "sa": "भवतः नाम किम्?",
+     "en": [
+      "What is your name?"
+     ],
+     "hi": [
+      "आपका नाम क्या है?"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "भवतः",
+       "stem": "Bavat",
+       "g": "m",
+       "case": 6,
+       "num": 1,
+       "hint": {
+        "en": "your (to a man, polite)",
+        "hi": "आपका (पुरुष से)"
+       },
+       "iast": "bhavataḥ",
+       "gloss": "being; present"
+      },
+      {
+       "w": "नाम",
+       "stem": "nAman",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "name",
+        "hi": "नाम"
+       },
+       "iast": "nāma",
+       "gloss": "mark, token; form, manner; name, application"
+      },
+      {
+       "w": "किम्",
+       "stem": "kim",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "what?",
+        "hi": "क्या?"
+       },
+       "iast": "kim",
+       "gloss": "who?; what?"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "bhavataḥ nāma kim?"
+    },
+    {
+     "id": "adult-u01-005",
+     "type": "translate",
+     "sa": "मम नाम रामः।",
+     "en": [
+      "My name is Rāma.",
+      "My name is Rama."
+     ],
+     "hi": [
+      "मेरा नाम राम है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "मम",
+       "stem": "asmad",
+       "g": "m",
+       "case": 6,
+       "num": 1,
+       "hint": {
+        "en": "my",
+        "hi": "मेरा"
+       },
+       "iast": "mama",
+       "gloss": "I; we"
+      },
+      {
+       "w": "नाम",
+       "stem": "nAman",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "name",
+        "hi": "नाम"
+       },
+       "iast": "nāma",
+       "gloss": "mark, token; form, manner; name, application"
+      },
+      {
+       "w": "रामः",
+       "stem": "rAma",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "Rāma (a name)",
+        "hi": "राम"
+       },
+       "iast": "rāmaḥ",
+       "gloss": "dark-coloured, black; pleasing, delightful, charming, lovely; Bala-rāma or Halā…"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "mama nāma rāmaḥ."
+    },
+    {
+     "id": "adult-u01-006",
+     "type": "translate",
+     "sa": "भवत्याः नाम किम्?",
+     "en": [
+      "What is your name?"
+     ],
+     "hi": [
+      "आपका नाम क्या है?"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "भवत्याः",
+       "stem": "BavatI",
+       "g": "f",
+       "case": 6,
+       "num": 1,
+       "hint": {
+        "en": "your (to a woman, polite)",
+        "hi": "आपका (स्त्री से)"
+       },
+       "iast": "bhavatyāḥ",
+       "gloss": "a particular kind of poisoned arrow; You (fem.)"
+      },
+      {
+       "w": "नाम",
+       "stem": "nAman",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "name",
+        "hi": "नाम"
+       },
+       "iast": "nāma",
+       "gloss": "mark, token; form, manner; name, application"
+      },
+      {
+       "w": "किम्",
+       "stem": "kim",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "what?",
+        "hi": "क्या?"
+       },
+       "iast": "kim",
+       "gloss": "who?; what?"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "bhavatyāḥ nāma kim?"
+    },
+    {
+     "id": "adult-u01-007",
+     "type": "translate",
+     "sa": "मम नाम सीता।",
+     "en": [
+      "My name is Sītā.",
+      "My name is Sita."
+     ],
+     "hi": [
+      "मेरा नाम सीता है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "मम",
+       "stem": "asmad",
+       "g": "m",
+       "case": 6,
+       "num": 1,
+       "hint": {
+        "en": "my",
+        "hi": "मेरा"
+       },
+       "iast": "mama",
+       "gloss": "I; we"
+      },
+      {
+       "w": "नाम",
+       "stem": "nAman",
+       "g": "n",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "name",
+        "hi": "नाम"
+       },
+       "iast": "nāma",
+       "gloss": "mark, token; form, manner; name, application"
+      },
+      {
+       "w": "सीता",
+       "stem": "sItA",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "Sītā (a name)",
+        "hi": "सीता"
+       },
+       "iast": "sītā",
+       "gloss": "furrow; Sītā, personified as wife of Indra and of Rāma; agricultural implements…"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "mama nāma sītā."
+    },
+    {
+     "id": "adult-u01-008",
+     "type": "translate",
+     "sa": "भवान् कः?",
+     "en": [
+      "Who are you?"
+     ],
+     "hi": [
+      "आप कौन हैं?"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "भवान्",
+       "exception": "bhavan",
+       "hint": {
+        "en": "you (to a man, polite)",
+        "hi": "आप (पुरुष)"
+       },
+       "iast": "bhavān"
+      },
+      {
+       "w": "कः",
+       "stem": "kim",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "who? (masculine)",
+        "hi": "कौन? (पुं.)"
+       },
+       "iast": "kaḥ",
+       "gloss": "who?; what?"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "bhavān kaḥ?"
+    },
+    {
+     "id": "adult-u01-009",
+     "type": "translate",
+     "sa": "अहं छात्रः अस्मि।",
+     "en": [
+      "I am a student."
+     ],
+     "hi": [
+      "मैं छात्र हूँ।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "अहम्",
+       "stem": "asmad",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "I",
+        "hi": "मैं"
+       },
+       "iast": "aham",
+       "gloss": "I; we"
+      },
+      {
+       "w": "छात्रः",
+       "stem": "CAtra",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "student",
+        "hi": "छात्र"
+       },
+       "iast": "chātraḥ",
+       "gloss": "student, pupil"
+      },
+      {
+       "w": "अस्मि",
+       "dhatu": "02.0060",
+       "lakara": "lat",
+       "person": 1,
+       "num": 1,
+       "hint": {
+        "en": "(I) am",
+        "hi": "हूँ"
+       },
+       "iast": "asmi",
+       "gloss": "be, exist; happen, take place; dwell, be found in"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "ahaṃ chātraḥ asmi."
+    },
+    {
+     "id": "adult-u01-010",
+     "type": "translate",
+     "sa": "धन्यवादः।",
+     "en": [
+      "Thank you.",
+      "Thanks."
+     ],
+     "hi": [
+      "धन्यवाद।"
+     ],
+     "word_order": "fixed",
+     "words": [
+      {
+       "w": "धन्यवादः",
+       "stem": "DanyavAda",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "thanks",
+        "hi": "धन्यवाद"
+       },
+       "iast": "dhanyavādaḥ",
+       "gloss": "thanks, thank you"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "dhanyavādaḥ."
+    },
+    {
+     "id": "adult-u01-011",
+     "type": "translate",
+     "sa": "पुनः मिलामः।",
+     "en": [
+      "See you again.",
+      "We will meet again."
+     ],
+     "hi": [
+      "फिर मिलेंगे।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "पुनः",
+       "ind": true,
+       "hint": {
+        "en": "again",
+        "hi": "फिर"
+       },
+       "iast": "punaḥ"
+      },
+      {
+       "w": "मिलामः",
+       "dhatu": "06.0091",
+       "lakara": "lat",
+       "person": 1,
+       "num": 3,
+       "hint": {
+        "en": "(we) meet",
+        "hi": "(हम) मिलते हैं"
+       },
+       "iast": "milāmaḥ",
+       "gloss": "associate oneself, join, meet, fall in with; turn up, appear; to be met with"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "punaḥ milāmaḥ."
+    },
+    {
+     "id": "adult-u01-012",
+     "type": "translate",
+     "sa": "शुभरात्रिः।",
+     "en": [
+      "Good night."
+     ],
+     "hi": [
+      "शुभ रात्रि।"
+     ],
+     "word_order": "fixed",
+     "words": [
+      {
+       "w": "शुभरात्रिः",
+       "stem": "SuBarAtri",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "good night",
+        "hi": "शुभ रात्रि"
+       },
+       "iast": "śubharātriḥ",
+       "gloss": "good night (greeting)"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "śubharātriḥ."
+    }
+   ]
+  },
+  {
+   "unit": "adult-u03",
+   "course": "adult",
+   "order": 3,
+   "title": {
+    "en": "What people do",
+    "hi": "कौन क्या करता है"
+   },
+   "goal": {
+    "en": "Say what someone is doing: present tense, 'he/she/it' form.",
+    "hi": "कोई क्या कर रहा है, बताएँ: वर्तमान काल, 'वह' रूप।"
+   },
+   "tip": {
+    "en": "Present-tense verbs for one person end in -ति: पठति 'reads', गच्छति 'goes'. The doer ends in -ः for most masculine words (बालकः) and -आ for feminine ones (बालिका). Word order is free: बालकः पठति = पठति बालकः.",
+    "hi": "एक व्यक्ति के लिए वर्तमान काल की क्रिया -ति पर समाप्त होती है: पठति, गच्छति। कर्ता प्रायः पुंलिंग में -ः (बालकः) और स्त्रीलिंग में -आ (बालिका) पर। शब्द-क्रम मुक्त है: बालकः पठति = पठति बालकः।"
+   },
+   "items": [
+    {
+     "id": "adult-u03-001",
+     "type": "translate",
+     "sa": "बालकः पठति।",
+     "en": [
+      "The boy reads.",
+      "The boy is reading.",
+      "A boy reads.",
+      "A boy is reading."
+     ],
+     "hi": [
+      "लड़का पढ़ता है।",
+      "बालक पढ़ता है।",
+      "लड़का पढ़ रहा है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "बालकः",
+       "stem": "bAlaka",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "boy",
+        "hi": "लड़का"
+       },
+       "iast": "bālakaḥ",
+       "gloss": "young, childish, not yet full-grown; child, boy; young of an animal"
+      },
+      {
+       "w": "पठति",
+       "dhatu": "01.0381",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "reads",
+        "hi": "पढ़ता है"
+       },
+       "iast": "paṭhati",
+       "gloss": "recite aloud; repeat to oneself, study, read; propound, mention, or quote, desi…"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "bālakaḥ paṭhati."
+    },
+    {
+     "id": "adult-u03-002",
+     "type": "translate",
+     "sa": "बालिका गच्छति।",
+     "en": [
+      "The girl goes.",
+      "The girl is going.",
+      "A girl goes."
+     ],
+     "hi": [
+      "लड़की जाती है।",
+      "बालिका जाती है।",
+      "लड़की जा रही है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "बालिका",
+       "stem": "bAlikA",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "girl",
+        "hi": "लड़की"
+       },
+       "iast": "bālikā",
+       "gloss": "girl"
+      },
+      {
+       "w": "गच्छति",
+       "dhatu": "01.1137",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "goes",
+        "hi": "जाती/जाता है"
+       },
+       "iast": "gacchati",
+       "gloss": "go, move, walk; depart; die"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "bālikā gacchati."
+    },
+    {
+     "id": "adult-u03-003",
+     "type": "translate",
+     "sa": "रामः खादति।",
+     "en": [
+      "Rāma eats.",
+      "Rama eats.",
+      "Rama is eating."
+     ],
+     "hi": [
+      "राम खाता है।",
+      "राम खा रहा है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "रामः",
+       "stem": "rAma",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "Rāma",
+        "hi": "राम"
+       },
+       "iast": "rāmaḥ",
+       "gloss": "dark-coloured, black; pleasing, delightful, charming, lovely; Bala-rāma or Halā…"
+      },
+      {
+       "w": "खादति",
+       "dhatu": "01.0051",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "eats",
+        "hi": "खाता है"
+       },
+       "iast": "khādati",
+       "gloss": "chew, eat, gnaw; devour; destroy"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "rāmaḥ khādati."
+    },
+    {
+     "id": "adult-u03-004",
+     "type": "translate",
+     "sa": "सीता लिखति।",
+     "en": [
+      "Sītā writes.",
+      "Sita writes.",
+      "Sita is writing."
+     ],
+     "hi": [
+      "सीता लिखती है।",
+      "सीता लिख रही है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "सीता",
+       "stem": "sItA",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "Sītā",
+        "hi": "सीता"
+       },
+       "iast": "sītā",
+       "gloss": "furrow; Sītā, personified as wife of Indra and of Rāma; agricultural implements…"
+      },
+      {
+       "w": "लिखति",
+       "dhatu": "06.0092",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "writes",
+        "hi": "लिखती है"
+       },
+       "iast": "likhati",
+       "gloss": "scratch, scrape, furrow, tear; peck; draw a line"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "sītā likhati."
+    },
+    {
+     "id": "adult-u03-005",
+     "type": "translate",
+     "sa": "सः वदति।",
+     "en": [
+      "He speaks.",
+      "He is speaking.",
+      "He says."
+     ],
+     "hi": [
+      "वह बोलता है।",
+      "वह बोल रहा है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "सः",
+       "stem": "tad",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "he",
+        "hi": "वह (पुं.)"
+       },
+       "iast": "saḥ",
+       "gloss": "this"
+      },
+      {
+       "w": "वदति",
+       "dhatu": "01.1164",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "speaks",
+        "hi": "बोलता है"
+       },
+       "iast": "vadati",
+       "gloss": "speak, utter, say, that, whether, to any one; say to any one; tell, announce, c…"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "saḥ vadati."
+    },
+    {
+     "id": "adult-u03-006",
+     "type": "translate",
+     "sa": "सा धावति।",
+     "en": [
+      "She runs.",
+      "She is running."
+     ],
+     "hi": [
+      "वह दौड़ती है।",
+      "वह दौड़ रही है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "सा",
+       "stem": "tad",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "she",
+        "hi": "वह (स्त्री.)"
+       },
+       "iast": "sā",
+       "gloss": "this"
+      },
+      {
+       "w": "धावति",
+       "dhatu": "01.0685",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "runs",
+        "hi": "दौड़ती है"
+       },
+       "iast": "dhāvati",
+       "gloss": "flow; run, about, up; into, after"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "sā dhāvati."
+    },
+    {
+     "id": "adult-u03-007",
+     "type": "translate",
+     "sa": "बालकः फलं खादति।",
+     "en": [
+      "The boy eats a fruit.",
+      "The boy is eating a fruit.",
+      "The boy eats fruit."
+     ],
+     "hi": [
+      "लड़का फल खाता है।",
+      "बालक फल खाता है।",
+      "लड़का फल खा रहा है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "बालकः",
+       "stem": "bAlaka",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "boy",
+        "hi": "लड़का"
+       },
+       "iast": "bālakaḥ",
+       "gloss": "young, childish, not yet full-grown; child, boy; young of an animal"
+      },
+      {
+       "w": "फलम्",
+       "stem": "Pala",
+       "g": "n",
+       "case": 2,
+       "num": 1,
+       "hint": {
+        "en": "fruit (object)",
+        "hi": "फल (कर्म)"
+       },
+       "iast": "phalam",
+       "gloss": "fruit; kernel of a fruit; fruit = consequence, effect, result"
+      },
+      {
+       "w": "खादति",
+       "dhatu": "01.0051",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "eats",
+        "hi": "खाता है"
+       },
+       "iast": "khādati",
+       "gloss": "chew, eat, gnaw; devour; destroy"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "bālakaḥ phalaṃ khādati."
+    },
+    {
+     "id": "adult-u03-008",
+     "type": "translate",
+     "sa": "कः पठति?",
+     "en": [
+      "Who reads?",
+      "Who is reading?"
+     ],
+     "hi": [
+      "कौन पढ़ता है?",
+      "कौन पढ़ रहा है?"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "कः",
+       "stem": "kim",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "who?",
+        "hi": "कौन?"
+       },
+       "iast": "kaḥ",
+       "gloss": "who?; what?"
+      },
+      {
+       "w": "पठति",
+       "dhatu": "01.0381",
+       "lakara": "lat",
+       "person": 3,
+       "num": 1,
+       "hint": {
+        "en": "reads",
+        "hi": "पढ़ता है"
+       },
+       "iast": "paṭhati",
+       "gloss": "recite aloud; repeat to oneself, study, read; propound, mention, or quote, desi…"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "kaḥ paṭhati?"
+    }
+   ]
+  },
+  {
+   "unit": "kids-u01",
+   "course": "kids",
+   "order": 1,
+   "title": {
+    "en": "Animals",
+    "hi": "पशु-पक्षी"
+   },
+   "goal": {
+    "en": "Name ten animals and say 'This is a …'.",
+    "hi": "दस पशु-पक्षियों के नाम और 'यह … है' कहना।"
+   },
+   "tip": {
+    "en": "एषः means 'this' for most animal words: एषः गजः — 'This is an elephant.' For a cow (धेनुः) say एषा.",
+    "hi": "अधिकतर पशु-शब्दों के लिए 'यह' = एषः: एषः गजः — 'यह हाथी है।' गाय (धेनुः) के लिए एषा कहते हैं।"
+   },
+   "items": [
+    {
+     "id": "kids-u01-001",
+     "type": "picture_choice",
+     "picture": "🐘",
+     "sa": "गजः",
+     "en": [
+      "elephant"
+     ],
+     "hi": [
+      "हाथी"
+     ],
+     "words": [
+      {
+       "w": "गजः",
+       "stem": "gaja",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "gajaḥ",
+       "gloss": "elephant; female elephant"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "gajaḥ"
+    },
+    {
+     "id": "kids-u01-002",
+     "type": "picture_choice",
+     "picture": "🦁",
+     "sa": "सिंहः",
+     "en": [
+      "lion"
+     ],
+     "hi": [
+      "शेर",
+      "सिंह"
+     ],
+     "words": [
+      {
+       "w": "सिंहः",
+       "stem": "siMha",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "siṃhaḥ",
+       "gloss": "lion; Leo; lion-like = chief or best of, pre-eminent"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "siṃhaḥ"
+    },
+    {
+     "id": "kids-u01-003",
+     "type": "picture_choice",
+     "picture": "🦜",
+     "sa": "शुकः",
+     "en": [
+      "parrot"
+     ],
+     "hi": [
+      "तोता"
+     ],
+     "words": [
+      {
+       "w": "शुकः",
+       "stem": "Suka",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "śukaḥ",
+       "gloss": "parrot; poet; of a son of Vyāsa"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "śukaḥ"
+    },
+    {
+     "id": "kids-u01-004",
+     "type": "picture_choice",
+     "picture": "🐈",
+     "sa": "मार्जारः",
+     "en": [
+      "cat"
+     ],
+     "hi": [
+      "बिल्ली"
+     ],
+     "words": [
+      {
+       "w": "मार्जारः",
+       "stem": "mArjAra",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "mārjāraḥ",
+       "gloss": "cat; pole-cat; having the characteristics of cats"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "mārjāraḥ"
+    },
+    {
+     "id": "kids-u01-005",
+     "type": "picture_choice",
+     "picture": "🐕",
+     "sa": "कुक्कुरः",
+     "en": [
+      "dog"
+     ],
+     "hi": [
+      "कुत्ता"
+     ],
+     "words": [
+      {
+       "w": "कुक्कुरः",
+       "stem": "kukkura",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "kukkuraḥ",
+       "gloss": "dog; bitch"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "kukkuraḥ"
+    },
+    {
+     "id": "kids-u01-006",
+     "type": "picture_choice",
+     "picture": "🐟",
+     "sa": "मत्स्यः",
+     "en": [
+      "fish"
+     ],
+     "hi": [
+      "मछली"
+     ],
+     "words": [
+      {
+       "w": "मत्स्यः",
+       "stem": "matsya",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "matsyaḥ",
+       "gloss": "fish; of a people; king of the Matsyas"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "matsyaḥ"
+    },
+    {
+     "id": "kids-u01-007",
+     "type": "picture_choice",
+     "picture": "🐎",
+     "sa": "अश्वः",
+     "en": [
+      "horse"
+     ],
+     "hi": [
+      "घोड़ा"
+     ],
+     "words": [
+      {
+       "w": "अश्वः",
+       "stem": "aSva",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "aśvaḥ",
+       "gloss": "horse; stable; skilled in horses"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "aśvaḥ"
+    },
+    {
+     "id": "kids-u01-008",
+     "type": "picture_choice",
+     "picture": "🐄",
+     "sa": "धेनुः",
+     "en": [
+      "cow"
+     ],
+     "hi": [
+      "गाय"
+     ],
+     "words": [
+      {
+       "w": "धेनुः",
+       "stem": "Denu",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "iast": "dhenuḥ",
+       "gloss": "yielding milk; milch cow, cow; earth"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "dhenuḥ"
+    },
+    {
+     "id": "kids-u01-009",
+     "type": "picture_choice",
+     "picture": "🐒",
+     "sa": "वानरः",
+     "en": [
+      "monkey"
+     ],
+     "hi": [
+      "बंदर"
+     ],
+     "words": [
+      {
+       "w": "वानरः",
+       "stem": "vAnara",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "iast": "vānaraḥ",
+       "gloss": "monkey, ape; belonging or peculiar to the monkey"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "vānaraḥ"
+    },
+    {
+     "id": "kids-u01-010",
+     "type": "translate",
+     "sa": "एषः गजः।",
+     "en": [
+      "This is an elephant."
+     ],
+     "hi": [
+      "यह हाथी है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "एषः",
+       "stem": "etad",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "this",
+        "hi": "यह"
+       },
+       "iast": "eṣaḥ",
+       "gloss": "this; [gramm.] the pronoun etad"
+      },
+      {
+       "w": "गजः",
+       "stem": "gaja",
+       "g": "m",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "elephant",
+        "hi": "हाथी"
+       },
+       "iast": "gajaḥ",
+       "gloss": "elephant; female elephant"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "eṣaḥ gajaḥ."
+    },
+    {
+     "id": "kids-u01-011",
+     "type": "translate",
+     "sa": "एषा धेनुः।",
+     "en": [
+      "This is a cow."
+     ],
+     "hi": [
+      "यह गाय है।"
+     ],
+     "word_order": "free",
+     "words": [
+      {
+       "w": "एषा",
+       "stem": "etad",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "this",
+        "hi": "यह"
+       },
+       "iast": "eṣā",
+       "gloss": "this; [gramm.] the pronoun etad"
+      },
+      {
+       "w": "धेनुः",
+       "stem": "Denu",
+       "g": "f",
+       "case": 1,
+       "num": 1,
+       "hint": {
+        "en": "cow",
+        "hi": "गाय"
+       },
+       "iast": "dhenuḥ",
+       "gloss": "yielding milk; milch cow, cow; earth"
+      }
+     ],
+     "source": "drafted",
+     "status": "draft",
+     "reviewers": [],
+     "sa_iast": "eṣā dhenuḥ."
+    }
+   ]
+  }
+ ]
+}

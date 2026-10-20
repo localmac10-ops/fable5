@@ -1,0 +1,25 @@
+unit: akshara-u01
+course: akshara
+order: 1
+title: {en: "Vowels", hi: "स्वर"}
+goal:
+  en: "Recognize and say the vowels, and hear the difference between short and long."
+  hi: "स्वर पहचानें, बोलें, और ह्रस्व-दीर्घ का अंतर सुनें।"
+tip:
+  en: "Sanskrit vowels come in short/long pairs: अ/आ, इ/ई, उ/ऊ. A long vowel is held about twice as long. ए and ओ are always long."
+  hi: "संस्कृत में स्वर ह्रस्व-दीर्घ जोड़ों में आते हैं: अ/आ, इ/ई, उ/ऊ। दीर्घ स्वर लगभग दुगुना लंबा बोला जाता है। ए और ओ सदा दीर्घ होते हैं।"
+items:
+  - {id: akshara-u01-001, type: letter, letter: अ, iast: a, en: "short a, as in 'up'", hi: "ह्रस्व अ — 'अब' जैसा", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-002, type: letter, letter: आ, iast: ā, en: "long a, as in 'father'", hi: "दीर्घ आ — 'आम' जैसा", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-003, type: sound_contrast, pair: [अ, आ], en: "short vs long a", hi: "ह्रस्व अ और दीर्घ आ", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-004, type: letter, letter: इ, iast: i, en: "short i, as in 'sit'", hi: "ह्रस्व इ", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-005, type: letter, letter: ई, iast: ī, en: "long i, as in 'seed'", hi: "दीर्घ ई", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-006, type: sound_contrast, pair: [इ, ई], en: "short vs long i", hi: "ह्रस्व इ और दीर्घ ई", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-007, type: letter, letter: उ, iast: u, en: "short u, as in 'put'", hi: "ह्रस्व उ", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-008, type: letter, letter: ऊ, iast: ū, en: "long u, as in 'rule'", hi: "दीर्घ ऊ", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-009, type: sound_contrast, pair: [उ, ऊ], en: "short vs long u", hi: "ह्रस्व उ और दीर्घ ऊ", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-010, type: letter, letter: ऋ, iast: ṛ, en: "vowel r — a rolled r that acts as a vowel", hi: "स्वर ऋ — 'रि' नहीं, स्वर के रूप में र्", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-011, type: letter, letter: ए, iast: e, en: "long e, as in 'they' (always long)", hi: "ए — सदा दीर्घ", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-012, type: letter, letter: ऐ, iast: ai, en: "ai, as in 'aisle'", hi: "ऐ — 'अइ' जैसा संयुक्त स्वर", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-013, type: letter, letter: ओ, iast: o, en: "long o, as in 'go' (always long)", hi: "ओ — सदा दीर्घ", source: "docs/pronunciation.md", status: draft, reviewers: []}
+  - {id: akshara-u01-014, type: letter, letter: औ, iast: au, en: "au, as in 'loud'", hi: "औ — 'अउ' जैसा संयुक्त स्वर", source: "docs/pronunciation.md", status: draft, reviewers: []}

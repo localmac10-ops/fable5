@@ -1,0 +1,115 @@
+unit: adult-u03
+course: adult
+order: 3
+title: {en: "What people do", hi: "कौन क्या करता है"}
+goal:
+  en: "Say what someone is doing: present tense, 'he/she/it' form."
+  hi: "कोई क्या कर रहा है, बताएँ: वर्तमान काल, 'वह' रूप।"
+tip:
+  en: "Present-tense verbs for one person end in -ति: पठति 'reads', गच्छति 'goes'. The doer ends in -ः for most masculine words (बालकः) and -आ for feminine ones (बालिका). Word order is free: बालकः पठति = पठति बालकः."
+  hi: "एक व्यक्ति के लिए वर्तमान काल की क्रिया -ति पर समाप्त होती है: पठति, गच्छति। कर्ता प्रायः पुंलिंग में -ः (बालकः) और स्त्रीलिंग में -आ (बालिका) पर। शब्द-क्रम मुक्त है: बालकः पठति = पठति बालकः।"
+items:
+  - id: adult-u03-001
+    type: translate
+    sa: "बालकः पठति।"
+    en: ["The boy reads.", "The boy is reading.", "A boy reads.", "A boy is reading."]
+    hi: ["लड़का पढ़ता है।", "बालक पढ़ता है।", "लड़का पढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-002
+    type: translate
+    sa: "बालिका गच्छति।"
+    en: ["The girl goes.", "The girl is going.", "A girl goes."]
+    hi: ["लड़की जाती है।", "बालिका जाती है।", "लड़की जा रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती/जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-003
+    type: translate
+    sa: "रामः खादति।"
+    en: ["Rāma eats.", "Rama eats.", "Rama is eating."]
+    hi: ["राम खाता है।", "राम खा रहा है।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma", hi: "राम"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-004
+    type: translate
+    sa: "सीता लिखति।"
+    en: ["Sītā writes.", "Sita writes.", "Sita is writing."]
+    hi: ["सीता लिखती है।", "सीता लिख रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā", hi: "सीता"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-005
+    type: translate
+    sa: "सः वदति।"
+    en: ["He speaks.", "He is speaking.", "He says."]
+    hi: ["वह बोलता है।", "वह बोल रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks", hi: "बोलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-006
+    type: translate
+    sa: "सा धावति।"
+    en: ["She runs.", "She is running."]
+    hi: ["वह दौड़ती है।", "वह दौड़ रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs", hi: "दौड़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-007
+    type: translate
+    sa: "बालकः फलं खादति।"
+    en: ["The boy eats a fruit.", "The boy is eating a fruit.", "The boy eats fruit."]
+    hi: ["लड़का फल खाता है।", "बालक फल खाता है।", "लड़का फल खा रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-008
+    type: translate
+    sa: "कः पठति?"
+    en: ["Who reads?", "Who is reading?"]
+    hi: ["कौन पढ़ता है?", "कौन पढ़ रहा है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who?", hi: "कौन?"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []

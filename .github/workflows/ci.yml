@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover -s tools/content
+      - name: Validate course content (grammar engine, lexicon, spelling, review status)
+        run: python tools/content/validate.py --export /tmp/pack.json
+      - name: App content pack is up to date
+        run: diff -q /tmp/pack.json app/src/content/pack.json || (echo "Run: python tools/content/validate.py --export app/src/content/pack.json" && exit 1)

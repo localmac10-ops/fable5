@@ -1,0 +1,253 @@
+"""Validate course content and (optionally) export the app content pack.
+
+For every unit file under content/courses/ it checks:
+  - schema: required fields, allowed values, unique ids;
+  - grammar: every Sanskrit word is derived by vidyut-prakriya from its stated analysis
+    (stem + gender/case/number, or dhatu code + lakara/person/number), or is a listed exception;
+  - vocabulary: every stem/root is in the base lexicon or the reviewed supplement;
+  - spelling: the sentence equals its words, with म् written as ं before a consonant;
+  - review status: approved items need reviewers (two for kids).
+
+Usage:
+    python tools/content/validate.py [--export app/src/content/pack.json]
+Exit code 1 if any error.
+"""
+
+import argparse
+import csv
+import glob
+import json
+import os
+import sys
+
+import yaml
+from vidyut.lipi import Scheme, transliterate
+from vidyut.prakriya import (Dhatu, Gana, Lakara, Linga, Pada, Pratipadika, Prayoga, Purusha,
+                             Vacana, Vibhakti, Vyakarana)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+COURSES = ("akshara", "adult", "kids")
+STATUSES = ("draft", "reviewed", "approved")
+TYPE_FIELDS = {
+    "translate": ("sa", "en", "hi", "words", "word_order"),
+    "picture_choice": ("sa", "en", "hi", "words", "picture"),
+    "letter": ("letter", "iast", "en", "hi"),
+    "sound_contrast": ("pair", "en", "hi"),
+}
+GENDERS = {"m": Linga.Pum, "f": Linga.Stri, "n": Linga.Napumsaka}
+CASES = {1: Vibhakti.Prathama, 2: Vibhakti.Dvitiya, 3: Vibhakti.Trtiya, 4: Vibhakti.Caturthi,
+         5: Vibhakti.Panchami, 6: Vibhakti.Sasthi, 7: Vibhakti.Saptami, 8: Vibhakti.Sambodhana}
+NUMBERS = {1: Vacana.Eka, 2: Vacana.Dvi, 3: Vacana.Bahu}
+PERSONS = {1: Purusha.Uttama, 2: Purusha.Madhyama, 3: Purusha.Prathama}  # 1 = "I"
+LAKARAS = {"lat": Lakara.Lat, "lrt": Lakara.Lrt, "lot": Lakara.Lot, "lan": Lakara.Lan,
+           "vidhilin": Lakara.VidhiLin}
+GANAS = [Gana.Bhvadi, Gana.Adadi, Gana.Juhotyadi, Gana.Divadi, Gana.Svadi, Gana.Tudadi,
+         Gana.Rudhadi, Gana.Tanadi, Gana.Kryadi, Gana.Curadi]
+# Grammar-engine stems whose DCS lemma is spelled differently.
+LEXICON_ALIASES = {"asmad": "mad", "yuzmad": "tvad", "kim": "ka"}
+PUNCT = "?!.,।॥"
+
+
+def slp1(deva):
+    return transliterate(deva, Scheme.Devanagari, Scheme.Slp1)
+
+
+def is_consonant(ch):
+    return "क" <= ch <= "ह" or "क़" <= ch <= "य़"
+
+
+class Validator:
+    def __init__(self, root=ROOT):
+        self.root = root
+        self.v = Vyakarana()
+        self.errors = []
+        self.lexicon = {}  # slp1 -> first (most frequent) row
+        self.dhatu_in_lexicon = set()
+        for path in ("data/lexicon/lexicon.tsv", "data/lexicon/supplement.tsv"):
+            with open(os.path.join(root, path), encoding="utf-8") as f:
+                for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+                    if path.endswith("supplement.tsv") and slp1(row["deva"]) != row["slp1"]:
+                        self.error(path, f"{row['deva']} is {slp1(row['deva'])} in SLP1, not {row['slp1']}")
+                    self.lexicon.setdefault(row["slp1"], row)
+                    self.dhatu_in_lexicon.update(filter(None, row.get("dhatu", "").split(",")))
+        with open(os.path.join(root, "data/grammar/dhatupatha.tsv"), encoding="utf-8") as f:
+            self.dhatupatha = {r["code"]: r["dhatu"] for r in csv.DictReader(f, delimiter="\t")}
+        with open(os.path.join(root, "content/exceptions.yaml"), encoding="utf-8") as f:
+            self.exceptions = yaml.safe_load(f) or {}
+
+    def error(self, where, msg):
+        self.errors.append(f"{where}: {msg}")
+
+    # --- grammar -------------------------------------------------------------------------
+
+    def derive_nominal(self, stem, gender, case, number):
+        if gender == "f" and stem[-1] in "AI":  # ā/ī feminines take ṭāp/ṅīp (e.g. bAlikA)
+            prati = Pratipadika.nyap(stem)
+        else:
+            prati = Pratipadika.basic(stem)
+        pada = Pada.Subanta(prati, GENDERS[gender], CASES[case], NUMBERS[number])
+        return {p.text for p in self.v.derive(pada)}
+
+    def derive_verb(self, code, lakara, person, number):
+        dhatu = Dhatu.mula(self.dhatupatha[code], GANAS[int(code[:2]) - 1])
+        pada = Pada.Tinanta(dhatu=dhatu, prayoga=Prayoga.Kartari, lakara=LAKARAS[lakara],
+                            purusha=PERSONS[person], vacana=NUMBERS[number])
+        return {p.text for p in self.v.derive(pada)}
+
+    def check_word(self, where, word):
+        w = word.get("w")
+        if not w:
+            return self.error(where, "word without `w`")
+        form = slp1(w)
+        if "exception" in word:
+            exc = self.exceptions.get(word["exception"])
+            if not exc:
+                return self.error(where, f"unknown exception {word['exception']!r}")
+            if exc.get("form") != w:
+                self.error(where, f"exception {word['exception']!r} is for {exc.get('form')}, not {w}")
+            return
+        if word.get("ind"):
+            # Lexicon stores the stem (punar, namas); the written form ends in visarga (punaH).
+            stems = [form] + ([form[:-1] + "r", form[:-1] + "s"] if form.endswith("H") else [])
+            row = next((self.lexicon[s] for s in stems if s in self.lexicon), None)
+            if not row or row["pos"] != "ind":
+                self.error(where, f"{w}: not an indeclinable in the lexicon")
+            return
+        if "dhatu" in word:
+            code = word["dhatu"]
+            if code not in self.dhatupatha:
+                return self.error(where, f"{w}: unknown dhatu code {code}")
+            if code not in self.dhatu_in_lexicon:
+                self.error(where, f"{w}: root {code} not in the lexicon")
+            try:
+                forms = self.derive_verb(code, word["lakara"], word["person"], word["num"])
+            except KeyError as e:
+                return self.error(where, f"{w}: bad verb analysis {e}")
+            if form not in forms:
+                self.error(where, f"{w} is not {code} {word['lakara']} {word['person']}/{word['num']} "
+                                  f"(engine gives {', '.join(sorted(forms)) or 'nothing'})")
+            return
+        if "stem" in word:
+            stem = word["stem"]
+            if LEXICON_ALIASES.get(stem, stem) not in self.lexicon:
+                self.error(where, f"{w}: stem {stem} not in the lexicon")
+            try:
+                forms = self.derive_nominal(stem, word["g"], word["case"], word["num"])
+            except KeyError as e:
+                return self.error(where, f"{w}: bad nominal analysis {e}")
+            if form not in forms:
+                self.error(where, f"{w} is not {stem} {word['g']} case {word['case']} num {word['num']} "
+                                  f"(engine gives {', '.join(sorted(forms)) or 'nothing'})")
+            return
+        self.error(where, f"{w}: no analysis (need stem, dhatu, ind, or exception)")
+
+    def check_sentence(self, where, sa, words):
+        tokens = [t.strip(PUNCT) for t in sa.split()]
+        tokens = [t for t in tokens if t]
+        expected = [w.get("w", "") for w in words]
+        if len(tokens) != len(expected):
+            return self.error(where, f"sentence has {len(tokens)} words, analysis has {len(expected)}")
+        for i, (tok, exp) in enumerate(zip(tokens, expected)):
+            before_consonant = i + 1 < len(expected) and is_consonant(expected[i + 1][0])
+            if exp.endswith("म्") and before_consonant:
+                exp = exp[:-2] + "ं"  # 8.3.23 mo 'nusvāraḥ
+            if tok != exp:
+                self.error(where, f"sentence word {tok!r} should be {exp!r}")
+
+    # --- units ---------------------------------------------------------------------------
+
+    def check_unit(self, path, unit, seen_ids):
+        where = os.path.relpath(path, self.root)
+        for key in ("unit", "course", "order", "title", "items"):
+            if key not in unit:
+                self.error(where, f"missing {key}")
+        if unit.get("course") not in COURSES:
+            self.error(where, f"course must be one of {COURSES}")
+        for lang in ("en", "hi"):
+            if not (unit.get("title") or {}).get(lang):
+                self.error(where, f"title.{lang} missing")
+        for item in unit.get("items") or []:
+            iid = item.get("id", "?")
+            at = f"{where} {iid}"
+            if iid in seen_ids:
+                self.error(at, "duplicate id")
+            seen_ids.add(iid)
+            if not str(iid).startswith(f"{unit.get('unit')}-"):
+                self.error(at, f"id must start with {unit.get('unit')}-")
+            fields = TYPE_FIELDS.get(item.get("type"))
+            if fields is None:
+                self.error(at, f"unknown type {item.get('type')!r}")
+                continue
+            for f in fields:
+                if not item.get(f):
+                    self.error(at, f"missing {f}")
+            if item.get("status") not in STATUSES:
+                self.error(at, f"status must be one of {STATUSES}")
+            needed = 2 if unit.get("course") == "kids" else 1
+            if item.get("status") == "approved" and len(item.get("reviewers") or []) < needed:
+                self.error(at, f"approved items need {needed} reviewer(s)")
+            if not item.get("source"):
+                self.error(at, "missing source")
+            if item.get("word_order") not in (None, "free", "fixed"):
+                self.error(at, "word_order must be free or fixed")
+            if item.get("type") == "letter" and item.get("letter"):
+                iast = transliterate(item["letter"], Scheme.Devanagari, Scheme.Iast)
+                if iast != item.get("iast"):
+                    self.error(at, f"{item['letter']} is {iast!r} in IAST, not {item.get('iast')!r}")
+            if item.get("words"):
+                for word in item["words"]:
+                    self.check_word(at, word)
+                if item.get("sa"):
+                    self.check_sentence(at, item["sa"], item["words"])
+
+    def run(self):
+        units, seen = [], set()
+        for path in sorted(glob.glob(os.path.join(self.root, "content/courses/*/*.yaml"))):
+            with open(path, encoding="utf-8") as f:
+                unit = yaml.safe_load(f)
+            self.check_unit(path, unit, seen)
+            units.append(unit)
+        return units
+
+    def export(self, units, out):
+        """Write the app content pack: units plus IAST and lexicon glosses for display."""
+        for unit in units:
+            for item in unit["items"]:
+                if item.get("sa"):
+                    item["sa_iast"] = transliterate(item["sa"], Scheme.Devanagari, Scheme.Iast)
+                for word in item.get("words") or []:
+                    word["iast"] = transliterate(word["w"], Scheme.Devanagari, Scheme.Iast)
+                    key = word.get("stem") or slp1(word["w"])
+                    if "dhatu" in word:
+                        key = next((k for k, r in self.lexicon.items()
+                                    if word["dhatu"] in r.get("dhatu", "").split(",")), key)
+                    row = self.lexicon.get(LEXICON_ALIASES.get(key, key))
+                    if row and "gloss" not in word:
+                        word["gloss"] = row["gloss"]
+        units.sort(key=lambda u: (COURSES.index(u["course"]), u["order"]))
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        with open(out, "w", encoding="utf-8") as f:
+            json.dump({"units": units}, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--export")
+    args = ap.parse_args()
+    val = Validator()
+    units = val.run()
+    items = [i for u in units for i in u.get("items") or []]
+    by_status = {s: sum(i.get("status") == s for i in items) for s in STATUSES}
+    for e in val.errors:
+        print(f"ERROR {e}")
+    print(f"{len(units)} units, {len(items)} items {by_status}, {len(val.errors)} errors")
+    if val.errors:
+        sys.exit(1)
+    if args.export:
+        val.export(units, args.export)
+        print(f"exported {args.export}")
+
+
+if __name__ == "__main__":
+    main()
