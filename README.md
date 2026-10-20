@@ -1,5 +1,15 @@
-# fable5
+# Shuka · शुकः
 
-Free Sanskrit learning app — Duolingo-style, for everyone.
+A free, nonprofit, Duolingo-style app for learning Sanskrit, for adults and kids, in English and Hindi. No ads, no paywalls, no hearts.
 
-- [Product Requirements Document (PRD)](docs/PRD.md)
+| | |
+|---|---|
+| Product spec | [docs/PRD.md](docs/PRD.md) |
+| Pronunciation standard | [docs/pronunciation.md](docs/pronunciation.md) |
+| Phase 0 status | [docs/phase0/status.md](docs/phase0/status.md) |
+| Base lexicon (50,000 words) | [data/lexicon](data/lexicon/README.md) |
+| Course content and format | [content](content/README.md) |
+| App (Expo: Android, iOS, Web) | [app](app/README.md) |
+| Contributing (reviewers, voices, developers) | [CONTRIBUTING.md](CONTRIBUTING.md) |
+
+Code: MIT. Content and data: CC BY-NC-SA (see [LICENSE](LICENSE)).
