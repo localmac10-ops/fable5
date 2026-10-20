@@ -1,0 +1,49 @@
+// Shape of src/content/pack.json, produced by tools/content/validate.py --export.
+
+export type Lang = 'en' | 'hi';
+export type Course = 'akshara' | 'adult' | 'kids';
+export type Localized = Record<Lang, string>;
+
+export type Word = {
+  w: string;
+  iast: string;
+  hint?: Localized;
+  gloss?: string; // lexicon gloss (English), fallback when no hint
+  stem?: string;
+  g?: 'm' | 'f' | 'n';
+  case?: number;
+  num?: number;
+  dhatu?: string;
+  lakara?: string;
+  person?: number;
+  ind?: boolean;
+  exception?: string;
+};
+
+type Common = { id: string; source: string; status: 'draft' | 'reviewed' | 'approved' };
+
+export type LetterItem = Common & { type: 'letter'; letter: string; iast: string; en: string; hi: string };
+export type ContrastItem = Common & { type: 'sound_contrast'; pair: [string, string]; en: string; hi: string };
+export type SentenceItem = Common & {
+  type: 'translate' | 'picture_choice';
+  sa: string;
+  sa_iast: string;
+  en: string[];
+  hi: string[];
+  words: Word[];
+  word_order?: 'free' | 'fixed';
+  picture?: string;
+};
+export type Item = LetterItem | ContrastItem | SentenceItem;
+
+export type Unit = {
+  unit: string;
+  course: Course;
+  order: number;
+  title: Localized;
+  goal: Localized;
+  tip: Localized;
+  items: Item[];
+};
+
+export type Pack = { units: Unit[] };
