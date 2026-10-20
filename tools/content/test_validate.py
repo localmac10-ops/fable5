@@ -56,6 +56,7 @@ class ValidatorTest(unittest.TestCase):
     def test_syllable(self):
         unit = {"unit": "akshara-u99", "course": "akshara", "section": 1, "order": 99,
                 "title": {"en": "x", "hi": "x"},
+                "goal": {"en": "x", "hi": "x"}, "tip": {"en": "x", "hi": "x"},
                 "items": [{"id": "akshara-u99-001", "type": "syllable", "parts": ["क", "ा"], "sa": "का",
                            "iast": "kā", "source": "drafted", "status": "draft"},
                           {"id": "akshara-u99-002", "type": "syllable", "parts": ["क", "ि"], "sa": "की",
@@ -71,6 +72,17 @@ class ValidatorTest(unittest.TestCase):
         self.assertEqual(self.v.distractors({"w": "भवतः", "stem": "Bavat", "g": "m", "case": 6, "num": 1}), [])
         self.assertNotIn("अह", self.v.distractors({"w": "अहम्", "stem": "asmad", "g": "m", "case": 1, "num": 1}))
         self.assertEqual(self.v.distractors({"w": "द्वे", "stem": "dvi", "g": "n", "case": 1, "num": 2}), [])
+
+    def test_unit_and_answer_shapes(self):
+        unit = {"unit": "adult-u99", "course": "adult", "section": 1, "order": 99, "title": {"en": "x", "hi": "x"},
+                "goal": {"en": "x"}, "tip": {"en": "x", "hi": "x"},
+                "items": [{"id": "adult-u99-001", "type": "translate", "sa": "रामः", "en": "Rama", "hi": ["राम"],
+                           "word_order": "fixed", "source": "drafted", "status": "draft",
+                           "words": [{"w": "रामः", "stem": "rAma", "g": "m", "case": 1, "num": 1,
+                                      "hint": {"en": "Rama", "hi": "राम"}}]}]}
+        self.v.check_unit("t.yaml", unit, set())
+        self.assertTrue(any("goal.hi" in e for e in self.v.errors))
+        self.assertTrue(any("en must be a non-empty list" in e for e in self.v.errors))
 
     def test_word_without_analysis(self):
         self.assertEqual(len(self.word(w="रामः")), 1)
@@ -96,6 +108,7 @@ class ValidatorTest(unittest.TestCase):
 
     def test_approved_needs_reviewers(self):
         unit = {"unit": "kids-u99", "course": "kids", "section": 1, "order": 99, "title": {"en": "x", "hi": "x"},
+                "goal": {"en": "x", "hi": "x"}, "tip": {"en": "x", "hi": "x"},
                 "items": [{"id": "kids-u99-001", "type": "picture_choice", "picture": "🐘", "sa": "गजः",
                            "en": ["elephant"], "hi": ["हाथी"], "source": "drafted",
                            "words": [{"w": "गजः", "stem": "gaja", "g": "m", "case": 1, "num": 1,

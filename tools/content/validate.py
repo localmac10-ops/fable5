@@ -202,9 +202,10 @@ class Validator:
                 self.error(where, f"missing {key}")
         if unit.get("course") not in COURSES:
             self.error(where, f"course must be one of {COURSES}")
-        for lang in ("en", "hi"):
-            if not (unit.get("title") or {}).get(lang):
-                self.error(where, f"title.{lang} missing")
+        for key in ("title", "goal", "tip"):
+            for lang in ("en", "hi"):
+                if not isinstance((unit.get(key) or {}).get(lang), str):
+                    self.error(where, f"{key}.{lang} missing")
         for item in unit.get("items") or []:
             iid = item.get("id", "?")
             at = f"{where} {iid}"
@@ -220,6 +221,13 @@ class Validator:
             for f in fields:
                 if not item.get(f):
                     self.error(at, f"missing {f}")
+            if item.get("type") in ("translate", "picture_choice"):
+                for lang in ("en", "hi"):  # accepted answers: the app needs a list of strings
+                    answers = item.get(lang)
+                    if not (isinstance(answers, list) and answers and all(isinstance(a, str) and a for a in answers)):
+                        self.error(at, f"{lang} must be a non-empty list of strings")
+            if item.get("type") == "sound_contrast" and len(item.get("pair") or []) != 2:
+                self.error(at, "pair needs exactly 2 letters")
             if item.get("status") not in STATUSES:
                 self.error(at, f"status must be one of {STATUSES}")
             needed = 2 if unit.get("course") == "kids" else 1
