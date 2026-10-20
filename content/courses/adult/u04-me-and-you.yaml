@@ -267,7 +267,7 @@ items:
     sa: "आम्, अहं क्रीडामि।"
     en: ["Yes, I am playing.", "Yes, I play.", "Yes, I'm playing."]
     hi: ["हाँ, मैं खेल रहा हूँ।", "हाँ, मैं खेल रही हूँ।", "हाँ, मैं खेलता हूँ।", "हाँ, मैं खेलती हूँ।"]
-    word_order: free
+    word_order: fixed
     words:
       - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
       - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}

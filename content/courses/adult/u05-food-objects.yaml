@@ -97,7 +97,7 @@ items:
   - id: adult-u05-008
     type: translate
     sa: "बालिका फलं खादति।"
-    en: ["The girl eats a fruit.", "The girl is eating a fruit.", "The girl eats fruit.", "A girl eats a fruit."]
+    en: ["The girl eats a fruit.", "The girl is eating a fruit.", "The girl eats fruit.", "A girl eats a fruit.", "The girl eats the fruit.", "The girl is eating the fruit."]
     hi: ["लड़की फल खाती है।", "लड़की फल खा रही है।", "बालिका फल खाती है।"]
     word_order: free
     words:
@@ -181,7 +181,7 @@ items:
   - id: adult-u05-014
     type: translate
     sa: "सा रोटिकां खादति।"
-    en: ["She eats a roti.", "She is eating a roti.", "She eats roti.", "She eats a chapati."]
+    en: ["She eats a roti.", "She is eating a roti.", "She eats roti.", "She is eating roti.", "She eats a chapati."]
     hi: ["वह रोटी खाती है।", "वह रोटी खा रही है।"]
     word_order: free
     words:
@@ -265,7 +265,7 @@ items:
   - id: adult-u05-020
     type: translate
     sa: "गीता आम्रं खादति।"
-    en: ["Gītā eats a mango.", "Gita eats a mango.", "Gita is eating a mango."]
+    en: ["Gītā eats a mango.", "Gita eats a mango.", "Gita is eating a mango.", "Geeta eats a mango.", "Geeta is eating a mango.", "Gita eats the mango."]
     hi: ["गीता आम खाती है।", "गीता आम खा रही है।"]
     word_order: free
     words:
@@ -377,7 +377,7 @@ items:
   - id: adult-u05-028
     type: translate
     sa: "रविः गीतां पश्यति।"
-    en: ["Ravi sees Gītā.", "Ravi sees Gita.", "Ravi is looking at Gita.", "Ravi looks at Gita."]
+    en: ["Ravi sees Gītā.", "Ravi sees Gita.", "Ravi is looking at Gita.", "Ravi looks at Gita.", "Ravi sees Geeta.", "Ravi is looking at Geeta."]
     hi: ["रवि गीता को देखता है।", "रवि गीता को देख रहा है।"]
     word_order: free
     words:
@@ -434,7 +434,7 @@ items:
   - id: adult-u05-032
     type: translate
     sa: "बालिका गीतं शृणोति।"
-    en: ["The girl listens to a song.", "The girl is listening to a song.", "The girl hears a song."]
+    en: ["The girl listens to a song.", "The girl is listening to a song.", "The girl hears a song.", "The girl listens to the song.", "The girl is listening to the song."]
     hi: ["लड़की गाना सुनती है।", "लड़की गाना सुन रही है।", "लड़की गीत सुनती है।", "बालिका गीत सुनती है।"]
     word_order: free
     words:

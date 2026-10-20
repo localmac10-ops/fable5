@@ -13,7 +13,7 @@ items:
   - id: adult-u01-001
     type: translate
     sa: "नमः।"
-    en: ["Hello.", "Greetings.", "Salutations."]
+    en: ["Hello.", "Greetings.", "Salutations.", "Namaste."]
     hi: ["नमस्ते।", "नमस्कार।"]
     word_order: fixed
     words:
@@ -25,7 +25,7 @@ items:
   - id: adult-u01-002
     type: translate
     sa: "नमस्ते।"
-    en: ["Hello.", "Greetings to you."]
+    en: ["Hello.", "Greetings to you.", "Namaste."]
     hi: ["नमस्ते।"]
     word_order: fixed
     words:
@@ -38,7 +38,7 @@ items:
     type: translate
     sa: "सुप्रभातम्।"
     en: ["Good morning."]
-    hi: ["सुप्रभात।"]
+    hi: ["सुप्रभात।", "शुभ प्रभात।"]
     word_order: fixed
     words:
       - {w: सुप्रभातम्, stem: supraBAta, g: n, case: 1, num: 1, hint: {en: "good morning", hi: "सुप्रभात"}}
@@ -50,7 +50,7 @@ items:
     type: translate
     sa: "भवतः नाम किम्?"
     en: ["What is your name?"]
-    hi: ["आपका नाम क्या है?"]
+    hi: ["आपका नाम क्या है?", "आपका क्या नाम है?"]
     word_order: free
     words:
       - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
@@ -78,7 +78,7 @@ items:
     type: translate
     sa: "भवत्याः नाम किम्?"
     en: ["What is your name?"]
-    hi: ["आपका नाम क्या है?"]
+    hi: ["आपका नाम क्या है?", "आपका क्या नाम है?"]
     word_order: free
     words:
       - {w: भवत्याः, stem: BavatI, g: f, case: 6, num: 1, hint: {en: "your (to a woman, polite)", hi: "आपका (स्त्री से)"}}
@@ -133,7 +133,7 @@ items:
     type: translate
     sa: "धन्यवादः।"
     en: ["Thank you.", "Thanks."]
-    hi: ["धन्यवाद।"]
+    hi: ["धन्यवाद।", "शुक्रिया।"]
     word_order: fixed
     words:
       - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
@@ -158,7 +158,7 @@ items:
     type: translate
     sa: "शुभरात्रिः।"
     en: ["Good night."]
-    hi: ["शुभ रात्रि।"]
+    hi: ["शुभ रात्रि।", "शुभरात्रि।"]
     word_order: fixed
     words:
       - {w: शुभरात्रिः, stem: SuBarAtri, g: f, case: 1, num: 1, hint: {en: "good night", hi: "शुभ रात्रि"}}
@@ -182,7 +182,7 @@ items:
   - id: adult-u01-014
     type: translate
     sa: "अहं गीता अस्मि।"
-    en: ["I am Gītā.", "I am Gita.", "I'm Gita."]
+    en: ["I am Gītā.", "I am Gita.", "I'm Gita.", "I am Geeta."]
     hi: ["मैं गीता हूँ।"]
     word_order: free
     words:
@@ -267,7 +267,7 @@ items:
     type: translate
     sa: "अहं कुशली अस्मि।"
     en: ["I am well.", "I am fine.", "I'm fine.", "I'm well."]
-    hi: ["मैं ठीक हूँ।", "मैं कुशल हूँ।"]
+    hi: ["मैं ठीक हूँ।", "मैं कुशल हूँ।", "मैं अच्छा हूँ।"]
     word_order: free
     words:
       - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
@@ -281,7 +281,7 @@ items:
     type: translate
     sa: "अहं कुशलिनी अस्मि।"
     en: ["I am well.", "I am fine.", "I'm fine.", "I'm well."]
-    hi: ["मैं ठीक हूँ।", "मैं कुशल हूँ।"]
+    hi: ["मैं ठीक हूँ।", "मैं कुशल हूँ।", "मैं अच्छी हूँ।"]
     word_order: free
     words:
       - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
@@ -307,7 +307,7 @@ items:
     type: translate
     sa: "तस्य नाम किम्?"
     en: ["What is his name?", "What's his name?"]
-    hi: ["उसका नाम क्या है?"]
+    hi: ["उसका नाम क्या है?", "उसका क्या नाम है?"]
     word_order: free
     words:
       - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
@@ -335,7 +335,7 @@ items:
     type: translate
     sa: "तस्याः नाम किम्?"
     en: ["What is her name?", "What's her name?"]
-    hi: ["उसका नाम क्या है?"]
+    hi: ["उसका नाम क्या है?", "उसका क्या नाम है?"]
     word_order: free
     words:
       - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
@@ -378,7 +378,7 @@ items:
     sa: "आम्, अहं छात्रः अस्मि।"
     en: ["Yes, I am a student.", "Yes, I'm a student."]
     hi: ["हाँ, मैं छात्र हूँ।"]
-    word_order: free
+    word_order: fixed
     words:
       - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
       - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
@@ -450,7 +450,7 @@ items:
     hi: ["ठीक है।", "अच्छा।"]
     word_order: fixed
     words:
-      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'हो')"}}
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
     source: drafted
     status: draft
     reviewers: []

@@ -304,7 +304,7 @@ items:
   - id: adult-u02-024
     type: translate
     sa: "एषः मम पिता।"
-    en: ["This is my father."]
+    en: ["This is my father.", "This is my dad."]
     hi: ["ये मेरे पिता हैं।", "ये मेरे पिताजी हैं।", "यह मेरे पिता हैं।", "यह मेरे पिताजी हैं।"]
     word_order: free
     words:
@@ -318,7 +318,7 @@ items:
   - id: adult-u02-025
     type: translate
     sa: "एषा मम माता।"
-    en: ["This is my mother."]
+    en: ["This is my mother.", "This is my mom.", "This is my mum."]
     hi: ["ये मेरी माँ हैं।", "ये मेरी माता हैं।", "ये मेरी माताजी हैं।", "यह मेरी माँ है।", "यह मेरी माँ हैं।"]
     word_order: free
     words:
@@ -485,7 +485,7 @@ items:
     sa: "आम्, एतत् पुस्तकम्।"
     en: ["Yes, this is a book.", "Yes, it is a book.", "Yes, it's a book."]
     hi: ["हाँ, यह किताब है।", "हाँ, यह पुस्तक है।"]
-    word_order: free
+    word_order: fixed
     words:
       - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
       - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}

@@ -7,8 +7,8 @@ goal:
   en: "Say what someone is doing: present tense, 'he/she/it' form."
   hi: "कोई क्या कर रहा है, बताएँ: वर्तमान काल, 'वह' रूप।"
 tip:
-  en: "Present-tense verbs for one person end in -ति: पठति 'reads', गच्छति 'goes'. The doer ends in -ः for most masculine words (बालकः) and -आ for feminine ones (बालिका). Word order is free: बालकः पठति = पठति बालकः. Ask 'who?' with कः (for a man or boy) or का (for a woman or girl), and 'what is he doing?' with सः किं करोति? Put न before the verb for 'not': रविः न खादति."
-  hi: "एक व्यक्ति के लिए वर्तमान काल की क्रिया -ति पर समाप्त होती है: पठति, गच्छति। कर्ता प्रायः पुंलिंग में -ः (बालकः) और स्त्रीलिंग में -आ (बालिका) पर। शब्द-क्रम मुक्त है: बालकः पठति = पठति बालकः। 'कौन?' पूछने के लिए कः (पुरुष/लड़का) या का (स्त्री/लड़की), और 'वह क्या कर रहा है?' के लिए सः किं करोति? 'नहीं' के लिए क्रिया से पहले न: रविः न खादति।"
+  en: "Present-tense verbs for one person end in -ति: पठति 'reads', गच्छति 'goes'. The doer ends in -ः for most masculine words (बालकः) and -आ for feminine ones (बालिका). Word order is free: बालकः पठति = पठति बालकः. Ask 'who?' with कः (for a man or boy) or का (for a woman or girl), and 'what is he doing?' with सः किं करोति? Put न before the verb for 'not': रविः न खादति. The thing eaten, drunk or read (फलम्, जलम्, पुस्तकम्) keeps the form you know; its -म् is written ं before a consonant: बालकः फलं खादति."
+  hi: "एक व्यक्ति के लिए वर्तमान काल की क्रिया -ति पर समाप्त होती है: पठति, गच्छति। कर्ता प्रायः पुंलिंग में -ः (बालकः) और स्त्रीलिंग में -आ (बालिका) पर। शब्द-क्रम मुक्त है: बालकः पठति = पठति बालकः। 'कौन?' पूछने के लिए कः (पुरुष/लड़का) या का (स्त्री/लड़की), और 'वह क्या कर रहा है?' के लिए सः किं करोति? 'नहीं' के लिए क्रिया से पहले न: रविः न खादति। खाई, पी या पढ़ी जाने वाली वस्तु (फलम्, जलम्, पुस्तकम्) का रूप वही रहता है; व्यंजन से पहले -म् को ं लिखते हैं: बालकः फलं खादति।"
 items:
   - id: adult-u03-001
     type: translate
@@ -65,8 +65,8 @@ items:
   - id: adult-u03-005
     type: translate
     sa: "सः वदति।"
-    en: ["He speaks.", "He is speaking.", "He says."]
-    hi: ["वह बोलता है।", "वह बोल रहा है।"]
+    en: ["He speaks.", "He is speaking.", "He says.", "He talks.", "He is talking."]
+    hi: ["वह बोलता है।", "वह बोल रहा है।", "वह कहता है।"]
     word_order: free
     words:
       - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
@@ -91,7 +91,7 @@ items:
   - id: adult-u03-007
     type: translate
     sa: "बालकः फलं खादति।"
-    en: ["The boy eats a fruit.", "The boy is eating a fruit.", "The boy eats fruit."]
+    en: ["The boy eats a fruit.", "The boy is eating a fruit.", "The boy eats fruit.", "The boy eats the fruit.", "The boy is eating the fruit."]
     hi: ["लड़का फल खाता है।", "बालक फल खाता है।", "लड़का फल खा रहा है।"]
     word_order: free
     words:
@@ -249,7 +249,7 @@ items:
   - id: adult-u03-019
     type: translate
     sa: "माता पुस्तकं पठति।"
-    en: ["Mother reads a book.", "Mother is reading a book.", "The mother reads a book.", "The mother is reading a book.", "Mom reads a book."]
+    en: ["Mother reads a book.", "Mother is reading a book.", "The mother reads a book.", "The mother is reading a book.", "Mom reads a book.", "Mother reads the book."]
     hi: ["माँ किताब पढ़ती है।", "माँ पुस्तक पढ़ती है।", "माता पुस्तक पढ़ती हैं।", "माँ किताब पढ़ रही है।", "माताजी किताब पढ़ती हैं।"]
     word_order: free
     words:
@@ -304,13 +304,13 @@ items:
 
   - id: adult-u03-023
     type: translate
-    sa: "बालकः शिशुं पश्यति।"
-    en: ["The boy looks at the baby.", "The boy sees the baby.", "The boy is looking at the baby.", "The boy watches the baby."]
-    hi: ["लड़का शिशु को देखता है।", "लड़का बच्चे को देखता है।", "बालक शिशु को देखता है।", "लड़का बच्चे को देख रहा है।"]
+    sa: "शिशुः पुष्पं पश्यति।"
+    en: ["The baby looks at a flower.", "The baby is looking at a flower.", "The baby sees a flower.", "The baby looks at the flower.", "The baby is looking at the flower.", "The baby sees the flower.", "The child is looking at a flower."]
+    hi: ["शिशु फूल देखता है।", "बच्चा फूल देखता है।", "शिशु फूल देख रहा है।", "बच्चा फूल देख रहा है।", "शिशु फूल को देखता है।", "बच्चा फूल को देख रहा है।"]
     word_order: free
     words:
-      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
-      - {w: शिशुम्, stem: SiSu, g: m, case: 2, num: 1, hint: {en: "baby (object)", hi: "शिशु को (कर्म)"}}
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 2, num: 1, hint: {en: "flower (object)", hi: "फूल (कर्म)"}}
       - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखता है"}}
     source: drafted
     status: draft
@@ -400,14 +400,13 @@ items:
 
   - id: adult-u03-030
     type: translate
-    sa: "कृष्णः जलं पिबति।"
-    en: ["Kṛṣṇa drinks water.", "Krishna drinks water.", "Krishna is drinking water.", "Krsna drinks water."]
-    hi: ["कृष्ण पानी पीता है।", "कृष्ण जल पीता है।", "कृष्ण पानी पी रहा है।"]
+    sa: "कृष्णः गायति।"
+    en: ["Kṛṣṇa sings.", "Krishna sings.", "Krishna is singing.", "Krsna sings."]
+    hi: ["कृष्ण गाता है।", "कृष्ण गा रहा है।", "कृष्ण गाना गाता है।", "कृष्ण गाना गा रहा है।"]
     word_order: free
     words:
       - {w: कृष्णः, stem: kfzRa, g: m, case: 1, num: 1, hint: {en: "Kṛṣṇa (a name)", hi: "कृष्ण"}}
-      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
-      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीता है"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
     source: drafted
     status: draft
     reviewers: []
