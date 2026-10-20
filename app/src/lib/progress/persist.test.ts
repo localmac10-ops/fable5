@@ -144,3 +144,42 @@ test('profiles survive a round-trip with their defaults', () => {
   const s = addProfile(newAppState(), p);
   assert.deepEqual(deserialize(serialize(s)), s);
 });
+
+test('storage: when reading fails, saves never overwrite the unread stored state', async () => {
+  const { data, backend } = memoryBackend({ [STORAGE_KEY]: serialize(sampleState()) });
+  const original = data[STORAGE_KEY];
+  let fail = true;
+  const flaky: KeyValueBackend = {
+    getItem: async (k) => {
+      if (fail) throw new Error('busy');
+      return backend.getItem(k);
+    },
+    setItem: (k, v) => backend.setItem(k, v),
+  };
+  const store = createPersistence(flaky);
+  assert.deepEqual(await store.load(), newAppState(), 'starts fresh in memory');
+  const fresh = addProfile(newAppState(), makeProfile({ name: 'New', kind: 'adult', lang: 'en' }, 'p-new', 1));
+  assert.equal(await store.save(fresh), false, 'not written to the main key');
+  assert.equal(data[STORAGE_KEY], original, 'the real history is kept');
+  assert.equal(data[`${STORAGE_KEY}:unsaved`], serialize(fresh), 'this session is kept aside');
+  // Once a read succeeds, saving works normally again.
+  fail = false;
+  assert.deepEqual(await store.load(), sampleState());
+  assert.equal(await store.save(fresh), true);
+  assert.equal(data[STORAGE_KEY], serialize(fresh));
+});
+
+test('persist: cards with an unknown FSRS state or negative counts are dropped', () => {
+  const s = sampleState();
+  const p = s.progress[adult.id];
+  const [kc, card] = Object.entries(p.cards)[0];
+  const raw = JSON.parse(serialize(s));
+  raw.progress[adult.id].cards = {
+    [kc]: card,
+    'lex:bad-state': { ...card, state: 9 },
+    'lex:neg-reps': { ...card, reps: -1 },
+    'lex:neg-lapses': { ...card, lapses: -2 },
+  };
+  const back = parseState(JSON.stringify(raw))!;
+  assert.deepEqual(Object.keys(back.progress[adult.id].cards), [kc]);
+});

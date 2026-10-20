@@ -24,18 +24,28 @@ function quest(kind: QuestKind, target: number, day: string, seed: string): Ques
   return { id: `${day}:${kind}`, kind, target, progress: 0, done: false, reward: REWARDS[hash(`${seed}:${kind}`) % REWARDS.length] };
 }
 
+const goalOf = (profile: Pick<Profile, 'dailyGoalXp'>) =>
+  Number.isFinite(profile.dailyGoalXp) && profile.dailyGoalXp > 0 ? profile.dailyGoalXp : 20;
+
 /** The quests for `day` (YYYY-MM-DD), fresh (no progress). */
 export function generateQuests(profile: Pick<Profile, 'id' | 'dailyGoalXp'>, day: string): Quest[] {
   const seed = `${profile.id}:${day}`;
-  const goal = Number.isFinite(profile.dailyGoalXp) && profile.dailyGoalXp > 0 ? profile.dailyGoalXp : 20;
+  const goal = goalOf(profile);
   const third: QuestKind = hash(seed) % 2 === 0 ? 'perfect' : 'review';
   return [quest('xp', goal, day, seed), quest('levels', LEVELS_QUEST_TARGET, day, seed), quest(third, 1, day, seed)];
 }
 
-/** Today's quests with their progress; regenerated (progress 0) on a new local day. */
+/**
+ * Today's quests with their progress; regenerated (progress 0) on a new local day. An open XP
+ * quest follows the current daily goal, so changing the goal mid-day changes its target too.
+ */
 export function todayQuests(p: ProfileProgress, profile: Pick<Profile, 'id' | 'dailyGoalXp'>, now: Date): Quest[] {
   const day = localDay(now);
-  return p.quests.day === day ? p.quests.list : generateQuests(profile, day);
+  if (p.quests.day !== day) return generateQuests(profile, day);
+  const goal = goalOf(profile);
+  const stale = (q: Quest) => q.kind === 'xp' && !q.done && q.target !== goal;
+  if (!p.quests.list.some(stale)) return p.quests.list;
+  return p.quests.list.map((q) => (stale(q) ? { ...q, target: goal, progress: Math.min(q.progress, goal) } : q));
 }
 
 export type QuestEvent = { xp: number; level: boolean; perfect: boolean; review: boolean };

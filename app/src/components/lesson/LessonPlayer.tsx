@@ -149,7 +149,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
     <SafeAreaView style={s.fill}>
       <KeyboardAvoidingView style={s.fill} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <View style={s.top}>
-          <Pressable accessibilityRole="button" accessibilityLabel={t.close} onPress={() => setQuitOpen(true)} hitSlop={8} style={s.icon}>
+          <Pressable accessibilityRole="button" accessibilityLabel={t.close} onPress={() => setQuitOpen(true)} hitSlop={8} style={[s.icon, kid && s.iconKid]}>
             <T bold style={{ fontSize: 24, color: colors.muted }}>✕</T>
           </Pressable>
           <View
@@ -174,7 +174,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
           )}
         </View>
         {(isDraft || thanks) && (
-          <View style={{ paddingHorizontal: 16, gap: 6 }}>
+          <View style={s.notes}>
             {isDraft && <Pill label={t.draft} color="#92400E" bg={colors.saffronLight} />}
             {thanks && (
               <View accessibilityLiveRegion="polite">
@@ -276,8 +276,10 @@ const s = StyleSheet.create({
   fill: { flex: 1, backgroundColor: colors.bg },
   top: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 12, paddingVertical: 8, maxWidth: 640, width: '100%', alignSelf: 'center' },
   icon: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
+  iconKid: { minWidth: 56, minHeight: 56 },
   progress: { flex: 1, height: 16, borderRadius: 8, backgroundColor: colors.line, overflow: 'hidden' },
   progressFill: { height: '100%', backgroundColor: colors.green, borderRadius: 8 },
+  notes: { paddingHorizontal: 16, gap: 6, maxWidth: 560, width: '100%', alignSelf: 'center', alignItems: 'flex-start' },
   body: { padding: 16, gap: 16, maxWidth: 560, width: '100%', alignSelf: 'center', paddingBottom: 32 },
   footer: { borderTopWidth: 2, borderColor: colors.line },
   footerInner: { padding: 16, gap: 12, maxWidth: 560, width: '100%', alignSelf: 'center' },

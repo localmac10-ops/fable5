@@ -72,6 +72,7 @@ const en = {
   vowels: 'Vowels',
   signs: 'Signs',
   consonants: 'Consonants',
+  numerals: 'Numerals',
   inherentA: 'The consonant already includes a',
   // matching
   matched: 'matched',
@@ -150,6 +151,7 @@ const hi: Shape = {
   vowels: 'स्वर',
   signs: 'चिह्न',
   consonants: 'व्यंजन',
+  numerals: 'अंक',
   inherentA: 'व्यंजन में अ पहले से है',
   matched: 'जुड़ गया',
   selected: 'चुना गया',

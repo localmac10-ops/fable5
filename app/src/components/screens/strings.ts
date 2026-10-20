@@ -195,6 +195,7 @@ const en = {
 
   // session and summary
   sessionNotFound: 'This session could not be started.',
+  sessionError: 'Something went wrong in this session. Your earlier progress is safe.',
   nothingToReview: 'Nothing to practise yet. Finish a lesson first.',
   levelDone: 'Level complete!',
   reviewDone: 'Practice complete!',
@@ -420,6 +421,7 @@ const hi: Shape = {
   version: 'संस्करण {v}',
 
   sessionNotFound: 'यह सत्र शुरू नहीं हो सका।',
+  sessionError: 'इस सत्र में कुछ गड़बड़ हो गई। आपकी पिछली प्रगति सुरक्षित है।',
   nothingToReview: 'अभी अभ्यास के लिए कुछ नहीं। पहले एक पाठ पूरा करें।',
   levelDone: 'स्तर पूरा!',
   reviewDone: 'अभ्यास पूरा!',

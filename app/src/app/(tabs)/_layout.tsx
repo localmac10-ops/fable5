@@ -48,6 +48,7 @@ function TabBar({ state, descriptors, emitter, navigateToTab, insets, avatar }: 
               accessibilityRole="tab"
               accessibilityLabel={label}
               accessibilityState={{ selected: focused }}
+              aria-selected={focused}
               onPress={onPress}
               style={({ pressed }) => [s.tab, focused && s.tabOn, pressed && { opacity: 0.7 }]}>
               <T style={{ fontSize: 24, opacity: focused ? 1 : 0.75 }}>{icon}</T>

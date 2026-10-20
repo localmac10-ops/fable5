@@ -90,6 +90,7 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
           <SanskritKeyboard
             value={deva}
             disabled={locked}
+            digits={/[०-९]/.test(ex.answer)}
             t={t}
             onChange={(v) => {
               setDeva(v);

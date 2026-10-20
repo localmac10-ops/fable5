@@ -90,6 +90,7 @@ export function AddChildForm({
                 accessibilityRole="radio"
                 accessibilityLabel={t.avatarLabel(a)}
                 accessibilityState={{ checked: on, selected: on }}
+                aria-checked={on}
                 onPress={() => setAvatar(a)}
                 style={({ pressed }) => [s.avatar, on && s.avatarOn, pressed && { opacity: 0.7 }]}>
                 <T style={{ fontSize: 30, lineHeight: 40 }}>{a}</T>

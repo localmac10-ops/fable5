@@ -46,9 +46,16 @@ export function grammar(word: Word, lang: Lang): string {
   if (word.dhatu && word.lakara && word.person && word.num) {
     return [t.lakara[word.lakara] ?? word.lakara, t.person[word.person], t.num[word.num]].join(', ');
   }
-  if (word.g && word.case && word.num) return [t.g[word.g], t.case[word.case], t.num[word.num]].join(', ');
+  if (word.g && word.case && word.num) {
+    // अस्मद् / युष्मद् (I, you) have no grammatical gender: मम is "my" for anyone.
+    const parts = GENDERLESS.has(word.stem ?? '') ? [t.case[word.case], t.num[word.num]] : [t.g[word.g], t.case[word.case], t.num[word.num]];
+    return parts.join(', ');
+  }
   return '';
 }
+
+/** Stems (SLP1) whose forms are the same for every gender. */
+const GENDERLESS = new Set(['asmad', 'yuzmad']);
 
 /** What the word does in the sentence ("the object of the verb"), or '' if unknown. */
 export function role(word: Word, lang: Lang): string {

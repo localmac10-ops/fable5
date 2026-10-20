@@ -66,7 +66,10 @@ export function newCardState(now: Date): CardState {
 /** Review one card (a new card when `prev` is undefined). */
 export function reviewCard(prev: CardState | undefined, grade: ReviewGrade, now: Date): CardState {
   const card = prev ? fromCardState(prev) : createEmptyCard(now);
-  return toCardState(scheduler.next(card, now, RATING[grade]).card);
+  // ts-fsrs throws when reviewing before the last review (the device clock went back): review
+  // at the last review time instead.
+  const at = prev?.last_review !== undefined && prev.last_review > now.getTime() ? new Date(prev.last_review) : now;
+  return toCardState(scheduler.next(card, at, RATING[grade]).card);
 }
 
 /**

@@ -176,8 +176,12 @@ function fillEnding(item: SentenceItem, ctx: Ctx): Exercise | null {
   return { id: '', itemId: item.id, kcs: kcsForItem(item), kind: 'fill_ending', item, token: c.token, word: c.word, options };
 }
 
-/** 4–5 pairs from the given items (earlier items first). Null when fewer than 4 are possible. */
-function matchPairs(items: Item[], ctx: Ctx): Exercise | null {
+/**
+ * 4–5 pairs from the given items (in order: put the items to practise first). `shape` (default
+ * `items`) decides the kind of pairs: word ↔ meaning when it has sentences, else letter or
+ * syllable ↔ romanization. Null when fewer than 4 pairs are possible.
+ */
+function matchPairs(items: Item[], ctx: Ctx, shape: Item[] = items): Exercise | null {
   const pairs: MatchPair[] = [];
   let right: 'meaning' | 'picture' | 'roman' = 'meaning';
   const seenLeft = new Set<string>();
@@ -191,22 +195,24 @@ function matchPairs(items: Item[], ctx: Ctx): Exercise | null {
     pairs.push(p);
   };
   const sentences = items.filter(isSentence);
-  const letters = items.filter((i): i is LetterItem => i.type === 'letter');
+  const isSymbol = (i: Item): i is LetterItem | SyllableItem => i.type === 'letter' || i.type === 'syllable';
   if (ctx.kid) {
     right = 'picture';
     for (const s of sentences) {
       if (s.picture && s.words.length === 1) add({ itemId: s.id, kcs: kcsForItem(s), sa: s.sa, iast: s.sa_iast, right: s.picture });
     }
-  } else if (sentences.length > 0) {
+  } else if (shape.some(isSentence)) {
     for (const s of sentences) {
       for (const w of s.words) {
         const hint = w.hint?.[ctx.lang];
         if (hint) add({ itemId: s.id, kcs: kcsForWord(w), sa: w.w, iast: w.iast, right: hint });
       }
     }
-  } else if (letters.length > 0) {
+  } else if (shape.some(isSymbol)) {
     right = 'roman';
-    for (const l of letters) add({ itemId: l.id, kcs: kcsForItem(l), sa: l.letter, iast: l.iast, right: l.iast });
+    for (const l of items.filter(isSymbol)) {
+      add({ itemId: l.id, kcs: kcsForItem(l), sa: l.type === 'letter' ? l.letter : l.sa, iast: l.iast, right: l.iast });
+    }
   }
   if (pairs.length < 4) return null;
   const chosen = shuffle(pairs, ctx.seed + ':match');
@@ -274,7 +280,10 @@ function recognise(item: Item, ctx: Ctx): Exercise[] {
   }
 }
 
-const LEVEL_ROTATION: ExerciseKind[] = ['to_sanskrit', 'fill_ending', 'type_lang', 'to_sanskrit', 'fill_ending', 'type_sanskrit'];
+// type_sanskrit comes early: a level's production budget can be just three exercises, and adults
+// should type Sanskrit from level 2 on (level 1 builds it from tiles instead). Recycled items
+// already bring a type_lang (RECYCLE_ROTATION).
+const LEVEL_ROTATION: ExerciseKind[] = ['to_sanskrit', 'fill_ending', 'type_sanskrit', 'type_lang', 'to_sanskrit', 'fill_ending'];
 const RECYCLE_ROTATION: ExerciseKind[] = ['type_lang', 'to_sanskrit', 'fill_ending'];
 const TEST_ROTATION: ExerciseKind[] = ['to_sanskrit', 'type_lang', 'fill_ending', 'type_sanskrit', 'to_lang'];
 const CHALLENGE_ROTATION: ExerciseKind[] = ['type_sanskrit', 'fill_ending', 'type_lang'];
@@ -363,7 +372,8 @@ export function buildLevel(unit: Unit, level: number, lang: Lang, kid: boolean, 
   const recycled = shuffle(earlier, seed + ':recycle').slice(0, Math.min(RECYCLED, earlier.length));
 
   const recognition = fresh.flatMap((i) => recognise(i, ctx));
-  const match = matchPairs([...fresh, ...unit.items.filter((i) => !fresh.includes(i))], ctx);
+  // Only items introduced by the end of this level: never words from later levels.
+  const match = matchPairs([...fresh, ...earlier], ctx, fresh);
   const review = recycled.map((i, n) => practise(i, n, RECYCLE_ROTATION, ctx)).filter((e) => e !== null);
 
   const target = k ? KID_LEVEL_TARGET : LEVEL_TARGET;

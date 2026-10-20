@@ -130,7 +130,7 @@ export function LessonTile({
       disabled={used}
       style={({ pressed }) => [
         s.tile,
-        { minHeight: target(kid) },
+        { minHeight: target(kid), minWidth: target(kid) },
         used && s.tileUsed,
         pressed && { borderBottomWidth: 2, marginTop: 6 },
       ]}>
@@ -249,7 +249,7 @@ export function SanskritLine({
               accessibilityHint={t.tapWord}
               aria-expanded={tip === i}
               onPress={() => setTip(tip === i ? null : i)}
-              style={{ minHeight: target(kid), justifyContent: 'center' }}>
+              style={{ minHeight: target(kid), minWidth: target(kid), justifyContent: 'center', alignItems: 'center' }}>
               <T style={[s.saWord, { fontSize: size, lineHeight: size * 1.5 }, tip === i && { backgroundColor: colors.greenLight }]}>
                 {w.text}
               </T>

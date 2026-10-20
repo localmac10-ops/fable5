@@ -28,6 +28,9 @@ export const CONSONANT_ROWS = [
   ['क्ष', 'त्र', 'ज्ञ', 'श्र'],
 ];
 
+/** Devanagari numerals (Akṣara unit 10 asks for them). */
+export const DIGITS = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+
 const CONSONANT = '[\\u0915-\\u0939\\u0958-\\u095f]\\u093c?';
 const ENDS_IN_CONSONANT = new RegExp(`${CONSONANT}$`);
 const ENDS_IN_DEAD_CONSONANT = new RegExp(`${CONSONANT}\\u094d$`);
@@ -58,4 +61,18 @@ export function pressKey(value: string, key: string): string {
 /** Deletes the last character (code point). */
 export function backspace(value: string): string {
   return [...value].slice(0, -1).join('');
+}
+
+/** Can `text` be typed on the on-screen keyboard (with the numeral row when `digits`)? */
+export function canType(text: string, digits = true): boolean {
+  const vowelOf: Record<string, string> = Object.fromEntries(Object.entries(SIGN_OF).map(([v, sign]) => [sign, v]));
+  const keys = new Set([...VOWELS, ...CONSONANT_ROWS.flat(), ...SIGNS.map((x) => x.key), ' ', ...(digits ? DIGITS : [])]);
+  const target = text.normalize('NFC');
+  let typed = '';
+  for (const ch of target) {
+    const key = vowelOf[ch] ?? ch;
+    if (!keys.has(key)) return false;
+    typed = pressKey(typed, key);
+  }
+  return typed === target;
 }

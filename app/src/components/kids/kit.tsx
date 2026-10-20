@@ -146,6 +146,7 @@ export function Segmented<V extends string | number>({
             accessibilityRole="radio"
             accessibilityLabel={o.sub ? `${o.label}, ${o.sub}` : o.label}
             accessibilityState={{ checked: on, selected: on }}
+            aria-checked={on}
             onPress={() => onChange(o.value)}
             style={({ pressed }) => [
               s.seg,
@@ -245,7 +246,7 @@ const s = StyleSheet.create({
     alignSelf: 'center',
     minHeight: 56,
   },
-  backBtn: { minWidth: 48, minHeight: 48, alignItems: 'center', justifyContent: 'center' },
+  backBtn: { minWidth: KID_TARGET, minHeight: KID_TARGET, alignItems: 'center', justifyContent: 'center' },
   card: { borderWidth: 2, borderColor: colors.line, borderRadius: 16, padding: 14, gap: 10, backgroundColor: colors.bg },
   stat: {
     flexGrow: 1,

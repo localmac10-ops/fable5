@@ -2,8 +2,8 @@
 //   me: name → reads Devanagari? (no → Akṣara, yes → adult course) → daily goal → Learn tab;
 //   my child: name + animal avatar → Kids World.
 
-import { router } from 'expo-router';
-import { useState } from 'react';
+import { Redirect, router } from 'expo-router';
+import { useRef, useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import { H, IconButton, MAX_W, Muted, OptionCard, Page, Splash } from '@/components/screens/kit';
@@ -28,6 +28,7 @@ export default function Onboarding() {
   const [goal, setGoal] = useState<number>(20);
   const [avatar, setAvatar] = useState(KID_AVATARS[0]);
   const [nameError, setNameError] = useState(false);
+  const finishing = useRef(false);
   const t = sT(lang);
 
   const steps = who === 'child' ? CHILD_STEPS : ADULT_STEPS;
@@ -42,11 +43,13 @@ export default function Onboarding() {
   const canExit = state.profiles.length > 0 || router.canGoBack();
 
   const finishAdult = (g: number) => {
+    finishing.current = true;
     createProfile({ kind: 'adult', name: trimmed, lang, readsDevanagari: !!reads, course: reads ? 'adult' : 'akshara', dailyGoalXp: g });
     router.replace('/learn');
   };
   const finishChild = () => {
     if (!trimmed) return setNameError(true);
+    finishing.current = true;
     createProfile({ kind: 'kid', name: trimmed, avatar, lang });
     router.replace('/kids');
   };
@@ -58,6 +61,9 @@ export default function Onboarding() {
 
   // Wait for stored profiles: a profile created before they load would be replaced by them.
   if (!ready) return <Splash />;
+  // First run only. Later profiles are added from the profile switcher, which a child can only
+  // reach through the parent gate (a deep link here must not let a child make a grown-up profile).
+  if (state.profiles.length > 0 && !finishing.current) return <Redirect href="/" />;
 
   return (
     <Page edges={['top', 'left', 'right', 'bottom']}>
@@ -207,6 +213,7 @@ function AvatarButton({ emoji, selected, onPress }: { emoji: string; selected: b
       accessibilityRole="radio"
       accessibilityLabel={emoji}
       accessibilityState={{ checked: selected }}
+      aria-checked={selected}
       onPress={onPress}
       style={({ pressed }) => [st.avatar, selected && st.avatarOn, pressed && { opacity: 0.7 }]}>
       <T style={{ fontSize: 36 }}>{emoji}</T>

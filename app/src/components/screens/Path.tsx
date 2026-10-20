@@ -47,19 +47,27 @@ type SheetState =
   | { kind: 'info'; title: string; body: string }
   | null;
 
-export function CoursePath({
-  course,
-  progress: p,
-  lang,
-  t,
-  scrollRef,
-}: {
+type PathProps = {
   course: Course;
   progress: ProfileProgress;
   lang: Lang;
   t: ScreenStrings;
   scrollRef: RefObject<ScrollViewInstance | null>;
-}) {
+};
+
+export function CoursePath(props: PathProps) {
+  // On the web, onLayout fires only when a view changes size, not when it moves, so the offsets
+  // cached below go stale when blocks above grow or shrink (a unit completed or tested out, a
+  // challenge appearing). When the current level moves (usually while a session covers this
+  // screen), remount so every block measures afresh once shown, and scroll to the new level.
+  const target = findTarget(props.progress, props.course);
+  const seen = useRef(false);
+  const animate = seen.current;
+  seen.current = true;
+  return <PathBlocks key={target?.node ?? 'end'} {...props} animate={animate} />;
+}
+
+function PathBlocks({ course, progress: p, lang, t, scrollRef, animate }: PathProps & { animate: boolean }) {
   const [sheet, setSheet] = useState<SheetState>(null);
   const { height } = useWindowDimensions();
   const blockY = useRef<Record<string, number>>({});
@@ -73,23 +81,27 @@ export function CoursePath({
     const base = blockY.current[target.block];
     const off = target.block === target.node ? 0 : nodeY.current[target.node];
     if (base === undefined || off === undefined) return;
-    const animated = scrolledTo.current !== null;
+    const animated = animate || scrolledTo.current !== null;
     scrolledTo.current = targetKey;
     // Put the current node about a third of the way down; stay at the top when it is already in view there.
     const y = base + off - height * 0.35;
     scrollRef.current?.scrollTo({ y: y < 120 ? 0 : y, animated });
-  }, [target, targetKey, scrollRef, height]);
+  }, [target, targetKey, scrollRef, height, animate]);
 
   // After a session the current level moves on: scroll to the new one.
   useEffect(() => {
     tryScroll();
   }, [tryScroll]);
 
+  // A hidden screen (the Learn tab under a running session is display: none on the web) measures
+  // as 0 × 0 and cannot scroll: wait until it is shown and measures for real.
   const onBlock = (id: string) => (e: LayoutChangeEvent) => {
+    if (e.nativeEvent.layout.height === 0) return;
     blockY.current[id] = e.nativeEvent.layout.y;
     tryScroll();
   };
   const onNode = (id: string) => (e: LayoutChangeEvent) => {
+    if (e.nativeEvent.layout.height === 0) return;
     nodeY.current[id] = e.nativeEvent.layout.y;
     tryScroll();
   };

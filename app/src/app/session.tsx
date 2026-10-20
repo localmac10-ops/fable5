@@ -6,7 +6,7 @@
 // Builds the exercises, plays them with <LessonPlayer/>, records the result and shows the
 // summary. Continue goes back where the learner came from; quitting records nothing.
 
-import { Redirect, useLocalSearchParams } from 'expo-router';
+import { type ErrorBoundaryProps, Redirect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -28,7 +28,7 @@ import {
   type SessionKind,
   type SessionResult,
 } from '@/lib/lesson';
-import { dueKcs, type SessionSummary } from '@/lib/progress/engine';
+import { dueKcs, type SessionSummary, taughtUnit } from '@/lib/progress/engine';
 import type { Profile, ProfileProgress } from '@/lib/progress/model';
 import { useApp } from '@/lib/progress/store';
 import { levelCount, sectionUnits } from '@/lib/plan';
@@ -48,14 +48,19 @@ const int = (v: string | undefined, fallback: number) => {
   return Number.isFinite(n) ? n : fallback;
 };
 
-/** Validated session spec from the URL, or null when it cannot be run. */
+/**
+ * Validated session spec from the URL, or null when it cannot be run. Kid profiles only run
+ * Kids World and grown-ups only the adult courses, whatever the URL says.
+ */
 function parseSpec(params: Params, profile: Profile): Spec | null {
   const kind = KINDS.find((k) => k === one(params.kind));
   if (!kind) return null;
+  const ownWorld = (c: Course) => (c === 'kids') === (profile.kind === 'kid');
   const courseParam = COURSES.find((c) => c === one(params.course));
+  if (courseParam && !ownWorld(courseParam)) return null;
   const unit = findUnit(one(params.unit));
   if (kind === 'level' || kind === 'testout' || kind === 'challenge') {
-    if (!unit) return null;
+    if (!unit || !ownWorld(unit.course)) return null;
     if (kind !== 'level') return { kind, course: unit.course, unit };
     const level = Math.min(levelCount(unit) - 1, Math.max(0, int(one(params.level), 0)));
     return { kind, course: unit.course, unit, level };
@@ -83,11 +88,33 @@ function build(spec: Spec, profile: Profile, p: ProfileProgress): Exercise[] {
       return buildCheckpoint(sectionUnits(UNITS, spec.course, spec.section ?? 1), lang, UNITS);
     case 'review': {
       // Kids review only Kids World; adults everything they started (a course param narrows it).
-      const units = startedUnits(p, kid, spec.only);
+      // Only items already taught: not the later levels of a unit in progress.
+      const units = startedUnits(p, kid, spec.only)
+        .map((u) => taughtUnit(p, u))
+        .filter((u) => u.items.length > 0);
       if (units.length === 0) return [];
       return buildReview(units, dueKcs(p, endOfToday()), p.mistakes, lang, kid, undefined, UNITS);
     }
   }
+}
+
+/** A session that crashed shows a way out instead of a blank screen (earlier progress is saved). */
+export function ErrorBoundary({ retry }: ErrorBoundaryProps) {
+  const { profile } = useApp();
+  const t = sT(profile?.lang ?? 'en');
+  const kid = profile?.kind === 'kid';
+  return (
+    <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 16 }}>
+      <T style={{ fontSize: 72 }}>🦜</T>
+      <H size={20} style={{ textAlign: 'center', maxWidth: 420 }}>
+        {t.sessionError}
+      </H>
+      <View style={{ width: '100%', maxWidth: 420, gap: 10 }}>
+        <Button label={t.tryAgain} onPress={() => void retry()} />
+        <Button label={t.back} tone="plain" onPress={() => goBack(kid ? '/kids' : '/learn')} />
+      </View>
+    </SafeAreaView>
+  );
 }
 
 export default function SessionRoute() {

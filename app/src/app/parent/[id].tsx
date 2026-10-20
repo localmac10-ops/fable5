@@ -5,7 +5,7 @@
 
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
-import { StyleSheet, Switch, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 
 import { backOr, homeFor, ITEM_INDEX, resetTo, UNITS } from '@/components/kids/content';
 import { Avatar, Card, Muted, Page, SectionTitle, Segmented, Splash, T, TopBar } from '@/components/kids/kit';
@@ -108,19 +108,22 @@ function ProfileDetail() {
                 onChange={(l) => updateProfileById(target.id, { lang: l })}
               />
             </View>
-            <View style={s.switchRow}>
+            {/* The whole row is the switch: the web <Switch> alone is a 40 × 20 px target. */}
+            <Pressable
+              accessibilityRole="switch"
+              accessibilityLabel={t.romanize}
+              accessibilityState={{ checked: target.romanize }}
+              aria-checked={target.romanize}
+              onPress={() => updateProfileById(target.id, { romanize: !target.romanize })}
+              style={({ pressed }) => [s.switchRow, pressed && { opacity: 0.7 }]}>
               <View style={{ flex: 1, gap: 2 }}>
                 <T bold>{t.romanize}</T>
                 <Muted style={{ fontSize: 13 }}>{t.romanizeHint}</Muted>
               </View>
-              <Switch
-                accessibilityLabel={t.romanize}
-                accessibilityRole="switch"
-                value={target.romanize}
-                onValueChange={(v) => updateProfileById(target.id, { romanize: v })}
-                trackColor={{ true: colors.green, false: colors.line }}
-              />
-            </View>
+              <View style={[s.track, target.romanize && s.trackOn]}>
+                <View style={[s.knob, target.romanize && s.knobOn]} />
+              </View>
+            </Pressable>
             <View style={{ gap: 8 }}>
               <T bold>{t.dailyGoal}</T>
               <Segmented options={goalOptions(lang)} value={target.dailyGoalXp} onChange={(g) => updateProfileById(target.id, { dailyGoalXp: g })} />
@@ -152,5 +155,9 @@ function ProfileDetail() {
 const s = StyleSheet.create({
   head: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   switchRow: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 56 },
+  track: { width: 52, height: 30, borderRadius: 15, backgroundColor: colors.line, padding: 3, justifyContent: 'center' },
+  trackOn: { backgroundColor: colors.green },
+  knob: { width: 24, height: 24, borderRadius: 12, backgroundColor: '#fff' },
+  knobOn: { alignSelf: 'flex-end' },
   confirmRow: { flexDirection: 'row', gap: 10, flexWrap: 'wrap' },
 });

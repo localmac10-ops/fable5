@@ -1,7 +1,7 @@
 /// <reference types="node" />
 import assert from 'node:assert/strict';
 
-import { levelCount } from '../plan.ts';
+import { levelCount, levelItems } from '../plan.ts';
 import { test } from 'node:test';
 
 import type { SessionResult } from '../lesson/result.ts';
@@ -18,6 +18,7 @@ import {
   newAppState,
   newProfileProgress,
   sessionXp,
+  taughtUnit,
   todayXp,
   updateMistakes,
 } from './engine.ts';
@@ -245,6 +246,26 @@ test('test-out: failing changes no unit', () => {
   assert.equal(summary.xp, 5);
 });
 
+test('test-out: a failed one schedules no cards and lists no mistakes (the unit is not taught yet)', () => {
+  const failed = run(newProfileProgress(), session({ kind: 'testout', unit: 'u3', passed: false, outcomes: [wrong('a'), ok('b')] })).progress;
+  assert.deepEqual(failed.cards, {});
+  assert.deepEqual(failed.mistakes, []);
+  assert.equal(failed.sessions, 1, 'still counts as a session (XP, streak)');
+  const passed = run(newProfileProgress(), session({ kind: 'testout', unit: 'u3', outcomes: [ok('a'), ok('b')] })).progress;
+  assert.ok(passed.cards['lex:a'] && passed.cards['lex:b']);
+});
+
+test('quests: the open XP quest follows a daily goal changed mid-day', () => {
+  const p = run(newProfileProgress(), session({ kind: 'level', unit: 'u1', level: 0, outcomes: [ok('a')] })).progress; // 16 XP of 20
+  const xpQ = (prof: Profile) => todayQuests(p, prof, NOW).find((q) => q.kind === 'xp')!;
+  assert.deepEqual([xpQ(adult).target, xpQ(adult).progress], [20, 16]);
+  assert.deepEqual([xpQ({ ...adult, dailyGoalXp: 50 }).target, xpQ({ ...adult, dailyGoalXp: 50 }).progress], [50, 16]);
+  assert.deepEqual([xpQ({ ...adult, dailyGoalXp: 10 }).target, xpQ({ ...adult, dailyGoalXp: 10 }).progress], [10, 10]);
+  // Lowered below today's XP: the next session completes it and pays the reward.
+  const next = run(p, session({ kind: 'review', outcomes: [ok('a')] }), { ...adult, dailyGoalXp: 10 });
+  assert.ok(next.summary.questsDone.some((q) => q.kind === 'xp'));
+});
+
 test('checkpoint: unlocked when all section units are completed; passing records it', () => {
   let p = newProfileProgress();
   assert.ok(!checkpointUnlocked(p, synthetic, 'adult', 1));
@@ -391,4 +412,18 @@ test('applySession does not mutate its input', () => {
   run(p, session({ kind: 'level', unit: 'u1', level: 1, outcomes: [wrong('z')] }));
   run(p, session({ kind: 'testout', unit: 'u3' }));
   assert.equal(JSON.stringify(p), snapshot);
+});
+
+test('taughtUnit: review covers only the items of the levels done (all once completed)', () => {
+  const u = packUnits.find((x) => x.unit === 'adult-u01')!;
+  let p = newProfileProgress();
+  assert.equal(taughtUnit(p, u).items.length, 0);
+  p = run(p, session({ kind: 'level', unit: u.unit, level: 0 }), adult, NOW, packUnits).progress;
+  assert.deepEqual(taughtUnit(p, u).items.map((i) => i.id), levelItems(u, 0).map((i) => i.id));
+  p = run(p, session({ kind: 'level', unit: u.unit, level: 1 }), adult, NOW, packUnits).progress;
+  assert.equal(taughtUnit(p, u).items.length, levelItems(u, 0).length + levelItems(u, 1).length);
+  const done = { ...p, units: { ...p.units, [u.unit]: { levelsDone: levelCount(u), completed: true } } };
+  assert.equal(taughtUnit(done, u), u);
+  const tested = { ...p, units: { ...p.units, [u.unit]: { levelsDone: levelCount(u), completed: true, testedOut: true } } };
+  assert.equal(taughtUnit(tested, u).items.length, u.items.length);
 });

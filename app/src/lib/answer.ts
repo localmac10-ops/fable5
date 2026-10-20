@@ -59,6 +59,7 @@ const len = (s: string) => [...s].length;
 
 const CONTRACTIONS: [RegExp, string][] = [
   [/\bcan't\b/g, 'cannot'],
+  [/\bcan not\b/g, 'cannot'],
   [/\bwon't\b/g, 'will not'],
   [/n't\b/g, ' not'],
   [/'m\b/g, ' am'],

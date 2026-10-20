@@ -5,10 +5,11 @@ import { test } from 'node:test';
 import pack from '../../content/pack.json' with { type: 'json' };
 import { saNormalize, tokens } from '../answer.ts';
 import { kcsForItem } from '../kc.ts';
-import { levelCount, levelItems, sectionUnits } from '../plan.ts';
+import { levelCount, levelItems, levelStart, sectionUnits } from '../plan.ts';
 import type { Item, Lang, Pack, SentenceItem, Unit } from '../types.ts';
 import { buildChallenge, buildCheckpoint, buildLevel, buildReview, buildTestOut, langTileWords } from './build.ts';
 import { checkAnswer } from './check.ts';
+import { canType } from './keyboard.ts';
 import { type Answer, type Exercise, isTyping } from './exercise.ts';
 
 const units = (pack as Pack).units;
@@ -298,4 +299,43 @@ test('builders attach equally-right Sanskrit (same prompt) from the whole pack',
   const level = buildLevel(u01, 0, 'en', false);
   const own = level.find((e) => e.kind === 'to_sanskrit' && e.itemId === 'adult-u01-001');
   assert.ok(own && own.kind === 'to_sanskrit' && own.alternates?.some((a) => a.sa === 'नमस्ते।')); // "Hello." = नमः / नमस्ते
+});
+
+test('every letter or syllable to type can be typed on the on-screen keyboard (numerals too)', () => {
+  // Letters and syllables are typed on the on-screen keyboard only (no Roman input for them).
+  const all = units.flatMap((u) => [
+    ...Array.from({ length: levelCount(u) }, (_, l) => buildLevel(u, l, 'en', false, units)).flat(),
+    ...buildTestOut(u, 'en', units),
+    ...buildChallenge(u, 'en', units),
+  ]);
+  const singles = all.filter((e) => e.kind === 'type_sanskrit' && (e.item.type === 'letter' || e.item.type === 'syllable'));
+  assert.ok(singles.some((e) => e.kind === 'type_sanskrit' && /[०-९]/.test(e.answer)), 'numerals are asked for');
+  for (const e of singles) if (e.kind === 'type_sanskrit') assert.ok(canType(e.answer), `${e.id}: ${e.answer}`);
+  assert.ok(!canType('३', false) && canType('३') && canType('कोऽपि') && canType('संगीत'));
+});
+
+test('match pairs in a level use only items introduced by the end of that level', () => {
+  for (const unit of units.filter((u) => u.course !== 'kids')) {
+    for (let level = 0; level < levelCount(unit); level++) {
+      const known = new Set(unit.items.slice(0, levelStart(unit, level + 1)).map((i) => i.id));
+      for (const ex of buildLevel(unit, level, 'en', false, units)) {
+        if (ex.kind !== 'match_pairs') continue;
+        for (const p of ex.pairs) assert.ok(known.has(p.itemId), `${unit.unit} L${level}: ${p.itemId} is from a later level`);
+      }
+    }
+  }
+  // Letter levels match letters with their sounds; syllable levels match syllables.
+  const vowels = buildLevel(units.find((u) => u.unit === 'akshara-u01')!, 0, 'en', false, units).find((e) => e.kind === 'match_pairs');
+  assert.ok(vowels && vowels.kind === 'match_pairs' && vowels.right === 'roman');
+  const matras = buildLevel(units.find((u) => u.unit === 'akshara-u08')!, 0, 'en', false, units).find((e) => e.kind === 'match_pairs');
+  assert.ok(matras && matras.kind === 'match_pairs' && matras.right === 'roman' && matras.pairs.every((p) => p.iast !== ''));
+});
+
+test('adult levels after the first include typing Sanskrit', () => {
+  for (const unit of units.filter((u) => u.course === 'adult')) {
+    assert.ok(!buildLevel(unit, 0, 'en', false, units).some((e) => e.kind === 'type_sanskrit'), `${unit.unit} L0 builds from tiles`);
+    for (let level = 1; level < levelCount(unit); level++) {
+      assert.ok(buildLevel(unit, level, 'en', false, units).some((e) => e.kind === 'type_sanskrit'), `${unit.unit} L${level}`);
+    }
+  }
 });

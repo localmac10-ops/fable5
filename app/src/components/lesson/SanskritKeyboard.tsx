@@ -6,17 +6,20 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { colors, T } from '@/components/ui';
 import type { LessonStrings } from '@/lib/lesson';
-import { backspace, CONSONANT_ROWS, keyContext, pressKey, SIGNS, vowelLabel, VOWELS } from '@/lib/lesson/keyboard';
+import { backspace, CONSONANT_ROWS, DIGITS, keyContext, pressKey, SIGNS, vowelLabel, VOWELS } from '@/lib/lesson/keyboard';
 
 export function SanskritKeyboard({
   value,
   onChange,
   disabled,
+  digits,
   t,
 }: {
   value: string;
   onChange(v: string): void;
   disabled?: boolean;
+  /** Show the numerals row (०–९). */
+  digits?: boolean;
   t: LessonStrings;
 }) {
   const ctx = keyContext(value);
@@ -55,6 +58,16 @@ export function SanskritKeyboard({
           </View>
         ))}
       </View>
+      {digits ? (
+        <>
+          <T style={s.heading}>{t.numerals}</T>
+          <View style={s.row}>
+            {DIGITS.map((d) => (
+              <Key key={d} label={d} a11y={d} disabled={disabled} onPress={() => press(d)} />
+            ))}
+          </View>
+        </>
+      ) : null}
       <View style={[s.row, { marginTop: 4 }]}>
         <Key label={`␣ ${t.space}`} a11y={t.space} wide disabled={disabled} onPress={() => press(' ')} />
         <Key label="⌫" a11y={t.backspace} disabled={disabled || !value} onPress={() => !disabled && onChange(backspace(value))} />

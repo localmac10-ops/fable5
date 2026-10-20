@@ -77,6 +77,8 @@ function normCard(v: unknown): CardState | undefined {
   if (!isObj(v)) return undefined;
   const keys = ['due', 'stability', 'difficulty', 'elapsed_days', 'scheduled_days', 'learning_steps', 'reps', 'lapses', 'state'] as const;
   for (const k of keys) if (typeof v[k] !== 'number' || !Number.isFinite(v[k])) return undefined;
+  // ts-fsrs State is New 0 / Learning 1 / Review 2 / Relearning 3; anything else crashes a review.
+  if (![0, 1, 2, 3].includes(v.state as number) || (v.reps as number) < 0 || (v.lapses as number) < 0) return undefined;
   const c: CardState = {
     due: v.due as number,
     stability: v.stability as number,
@@ -225,16 +227,23 @@ export type Persistence = {
   clear(): Promise<void>;
 };
 
-/** load/save that never throw: on any backend error the state is kept in memory. */
+/**
+ * load/save that never throw: on any backend error the state is kept in memory. When reading
+ * fails (an error, not "no data"), the stored state was never seen, so saves go to
+ * `<key>:unsaved` instead of overwriting it with a fresh one.
+ */
 export function createPersistence(backend: KeyValueBackend | null | undefined, key = STORAGE_KEY): Persistence {
   let memory: string | null = null;
+  let readFailed = false;
   return {
     async load() {
       let raw: string | null = null;
       try {
         raw = backend ? await backend.getItem(key) : null;
+        readFailed = false;
       } catch {
         raw = null;
+        readFailed = true;
       }
       if (raw == null) raw = memory;
       const state = parseState(raw);
@@ -258,6 +267,10 @@ export function createPersistence(backend: KeyValueBackend | null | undefined, k
       memory = raw;
       if (!backend) return false;
       try {
+        if (readFailed) {
+          await backend.setItem(`${key}:unsaved`, raw);
+          return false;
+        }
         await backend.setItem(key, raw);
         return true;
       } catch {

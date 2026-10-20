@@ -144,6 +144,7 @@ export function OptionCard({
       accessibilityRole="button"
       accessibilityLabel={a11y ?? (sub ? `${title}. ${sub}` : title)}
       accessibilityState={{ selected: !!selected }}
+      aria-pressed={selected === undefined ? undefined : selected}
       onPress={onPress}
       style={({ pressed }) => [s.option, selected && s.optionSelected, pressed && { borderBottomWidth: 2, marginTop: 2 }]}>
       {icon ? (
@@ -190,6 +191,7 @@ export function Segmented<V extends string | number>({
             accessibilityRole="radio"
             accessibilityLabel={o.sub ? `${o.label}, ${o.sub}` : o.label}
             accessibilityState={{ checked: on }}
+            aria-checked={on}
             onPress={() => onChange(o.value)}
             style={[s.segment, on && s.segmentOn]}>
             <T bold style={{ color: on ? colors.greenDark : colors.ink, fontSize: 15, textAlign: 'center' }}>

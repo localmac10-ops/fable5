@@ -15,6 +15,15 @@ test('explanations name case and number', () => {
   assert.equal(grammar(phalam, 'hi'), 'नपुंसकलिंग, द्वितीया (कर्म), एकवचन');
 });
 
+test('I/you pronouns (अस्मद्, युष्मद्) are explained without a gender', () => {
+  const mama = sentence('adult-u01-005').words.find((w) => w.w === 'मम')!;
+  assert.equal(mama.stem, 'asmad');
+  assert.equal(grammar(mama, 'en'), 'genitive (of), singular');
+  assert.equal(grammar(mama, 'hi'), 'षष्ठी (सम्बन्ध), एकवचन');
+  const tvam = items.flatMap((i) => ('words' in i ? i.words : [])).find((w) => w.stem === 'yuzmad' && w.case === 1)!;
+  assert.ok(!/masculine|feminine|neuter/.test(grammar(tvam, 'en')));
+});
+
 test('"why" walks from the role to the form', () => {
   const [, phalam, khadati] = sentence('adult-u03-007').words;
   assert.equal(whyForm(phalam, 'en'), 'the object of the verb → neuter, accusative (object), singular → फलम्');

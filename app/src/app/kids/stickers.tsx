@@ -68,6 +68,7 @@ export default function StickerBook() {
                   accessibilityRole="button"
                   accessibilityLabel={stickerLabel(st, lang)}
                   accessibilityState={{ selected: picked === st }}
+                  aria-pressed={picked === st}
                   onPress={() => setPicked(picked === st ? null : st)}
                   style={({ pressed }) => [s.cell, s.cellOn, picked === st && s.cellPicked, pressed && { transform: [{ scale: 0.94 }] }]}>
                   <T style={{ fontSize: 36, lineHeight: 48 }}>{st}</T>

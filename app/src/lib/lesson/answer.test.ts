@@ -136,6 +136,10 @@ test('typed translations: diacritics, contractions and Hindi spelling variants',
   assert.equal(checkTyped('मैं छात्र हूं', sentence('adult-u01-009').hi).verdict, 'correct'); // ं for ँ
   assert.equal(checkTyped('लडका पढ़ता है', sentence('adult-u03-001').hi).verdict, 'typo'); // missing nukta
   assert.deepEqual(langTokens('  Hello,   WORLD! '), ['hello', 'world']);
+  // "can not", "cannot" and "can't" are the same answer.
+  assert.equal(checkTyped('I can not read', ['I cannot read.']).verdict, 'correct');
+  assert.equal(checkTyped("I can't read", ['I cannot read.']).verdict, 'correct');
+  assert.equal(checkTyped('I cannot read', ['I can not read.']).verdict, 'correct');
 });
 
 test('edit distance counts a transposition as one edit', () => {

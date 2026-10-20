@@ -3,7 +3,7 @@
 // Rules: docs/app-architecture.md, "Progress engine contract".
 
 import type { Outcome, SessionResult } from '../lesson/result.ts';
-import { levelCount, levelItems, sectionUnits } from '../plan.ts';
+import { levelCount, levelItems, levelStart, sectionUnits } from '../plan.ts';
 import type { Course, Item, Unit } from '../types.ts';
 import { awardBadges } from './badges.ts';
 import { localDay } from './dates.ts';
@@ -144,6 +144,17 @@ export function isUnitUnlocked(p: ProfileProgress, units: Unit[], unitId: string
 }
 
 /**
+ * The unit with only the items the learner has been taught (for review): all of them once the
+ * unit is completed or tested out, else those of the levels done; none when not started.
+ */
+export function taughtUnit(p: ProfileProgress, unit: Unit): Unit {
+  const up = p.units[unit.unit];
+  if (!up) return { ...unit, items: [] };
+  if (up.completed || up.testedOut) return unit;
+  return { ...unit, items: unit.items.slice(0, levelStart(unit, up.levelsDone)) };
+}
+
+/**
  * State of a level node within its unit. Does not check whether the unit itself is unlocked
  * (combine with isUnitUnlocked).
  */
@@ -191,6 +202,7 @@ export function applySession(
   const unit = r.unit ? units.find((u) => u.unit === r.unit) : undefined;
   const perfect = isPerfect(r);
   const xp = sessionXp(r);
+  const probe = r.kind === 'testout' && !r.passed;
 
   // Units, checkpoints, stickers
   const unitsP = { ...p.units };
@@ -251,9 +263,11 @@ export function applySession(
     streak: streak.streak,
     units: unitsP,
     checkpoints,
-    cards: reviewOutcomes(p.cards, r.outcomes, now),
+    // A failed test-out is a placement probe on a unit not taught yet: its items are not
+    // scheduled for review or listed as mistakes (review only covers introduced items).
+    cards: probe ? p.cards : reviewOutcomes(p.cards, r.outcomes, now),
     quests: { day: today, list: quests.list },
-    mistakes: updateMistakes(p.mistakes, r.outcomes),
+    mistakes: probe ? p.mistakes : updateMistakes(p.mistakes, r.outcomes),
     stickers,
     sessions: p.sessions + 1,
     perfectSessions: p.perfectSessions + (perfect ? 1 : 0),

@@ -99,3 +99,16 @@ test('real pack: a level session schedules its knowledge components', () => {
   assert.deepEqual(dueKcs(progress, now), []);
   assert.equal(dueKcs(progress, new Date(now.getTime() + 60 * DAY)).length, kcs.size);
 });
+
+test('a review dated before the last review (clock moved back) does not throw', () => {
+  const later = reviewCard(undefined, 'good', at(2026, 10, 20));
+  const card = reviewCard(later, 'good', at(2026, 10, 25));
+  const back = at(2026, 10, 21); // the device clock went back four days
+  let next: ReturnType<typeof reviewCard> | undefined;
+  assert.doesNotThrow(() => {
+    next = reviewCard(card, 'again', back);
+  });
+  assert.ok(next && next.reps === card.reps + 1);
+  const p = { ...newProfileProgress(), cards: { 'lex:a': card } };
+  assert.doesNotThrow(() => applySession(p, adult, session({ kind: 'review', outcomes: [wrong('a')] }, back), packUnits, back));
+});

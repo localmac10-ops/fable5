@@ -49,6 +49,7 @@ export default function Settings() {
           accessibilityRole="switch"
           accessibilityLabel={t.romanization}
           accessibilityState={{ checked: profile.romanize }}
+          aria-checked={profile.romanize}
           onPress={() => updateProfile({ romanize: !profile.romanize })}
           style={st.toggleRow}>
           <View style={{ flex: 1, gap: 2 }}>
