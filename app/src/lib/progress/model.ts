@@ -1,5 +1,5 @@
 // Persisted learner state. Everything lives on the device (no account needed); a later sync
-// layer can upload it. Bump `version` and add a migration in storage.ts when the shape changes.
+// layer can upload it. Bump `version` and add a migration in progress/persist.ts (migrate) when the shape changes.
 
 import type { Course, Lang } from '../types.ts';
 
