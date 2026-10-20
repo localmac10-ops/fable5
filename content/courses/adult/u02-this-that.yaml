@@ -1,0 +1,551 @@
+unit: adult-u02
+course: adult
+section: 1
+order: 2
+title: {en: "This and that", hi: "यह और वह"}
+goal:
+  en: "Point to things and people: 'This is…', 'That is…', 'What is this?', 'Who is she?'"
+  hi: "वस्तुओं और लोगों की ओर संकेत करें: 'यह … है', 'वह … है', 'यह क्या है?', 'वह कौन है?'"
+tip:
+  en: "Every Sanskrit noun has a gender, and 'this'/'that' match it. Masculine (often -ः): एषः वृक्षः, सः आसन्दः. Feminine (often -आ, -ई): एषा बालिका, सा लेखनी. Neuter (often -म्): एतत् पुस्तकम्, तत् गृहम्. No word for 'is' is needed: एतत् पुस्तकम् = 'This is a book.' Ask with कः (m), का (f), किम् (n)."
+  hi: "संस्कृत में हर संज्ञा का लिंग होता है, और 'यह'/'वह' उसी के अनुसार बदलते हैं। पुंलिंग (प्रायः -ः): एषः वृक्षः, सः आसन्दः। स्त्रीलिंग (प्रायः -आ, -ई): एषा बालिका, सा लेखनी। नपुंसकलिंग (प्रायः -म्): एतत् पुस्तकम्, तत् गृहम्। 'है' के लिए अलग शब्द ज़रूरी नहीं: एतत् पुस्तकम् = 'यह किताब है।' प्रश्न: कः (पुं.), का (स्त्री.), किम् (नपुं.)। ध्यान दें: लिंग हिंदी से अलग हो सकता है — आसन्दः (कुर्सी) पुंलिंग है।"
+items:
+  - id: adult-u02-001
+    type: picture_choice
+    picture: "📖"
+    sa: "पुस्तकम्"
+    en: ["book"]
+    hi: ["किताब", "पुस्तक"]
+    words:
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book (neuter)", hi: "किताब, पुस्तक (नपुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-002
+    type: picture_choice
+    picture: "🖊️"
+    sa: "लेखनी"
+    en: ["pen"]
+    hi: ["कलम", "पेन", "लेखनी"]
+    words:
+      - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen (feminine)", hi: "कलम (स्त्री.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-003
+    type: picture_choice
+    picture: "🌳"
+    sa: "वृक्षः"
+    en: ["tree"]
+    hi: ["पेड़", "वृक्ष"]
+    words:
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree (masculine)", hi: "पेड़ (पुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-004
+    type: picture_choice
+    picture: "🌸"
+    sa: "पुष्पम्"
+    en: ["flower"]
+    hi: ["फूल", "पुष्प"]
+    words:
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower (neuter)", hi: "फूल (नपुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-005
+    type: picture_choice
+    picture: "🏠"
+    sa: "गृहम्"
+    en: ["house", "home"]
+    hi: ["घर", "गृह"]
+    words:
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home (neuter)", hi: "घर (नपुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-006
+    type: picture_choice
+    picture: "📱"
+    sa: "दूरवाणी"
+    en: ["phone", "mobile phone", "telephone"]
+    hi: ["फ़ोन", "फोन", "मोबाइल", "दूरभाष"]
+    words:
+      - {w: दूरवाणी, stem: dUravARI, g: f, case: 1, num: 1, hint: {en: "phone (feminine)", hi: "फ़ोन (स्त्री.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-007
+    type: picture_choice
+    picture: "🪑"
+    sa: "आसन्दः"
+    en: ["chair"]
+    hi: ["कुर्सी"]
+    words:
+      - {w: आसन्दः, stem: Asanda, g: m, case: 1, num: 1, hint: {en: "chair (masculine)", hi: "कुर्सी (पुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-008
+    type: picture_choice
+    picture: "🚪"
+    sa: "द्वारम्"
+    en: ["door"]
+    hi: ["दरवाज़ा", "दरवाजा", "द्वार"]
+    words:
+      - {w: द्वारम्, stem: dvAra, g: n, case: 1, num: 1, hint: {en: "door (neuter)", hi: "दरवाज़ा (नपुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-009
+    type: translate
+    sa: "एषः बालकः।"
+    en: ["This is a boy.", "This is the boy."]
+    hi: ["यह लड़का है।", "यह बालक है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-010
+    type: translate
+    sa: "एषा बालिका।"
+    en: ["This is a girl.", "This is the girl."]
+    hi: ["यह लड़की है।", "यह बालिका है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-011
+    type: translate
+    sa: "एतत् पुस्तकम्।"
+    en: ["This is a book.", "This is the book."]
+    hi: ["यह किताब है।", "यह पुस्तक है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "किताब"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-012
+    type: translate
+    sa: "एषः वृक्षः।"
+    en: ["This is a tree.", "This is the tree."]
+    hi: ["यह पेड़ है।", "यह वृक्ष है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-013
+    type: translate
+    sa: "एषा लेखनी।"
+    en: ["This is a pen.", "This is the pen."]
+    hi: ["यह कलम है।", "यह पेन है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "कलम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-014
+    type: translate
+    sa: "एतत् पुष्पम्।"
+    en: ["This is a flower.", "This is the flower."]
+    hi: ["यह फूल है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-015
+    type: translate
+    sa: "एतत् किम्?"
+    en: ["What is this?", "What's this?"]
+    hi: ["यह क्या है?"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-016
+    type: translate
+    sa: "तत् किम्?"
+    en: ["What is that?", "What's that?"]
+    hi: ["वह क्या है?"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-017
+    type: translate
+    sa: "तत् गृहम्।"
+    en: ["That is a house.", "That is the house.", "That's a house.", "It is a house."]
+    hi: ["वह घर है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house", hi: "घर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-018
+    type: translate
+    sa: "सः शिक्षकः।"
+    en: ["He is a teacher.", "He is the teacher.", "That is a teacher."]
+    hi: ["वह शिक्षक है।", "वह अध्यापक है।", "वे शिक्षक हैं।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that (masculine)", hi: "वह (पुं.)"}}
+      - {w: शिक्षकः, stem: Sikzaka, g: m, case: 1, num: 1, hint: {en: "teacher (man)", hi: "शिक्षक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-019
+    type: translate
+    sa: "सा शिक्षिका।"
+    en: ["She is a teacher.", "She is the teacher.", "That is a teacher."]
+    hi: ["वह शिक्षिका है।", "वह अध्यापिका है।", "वे शिक्षिका हैं।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she, that (feminine)", hi: "वह (स्त्री.)"}}
+      - {w: शिक्षिका, stem: SikzikA, g: f, case: 1, num: 1, hint: {en: "teacher (woman)", hi: "शिक्षिका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-020
+    type: translate
+    sa: "एषः कः?"
+    en: ["Who is this?", "Who's this?"]
+    hi: ["यह कौन है?"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-021
+    type: translate
+    sa: "एषा का?"
+    en: ["Who is this?", "Who's this?"]
+    hi: ["यह कौन है?"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-022
+    type: translate
+    sa: "सः कः?"
+    en: ["Who is he?", "Who is that?", "Who's he?"]
+    hi: ["वह कौन है?"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that (masculine)", hi: "वह (पुं.)"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-023
+    type: translate
+    sa: "सा का?"
+    en: ["Who is she?", "Who is that?", "Who's she?"]
+    hi: ["वह कौन है?"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she, that (feminine)", hi: "वह (स्त्री.)"}}
+      - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-024
+    type: translate
+    sa: "एषः मम पिता।"
+    en: ["This is my father."]
+    hi: ["ये मेरे पिता हैं।", "ये मेरे पिताजी हैं।", "यह मेरे पिता हैं।", "यह मेरे पिताजी हैं।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-025
+    type: translate
+    sa: "एषा मम माता।"
+    en: ["This is my mother."]
+    hi: ["ये मेरी माँ हैं।", "ये मेरी माता हैं।", "ये मेरी माताजी हैं।", "यह मेरी माँ है।", "यह मेरी माँ हैं।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-026
+    type: translate
+    sa: "सः मम भ्राता।"
+    en: ["He is my brother.", "That is my brother."]
+    hi: ["वह मेरा भाई है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that (masculine)", hi: "वह (पुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-027
+    type: translate
+    sa: "सा मम भगिनी।"
+    en: ["She is my sister.", "That is my sister."]
+    hi: ["वह मेरी बहन है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she, that (feminine)", hi: "वह (स्त्री.)"}}
+      - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+      - {w: भगिनी, stem: BaginI, g: f, case: 1, num: 1, hint: {en: "sister", hi: "बहन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-028
+    type: translate
+    sa: "एषः मम सखा।"
+    en: ["This is my friend."]
+    hi: ["यह मेरा मित्र है।", "यह मेरा दोस्त है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: सखा, stem: saKi, g: m, case: 1, num: 1, hint: {en: "friend (man)", hi: "मित्र, दोस्त"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-029
+    type: translate
+    sa: "एषा मम सखी।"
+    en: ["This is my friend."]
+    hi: ["यह मेरी सहेली है।", "यह मेरी सखी है।", "यह मेरी दोस्त है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+      - {w: सखी, stem: saKI, g: f, case: 1, num: 1, hint: {en: "friend (woman)", hi: "सहेली, सखी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-030
+    type: translate
+    sa: "एतत् मम गृहम्।"
+    en: ["This is my house.", "This is my home."]
+    hi: ["यह मेरा घर है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: मम, stem: asmad, g: n, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-031
+    type: translate
+    sa: "तत् भवतः पुस्तकम्।"
+    en: ["That is your book.", "That's your book."]
+    hi: ["वह आपकी किताब है।", "वह आपकी पुस्तक है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that (neuter)", hi: "वह (नपुं.)"}}
+      - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "किताब"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-032
+    type: translate
+    sa: "एषा भवत्याः दूरवाणी।"
+    en: ["This is your phone."]
+    hi: ["यह आपका फ़ोन है।", "यह आपका फोन है।", "यह आपका मोबाइल है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: भवत्याः, stem: BavatI, g: f, case: 6, num: 1, hint: {en: "your (to a woman, polite)", hi: "आपका (स्त्री से)"}}
+      - {w: दूरवाणी, stem: dUravARI, g: f, case: 1, num: 1, hint: {en: "phone", hi: "फ़ोन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-033
+    type: translate
+    sa: "एषः आसन्दः।"
+    en: ["This is a chair.", "This is the chair."]
+    hi: ["यह कुर्सी है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: आसन्दः, stem: Asanda, g: m, case: 1, num: 1, hint: {en: "chair (masculine)", hi: "कुर्सी (पुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-034
+    type: translate
+    sa: "एषः चषकः।"
+    en: ["This is a cup.", "This is a glass.", "This is the cup."]
+    hi: ["यह प्याला है।", "यह कप है।", "यह गिलास है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: चषकः, stem: cazaka, g: m, case: 1, num: 1, hint: {en: "cup, glass (masculine)", hi: "प्याला, गिलास (पुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-035
+    type: translate
+    sa: "तत् द्वारम्।"
+    en: ["That is a door.", "That is the door.", "That's the door."]
+    hi: ["वह दरवाज़ा है।", "वह दरवाजा है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that (neuter)", hi: "वह (नपुं.)"}}
+      - {w: द्वारम्, stem: dvAra, g: n, case: 1, num: 1, hint: {en: "door", hi: "दरवाज़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-036
+    type: translate
+    sa: "किम् एतत् पुस्तकम्?"
+    en: ["Is this a book?"]
+    hi: ["क्या यह किताब है?", "क्या यह पुस्तक है?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(question word: is…?)", hi: "क्या (प्रश्न)"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "किताब"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-037
+    type: translate
+    sa: "आम्, एतत् पुस्तकम्।"
+    en: ["Yes, this is a book.", "Yes, it is a book.", "Yes, it's a book."]
+    hi: ["हाँ, यह किताब है।", "हाँ, यह पुस्तक है।"]
+    word_order: free
+    words:
+      - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "किताब"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-038
+    type: translate
+    sa: "किं तत् फलम्?"
+    en: ["Is that a fruit?", "Is it a fruit?"]
+    hi: ["क्या वह फल है?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(question word: is…?)", hi: "क्या (प्रश्न)"}}
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-039
+    type: translate
+    sa: "न, तत् पुष्पम्।"
+    en: ["No, that is a flower.", "No, it is a flower.", "No, it's a flower.", "No, that's a flower."]
+    hi: ["नहीं, वह फूल है।"]
+    word_order: fixed
+    words:
+      - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-040
+    type: translate
+    sa: "कः सः बालकः?"
+    en: ["Who is that boy?"]
+    hi: ["वह लड़का कौन है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "that (masculine)", hi: "वह (पुं.)"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u02-041
+    type: translate
+    sa: "का एषा बालिका?"
+    en: ["Who is this girl?"]
+    hi: ["यह लड़की कौन है?"]
+    word_order: free
+    words:
+      - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+    source: drafted
+    status: draft
+    reviewers: []

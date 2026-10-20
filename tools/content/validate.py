@@ -22,6 +22,7 @@ import csv
 import glob
 import json
 import os
+import re
 import sys
 
 import yaml
@@ -104,6 +105,19 @@ class Validator:
         pada = Pada.Subanta(prati, GENDERS[gender], CASES[case], NUMBERS[number])
         return {p.text for p in self.v.derive(pada)}
 
+    def root_in_lexicon(self, code):
+        """Is this dhātupāṭha root a lexicon verb? The lexicon links most roots by code; roots whose
+        final e/ai/au becomes ā (6.1.45, gE → gA) are found by their clean form instead."""
+        if code in self.dhatu_in_lexicon:
+            return True
+        dhatu = Dhatu.mula(self.dhatupatha[code], GANAS[int(code[:2]) - 1])
+        for p in self.v.derive(dhatu):
+            for form in (p.text, re.sub("[eEO]$", "A", p.text)):
+                row = self.lexicon.get(form)
+                if row and row["pos"] == "verb":
+                    return True
+        return False
+
     def derive_verb(self, code, lakara, person, number):
         dhatu = Dhatu.mula(self.dhatupatha[code], GANAS[int(code[:2]) - 1])
         pada = Pada.Tinanta(dhatu=dhatu, prayoga=Prayoga.Kartari, lakara=LAKARAS[lakara],
@@ -136,7 +150,7 @@ class Validator:
             code = word["dhatu"]
             if code not in self.dhatupatha:
                 return self.error(where, f"{w}: unknown dhatu code {code}")
-            if code not in self.dhatu_in_lexicon:
+            if not self.root_in_lexicon(code):
                 self.error(where, f"{w}: root {code} not in the lexicon")
             try:
                 forms = self.derive_verb(code, word["lakara"], word["person"], word["num"])
@@ -161,13 +175,19 @@ class Validator:
         self.error(where, f"{w}: no analysis (need stem, dhatu, ind, or exception)")
 
     def check_sentence(self, where, sa, words):
-        tokens = [t.strip(PUNCT) for t in sa.split()]
-        tokens = [t for t in tokens if t]
+        tokens, pause = [], []  # pause[i]: punctuation after word i (a comma or daṇḍa blocks sandhi)
+        for raw in sa.split():
+            tok = raw.strip(PUNCT)
+            if tok:
+                tokens.append(tok)
+                pause.append(raw.rstrip() != raw.rstrip(PUNCT))
+            elif pause:
+                pause[-1] = True
         expected = [w.get("w", "") for w in words]
         if len(tokens) != len(expected):
             return self.error(where, f"sentence has {len(tokens)} words, analysis has {len(expected)}")
         for i, (tok, exp) in enumerate(zip(tokens, expected)):
-            before_consonant = i + 1 < len(expected) and is_consonant(expected[i + 1][0])
+            before_consonant = not pause[i] and i + 1 < len(expected) and is_consonant(expected[i + 1][0])
             if exp.endswith("म्") and before_consonant:
                 exp = exp[:-2] + "ं"  # 8.3.23 mo 'nusvāraḥ
             if tok != exp:

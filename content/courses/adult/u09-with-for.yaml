@@ -1,0 +1,602 @@
+unit: adult-u09
+course: adult
+section: 1
+order: 9
+title: {en: "With, for", hi: "के साथ, के लिए"}
+goal:
+  en: "Say who you are with, what you use, and who something is for: the instrumental and the dative."
+  hi: "बताएँ कि आप किसके साथ हैं, किससे काम करते हैं और कोई चीज़ किसके लिए है: तृतीया और चतुर्थी विभक्ति।"
+tip:
+  en: "'With' is the instrumental (तृतीया): masculine and neuter words mostly end in -एन or -एण (हस्तेन, मित्रेण), feminine words in -आ or -या (मात्रा, सीतया, लेखन्या). With सह it means 'together with': रामः सीतया सह गच्छति. Without सह it is the tool or means: लेखन्या लिखति 'writes with a pen', लोकयानेन गच्छति 'goes by bus'. 'To' or 'for' someone is the dative (चतुर्थी): बालकाय, सीतायै, मात्रे, मह्यम् 'to me'. It marks who receives (बालकाय फलं ददाति), the purpose (पठनाय 'for study') and who likes something (मह्यं मोदकः रोचते 'I like laddus')."
+  hi: "'के साथ' और 'से' के लिए तृतीया विभक्ति: पुंलिंग और नपुंसकलिंग शब्द प्रायः -एन या -एण पर (हस्तेन, मित्रेण), स्त्रीलिंग -आ या -या पर (मात्रा, सीतया, लेखन्या)। सह के साथ इसका अर्थ है 'के साथ': रामः सीतया सह गच्छति। सह के बिना यह साधन है: लेखन्या लिखति 'कलम से लिखता है', लोकयानेन गच्छति 'बस से जाता है'। 'को' या 'के लिए' के लिए चतुर्थी: बालकाय, सीतायै, मात्रे, मह्यम् 'मुझे'। यह पाने वाले (बालकाय फलं ददाति), प्रयोजन (पठनाय 'पढ़ने के लिए') और पसंद (मह्यं मोदकः रोचते 'मुझे लड्डू अच्छा लगता है') को बताती है।"
+items:
+  - id: adult-u09-001
+    type: translate
+    sa: "रामः सीतया सह गच्छति।"
+    en: ["Rāma goes with Sītā.", "Rama goes with Sita.", "Rama is going with Sita.", "Rāma is going with Sītā."]
+    hi: ["राम सीता के साथ जाता है।", "राम सीता के साथ जा रहा है।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: सीतया, stem: sItA, g: f, case: 3, num: 1, hint: {en: "Sītā (instrumental, with सह)", hi: "सीता (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-002
+    type: translate
+    sa: "गीता मात्रा सह गच्छति।"
+    en: ["Gītā goes with her mother.", "Gita goes with her mother.", "Gita goes with mother.", "Gita is going with her mother.", "Geeta goes with her mother."]
+    hi: ["गीता माँ के साथ जाती है।", "गीता अपनी माँ के साथ जाती है।", "गीता माता के साथ जाती है।", "गीता माँ के साथ जा रही है।"]
+    word_order: free
+    words:
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: मात्रा, stem: mAtf, g: f, case: 3, num: 1, hint: {en: "mother (instrumental, with सह)", hi: "माँ (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-003
+    type: translate
+    sa: "बालकः पित्रा सह खादति।"
+    en: ["The boy eats with his father.", "The boy eats with father.", "The boy is eating with his father.", "A boy eats with his father."]
+    hi: ["लड़का पिता के साथ खाता है।", "लड़का अपने पिता के साथ खाता है।", "बालक पिता के साथ खाता है।", "लड़का पिताजी के साथ खाता है।", "लड़का पिता के साथ खा रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: पित्रा, stem: pitf, g: m, case: 3, num: 1, hint: {en: "father (instrumental, with सह)", hi: "पिता (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-004
+    type: translate
+    sa: "अर्जुनः मित्रेण सह क्रीडति।"
+    en: ["Arjuna plays with a friend.", "Arjuna plays with his friend.", "Arjuna is playing with a friend.", "Arjun plays with a friend.", "Arjun plays with his friend."]
+    hi: ["अर्जुन मित्र के साथ खेलता है।", "अर्जुन दोस्त के साथ खेलता है।", "अर्जुन अपने मित्र के साथ खेलता है।", "अर्जुन अपने दोस्त के साथ खेलता है।", "अर्जुन मित्र के साथ खेल रहा है।"]
+    word_order: free
+    words:
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: मित्रेण, stem: mitra, g: n, case: 3, num: 1, hint: {en: "friend (instrumental, with सह)", hi: "मित्र (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-005
+    type: translate
+    sa: "मीरा रविणा सह पठति।"
+    en: ["Meera studies with Ravi.", "Meera reads with Ravi.", "Meera is studying with Ravi.", "Mira studies with Ravi.", "Mīrā studies with Ravi."]
+    hi: ["मीरा रवि के साथ पढ़ती है।", "मीरा रवि के साथ पढ़ रही है।"]
+    word_order: free
+    words:
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: रविणा, stem: ravi, g: m, case: 3, num: 1, hint: {en: "Ravi (instrumental, with सह)", hi: "रवि (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-006
+    type: translate
+    sa: "शिशुः मात्रा सह स्वपिति।"
+    en: ["The baby sleeps with its mother.", "The baby sleeps with mother.", "The baby sleeps with the mother.", "The baby is sleeping with its mother.", "The baby sleeps with his mother."]
+    hi: ["शिशु माँ के साथ सोता है।", "बच्चा माँ के साथ सोता है।", "शिशु माता के साथ सोता है।", "बच्चा माँ के साथ सो रहा है।"]
+    word_order: free
+    words:
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, बच्चा"}}
+      - {w: मात्रा, stem: mAtf, g: f, case: 3, num: 1, hint: {en: "mother (instrumental, with सह)", hi: "माँ (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-007
+    type: translate
+    sa: "अहं मित्रेण सह गच्छामि।"
+    en: ["I go with a friend.", "I am going with a friend.", "I go with my friend.", "I am going with my friend."]
+    hi: ["मैं मित्र के साथ जाता हूँ।", "मैं मित्र के साथ जाती हूँ।", "मैं दोस्त के साथ जाता हूँ।", "मैं दोस्त के साथ जाती हूँ।", "मैं मित्र के साथ जा रहा हूँ।", "मैं मित्र के साथ जा रही हूँ।", "मैं दोस्त के साथ जा रहा हूँ।", "मैं दोस्त के साथ जा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: मित्रेण, stem: mitra, g: n, case: 3, num: 1, hint: {en: "friend (instrumental, with सह)", hi: "मित्र (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-008
+    type: translate
+    sa: "त्वं केन सह गच्छसि?"
+    en: ["Who are you going with?", "With whom are you going?", "Who do you go with?", "With whom do you go?"]
+    hi: ["तुम किसके साथ जा रहे हो?", "तुम किसके साथ जा रही हो?", "तुम किसके साथ जाते हो?", "तुम किसके साथ जाती हो?", "तू किसके साथ जा रहा है?", "तू किसके साथ जा रही है?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: केन, stem: kim, g: m, case: 3, num: 1, hint: {en: "whom? (instrumental, with सह)", hi: "किस (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते/जाती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-009
+    type: translate
+    sa: "सा कया सह क्रीडति?"
+    en: ["Who does she play with?", "With whom does she play?", "Who is she playing with?", "With whom is she playing?"]
+    hi: ["वह किसके साथ खेलती है?", "वह किसके साथ खेल रही है?"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: कया, stem: kim, g: f, case: 3, num: 1, hint: {en: "whom? (a woman or girl; instrumental)", hi: "किस (स्त्री., तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-010
+    type: translate
+    sa: "सा गीतया सह क्रीडति।"
+    en: ["She plays with Gītā.", "She plays with Gita.", "She is playing with Gita.", "She plays with Geeta."]
+    hi: ["वह गीता के साथ खेलती है।", "वह गीता के साथ खेल रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: गीतया, stem: gItA, g: f, case: 3, num: 1, hint: {en: "Gītā (instrumental, with सह)", hi: "गीता (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-011
+    type: translate
+    sa: "सः मया सह पठति।"
+    en: ["He studies with me.", "He reads with me.", "He is studying with me."]
+    hi: ["वह मेरे साथ पढ़ता है।", "वह मेरे साथ पढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-012
+    type: translate
+    sa: "अहं त्वया सह पठामि।"
+    en: ["I study with you.", "I read with you.", "I am studying with you."]
+    hi: ["मैं तुम्हारे साथ पढ़ता हूँ।", "मैं तुम्हारे साथ पढ़ती हूँ।", "मैं तुम्हारे साथ पढ़ रहा हूँ।", "मैं तुम्हारे साथ पढ़ रही हूँ।", "मैं तेरे साथ पढ़ता हूँ।", "मैं तेरे साथ पढ़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: त्वया, stem: yuzmad, g: m, case: 3, num: 1, hint: {en: "you (instrumental, with सह)", hi: "तुम्हारे (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-013
+    type: translate
+    sa: "किं भवती मया सह गच्छति?"
+    en: ["Are you going with me?", "Are you coming with me?", "Do you go with me?"]
+    hi: ["क्या आप मेरे साथ जा रही हैं?", "क्या आप मेरे साथ चल रही हैं?", "क्या आप मेरे साथ जाती हैं?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "go (with भवती: 3rd-person form)", hi: "जाती हैं (भवती के साथ प्रथम पुरुष)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-014
+    type: picture_choice
+    picture: "🖊️"
+    sa: "लेखनी"
+    en: ["pen", "a pen"]
+    hi: ["कलम", "पेन", "लेखनी"]
+    words:
+      - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "कलम, पेन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-015
+    type: translate
+    sa: "सीता लेखन्या लिखति।"
+    en: ["Sītā writes with a pen.", "Sita writes with a pen.", "Sita is writing with a pen.", "Sita writes with the pen."]
+    hi: ["सीता कलम से लिखती है।", "सीता पेन से लिखती है।", "सीता लेखनी से लिखती है।", "सीता कलम से लिख रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: लेखन्या, stem: leKanI, g: f, case: 3, num: 1, hint: {en: "with a pen (instrument)", hi: "कलम से (करण)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-016
+    type: translate
+    sa: "बालकः हस्तेन खादति।"
+    en: ["The boy eats with his hand.", "The boy eats with his hands.", "The boy eats by hand.", "The boy is eating with his hand.", "A boy eats with his hand."]
+    hi: ["लड़का हाथ से खाता है।", "बालक हाथ से खाता है।", "लड़का हाथ से खा रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: हस्तेन, stem: hasta, g: m, case: 3, num: 1, hint: {en: "with the hand (instrument)", hi: "हाथ से (करण)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-017
+    type: picture_choice
+    picture: "🥄"
+    sa: "चमसः"
+    en: ["spoon", "a spoon"]
+    hi: ["चम्मच"]
+    words:
+      - {w: चमसः, stem: camasa, g: m, case: 1, num: 1, hint: {en: "spoon", hi: "चम्मच"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-018
+    type: translate
+    sa: "पिता चमसेन खादति।"
+    en: ["Father eats with a spoon.", "Father is eating with a spoon.", "The father eats with a spoon.", "Dad eats with a spoon."]
+    hi: ["पिता चम्मच से खाते हैं।", "पिताजी चम्मच से खाते हैं।", "पिता चम्मच से खा रहे हैं।", "पिता चम्मच से खाता है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: चमसेन, stem: camasa, g: m, case: 3, num: 1, hint: {en: "with a spoon (instrument)", hi: "चम्मच से (करण)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-019
+    type: picture_choice
+    picture: "⚽"
+    sa: "कन्दुकः"
+    en: ["ball", "a ball"]
+    hi: ["गेंद"]
+    words:
+      - {w: कन्दुकः, stem: kanduka, g: m, case: 1, num: 1, hint: {en: "ball", hi: "गेंद"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-020
+    type: translate
+    sa: "रविः कन्दुकेन क्रीडति।"
+    en: ["Ravi plays with a ball.", "Ravi is playing with a ball.", "Ravi plays with the ball."]
+    hi: ["रवि गेंद से खेलता है।", "रवि गेंद से खेल रहा है।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: कन्दुकेन, stem: kanduka, g: m, case: 3, num: 1, hint: {en: "with a ball (instrument)", hi: "गेंद से (करण)"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-021
+    type: translate
+    sa: "रामः केन लिखति?"
+    en: ["What does Rāma write with?", "What does Rama write with?", "With what does Rama write?", "What is Rama writing with?"]
+    hi: ["राम किससे लिखता है?", "राम किस से लिखता है?", "राम किससे लिख रहा है?"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: केन, stem: kim, g: n, case: 3, num: 1, hint: {en: "with what? (instrument)", hi: "किससे? (करण)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-022
+    type: picture_choice
+    picture: "🚲"
+    sa: "द्विचक्रिका"
+    en: ["bicycle", "a bicycle", "cycle", "bike"]
+    hi: ["साइकिल"]
+    words:
+      - {w: द्विचक्रिका, stem: dvicakrikA, g: f, case: 1, num: 1, hint: {en: "bicycle", hi: "साइकिल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-023
+    type: translate
+    sa: "गीता द्विचक्रिकया गच्छति।"
+    en: ["Gītā goes by bicycle.", "Gita goes by bicycle.", "Gita goes by bike.", "Gita goes by cycle.", "Gita is going by bicycle.", "Geeta goes by bicycle."]
+    hi: ["गीता साइकिल से जाती है।", "गीता साइकिल से जा रही है।"]
+    word_order: free
+    words:
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: द्विचक्रिकया, stem: dvicakrikA, g: f, case: 3, num: 1, hint: {en: "by bicycle (means)", hi: "साइकिल से (करण)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-024
+    type: picture_choice
+    picture: "🚌"
+    sa: "लोकयानम्"
+    en: ["bus", "a bus"]
+    hi: ["बस"]
+    words:
+      - {w: लोकयानम्, stem: lokayAna, g: n, case: 1, num: 1, hint: {en: "bus", hi: "बस"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-025
+    type: translate
+    sa: "माता लोकयानेन गच्छति।"
+    en: ["Mother goes by bus.", "Mother is going by bus.", "The mother goes by bus.", "Mom goes by bus."]
+    hi: ["माँ बस से जाती है।", "माता बस से जाती हैं।", "माँ बस से जा रही है।", "माताजी बस से जाती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: लोकयानेन, stem: lokayAna, g: n, case: 3, num: 1, hint: {en: "by bus (means)", hi: "बस से (करण)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-026
+    type: translate
+    sa: "सः केन गच्छति?"
+    en: ["How does he go?", "How is he going?", "How does he travel?", "By what does he go?"]
+    hi: ["वह किससे जाता है?", "वह कैसे जाता है?", "वह किस से जाता है?", "वह किससे जा रहा है?"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: केन, stem: kim, g: n, case: 3, num: 1, hint: {en: "by what? (means)", hi: "किससे? (करण)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-027
+    type: translate
+    sa: "अहं द्विचक्रिकया विद्यालयं गच्छामि।"
+    en: ["I go to school by bicycle.", "I go to school by bike.", "I go to school by cycle.", "I am going to school by bicycle.", "I cycle to school."]
+    hi: ["मैं साइकिल से विद्यालय जाता हूँ।", "मैं साइकिल से विद्यालय जाती हूँ।", "मैं साइकिल से स्कूल जाता हूँ।", "मैं साइकिल से स्कूल जाती हूँ।", "मैं साइकिल से विद्यालय जा रहा हूँ।", "मैं साइकिल से विद्यालय जा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: द्विचक्रिकया, stem: dvicakrikA, g: f, case: 3, num: 1, hint: {en: "by bicycle (means)", hi: "साइकिल से (करण)"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "(to) school", hi: "विद्यालय (को)"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-028
+    type: translate
+    sa: "बालिका मात्रे पुष्पं ददाति।"
+    en: ["The girl gives a flower to her mother.", "The girl gives her mother a flower.", "The girl gives a flower to mother.", "The girl is giving a flower to her mother.", "The girl is giving her mother a flower."]
+    hi: ["लड़की माँ को फूल देती है।", "लड़की अपनी माँ को फूल देती है।", "बालिका माता को पुष्प देती है।", "लड़की माँ को फूल दे रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: मात्रे, stem: mAtf, g: f, case: 4, num: 1, hint: {en: "to mother (recipient)", hi: "माँ को (सम्प्रदान)"}}
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 2, num: 1, hint: {en: "flower (object)", hi: "फूल (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-029
+    type: translate
+    sa: "पिता बालकाय फलं ददाति।"
+    en: ["Father gives the boy a fruit.", "Father gives a fruit to the boy.", "The father gives the boy a fruit.", "Father gives the boy fruit.", "Father is giving the boy a fruit."]
+    hi: ["पिता लड़के को फल देते हैं।", "पिताजी लड़के को फल देते हैं।", "पिता बालक को फल देता है।", "पिता लड़के को फल देता है।", "पिता लड़के को फल दे रहे हैं।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: बालकाय, stem: bAlaka, g: m, case: 4, num: 1, hint: {en: "to the boy (recipient)", hi: "लड़के को (सम्प्रदान)"}}
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-030
+    type: translate
+    sa: "सीता मित्राय पुस्तकं ददाति।"
+    en: ["Sītā gives a book to a friend.", "Sita gives a book to a friend.", "Sita gives a book to her friend.", "Sita gives her friend a book.", "Sita gives a friend a book.", "Sita is giving a book to her friend."]
+    hi: ["सीता मित्र को पुस्तक देती है।", "सीता मित्र को किताब देती है।", "सीता दोस्त को किताब देती है।", "सीता अपने मित्र को पुस्तक देती है।", "सीता मित्र को किताब दे रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: मित्राय, stem: mitra, g: n, case: 4, num: 1, hint: {en: "to a friend (recipient)", hi: "मित्र को (सम्प्रदान)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-031
+    type: translate
+    sa: "रविः सीतायै उपहारं ददाति।"
+    en: ["Ravi gives Sītā a gift.", "Ravi gives Sita a gift.", "Ravi gives a gift to Sita.", "Ravi gives Sita a present.", "Ravi is giving Sita a gift."]
+    hi: ["रवि सीता को उपहार देता है।", "रवि सीता को तोहफ़ा देता है।", "रवि सीता को तोहफा देता है।", "रवि सीता को उपहार दे रहा है।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: सीतायै, stem: sItA, g: f, case: 4, num: 1, hint: {en: "to Sītā (recipient)", hi: "सीता को (सम्प्रदान)"}}
+      - {w: उपहारम्, stem: upahAra, g: m, case: 2, num: 1, hint: {en: "gift (object)", hi: "उपहार (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-032
+    type: translate
+    sa: "सः कस्मै फलं ददाति?"
+    en: ["Who does he give the fruit to?", "To whom does he give the fruit?", "Who is he giving the fruit to?", "To whom does he give a fruit?"]
+    hi: ["वह किसको फल देता है?", "वह किसे फल देता है?", "वह किसको फल दे रहा है?"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कस्मै, stem: kim, g: m, case: 4, num: 1, hint: {en: "to whom? (recipient)", hi: "किसको? (सम्प्रदान)"}}
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-033
+    type: translate
+    sa: "माता मह्यं मोदकं ददाति।"
+    en: ["Mother gives me a laddu.", "Mother gives me a sweet.", "Mother gives a laddu to me.", "Mother is giving me a laddu.", "Mom gives me a laddu.", "Mother gives me a ladoo."]
+    hi: ["माँ मुझे लड्डू देती है।", "माँ मुझे मिठाई देती है।", "माता मुझे मोदक देती हैं।", "माँ मुझे लड्डू दे रही है।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (recipient)", hi: "मुझे (सम्प्रदान)"}}
+      - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "laddu, a round sweet (object)", hi: "लड्डू, मोदक (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-034
+    type: translate
+    sa: "अहं तुभ्यं पुस्तकं ददामि।"
+    en: ["I give you a book.", "I give a book to you.", "I am giving you a book.", "I am giving a book to you."]
+    hi: ["मैं तुम्हें पुस्तक देता हूँ।", "मैं तुम्हें पुस्तक देती हूँ।", "मैं तुम्हें किताब देता हूँ।", "मैं तुम्हें किताब देती हूँ।", "मैं तुम्हें किताब दे रहा हूँ।", "मैं तुम्हें किताब दे रही हूँ।", "मैं तुमको किताब देता हूँ।", "मैं तुमको किताब देती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: तुभ्यम्, stem: yuzmad, g: m, case: 4, num: 1, hint: {en: "to you (recipient)", hi: "तुम्हें (सम्प्रदान)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-035
+    type: translate
+    sa: "अर्जुनः मात्रे पत्रं लिखति।"
+    en: ["Arjuna writes a letter to his mother.", "Arjuna writes his mother a letter.", "Arjuna writes a letter to mother.", "Arjuna is writing a letter to his mother.", "Arjun writes a letter to his mother."]
+    hi: ["अर्जुन माँ को पत्र लिखता है।", "अर्जुन अपनी माँ को पत्र लिखता है।", "अर्जुन माँ को चिट्ठी लिखता है।", "अर्जुन माँ को पत्र लिख रहा है।"]
+    word_order: free
+    words:
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: मात्रे, stem: mAtf, g: f, case: 4, num: 1, hint: {en: "to mother (recipient)", hi: "माँ को (सम्प्रदान)"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 2, num: 1, hint: {en: "letter (object)", hi: "पत्र, चिट्ठी (कर्म)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-036
+    type: translate
+    sa: "मह्यं मोदकः रोचते।"
+    en: ["I like laddus.", "I like laddu.", "I like the laddu.", "I like ladoos.", "I like sweets."]
+    hi: ["मुझे लड्डू अच्छा लगता है।", "मुझे लड्डू पसंद है।", "मुझे मोदक अच्छा लगता है।", "मुझे मोदक पसंद है।"]
+    word_order: free
+    words:
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+      - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-037
+    type: translate
+    sa: "मीरायै दुग्धं रोचते।"
+    en: ["Meera likes milk.", "Mira likes milk.", "Mīrā likes milk."]
+    hi: ["मीरा को दूध अच्छा लगता है।", "मीरा को दूध पसंद है।"]
+    word_order: free
+    words:
+      - {w: मीरायै, stem: mIrA, g: f, case: 4, num: 1, hint: {en: "to Meera (the one who likes)", hi: "मीरा को"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+      - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ likes)", hi: "अच्छा लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-038
+    type: translate
+    sa: "तुभ्यं किं रोचते?"
+    en: ["What do you like?"]
+    hi: ["तुम्हें क्या अच्छा लगता है?", "तुम्हें क्या पसंद है?", "तुझे क्या पसंद है?", "तुझे क्या अच्छा लगता है?"]
+    word_order: free
+    words:
+      - {w: तुभ्यम्, stem: yuzmad, g: m, case: 4, num: 1, hint: {en: "to you (the one who likes)", hi: "तुम्हें"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-039
+    type: translate
+    sa: "बालकः पठनाय विद्यालयं गच्छति।"
+    en: ["The boy goes to school to study.", "The boy goes to school for study.", "The boy goes to school for studies.", "The boy is going to school to study.", "A boy goes to school to study."]
+    hi: ["लड़का पढ़ने के लिए विद्यालय जाता है।", "लड़का पढ़ने के लिए स्कूल जाता है।", "लड़का पढ़ाई के लिए विद्यालय जाता है।", "बालक पढ़ने के लिए विद्यालय जाता है।", "लड़का पढ़ने के लिए विद्यालय जा रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: पठनाय, stem: paWana, g: n, case: 4, num: 1, hint: {en: "for study (purpose)", hi: "पढ़ने के लिए (प्रयोजन)"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "(to) school", hi: "विद्यालय (को)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-040
+    type: translate
+    sa: "सा भोजनाय गृहं गच्छति।"
+    en: ["She goes home to eat.", "She goes home for a meal.", "She goes home for food.", "She is going home to eat.", "She is going home for a meal."]
+    hi: ["वह खाना खाने के लिए घर जाती है।", "वह भोजन के लिए घर जाती है।", "वह खाने के लिए घर जाती है।", "वह खाना खाने के लिए घर जा रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: भोजनाय, stem: Bojana, g: n, case: 4, num: 1, hint: {en: "for a meal (purpose)", hi: "भोजन के लिए (प्रयोजन)"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u09-041
+    type: translate
+    sa: "मीरा मात्रा सह लोकयानेन गच्छति।"
+    en: ["Meera goes by bus with her mother.", "Meera goes with her mother by bus.", "Meera is going by bus with her mother.", "Mira goes by bus with her mother.", "Meera goes by bus with mother."]
+    hi: ["मीरा माँ के साथ बस से जाती है।", "मीरा अपनी माँ के साथ बस से जाती है।", "मीरा माँ के साथ बस से जा रही है।", "मीरा बस से माँ के साथ जाती है।"]
+    word_order: free
+    words:
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: मात्रा, stem: mAtf, g: f, case: 3, num: 1, hint: {en: "mother (instrumental, with सह)", hi: "माँ (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: लोकयानेन, stem: lokayAna, g: n, case: 3, num: 1, hint: {en: "by bus (means)", hi: "बस से (करण)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []

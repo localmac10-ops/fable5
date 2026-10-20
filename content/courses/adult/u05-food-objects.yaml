@@ -1,0 +1,575 @@
+unit: adult-u05
+course: adult
+section: 1
+order: 5
+title: {en: "Food and objects", hi: "भोजन और वस्तुएँ"}
+goal:
+  en: "Say what people eat, drink, read, buy and want: the object form (accusative)."
+  hi: "बताएँ कि लोग क्या खाते, पीते, पढ़ते, खरीदते और चाहते हैं: कर्म का रूप (द्वितीया विभक्ति)।"
+tip:
+  en: "The thing that receives the action (the object) takes the accusative ending -म्. Neuter words look the same as before: जलम् → जलं पिबति. Masculine -ः becomes -म्: वृक्षः → वृक्षं पश्यति. Feminine -आ becomes -आम् and -ई becomes -ईम्: रोटिका → रोटिकां खादति, लेखनी → लेखनीं क्रीणाति. Before a consonant म् is written ं. 'Me' is माम्, 'you' is त्वाम्."
+  hi: "जिस पर क्रिया का फल पड़ता है (कर्म), उसका अंत -म् होता है (द्वितीया)। नपुंसकलिंग शब्द वैसे ही रहते हैं: जलम् → जलं पिबति। पुंलिंग -ः बदलकर -म्: वृक्षः → वृक्षं पश्यति। स्त्रीलिंग -आ → -आम् और -ई → -ईम्: रोटिका → रोटिकां खादति, लेखनी → लेखनीं क्रीणाति। व्यंजन से पहले म् को ं लिखते हैं। 'मुझे' = माम्, 'तुम्हें' = त्वाम्।"
+items:
+  - id: adult-u05-001
+    type: picture_choice
+    picture: "💧"
+    sa: "जलम्"
+    en: ["water"]
+    hi: ["पानी", "जल"]
+    words:
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-002
+    type: picture_choice
+    picture: "🥛"
+    sa: "दुग्धम्"
+    en: ["milk"]
+    hi: ["दूध"]
+    words:
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-003
+    type: picture_choice
+    picture: "🥭"
+    sa: "आम्रम्"
+    en: ["mango"]
+    hi: ["आम"]
+    words:
+      - {w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-004
+    type: picture_choice
+    picture: "🍌"
+    sa: "कदलीफलम्"
+    en: ["banana"]
+    hi: ["केला"]
+    words:
+      - {w: कदलीफलम्, stem: kadalIPala, g: n, case: 1, num: 1, hint: {en: "banana", hi: "केला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-005
+    type: picture_choice
+    picture: "🍚"
+    sa: "ओदनः"
+    en: ["rice", "cooked rice"]
+    hi: ["चावल", "भात"]
+    words:
+      - {w: ओदनः, stem: odana, g: m, case: 1, num: 1, hint: {en: "(cooked) rice", hi: "चावल, भात"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-006
+    type: picture_choice
+    picture: "☕"
+    sa: "चायम्"
+    en: ["tea"]
+    hi: ["चाय"]
+    words:
+      - {w: चायम्, stem: cAya, g: n, case: 1, num: 1, hint: {en: "tea", hi: "चाय"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-007
+    type: picture_choice
+    picture: "🫓"
+    sa: "रोटिका"
+    en: ["roti", "chapati", "flatbread"]
+    hi: ["रोटी", "चपाती"]
+    words:
+      - {w: रोटिका, stem: rowikA, g: f, case: 1, num: 1, hint: {en: "roti, flatbread", hi: "रोटी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-008
+    type: translate
+    sa: "बालिका फलं खादति।"
+    en: ["The girl eats a fruit.", "The girl is eating a fruit.", "The girl eats fruit.", "A girl eats a fruit."]
+    hi: ["लड़की फल खाती है।", "लड़की फल खा रही है।", "बालिका फल खाती है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-009
+    type: translate
+    sa: "रामः जलं पिबति।"
+    en: ["Rāma drinks water.", "Rama drinks water.", "Rama is drinking water."]
+    hi: ["राम पानी पीता है।", "राम पानी पी रहा है।", "राम जल पीता है।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-010
+    type: translate
+    sa: "सीता दुग्धं पिबति।"
+    en: ["Sītā drinks milk.", "Sita drinks milk.", "Sita is drinking milk."]
+    hi: ["सीता दूध पीती है।", "सीता दूध पी रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 2, num: 1, hint: {en: "milk (object)", hi: "दूध (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-011
+    type: translate
+    sa: "अहं पुस्तकं पठामि।"
+    en: ["I read a book.", "I am reading a book.", "I'm reading a book.", "I read the book.", "I am reading the book."]
+    hi: ["मैं किताब पढ़ता हूँ।", "मैं किताब पढ़ती हूँ।", "मैं किताब पढ़ रहा हूँ।", "मैं किताब पढ़ रही हूँ।", "मैं पुस्तक पढ़ता हूँ।", "मैं पुस्तक पढ़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "किताब (कर्म)"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-012
+    type: translate
+    sa: "त्वं पत्रं लिखसि।"
+    en: ["You write a letter.", "You are writing a letter.", "You're writing a letter."]
+    hi: ["तुम पत्र लिखते हो।", "तुम पत्र लिखती हो।", "तुम पत्र लिख रहे हो।", "तुम पत्र लिख रही हो।", "तुम चिट्ठी लिख रहे हो।", "तुम चिट्ठी लिख रही हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 2, num: 1, hint: {en: "letter (object)", hi: "पत्र, चिट्ठी (कर्म)"}}
+      - {w: लिखसि, dhatu: "06.0092", lakara: lat, person: 2, num: 1, hint: {en: "(you) write", hi: "लिखते/लिखती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-013
+    type: translate
+    sa: "सः ओदनं खादति।"
+    en: ["He eats rice.", "He is eating rice."]
+    hi: ["वह चावल खाता है।", "वह चावल खा रहा है।", "वह भात खाता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: ओदनम्, stem: odana, g: m, case: 2, num: 1, hint: {en: "rice (object)", hi: "चावल (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-014
+    type: translate
+    sa: "सा रोटिकां खादति।"
+    en: ["She eats a roti.", "She is eating a roti.", "She eats roti.", "She eats a chapati."]
+    hi: ["वह रोटी खाती है।", "वह रोटी खा रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: रोटिकाम्, stem: rowikA, g: f, case: 2, num: 1, hint: {en: "roti (object)", hi: "रोटी (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-015
+    type: translate
+    sa: "अहं चायं पिबामि।"
+    en: ["I drink tea.", "I am drinking tea.", "I'm drinking tea."]
+    hi: ["मैं चाय पीता हूँ।", "मैं चाय पीती हूँ।", "मैं चाय पी रहा हूँ।", "मैं चाय पी रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: चायम्, stem: cAya, g: n, case: 2, num: 1, hint: {en: "tea (object)", hi: "चाय (कर्म)"}}
+      - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता/पीती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-016
+    type: translate
+    sa: "भवान् किं पिबति?"
+    en: ["What do you drink?", "What are you drinking?"]
+    hi: ["आप क्या पीते हैं?", "आप क्या पी रहे हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drink (-ति form, used with भवान्)", hi: "पीते हैं (भवान् के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-017
+    type: translate
+    sa: "भवती किं खादति?"
+    en: ["What do you eat?", "What are you eating?"]
+    hi: ["आप क्या खाती हैं?", "आप क्या खा रही हैं?"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eat (-ति form, used with भवती)", hi: "खाती हैं (भवती के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-018
+    type: translate
+    sa: "त्वं किम् इच्छसि?"
+    en: ["What do you want?"]
+    hi: ["तुम्हें क्या चाहिए?", "तुम क्या चाहते हो?", "तुम क्या चाहती हो?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: इच्छसि, dhatu: "06.0078", lakara: lat, person: 2, num: 1, hint: {en: "(you) want", hi: "चाहते/चाहती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-019
+    type: translate
+    sa: "अहं कदलीफलम् इच्छामि।"
+    en: ["I want a banana."]
+    hi: ["मुझे केला चाहिए।", "मैं केला चाहता हूँ।", "मैं केला चाहती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: कदलीफलम्, stem: kadalIPala, g: n, case: 2, num: 1, hint: {en: "banana (object)", hi: "केला (कर्म)"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-020
+    type: translate
+    sa: "गीता आम्रं खादति।"
+    en: ["Gītā eats a mango.", "Gita eats a mango.", "Gita is eating a mango."]
+    hi: ["गीता आम खाती है।", "गीता आम खा रही है।"]
+    word_order: free
+    words:
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: आम्रम्, stem: Amra, g: n, case: 2, num: 1, hint: {en: "mango (object)", hi: "आम (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-021
+    type: translate
+    sa: "माता शाकं पचति।"
+    en: ["Mother cooks vegetables.", "Mother is cooking vegetables.", "The mother cooks vegetables.", "Mother cooks a vegetable."]
+    hi: ["माँ सब्ज़ी पकाती है।", "माँ सब्जी पकाती है।", "माँ सब्ज़ी पका रही है।", "माँ सब्ज़ी बनाती है।", "माता सब्ज़ी पकाती है।", "माँ सब्ज़ी पकाती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: शाकम्, stem: SAka, g: n, case: 2, num: 1, hint: {en: "vegetable(s) (object)", hi: "सब्ज़ी (कर्म)"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-022
+    type: translate
+    sa: "पिता ओदनं पचति।"
+    en: ["Father cooks rice.", "Father is cooking rice.", "The father cooks rice."]
+    hi: ["पिता चावल पकाते हैं।", "पिताजी चावल पकाते हैं।", "पिता चावल पका रहे हैं।", "पिताजी चावल बना रहे हैं।", "पिता भात पकाते हैं।", "पिता चावल पकाता है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: ओदनम्, stem: odana, g: m, case: 2, num: 1, hint: {en: "rice (object)", hi: "चावल (कर्म)"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-023
+    type: translate
+    sa: "अर्जुनः लेखनीं क्रीणाति।"
+    en: ["Arjuna buys a pen.", "Arjun buys a pen.", "Arjuna is buying a pen.", "Arjun is buying a pen."]
+    hi: ["अर्जुन कलम खरीदता है।", "अर्जुन पेन खरीदता है।", "अर्जुन कलम ख़रीदता है।", "अर्जुन कलम खरीद रहा है।"]
+    word_order: free
+    words:
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: लेखनीम्, stem: leKanI, g: f, case: 2, num: 1, hint: {en: "pen (object)", hi: "कलम (कर्म)"}}
+      - {w: क्रीणाति, dhatu: "09.0001", lakara: lat, person: 3, num: 1, hint: {en: "buys", hi: "खरीदता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-024
+    type: translate
+    sa: "अहं पुस्तकं क्रीणामि।"
+    en: ["I buy a book.", "I am buying a book.", "I'm buying a book."]
+    hi: ["मैं किताब खरीदता हूँ।", "मैं किताब खरीदती हूँ।", "मैं किताब खरीद रहा हूँ।", "मैं किताब खरीद रही हूँ।", "मैं पुस्तक खरीदता हूँ।", "मैं पुस्तक खरीदती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "किताब (कर्म)"}}
+      - {w: क्रीणामि, dhatu: "09.0001", lakara: lat, person: 1, num: 1, hint: {en: "(I) buy", hi: "खरीदता/खरीदती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-025
+    type: translate
+    sa: "मीरा चित्रं पश्यति।"
+    en: ["Mīrā looks at a picture.", "Meera looks at a picture.", "Meera sees a picture.", "Meera is looking at a picture.", "Mira looks at a picture."]
+    hi: ["मीरा चित्र देखती है।", "मीरा तस्वीर देखती है।", "मीरा चित्र देख रही है।", "मीरा तस्वीर देख रही है।"]
+    word_order: free
+    words:
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 2, num: 1, hint: {en: "picture (object)", hi: "चित्र, तस्वीर (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-026
+    type: translate
+    sa: "बालकः वृक्षं पश्यति।"
+    en: ["The boy sees a tree.", "The boy is looking at a tree.", "The boy sees the tree.", "The boy looks at the tree."]
+    hi: ["लड़का पेड़ देखता है।", "लड़का पेड़ देख रहा है।", "लड़का पेड़ को देखता है।", "बालक वृक्ष देखता है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: वृक्षम्, stem: vfkza, g: m, case: 2, num: 1, hint: {en: "tree (object)", hi: "पेड़ (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-027
+    type: translate
+    sa: "सीता रामं पश्यति।"
+    en: ["Sītā sees Rāma.", "Sita sees Rama.", "Sita is looking at Rama.", "Sita looks at Rama."]
+    hi: ["सीता राम को देखती है।", "सीता राम को देख रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: रामम्, stem: rAma, g: m, case: 2, num: 1, hint: {en: "Rāma (object)", hi: "राम को (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-028
+    type: translate
+    sa: "रविः गीतां पश्यति।"
+    en: ["Ravi sees Gītā.", "Ravi sees Gita.", "Ravi is looking at Gita.", "Ravi looks at Gita."]
+    hi: ["रवि गीता को देखता है।", "रवि गीता को देख रहा है।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: गीताम्, stem: gItA, g: f, case: 2, num: 1, hint: {en: "Gītā (object)", hi: "गीता को (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-029
+    type: translate
+    sa: "अहं त्वां पश्यामि।"
+    en: ["I see you.", "I am looking at you.", "I can see you.", "I'm looking at you."]
+    hi: ["मैं तुम्हें देखता हूँ।", "मैं तुम्हें देखती हूँ।", "मैं तुम्हें देख रहा हूँ।", "मैं तुम्हें देख रही हूँ।", "मैं तुमको देखता हूँ।", "मैं तुमको देखती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: त्वाम्, stem: yuzmad, g: m, case: 2, num: 1, hint: {en: "you (object)", hi: "तुम्हें (कर्म)"}}
+      - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-030
+    type: translate
+    sa: "किं त्वं मां पश्यसि?"
+    en: ["Do you see me?", "Can you see me?", "Are you looking at me?"]
+    hi: ["क्या तुम मुझे देखते हो?", "क्या तुम मुझे देखती हो?", "क्या तुम मुझे देख रहे हो?", "क्या तुम मुझे देख रही हो?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(question word: do…?)", hi: "क्या (प्रश्न)"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+      - {w: पश्यसि, dhatu: "01.1143", lakara: lat, person: 2, num: 1, hint: {en: "(you) see", hi: "देखते/देखती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-031
+    type: translate
+    sa: "अहं मोदकं खादामि।"
+    en: ["I eat a sweet.", "I eat a laddu.", "I am eating a sweet.", "I am eating a laddu.", "I eat a modak."]
+    hi: ["मैं लड्डू खाता हूँ।", "मैं लड्डू खाती हूँ।", "मैं मिठाई खाता हूँ।", "मैं मिठाई खाती हूँ।", "मैं लड्डू खा रहा हूँ।", "मैं लड्डू खा रही हूँ।", "मैं मोदक खाता हूँ।", "मैं मोदक खाती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "sweet, laddu (object)", hi: "लड्डू, मिठाई (कर्म)"}}
+      - {w: खादामि, dhatu: "01.0051", lakara: lat, person: 1, num: 1, hint: {en: "(I) eat", hi: "खाता/खाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-032
+    type: translate
+    sa: "बालिका गीतं शृणोति।"
+    en: ["The girl listens to a song.", "The girl is listening to a song.", "The girl hears a song."]
+    hi: ["लड़की गाना सुनती है।", "लड़की गाना सुन रही है।", "लड़की गीत सुनती है।", "बालिका गीत सुनती है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: शृणोति, dhatu: "01.1092", lakara: lat, person: 3, num: 1, hint: {en: "listens to, hears", hi: "सुनती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-033
+    type: translate
+    sa: "छात्रः प्रश्नं पृच्छति।"
+    en: ["The student asks a question.", "The student is asking a question.", "A student asks a question."]
+    hi: ["छात्र प्रश्न पूछता है।", "छात्र सवाल पूछता है।", "छात्र प्रश्न पूछ रहा है।", "छात्र सवाल पूछ रहा है।"]
+    word_order: free
+    words:
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: प्रश्नम्, stem: praSna, g: m, case: 2, num: 1, hint: {en: "question (object)", hi: "प्रश्न, सवाल (कर्म)"}}
+      - {w: पृच्छति, dhatu: "06.0149", lakara: lat, person: 3, num: 1, hint: {en: "asks", hi: "पूछता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-034
+    type: translate
+    sa: "अहं भोजनं करोमि।"
+    en: ["I am having a meal.", "I am eating.", "I eat a meal.", "I am having food.", "I'm eating."]
+    hi: ["मैं भोजन कर रहा हूँ।", "मैं भोजन कर रही हूँ।", "मैं भोजन करता हूँ।", "मैं भोजन करती हूँ।", "मैं खाना खा रहा हूँ।", "मैं खाना खा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+      - {w: करोमि, dhatu: "08.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) do, have (a meal)", hi: "करता/करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-035
+    type: translate
+    sa: "कः जलं पिबति?"
+    en: ["Who drinks water?", "Who is drinking water?"]
+    hi: ["कौन पानी पीता है?", "कौन पानी पी रहा है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who?", hi: "कौन?"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-036
+    type: translate
+    sa: "सा किं लिखति?"
+    en: ["What does she write?", "What is she writing?"]
+    hi: ["वह क्या लिखती है?", "वह क्या लिख रही है?"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-037
+    type: translate
+    sa: "सा पत्रं लिखति।"
+    en: ["She writes a letter.", "She is writing a letter."]
+    hi: ["वह पत्र लिखती है।", "वह पत्र लिख रही है।", "वह चिट्ठी लिखती है।", "वह चिट्ठी लिख रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 2, num: 1, hint: {en: "letter (object)", hi: "पत्र, चिट्ठी (कर्म)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-038
+    type: translate
+    sa: "अहं दुग्धं न पिबामि।"
+    en: ["I do not drink milk.", "I don't drink milk.", "I am not drinking milk.", "I'm not drinking milk."]
+    hi: ["मैं दूध नहीं पीता।", "मैं दूध नहीं पीती।", "मैं दूध नहीं पीता हूँ।", "मैं दूध नहीं पीती हूँ।", "मैं दूध नहीं पी रहा हूँ।", "मैं दूध नहीं पी रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 2, num: 1, hint: {en: "milk (object)", hi: "दूध (कर्म)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता/पीती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-039
+    type: translate
+    sa: "मम माता चायं पिबति।"
+    en: ["My mother drinks tea.", "My mother is drinking tea."]
+    hi: ["मेरी माँ चाय पीती हैं।", "मेरी माँ चाय पीती है।", "मेरी माँ चाय पी रही हैं।", "मेरी माँ चाय पी रही है।", "मेरी माता चाय पीती हैं।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: चायम्, stem: cAya, g: n, case: 2, num: 1, hint: {en: "tea (object)", hi: "चाय (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-040
+    type: translate
+    sa: "शिक्षिका पुस्तकं पठति।"
+    en: ["The teacher reads a book.", "The teacher is reading a book.", "The teacher reads the book."]
+    hi: ["शिक्षिका किताब पढ़ती है।", "शिक्षिका किताब पढ़ रही है।", "शिक्षिका पुस्तक पढ़ती है।", "अध्यापिका किताब पढ़ती है।"]
+    word_order: free
+    words:
+      - {w: शिक्षिका, stem: SikzikA, g: f, case: 1, num: 1, hint: {en: "teacher (woman)", hi: "शिक्षिका"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "किताब (कर्म)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads", hi: "पढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u05-041
+    type: translate
+    sa: "मम भ्राता दूरवाणीं पश्यति।"
+    en: ["My brother looks at the phone.", "My brother is looking at the phone.", "My brother is looking at his phone.", "My brother looks at his phone."]
+    hi: ["मेरा भाई फ़ोन देखता है।", "मेरा भाई फोन देखता है।", "मेरा भाई फ़ोन देख रहा है।", "मेरा भाई फोन देख रहा है।", "मेरा भाई मोबाइल देख रहा है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+      - {w: दूरवाणीम्, stem: dUravARI, g: f, case: 2, num: 1, hint: {en: "phone (object)", hi: "फ़ोन (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []

@@ -82,6 +82,14 @@ class ValidatorTest(unittest.TestCase):
         self.v.check_sentence("t", "बालकः फलम् खादति।", words)
         self.assertEqual(len(self.v.errors), 1)
 
+    def test_comma_blocks_anusvara(self):
+        self.v.check_sentence("t", "आम्, तत् पुस्तकम्।", [{"w": "आम्"}, {"w": "तत्"}, {"w": "पुस्तकम्"}])
+        self.assertEqual(self.v.errors, [])
+
+    def test_root_with_changed_final_vowel(self):
+        self.assertTrue(self.v.root_in_lexicon("01.1065"))  # gE (sings) → lexicon gA
+        self.assertEqual(self.word(w="गायति", dhatu="01.1065", lakara="lat", person=3, num=1), [])
+
     def test_final_m_stays_at_sentence_end(self):
         self.v.check_sentence("t", "सुप्रभातम्।", [{"w": "सुप्रभातम्"}])
         self.assertEqual(self.v.errors, [])

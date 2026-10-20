@@ -1,0 +1,20 @@
+# Exceptions for adult units 3, 9, 10 (author: adult-c).
+# Correct forms the validator cannot check from a simple analysis. Each needs the derivation
+# and a reviewer before any item using it can be approved.
+
+agamishyati-u10:
+  form: आगमिष्यति
+  analysis: >-
+    ā (upasarga) + gam (01.1137 gamḷ̥ gatau "go"), lṛṭ (simple future), kartari, parasmaipada,
+    3rd person singular — "(he/she) will come"
+  rule: >-
+    gamḷ̥: ḷ̥ is it (1.3.2), dropped (1.3.9) → gam. ā is an upasarga (1.4.59) placed before the
+    root (1.4.80). 3.3.13 lṛṭ śeṣe ca: lṛṭ for future time; 3.4.78: tip → ti. 3.1.33 syatāsī
+    lṛluṭoḥ: vikaraṇa sya. gam is otherwise aniṭ, but 7.2.58 gamer iṭ parasmaipadeṣu adds iṭ
+    before sya → gam-i-sya-ti. 8.3.59 ādeśapratyayayoḥ: s → ṣ after i → ā-gam-i-ṣya-ti = आगमिष्यति.
+  reason: >-
+    The validator's verb analysis has no slot for an upasarga. vidyut-prakriya derives this exact
+    form when the prefix is supplied (Dhatu.mula("ga\\mx~", Gana.Bhvadi, prefixes=["A"]), lṛṭ,
+    prathama, ekavacana).
+  status: draft
+  reviewers: []

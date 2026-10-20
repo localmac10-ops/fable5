@@ -7,8 +7,8 @@ goal:
   en: "Say what someone is doing: present tense, 'he/she/it' form."
   hi: "कोई क्या कर रहा है, बताएँ: वर्तमान काल, 'वह' रूप।"
 tip:
-  en: "Present-tense verbs for one person end in -ति: पठति 'reads', गच्छति 'goes'. The doer ends in -ः for most masculine words (बालकः) and -आ for feminine ones (बालिका). Word order is free: बालकः पठति = पठति बालकः."
-  hi: "एक व्यक्ति के लिए वर्तमान काल की क्रिया -ति पर समाप्त होती है: पठति, गच्छति। कर्ता प्रायः पुंलिंग में -ः (बालकः) और स्त्रीलिंग में -आ (बालिका) पर। शब्द-क्रम मुक्त है: बालकः पठति = पठति बालकः।"
+  en: "Present-tense verbs for one person end in -ति: पठति 'reads', गच्छति 'goes'. The doer ends in -ः for most masculine words (बालकः) and -आ for feminine ones (बालिका). Word order is free: बालकः पठति = पठति बालकः. Ask 'who?' with कः (for a man or boy) or का (for a woman or girl), and 'what is he doing?' with सः किं करोति? Put न before the verb for 'not': रविः न खादति."
+  hi: "एक व्यक्ति के लिए वर्तमान काल की क्रिया -ति पर समाप्त होती है: पठति, गच्छति। कर्ता प्रायः पुंलिंग में -ः (बालकः) और स्त्रीलिंग में -आ (बालिका) पर। शब्द-क्रम मुक्त है: बालकः पठति = पठति बालकः। 'कौन?' पूछने के लिए कः (पुरुष/लड़का) या का (स्त्री/लड़की), और 'वह क्या कर रहा है?' के लिए सः किं करोति? 'नहीं' के लिए क्रिया से पहले न: रविः न खादति।"
 items:
   - id: adult-u03-001
     type: translate
@@ -111,6 +111,303 @@ items:
     words:
       - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who?", hi: "कौन?"}}
       - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-009
+    type: picture_choice
+    picture: "💃"
+    sa: "बालिका नृत्यति।"
+    en: ["The girl dances.", "The girl is dancing.", "A girl dances.", "A girl is dancing."]
+    hi: ["लड़की नाचती है।", "बालिका नाचती है।", "लड़की नाच रही है।"]
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-010
+    type: translate
+    sa: "मीरा नृत्यति।"
+    en: ["Meera dances.", "Meera is dancing.", "Mira dances.", "Mīrā dances.", "Mira is dancing."]
+    hi: ["मीरा नाचती है।", "मीरा नाच रही है।", "मीरा नृत्य करती है।"]
+    word_order: free
+    words:
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-011
+    type: translate
+    sa: "गीता जलं पिबति।"
+    en: ["Gītā drinks water.", "Gita drinks water.", "Gita is drinking water.", "Geeta drinks water.", "Geeta is drinking water."]
+    hi: ["गीता पानी पीती है।", "गीता जल पीती है।", "गीता पानी पी रही है।"]
+    word_order: free
+    words:
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-012
+    type: translate
+    sa: "अर्जुनः क्रीडति।"
+    en: ["Arjuna plays.", "Arjuna is playing.", "Arjun plays.", "Arjun is playing."]
+    hi: ["अर्जुन खेलता है।", "अर्जुन खेल रहा है।"]
+    word_order: free
+    words:
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-013
+    type: translate
+    sa: "कः क्रीडति?"
+    en: ["Who plays?", "Who is playing?"]
+    hi: ["कौन खेलता है?", "कौन खेल रहा है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-014
+    type: picture_choice
+    picture: "😴"
+    sa: "शिशुः स्वपिति।"
+    en: ["The baby sleeps.", "The baby is sleeping.", "A baby sleeps.", "The child is sleeping.", "The child sleeps."]
+    hi: ["शिशु सोता है।", "बच्चा सोता है।", "बच्चा सो रहा है।", "शिशु सो रहा है।"]
+    words:
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby, small child", hi: "शिशु, छोटा बच्चा"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-015
+    type: translate
+    sa: "सा हसति।"
+    en: ["She laughs.", "She is laughing.", "She smiles."]
+    hi: ["वह हँसती है।", "वह हँस रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-016
+    type: translate
+    sa: "का हसति?"
+    en: ["Who is laughing?", "Who laughs?"]
+    hi: ["कौन हँस रही है?", "कौन हँसती है?", "कौन हँस रहा है?"]
+    word_order: free
+    words:
+      - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-017
+    type: translate
+    sa: "रविः तिष्ठति।"
+    en: ["Ravi stands.", "Ravi is standing."]
+    hi: ["रवि खड़ा है।", "रवि खड़ा होता है।", "रवि खड़ा रहता है।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: तिष्ठति, dhatu: "01.1077", lakara: lat, person: 3, num: 1, hint: {en: "stands", hi: "खड़ा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-018
+    type: picture_choice
+    picture: "👨‍🍳"
+    sa: "पिता पचति।"
+    en: ["Father cooks.", "Father is cooking.", "The father cooks.", "The father is cooking.", "Dad cooks.", "Dad is cooking."]
+    hi: ["पिता खाना बनाते हैं।", "पिताजी खाना बनाते हैं।", "पिता खाना पकाते हैं।", "पिता खाना बना रहे हैं।", "पिता खाना बनाता है।", "पिता पकाता है।"]
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-019
+    type: translate
+    sa: "माता पुस्तकं पठति।"
+    en: ["Mother reads a book.", "Mother is reading a book.", "The mother reads a book.", "The mother is reading a book.", "Mom reads a book."]
+    hi: ["माँ किताब पढ़ती है।", "माँ पुस्तक पढ़ती है।", "माता पुस्तक पढ़ती हैं।", "माँ किताब पढ़ रही है।", "माताजी किताब पढ़ती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads", hi: "पढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-020
+    type: translate
+    sa: "सः किं करोति?"
+    en: ["What is he doing?", "What does he do?"]
+    hi: ["वह क्या कर रहा है?", "वह क्या करता है?"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "does", hi: "करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-021
+    type: translate
+    sa: "सा किं करोति?"
+    en: ["What is she doing?", "What does she do?"]
+    hi: ["वह क्या कर रही है?", "वह क्या करती है?"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "does", hi: "करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-022
+    type: translate
+    sa: "बालिका दुग्धं पिबति।"
+    en: ["The girl drinks milk.", "The girl is drinking milk.", "A girl drinks milk."]
+    hi: ["लड़की दूध पीती है।", "बालिका दूध पीती है।", "लड़की दूध पी रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 2, num: 1, hint: {en: "milk (object)", hi: "दूध (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-023
+    type: translate
+    sa: "बालकः शिशुं पश्यति।"
+    en: ["The boy looks at the baby.", "The boy sees the baby.", "The boy is looking at the baby.", "The boy watches the baby."]
+    hi: ["लड़का शिशु को देखता है।", "लड़का बच्चे को देखता है।", "बालक शिशु को देखता है।", "लड़का बच्चे को देख रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: शिशुम्, stem: SiSu, g: m, case: 2, num: 1, hint: {en: "baby (object)", hi: "शिशु को (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-024
+    type: translate
+    sa: "सीता अपि पठति।"
+    en: ["Sītā also reads.", "Sita also reads.", "Sita reads too.", "Sita is also reading.", "Sita is reading too."]
+    hi: ["सीता भी पढ़ती है।", "सीता भी पढ़ रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads", hi: "पढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-025
+    type: translate
+    sa: "रविः न खादति।"
+    en: ["Ravi does not eat.", "Ravi is not eating.", "Ravi doesn't eat.", "Ravi isn't eating."]
+    hi: ["रवि नहीं खाता है।", "रवि नहीं खाता।", "रवि नहीं खा रहा है।", "रवि खा नहीं रहा है।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-026
+    type: translate
+    sa: "किं गीता लिखति?"
+    en: ["Is Gītā writing?", "Is Gita writing?", "Does Gita write?", "Is Geeta writing?"]
+    hi: ["क्या गीता लिख रही है?", "क्या गीता लिखती है?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-027
+    type: picture_choice
+    picture: "🏃‍♂️"
+    sa: "बालकः धावति।"
+    en: ["The boy runs.", "The boy is running.", "A boy runs.", "A boy is running."]
+    hi: ["लड़का दौड़ता है।", "बालक दौड़ता है।", "लड़का दौड़ रहा है।"]
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs", hi: "दौड़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-028
+    type: translate
+    sa: "छात्रः लिखति।"
+    en: ["The student writes.", "The student is writing.", "A student writes.", "A student is writing."]
+    hi: ["छात्र लिखता है।", "छात्र लिख रहा है।", "विद्यार्थी लिखता है।"]
+    word_order: free
+    words:
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-029
+    type: translate
+    sa: "पिता न स्वपिति।"
+    en: ["Father is not sleeping.", "Father does not sleep.", "The father is not sleeping.", "Father isn't sleeping.", "Dad is not sleeping."]
+    hi: ["पिता नहीं सो रहे हैं।", "पिताजी नहीं सो रहे हैं।", "पिता नहीं सोते हैं।", "पिता नहीं सो रहा है।", "पिता नहीं सोता है।", "पिता सो नहीं रहे हैं।", "पिताजी सो नहीं रहे हैं।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u03-030
+    type: translate
+    sa: "कृष्णः जलं पिबति।"
+    en: ["Kṛṣṇa drinks water.", "Krishna drinks water.", "Krishna is drinking water.", "Krsna drinks water."]
+    hi: ["कृष्ण पानी पीता है।", "कृष्ण जल पीता है।", "कृष्ण पानी पी रहा है।"]
+    word_order: free
+    words:
+      - {w: कृष्णः, stem: kfzRa, g: m, case: 1, num: 1, hint: {en: "Kṛṣṇa (a name)", hi: "कृष्ण"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीता है"}}
     source: drafted
     status: draft
     reviewers: []
