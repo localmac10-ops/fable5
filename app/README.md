@@ -8,6 +8,7 @@ npm run web          # or: npm run android / npm run ios (Expo Go)
 npm run typecheck
 npm test             # answer checking, lesson building, explanations
 npm run build:web    # static site in dist/ (deployable to GitHub Pages / Cloudflare Pages)
+npm run build:preview  # one self-contained HTML file in dist-preview/ (shareable as a Claude Artifact)
 ```
 
 ## What the prototype does
