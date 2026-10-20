@@ -69,6 +69,8 @@ class ValidatorTest(unittest.TestCase):
         self.assertIn("फलस्य", d)
         self.assertNotIn("फलम्", d)
         self.assertEqual(self.v.distractors({"w": "भवतः", "stem": "Bavat", "g": "m", "case": 6, "num": 1}), [])
+        self.assertNotIn("अह", self.v.distractors({"w": "अहम्", "stem": "asmad", "g": "m", "case": 1, "num": 1}))
+        self.assertEqual(self.v.distractors({"w": "द्वे", "stem": "dvi", "g": "n", "case": 1, "num": 2}), [])
 
     def test_word_without_analysis(self):
         self.assertEqual(len(self.word(w="रामः")), 1)

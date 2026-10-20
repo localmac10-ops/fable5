@@ -1,0 +1,73 @@
+unit: kids-u08
+course: kids
+section: 1
+order: 8
+title: {en: "My day", hi: "मेरा दिन"}
+goal:
+  en: "Greet people, say who you are, and name things from your day."
+  hi: "नमस्ते करना, अपने बारे में बताना, और दिन भर की चीज़ों के नाम।"
+tip:
+  en: "Say नमः to greet anyone. In the morning say सुप्रभातम्; at bedtime, शुभरात्रिः. A boy says अहं बालकः and a girl says अहं बालिका — 'I am a boy / a girl.'"
+  hi: "किसी से भी मिलें तो नमः कहें। सुबह सुप्रभातम्, और सोते समय शुभरात्रिः। लड़का कहता है अहं बालकः, लड़की कहती है अहं बालिका — 'मैं लड़का / लड़की हूँ।'"
+items:
+  - {id: kids-u08-001, type: picture_choice, picture: "🙏", sa: "नमः", en: ["hello", "namaste", "greetings"], hi: ["नमस्ते", "नमस्कार"], words: [{w: नमः, stem: namas, g: n, case: 1, num: 1, hint: {en: "hello, namaste", hi: "नमस्ते"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-002, type: picture_choice, picture: "🌅", sa: "सुप्रभातम्", en: ["good morning"], hi: ["सुप्रभात"], words: [{w: सुप्रभातम्, stem: supraBAta, g: n, case: 1, num: 1, hint: {en: "good morning", hi: "सुप्रभात"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-003, type: picture_choice, picture: "👦", sa: "बालकः", en: ["boy"], hi: ["लड़का", "बालक"], words: [{w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-004, type: picture_choice, picture: "👧", sa: "बालिका", en: ["girl"], hi: ["लड़की", "बालिका"], words: [{w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-005, type: picture_choice, picture: "🛁", sa: "स्नानम्", en: ["bath"], hi: ["स्नान", "नहाना"], words: [{w: स्नानम्, stem: snAna, g: n, case: 1, num: 1, hint: {en: "bath", hi: "स्नान, नहाना"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-006, type: picture_choice, picture: "🍽️", sa: "भोजनम्", en: ["meal", "food"], hi: ["खाना", "भोजन"], words: [{w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "meal, food", hi: "खाना, भोजन"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-007, type: picture_choice, picture: "🏫", sa: "विद्यालयः", en: ["school"], hi: ["विद्यालय", "स्कूल"], words: [{w: विद्यालयः, stem: vidyAlaya, g: m, case: 1, num: 1, hint: {en: "school", hi: "विद्यालय, स्कूल"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-008, type: picture_choice, picture: "📖", sa: "पुस्तकम्", en: ["book"], hi: ["किताब", "पुस्तक"], words: [{w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "किताब"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-009, type: picture_choice, picture: "⚽", sa: "कन्दुकः", en: ["ball"], hi: ["गेंद"], words: [{w: कन्दुकः, stem: kanduka, g: m, case: 1, num: 1, hint: {en: "ball", hi: "गेंद"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-010, type: picture_choice, picture: "🏠", sa: "गृहम्", en: ["home", "house"], hi: ["घर"], words: [{w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "home, house", hi: "घर"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u08-011, type: picture_choice, picture: "🌃", sa: "शुभरात्रिः", en: ["good night"], hi: ["शुभ रात्रि", "शुभरात्रि"], words: [{w: शुभरात्रिः, stem: SuBarAtri, g: f, case: 1, num: 1, hint: {en: "good night", hi: "शुभ रात्रि"}}], source: drafted, status: draft, reviewers: []}
+  - id: kids-u08-012
+    type: translate
+    sa: "अहं बालकः।"
+    en: ["I am a boy.", "I'm a boy."]
+    hi: ["मैं लड़का हूँ।", "मैं बालक हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u08-013
+    type: translate
+    sa: "अहं बालिका।"
+    en: ["I am a girl.", "I'm a girl."]
+    hi: ["मैं लड़की हूँ।", "मैं बालिका हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u08-014
+    type: translate
+    sa: "एषः मम विद्यालयः।"
+    en: ["This is my school."]
+    hi: ["यह मेरा विद्यालय है।", "यह मेरा स्कूल है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: विद्यालयः, stem: vidyAlaya, g: m, case: 1, num: 1, hint: {en: "school", hi: "विद्यालय, स्कूल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u08-015
+    type: translate
+    sa: "इदं मम गृहम्।"
+    en: ["This is my home.", "This is my house."]
+    hi: ["यह मेरा घर है।"]
+    word_order: free
+    words:
+      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "home, house", hi: "घर"}}
+    source: drafted
+    status: draft
+    reviewers: []

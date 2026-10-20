@@ -51,8 +51,9 @@ GANAS = [Gana.Bhvadi, Gana.Adadi, Gana.Juhotyadi, Gana.Divadi, Gana.Svadi, Gana.
 # Grammar-engine stems whose DCS lemma is spelled differently.
 LEXICON_ALIASES = {"asmad": "mad", "yuzmad": "tvad", "kim": "ka"}
 # Stems whose full paradigm vidyut 0.4.0 derives wrongly from a simple analysis (e.g. *Bavatam for
-# Bavantam); no distractors are exported for them so learners never see a non-word.
-NO_DISTRACTORS = {"Bavat"}
+# Bavantam), and numerals 2-10, whose forms outside their own number are non-words (*dvasya).
+# No distractors are exported for them, so learners never see a non-word.
+NO_DISTRACTORS = {"Bavat", "dvi", "tri", "catur", "paYcan", "zaz", "saptan", "azwan", "navan", "daSan"}
 PUNCT = "?!.,।॥"
 
 
@@ -240,6 +241,8 @@ class Validator:
             return []
         if "stem" in word:
             for case in CASES:
+                if case == 8:  # vocative: not taught in Section 1, and pronouns have none (*aha)
+                    continue
                 for num in NUMBERS:
                     forms |= self.derive_nominal(word["stem"], word["g"], case, num)
         elif "dhatu" in word:
