@@ -62,6 +62,8 @@ html = re.sub(r"(</?" + BLOCK + r"\b[^>]*>)\s*\n\s*<", r"\1<", html)
 html = re.sub(r">\s*\n\s*(</?" + BLOCK + r"\b)", r">\1", html)
 html = re.sub(r">\s*\n\s*<", "> <", html)
 html = re.sub(r"(</(?:p|tr|li|h1|h2|h3|h4|table|ol|ul)>)", "\\1\n", html)
+if "\\" in html:
+    sys.exit("FAIL  a backslash survived into the Drive HTML; the verifier assumes none")
 out = (f'<html><head><meta charset="utf-8"><title>{htmlmod.escape(name)}</title></head>'
        f'<body style="font-family:Georgia">{html}</body></html>')
 od = BOOK / "out" / "drive"

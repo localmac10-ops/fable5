@@ -1,4 +1,4 @@
-# PSIR book: run procedure (v2, 21 Oct 2026, after the full audit)
+# PSIR book: run procedure (v3, 21 Oct 2026: chat-independent runs, GitHub + Drive storage)
 
 Standing order (user, 20 Oct 2026): "the best PDF ever": all-inclusive, nothing left out, well audited, no hallucinations, no deviations, consistent and continuous, daily, weekly and monthly revision with exercises, never repetitive. Every unit is also stored in Google Drive.
 
@@ -8,15 +8,16 @@ Reply in chat in caveman style, 2–3 lines. Anything the user must read goes th
 
 ## 0. Start
 
+Runs are started by the recurring scheduled task "PSIR book: scheduled run" in a FRESH session each time; they do not depend on any chat. The single source of truth is GitHub: private repo localmac10-ops/fable5, branch `psir-book`. Drive holds the readable copies and a state backup.
+
+- Attach the repo: add_repo owner localmac10-ops, repo fable5, access push. Then run `sh /home/claude/book/restore.sh` if /home/claude/book is missing. If restore.sh itself is missing, run `git clone --depth 1 --branch psir-book https://github.com/localmac10-ops/fable5 /home/claude/fable5` and copy everything except .git into /home/claude/book.
+- If GitHub is unreachable, restore from Drive instead: the newest "PSIR_state_backup" text file in folder 1Kli4HTowMvL7f0AJwxful2oq0zFiB4uf (download_file_content) holds every state and script file; chapter text is also in the chapter Docs.
 - Run `sh /home/claude/book/preflight.sh`. It must print PREFLIGHT OK.
-- If the book folder is missing:
-  1. Find the newest "PSIR_state_backup" file in the Drive folder and restore cards.json, ledger.json, weak.json and state.json from it.
-  2. Rebuild the scripts from the "PSIR_scripts_backup" file.
-  3. Recover chapter text from the Drive Docs with read_file_content.
 - If the user has reported missed recall items or card codes since the last run, run `python3 revise.py weak <ids>`.
-- Run `python3 state.py next`. It gives this run's edition and its missing steps.
+- Run `python3 state.py next --due`. It gives this run's edition and its missing steps.
+  - If it prints "wait_until", nothing is due: reply one line ("ok, next: <title> at <time>") and stop. Do not schedule anything.
   - It finishes a crashed edition before starting a new one.
-  - Runs may be ahead of the schedule dates. Never skip a row.
+  - Never skip a row. If more than one row is due (a missed run), do them one after another in this run.
 
 ## 1. Write (if step "written" is missing)
 
@@ -91,6 +92,7 @@ Then run `python3 state.py set <ed> written`.
 
 Give the agent these instructions:
 
+0. First search the folder (search_files: parentId = folder and title contains "ChNN" or "EdNNN") for a doc of this unit. If one exists from an interrupted run, read it back and verify it; if it passes, record its ID and skip the upload; if it fails, trash it and upload fresh. Never leave two copies.
 1. Run `python3 drive_html.py <ed>`.
 2. Read the whole HTML and upload it unchanged with create_file:
    - title = the TITLE line it prints;
@@ -100,14 +102,13 @@ Give the agent these instructions:
 4. `verify_drive.py <html> <saved>` must give differences=0. Re-upload once if not.
 5. Run `state.py set <ed> uploaded doc=<id>`, then `state.py set <ed> verified`.
 6. Append one line to the Doc "00 · Index and audit log" (1opCzS-1nSTPG6iF-IltppsuXd21auKjN8Fgo-1uRqFY) using update_doc insertText at endOfSegmentLocation. The line gives: unit, date, PYQ count, thinkers n/n, subtopics n/n, cards added, cards reviewed, drill type, check result, read-back result. Then run `state.py set <ed> indexed`.
-7. On Sunday rev runs, also upload a backup: a text file "PSIR_state_backup <date>" holding cards.json, ledger.json, weak.json and state.json as one JSON object (disableConversionToGoogleType true, text/plain). Then trash the previous backup.
+7. On Sunday rev runs (and whenever the user asks), also upload a Drive backup: run `python3 make_backup.py`, read the file it writes, and upload it unchanged as a text file titled "PSIR_state_backup <date>" (contentMimeType text/plain, disableConversionToGoogleType true). Download it back with download_file_content and compare sizes; then trash the previous backup.
 
 On Sunday 21:00 rows, when a section (1A/1B/2A/2B) finishes, and after an audit, add one progress line to the hub doc: Claude Docs project 7ddc3e82-ad17-4b99-8a95-2fda06dcaedf, main body node 2848cf81-bfd9.
 
-## 5. Schedule (always; even if a step above failed)
+## 5. Save and finish (always; even if a step above failed)
 
-- The next run is send_later at the next row's send_later_at. If that time has passed, use max(that time, now + 5 min).
-  - Message: "PSIR BOOK RUN: follow /home/claude/book/RUNBOOK.md (v2). If the file is missing, restore per its section 0 from Drive folder 1Kli4HTowMvL7f0AJwxful2oq0zFiB4uf."
-- Also schedule a watchdog with send_later at the next row's slot + 90 min. Message: "PSIR WATCHDOG for ed <N+1>: run python3 /home/claude/book/state.py next. If ed <N+1> or earlier has missing steps, run the PSIR BOOK RUN procedure now; otherwise reply one line: ok."
-- Run `state.py set <ed> scheduled`.
-- After the last row, say the programme is complete.
+- Run `state.py set <ed> scheduled` (the recurring task is the schedule; nothing to book).
+- Run `sh /home/claude/book/git_sync.sh "ed <N>: <title>"`. It must print "git_sync: pushed" or "nothing to commit". If the push fails, retry once; if it still fails, tell the user in one line (state is then only in this run's machine and the Drive backup).
+- Never use send_later or create new scheduled tasks for the book: the recurring task "PSIR book: scheduled run" (fresh session at 23:50, 06:50 and 14:50 UTC daily) drives everything, and runs are independent of any chat.
+- After the last row, say the programme is complete and disable the recurring task with update_trigger (enabled=false).

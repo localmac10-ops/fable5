@@ -19,6 +19,7 @@ except Exception:
 doc = re.sub(r"(?:\\?_){3,}", " BLANK ", doc)
 doc = re.sub(r"\\([\\`*_{}\[\]()#+\-.!|<>~])", r"\1", doc)   # markdown escapes only
 doc = re.sub(r"\\(?=\s|$)", " ", doc)   # markdown hard line breaks (a lone backslash)
+doc = doc.replace("\\", "")   # nested tables are escaped twice by the Docs export; book text has no backslashes (drive_html.py refuses any)
 doc = re.sub(r"&#?10;", " ", doc)
 
 def words(t):
