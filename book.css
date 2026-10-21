@@ -1,0 +1,87 @@
+@font-face { font-family: "Book Serif"; src: url("{{FONTS}}/SourceSerif4-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Book Serif"; src: url("{{FONTS}}/SourceSerif4-It.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Book Serif"; src: url("{{FONTS}}/SourceSerif4-Semibold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Book Serif"; src: url("{{FONTS}}/SourceSerif4-SemiboldIt.ttf"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "Book Serif"; src: url("{{FONTS}}/SourceSerif4-Bold.ttf"); font-weight: 700; font-style: normal; }
+
+:root {
+  --ink: #1b1f24; --muted: #5d6673; --rule: #d9dde3; --accent: #1d4f7a;
+  --glance: #eef4f9; --model: #f6f1e6; --model-rule: #b8925a; --task: #edf6ef; --task-rule: #3c7d52;
+}
+@page {
+  size: A4; margin: 20mm 18mm 22mm 20mm;
+  @top-left { content: string(runhead); font: 7.5pt "Inter", sans-serif; color: #5d6673; }
+  @top-right { content: "PSIR Optional · Complete Book"; font: 7.5pt "Inter", sans-serif; color: #5d6673; }
+  @bottom-center { content: counter(page); font: 8pt "Inter", sans-serif; color: #5d6673; }
+}
+@page :first { @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
+
+html { font-family: "Book Serif", Georgia, serif; font-size: 10.4pt; line-height: 1.5; color: var(--ink); }
+body { margin: 0; }
+p { margin: 0 0 .55em; text-align: left; hyphens: auto; orphans: 2; widows: 2; }
+a { color: var(--accent); text-decoration: none; }
+strong { font-weight: 600; }
+
+h1, h2, h3, h4 { font-family: "Inter", sans-serif; color: var(--ink); line-height: 1.25; break-after: avoid; }
+h1 { font-size: 19pt; font-weight: 700; margin: 0 0 .3em; letter-spacing: -.01em; }
+h2 { font-size: 12.5pt; font-weight: 600; margin: 1.25em 0 .45em; padding-top: .35em; border-top: 1.2pt solid var(--ink); }
+h3 { font-size: 10.6pt; font-weight: 600; margin: 1em 0 .35em; color: var(--accent); }
+h4 { font-size: 9.8pt; font-weight: 600; margin: .8em 0 .25em; }
+
+ul, ol { margin: .2em 0 .65em; padding-left: 1.3em; }
+li { margin: 0 0 .22em; }
+blockquote { margin: .6em 0 .8em; padding: .1em 0 .1em .9em; border-left: 2.5pt solid var(--rule); color: #333a44; font-style: italic; }
+
+table { width: 100%; border-collapse: collapse; margin: .5em 0 1em; font-size: 8.6pt; line-height: 1.35; break-inside: auto; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th { font-family: "Inter", sans-serif; font-weight: 600; font-size: 7.8pt; text-align: left; background: #f1f3f6; border-bottom: 1pt solid var(--ink); padding: 4pt 5pt; }
+td { border-bottom: .5pt solid var(--rule); padding: 3.5pt 5pt; vertical-align: top; }
+
+/* Front matter */
+.front { page: front; break-after: page; padding-top: 8mm; }
+.front h1 { font-size: 30pt; line-height: 1.1; margin-bottom: .2em; }
+.front .edition { font-family: "Inter", sans-serif; font-size: 10pt; color: var(--muted); }
+.front h2 { border-top: none; }
+.toc { break-after: page; }
+.toc-title { font-size: 18pt; }
+.toc ul { list-style: none; padding: 0; }
+.toc li { font-size: 9.6pt; margin: 0 0 3pt; }
+.toc li.toc-ch a::after { content: leader('.') target-counter(attr(href), page); color: var(--muted); }
+.toc .sec { font-family: "Inter", sans-serif; font-size: 7.2pt; color: var(--accent); font-weight: 600; margin-right: 3pt; }
+.toc li.toc-part { font-family: "Inter", sans-serif; font-weight: 600; margin-top: 9pt; }
+
+.part-title { break-before: page; break-after: page; padding-top: 60mm; }
+.part-title .part-kicker { font-family: "Inter", sans-serif; font-size: 11pt; color: var(--accent); font-weight: 600; letter-spacing: .08em; }
+.part-title h1 { font-size: 26pt; }
+
+/* Units */
+.unit { break-before: page; }
+.unit h1 { string-set: runhead content(); padding-bottom: .25em; border-bottom: 2pt solid var(--accent); margin-bottom: .6em; }
+.unit .kicker { font-family: "Inter", sans-serif; font-size: 8pt; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; margin-bottom: .2em; }
+
+.glance { background: var(--glance); border-left: 3pt solid var(--accent); padding: 8pt 10pt 4pt; margin: .5em 0 1em; break-inside: avoid; }
+.glance h2, .glance h3 { border-top: none; margin-top: 0; padding-top: 0; }
+.model { background: var(--model); border-left: 3pt solid var(--model-rule); padding: 8pt 10pt 4pt; margin: .5em 0 1em; }
+.model h3 { color: #7a5a28; margin-top: 0; }
+.task { background: var(--task); border-left: 3pt solid var(--task-rule); padding: 8pt 10pt 4pt; margin: .5em 0 1em; break-inside: avoid; }
+.frame { border: .6pt solid var(--rule); padding: 6pt 9pt 2pt; margin: .4em 0 .8em; break-inside: avoid; }
+.note { font-size: 8.8pt; color: var(--muted); }
+.unverified { font-family: "Inter", sans-serif; font-size: 7pt; font-weight: 600; color: #8a5a00; background: #fbf1dc; padding: 0 2pt; border-radius: 2pt; }
+.pyq td:first-child, .pyq td:nth-child(2), .pyq td:nth-child(3) { white-space: nowrap; font-family: "Inter", sans-serif; font-size: 7.8pt; }
+.sources ol { font-size: 8.4pt; line-height: 1.4; }
+.answers > h1 { break-before: page; string-set: runhead content(); }
+.diagram { font-family: "Inter", sans-serif; font-size: 8.4pt; text-align: center; margin: .6em 0 1em; }
+.diagram .box { display: inline-block; border: 1pt solid var(--accent); padding: 4pt 7pt; margin: 2pt; border-radius: 3pt; background: #fff; }
+.diagram .arrow { display: inline-block; color: var(--accent); font-weight: 700; margin: 0 2pt; }
+.footnote { font-size: 8.2pt; line-height: 1.4; color: #333a44; }
+.footnote hr { display: none; }
+.footnote ol { padding-left: 1.6em; }
+.footnote li p { margin: 0 0 .2em; }
+sup a.footnote-ref { font-family: "Inter", sans-serif; font-size: 7pt; }
+a.footnote-backref { display: none; }
+sup + sup::before { content: ","; font-size: 7pt; }
+.answers .unit { break-before: auto; }
+.front p, .front li { font-size: 9.8pt; line-height: 1.42; }
+.front h1 { font-size: 26pt; }
+.card { font-family: "Inter", sans-serif; font-size: 6.8pt; color: #5d6673; border: .5pt solid #d9dde3; border-radius: 2pt; padding: 0 2pt; white-space: nowrap; }

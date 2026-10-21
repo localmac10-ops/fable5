@@ -1,0 +1,319 @@
+{
+ "_note": "Recall cards: atomic, source-checked facts from each chapter. 10–12 per chapter, written when the chapter is written. revise.py schedules them at +1, +3, +7, +14, +30 days.",
+ "01": [
+  {
+   "id": "01-01",
+   "q": "Easton's definition of politics, and the book where he set it out",
+   "a": "The authoritative allocation of values for a society; The Political System (1953)"
+  },
+  {
+   "id": "01-02",
+   "q": "Easton's eight intellectual foundation stones of behaviouralism",
+   "a": "Regularities, verification, techniques, quantification, values (kept apart from facts), systematisation, pure science, integration"
+  },
+  {
+   "id": "01-03",
+   "q": "Who declared political philosophy dead, where and when",
+   "a": "Peter Laslett, introduction to Philosophy, Politics and Society (1956): 'For the moment, anyway, political philosophy is dead'"
+  },
+  {
+   "id": "01-04",
+   "q": "Post-behaviouralism: Easton's address, journal, date and two watchwords",
+   "a": "'The New Revolution in Political Science', APSA presidential address, APSR 63(4), December 1969; relevance and action"
+  },
+  {
+   "id": "01-05",
+   "q": "Easton's 1951 article on decline and the causes it named",
+   "a": "'The Decline of Modern Political Theory', Journal of Politics 13(1), Feb 1951: above all historicism (theory reduced to the history of ideas); in The Political System (1953) he added 'hyperfactualism'"
+  },
+  {
+   "id": "01-06",
+   "q": "Cobban's decline article: title, journal, year, claim",
+   "a": "'The Decline of Political Theory', Political Science Quarterly 68(3), 1953: theory stopped engaging real political problems"
+  },
+  {
+   "id": "01-07",
+   "q": "Berlin's essay on whether political theory survives: title, years, argument",
+   "a": "'Does Political Theory Still Exist?' (French 1961; English 1962, Laslett and Runciman eds): it survives as long as people disagree about ends"
+  },
+  {
+   "id": "01-08",
+   "q": "Two kinds of inputs, the outputs and the loop in Easton's systems model",
+   "a": "Inputs: demands and supports; outputs: decisions and policies; feedback carries effects back as new inputs; stress = demand overload or support failure"
+  },
+  {
+   "id": "01-09",
+   "q": "Chicago-school founders of behaviouralism with their works and years",
+   "a": "Charles Merriam, New Aspects of Politics (1925); Harold Lasswell, Politics: Who Gets What, When, How (1936)"
+  },
+  {
+   "id": "01-10",
+   "q": "Dahl's 1961 article on behaviouralism and Crick's 1959 critique",
+   "a": "Dahl, 'The Behavioral Approach in Political Science: Epitaph for a Monument to a Successful Protest' (APSR 55(4), Dec 1961, pp. 763–772); Crick, The American Science of Politics (1959)"
+  },
+  {
+   "id": "01-11",
+   "q": "Plamenatz line asked in UPSC 2014 and his 1960 article",
+   "a": "'Political theory is not an escape mechanism but an arduous calling' (as printed by UPSC; exact source not traced); Plamenatz wrote 'The Use of Political Theory', Political Studies 8(1), 1960"
+  },
+  {
+   "id": "01-12",
+   "q": "Who wrote 'The Personal Is Political', when, and where it was published",
+   "a": "Carol Hanisch; drafted 1969, published 1970 in Notes from the Second Year"
+  },
+  {
+   "id": "01-13",
+   "q": "Hall and Taylor's three new institutionalisms, article and year",
+   "a": "Historical, rational-choice, sociological; 'Political Science and the Three New Institutionalisms', Political Studies 44 (1996)"
+  },
+  {
+   "id": "01-14",
+   "q": "Horkheimer's founding essay of critical theory and its aim",
+   "a": "'Traditional and Critical Theory' (1937): theory should help emancipate, not only explain"
+  },
+  {
+   "id": "01-15",
+   "q": "Lyotard's definition of the postmodern, book and year",
+   "a": "'Incredulity towards metanarratives'; The Postmodern Condition (1979)"
+  },
+  {
+   "id": "01-16",
+   "q": "Parekh's essay on Indian political theory and Chatterjee's 1986 book",
+   "a": "'The Poverty of Indian Political Theory'; Nationalist Thought and the Colonial World: A Derivative Discourse? (1986)"
+  },
+  {
+   "id": "01-17",
+   "q": "Argument: why behaviouralism declined as a creed but not as a method",
+   "a": "Post-behaviouralism (Easton 1969) kept surveys and measurement but demanded relevance and action; the methods still dominate empirical research",
+   "added_ed": 3
+  },
+  {
+   "id": "01-18",
+   "q": "Argument: why normative and empirical theory need each other",
+   "a": "Norms without facts propose what cannot work; facts without norms cannot say why findings matter (Rawls's reflective equilibrium bridges them)",
+   "added_ed": 3
+  },
+  {
+   "id": "01-19",
+   "q": "Argument: what actually 'declined' in the 1950s",
+   "a": "A grand, historical, text-based kind of theory, not political theory itself; Berlin: theory survives while people disagree about ends",
+   "added_ed": 3
+  },
+  {
+   "id": "01-20",
+   "q": "Argument: one Indian case read through Easton's systems model",
+   "a": "Farm laws (Sept 2020) as outputs; protests fed back new demands and withdrawn support; repeal (Nov–Dec 2021) as adaptation to stress",
+   "added_ed": 3
+  },
+  {
+   "id": "01-21",
+   "q": "Argument: how new institutionalism resolves the institutional–behavioural quarrel",
+   "a": "Institutions as rules and norms that shape behaviour (March and Olsen 1984); e.g. the anti-defection law changing legislators' choices",
+   "added_ed": 3
+  }
+ ],
+ "02": [
+  {
+   "id": "02-01",
+   "q": "Weber's definition of the state and its year",
+   "a": "A human community that successfully claims the monopoly of the legitimate use of physical force within a given territory ('Politics as a Vocation', 1919)"
+  },
+  {
+   "id": "02-02",
+   "q": "The four Montevideo criteria of statehood and the year",
+   "a": "Permanent population, defined territory, government, capacity to enter into relations with other states (Montevideo Convention, 1933)"
+  },
+  {
+   "id": "02-03",
+   "q": "Bodin: work, year, definition of sovereignty, and its limits",
+   "a": "Six Livres de la République (1576); most high, absolute and perpetual power; bound by divine and natural law, fundamental laws, and property"
+  },
+  {
+   "id": "02-04",
+   "q": "Austin: work, year and test of the sovereign",
+   "a": "The Province of Jurisprudence Determined (1832); the one whom the bulk of society habitually obeys and who habitually obeys no one"
+  },
+  {
+   "id": "02-05",
+   "q": "Hayek's 1944 book and its core claim",
+   "a": "The Road to Serfdom: central planning tends toward loss of freedom and tyranny (Hayek denied it was inevitable); markets coordinate without coercion"
+  },
+  {
+   "id": "02-06",
+   "q": "Friedman's 1962 book and the limited roles it allows government",
+   "a": "Capitalism and Freedom: law and order, property rights, act against technical monopolies and neighbourhood effects, money supply by a fixed rule"
+  },
+  {
+   "id": "02-07",
+   "q": "Nozick's 1974 book and the functions of his minimal state",
+   "a": "Anarchy, State, and Utopia: protection against force, theft and fraud, and enforcement of contracts"
+  },
+  {
+   "id": "02-08",
+   "q": "Three British pluralists and Laski's three works with years",
+   "a": "Figgis, Maitland, Laski; Authority in the Modern State (1919), The Foundations of Sovereignty (1921), A Grammar of Politics (1925)"
+  },
+  {
+   "id": "02-09",
+   "q": "Dahl's New Haven study and his term for real-world democracy, with years",
+   "a": "Who Governs? (1961); polyarchy, measured by public contestation and inclusiveness in Polyarchy: Participation and Opposition (1971); term first used by Dahl and Lindblom in 1953"
+  },
+  {
+   "id": "02-10",
+   "q": "Lindblom's 1977 book and its key concept",
+   "a": "Politics and Markets: the privileged position of business in polyarchy"
+  },
+  {
+   "id": "02-11",
+   "q": "Two 1990s books that argued globalisation weakens the state",
+   "a": "Kenichi Ohmae, The End of the Nation State (1995); Susan Strange, The Retreat of the State (1996)"
+  },
+  {
+   "id": "02-12",
+   "q": "Who outlined the Washington Consensus and when",
+   "a": "John Williamson, 1989 (published 1990): ten reforms, originally for Latin America"
+  },
+  {
+   "id": "02-13",
+   "q": "Krasner's four meanings of sovereignty, book and year",
+   "a": "Domestic, interdependence, international legal, Westphalian; Sovereignty: Organized Hypocrisy (1999)"
+  },
+  {
+   "id": "02-14",
+   "q": "Schattschneider's line against pluralism, book and year",
+   "a": "'The flaw in the pluralist heaven is that the heavenly chorus sings with a strong upper-class accent'; The Semisovereign People (1960)"
+  },
+  {
+   "id": "02-15",
+   "q": "Corporatism versus pluralism (Schmitter, 1974)",
+   "a": "Corporatism: a few recognised peak associations of business and labour with a monopoly of representation bargain with the state; pluralism: many competing groups lobby. 'Still the Century of Corporatism?', Review of Politics, 1974"
+  },
+  {
+   "id": "02-16",
+   "q": "Hart's replacement for Austin's habit of obedience, book and year",
+   "a": "The rule of recognition; The Concept of Law (1961)"
+  },
+  {
+   "id": "02-17",
+   "q": "Argument: why neoliberalism changed rather than shrank the state",
+   "a": "Markets need a strong state to create and enforce them; after 2008 and COVID-19 states rescued banks and economies; India 1991 plus welfare schemes",
+   "added_ed": 3
+  },
+  {
+   "id": "02-18",
+   "q": "Argument: the main weakness of pluralism",
+   "a": "Groups are unequal: Schattschneider's upper-class chorus (1960), Lindblom's privileged business (1977); Dahl moved to neo-pluralism",
+   "added_ed": 3
+  },
+  {
+   "id": "02-19",
+   "q": "Argument: is sovereignty declining under globalisation?",
+   "a": "Transformed and shared, not abolished: states write the rules (WTO, GST pooling), still control borders and armies, and returned in 2008 and COVID-19",
+   "added_ed": 3
+  },
+  {
+   "id": "02-20",
+   "q": "Argument: in what sense the Indian Constitution is liberal but not laissez-faire",
+   "a": "Liberal rights, separation of powers, judicial review; transformative Directive Principles, reservations, abolition of untouchability",
+   "added_ed": 3
+  },
+  {
+   "id": "02-21",
+   "q": "Argument: why the welfare state is a liberal, not a socialist, idea in origin",
+   "a": "Green, Hobhouse and Keynes argued that positive freedom needs resources; the aim was to save liberal democracy and markets, not abolish them",
+   "added_ed": 3
+  }
+ ],
+ "03": [
+  {
+   "id": "03-01",
+   "q": "The Manifesto's sentence on the state, and the year",
+   "a": "'The executive of the modern state is but a committee for managing the common affairs of the whole bourgeoisie' (1848)",
+   "added_ed": 3
+  },
+  {
+   "id": "03-02",
+   "q": "Engels's book on the origin of the state, year, and its definition",
+   "a": "The Origin of the Family, Private Property and the State (1884): 'a product of society at a certain stage of development', keeping class conflict 'within the bounds of order'",
+   "added_ed": 3
+  },
+  {
+   "id": "03-03",
+   "q": "Marx's 1852 work and the idea later Marxists drew from it",
+   "a": "The Eighteenth Brumaire of Louis Bonaparte; Bonapartism, the relative autonomy of the state",
+   "added_ed": 3
+  },
+  {
+   "id": "03-04",
+   "q": "Miliband's 1969 book and the view it represents",
+   "a": "The State in Capitalist Society; instrumentalist (capitalists control the state through personnel, networks, pressure)",
+   "added_ed": 3
+  },
+  {
+   "id": "03-05",
+   "q": "Poulantzas: book, years, NLR article and view",
+   "a": "Political Power and Social Classes (1968; English 1973); 'The Problem of the Capitalist State', NLR 58 (1969); structuralist, relative autonomy",
+   "added_ed": 3
+  },
+  {
+   "id": "03-06",
+   "q": "Gramsci's formula for the state",
+   "a": "State = political society + civil society: hegemony protected by the armour of coercion (Prison Notebooks, 1929–35)",
+   "added_ed": 3
+  },
+  {
+   "id": "03-07",
+   "q": "Althusser's 1970 essay and its two kinds of apparatus",
+   "a": "'Ideology and Ideological State Apparatuses': repressive state apparatus (army, police, courts, prisons) and ideological state apparatuses (school, family, church, media)",
+   "added_ed": 3
+  },
+  {
+   "id": "03-08",
+   "q": "Alavi's 1972 article and the three classes his state mediated among",
+   "a": "'The State in Post-Colonial Societies: Pakistan and Bangladesh', NLR 74; metropolitan bourgeoisie, indigenous bourgeoisie, landed classes",
+   "added_ed": 3
+  },
+  {
+   "id": "03-09",
+   "q": "Chatterjee's 2004 book and its key distinction",
+   "a": "The Politics of the Governed: civil society (rights-bearing citizens) versus political society (populations bargaining with a governmental state)",
+   "added_ed": 3
+  },
+  {
+   "id": "03-10",
+   "q": "MacKinnon's 1989 book and its best-known line; Pateman's 1988 book",
+   "a": "Toward a Feminist Theory of the State: 'The state is male in the feminist sense'; The Sexual Contract",
+   "added_ed": 3
+  },
+  {
+   "id": "03-11",
+   "q": "Argument: why instrumentalism alone cannot explain the capitalist state",
+   "a": "States often act against particular capitalists (labour laws, welfare, nationalisation); only a state with relative autonomy can secure capitalism as a whole",
+   "added_ed": 3
+  },
+  {
+   "id": "03-12",
+   "q": "Argument: the strongest historical objection to 'withering away'",
+   "a": "Every state built in Marx's name (USSR first) grew more powerful and bureaucratic instead of withering",
+   "added_ed": 3
+  },
+  {
+   "id": "03-13",
+   "q": "Argument: why Alavi's overdeveloped state fits Pakistan better than India",
+   "a": "In India parties, elections and the Constitution kept the bureaucracy and army under elected control; India's weak service delivery also suggests a 'soft' rather than overdeveloped state",
+   "added_ed": 3
+  },
+  {
+   "id": "03-14",
+   "q": "Argument: in what sense Eurocentrism is both target and motive force of post-colonial theory",
+   "a": "Target: it rejects Europe's path as universal (Said); motive force: it arises from European dominance and argues in European categories (Chakrabarty: 'indispensable and inadequate')",
+   "added_ed": 3
+  },
+  {
+   "id": "03-15",
+   "q": "Argument: one Indian failure and one Indian gain to show the state is neither simply male nor neutral",
+   "a": "Failure: the 1986 Act after Shah Bano; gains: Vishaka (1997), Criminal Law Amendment 1983 after Mathura, 106th Amendment (2023) women's reservation",
+   "added_ed": 3
+  }
+ ]
+}

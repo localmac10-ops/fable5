@@ -1,0 +1,130 @@
+[
+{"_note":"Line text is the official UPSC PSIR syllabus, normalised for spelling (official prints include typos such as 'Rawl's', 'Dharamshastra', 'Brettonwoods', 'Pluiralist', 'Transational', 'Isreal', 'AARC'). Sections: 1A Political Theory and Indian Politics; 1B Indian Government and Politics; 2A Comparative Political Analysis and International Politics; 2B India and the World. Subtopics beyond the official wording are additions for PYQ coverage."},
+{"id":"1A.1","sec":"1A","line":"Political Theory: meaning and approaches.","sub":[
+ ["Meaning, nature and functions of political theory",1],
+ ["Political theory, political philosophy and political science distinguished",1],
+ ["Normative and empirical theory",1],
+ ["Meanings of 'the political'",1],
+ ["Traditional approaches: philosophical/normative, historical, institutional-legal",1],
+ ["Behavioural approach",1],
+ ["Post-behavioural approach and the Credo of Relevance",1],
+ ["Systems analysis and structural-functionalism",1],
+ ["Marxist, feminist, new institutionalist, post-colonial and post-modern approaches",1],
+ ["Decline and resurgence of political theory",1]]},
+{"id":"1A.2","sec":"1A","line":"Theories of state: Liberal, Neoliberal, Marxist, Pluralist, post-colonial and Feminist.","sub":[
+ ["Meaning and elements of the state; sovereignty and its challenges",2],
+ ["Liberal theory of the state",2],["Neoliberal theory of the state",2],["Pluralist theory of the state",2],
+ ["Marxist theory of the state (instrumentalist, structuralist, relative autonomy)",3],
+ ["Post-colonial theory of the state",3],["Feminist theory of the state",3]]},
+{"id":"1A.3","sec":"1A","line":"Justice: Conceptions of justice with special reference to Rawls' theory of justice and its communitarian critiques.","sub":[
+ ["Conceptions of justice: classical, procedural, distributive, social",4],
+ ["Rawls: original position, veil of ignorance, two principles, difference principle, reflective equilibrium",4],
+ ["Rawls's later work: political liberalism, overlapping consensus",4],
+ ["Libertarian critique: Nozick's entitlement theory",5],
+ ["Communitarian critiques: Sandel, MacIntyre, Taylor, Walzer",5],
+ ["Other critiques: Sen's capability approach, feminist critique (Okin)",5]]},
+{"id":"1A.4","sec":"1A","line":"Equality: Social, political and economic; relationship between equality and freedom; Affirmative action.","sub":[
+ ["Meaning and kinds of equality: social, political, economic",6],
+ ["Equality of opportunity, outcome, and capability",6],["Complex equality (Walzer) and the 'equality of what?' debate",6],
+ ["Relationship between equality and freedom",6],
+ ["Affirmative action: arguments for and against; Indian reservations",6]]},
+{"id":"1A.5","sec":"1A","line":"Rights: Meaning and theories; different kinds of rights; Concept of Human Rights.","sub":[
+ ["Meaning of rights; rights and duties",7],
+ ["Theories of rights: natural, legal, historical, social-welfare, Marxist, rights as trumps",7],
+ ["Kinds of rights: civil, political, economic, cultural; group and multicultural rights",7],
+ ["Concept of human rights; generations of human rights",8],
+ ["Universalism versus cultural relativism",8],
+ ["Human rights regimes and implementation",8]]},
+{"id":"1A.6","sec":"1A","line":"Democracy: Classical and contemporary theories; different models of democracy - representative, participatory and deliberative.","sub":[
+ ["Classical theory of democracy",9],
+ ["Contemporary theories: elitist, pluralist, Marxist, Macpherson's developmental",9],
+ ["Representative democracy",10],["Participatory democracy",10],["Deliberative democracy",10]]},
+{"id":"1A.7","sec":"1A","line":"Concept of power: hegemony, ideology and legitimacy.","sub":[
+ ["Concept, nature and bases of power; power and authority",11],
+ ["Faces of power and Foucault on power",11],
+ ["Hegemony",11],["Ideology",11],["Legitimacy and legitimation crisis",11]]},
+{"id":"1A.8","sec":"1A","line":"Political Ideologies: Liberalism, Socialism, Marxism, Fascism, Gandhism and Feminism.","sub":[
+ ["Liberalism: classical, modern, neo-liberal; liberty",12],
+ ["Socialism: pre-Marxist, Fabian, democratic socialism",13],
+ ["Marxism and neo-Marxism",14],["Fascism",15],["Gandhism",16],
+ ["Feminism: liberal, radical, socialist, eco-feminism",17],
+ ["End of ideology, end of history, post-modernism",18]]},
+{"id":"1A.9","sec":"1A","line":"Indian Political Thought: Dharmashastra, Arthashastra and Buddhist traditions; Sir Syed Ahmed Khan, Sri Aurobindo, M.K. Gandhi, B.R. Ambedkar, M.N. Roy.","sub":[
+ ["Dharmashastra",19],["Arthashastra",20],["Buddhist traditions",21],
+ ["Sir Syed Ahmed Khan",22],["Sri Aurobindo",23],["M.K. Gandhi",24],["B.R. Ambedkar",25],["M.N. Roy",26]]},
+{"id":"1A.10","sec":"1A","line":"Western Political Thought: Plato, Aristotle, Machiavelli, Hobbes, Locke, John S. Mill, Marx, Gramsci, Hannah Arendt.","sub":[
+ ["Plato",27],["Aristotle",28],["Machiavelli",29],["Hobbes",30],["Locke",31],["John S. Mill",32],["Marx",33],["Gramsci",34],["Hannah Arendt",35]]},
+{"id":"1B.1","sec":"1B","line":"Indian Nationalism: (a) Political Strategies of India's Freedom struggle: constitutionalism to mass Satyagraha, Non-cooperation, Civil Disobedience; militant and revolutionary movements, Peasant and workers' movements. (b) Perspectives on Indian National Movement; Liberal, Socialist and Marxist; Radical humanist and Dalit.","sub":[
+ ["Constitutionalism (Moderates) to mass satyagraha",36],["Non-cooperation and Civil Disobedience",36],
+ ["Militant and revolutionary movements",36],["Peasant and workers' movements",36],["Women in the freedom struggle",36],
+ ["Liberal perspective",37],["Socialist and Marxist perspectives",37],["Radical humanist perspective",37],["Dalit perspective",37]]},
+{"id":"1B.2","sec":"1B","line":"Making of the Indian Constitution: Legacies of the British rule; different social and political perspectives.","sub":[
+ ["Legacies of British rule",38],["Constituent Assembly: composition and working",38],["Different social and political perspectives",38]]},
+{"id":"1B.3","sec":"1B","line":"Salient Features of the Indian Constitution: The Preamble, Fundamental Rights and Duties, Directive Principles; Parliamentary System and Amendment Procedures; Judicial Review and Basic Structure doctrine.","sub":[
+ ["The Preamble",39],["Secularism in the Constitution",39],["Fundamental Rights",39],["Fundamental Duties",39],
+ ["Directive Principles",40],["Parliamentary system",40],["Parliamentary sovereignty versus supremacy",40],["Amendment procedures",40],["Emergency provisions",40],
+ ["Judicial review",41],["Basic structure doctrine",41]]},
+{"id":"1B.4","sec":"1B","line":"(a) Principal Organs of the Union Government: Envisaged role and actual working of the Executive, Legislature and Supreme Court. (b) Principal Organs of the State Government: Envisaged role and actual working of the Executive, Legislature and High Courts.","sub":[
+ ["Union executive: President, Prime Minister, Council of Ministers",42],["Union legislature: Parliament",43],["Anti-defection law",43],
+ ["Supreme Court",44],["Judicial activism and PIL",44],["State executive: Governor, Chief Minister",45],["Lieutenant Governors and Union Territories",45],["State legislature",45],["High Courts",45]]},
+{"id":"1B.5","sec":"1B","line":"Grassroots Democracy: Panchayati Raj and Municipal Government; significance of 73rd and 74th Amendments; Grassroot movements.","sub":[
+ ["Panchayati Raj",46],["Municipal government",46],["Significance of 73rd and 74th Amendments",46],["Grassroot movements",46]]},
+{"id":"1B.6","sec":"1B","line":"Statutory Institutions/Commissions: Election Commission, Comptroller and Auditor General, Finance Commission, Union Public Service Commission, National Commission for Scheduled Castes, National Commission for Scheduled Tribes, National Commission for Women; National Human Rights Commission; National Commission for Minorities, National Backward Classes Commission.","sub":[
+ ["Election Commission",47],["Appointment of Election Commissioners; electoral reforms; NOTA",47],["Comptroller and Auditor General",47],["Finance Commission",47],["Union Public Service Commission",47],
+ ["National Commission for Scheduled Castes",48],["National Commission for Scheduled Tribes",48],["National Commission for Women",48],
+ ["National Human Rights Commission",48],["National Commission for Minorities",48],["National Backward Classes Commission (now National Commission for Backward Classes)",48]]},
+{"id":"1B.7","sec":"1B","line":"Federalism: Constitutional provisions; changing nature of centre-state relations; integrationist tendencies and regional aspirations; inter-state disputes.","sub":[
+ ["Constitutional provisions",49],["Changing nature of centre-state relations",49],["Integrationist tendencies and regional aspirations",49],["Inter-state disputes",49]]},
+{"id":"1B.8","sec":"1B","line":"Planning and Economic development: Nehruvian and Gandhian perspectives; role of planning and public sector; Green Revolution, land reforms and agrarian relations; liberalization and economic reforms.","sub":[
+ ["Nehruvian and Gandhian perspectives",50],["Role of planning and public sector",50],
+ ["Green Revolution",51],["Land reforms and agrarian relations",51],["Liberalization and economic reforms",51]]},
+{"id":"1B.9","sec":"1B","line":"Caste, Religion and Ethnicity in Indian Politics.","sub":[
+ ["Caste in Indian politics",52],["Religion and communalism in Indian politics",52],["Secularism in Indian politics",52],["Ethnicity in Indian politics",52]]},
+{"id":"1B.10","sec":"1B","line":"Party System: National and regional political parties, ideological and social bases of parties; patterns of coalition politics; Pressure groups, trends in electoral behaviour; changing socio-economic profile of Legislators.","sub":[
+ ["National and regional political parties",53],["Ideological and social bases of parties",53],["Patterns of coalition politics",53],
+ ["Pressure groups",54],["Trends in electoral behaviour",54],["Election funding and electoral reforms",54],["Changing socio-economic profile of legislators",54]]},
+{"id":"1B.11","sec":"1B","line":"Social Movements: Civil liberties and human rights movements; women's movements; environmentalist movements.","sub":[
+ ["Civil liberties and human rights movements",55],["Women's movements",55],["Environmentalist movements",55]]},
+{"id":"2A.1","sec":"2A","line":"Comparative Politics: Nature and major approaches; political economy and political sociology perspectives; limitations of the comparative method.","sub":[
+ ["Nature and major approaches (institutional, new institutionalist, interpretive)",56],["Political economy perspective",56],["Political sociology perspective",56],["Limitations of the comparative method",56]]},
+{"id":"2A.2","sec":"2A","line":"State in comparative perspective: Characteristics and changing nature of the State in capitalist and socialist economies, and, advanced industrial and developing societies.","sub":[
+ ["State in capitalist economies",57],["State in socialist economies",57],["State in advanced industrial societies",57],["State in developing societies",57]]},
+{"id":"2A.3","sec":"2A","line":"Politics of Representation and Participation: Political parties, pressure groups and social movements in advanced industrial and developing societies.","sub":[
+ ["Political parties",58],["Pressure groups",58],["Social movements",58]]},
+{"id":"2A.4","sec":"2A","line":"Globalisation: Responses from developed and developing societies.","sub":[
+ ["Meaning and dimensions of globalisation",59],["Responses from developed societies",59],["Responses from developing societies",59]]},
+{"id":"2A.5","sec":"2A","line":"Approaches to the Study of International Relations: Idealist, Realist, Marxist, Functionalist and Systems theory.","sub":[
+ ["Idealist approach",60],["Liberal and neoliberal institutionalism",60],["Realist and neo-realist approach (defensive and offensive realism)",60],["Marxist approach (including world-systems and neo-Gramscian)",61],["Functionalist approach",61],["Systems theory",61],["Other approaches: constructivism, English School, feminist and post-colonial IR",61]]},
+{"id":"2A.6","sec":"2A","line":"Key concepts in International Relations: National interest, security and power; Balance of power and deterrence; Transnational actors and collective security; World capitalist economy and globalisation.","sub":[
+ ["National interest",62],["Security and power",62],["Balance of power",62],["Deterrence",62],
+ ["Transnational actors",63],["Collective security",63],["World capitalist economy and globalisation",63]]},
+{"id":"2A.7","sec":"2A","line":"Changing International Political Order: (a) Rise of super powers; strategic and ideological Bipolarity, arms race and Cold War; nuclear threat; (b) Non-aligned movement: Aims and achievements. (c) Collapse of the Soviet Union; Unipolarity and American hegemony; relevance of non-alignment in the contemporary world.","sub":[
+ ["Rise of super powers; bipolarity",64],["Arms race and Cold War",64],["Nuclear threat",64],
+ ["Non-aligned movement: aims and achievements",65],["Collapse of the Soviet Union",65],["Unipolarity and American hegemony",65],["Relevance of non-alignment today",65],["Power transition and the rise of China",65]]},
+{"id":"2A.8","sec":"2A","line":"Evolution of the International Economic System: From Bretton Woods to WTO; Socialist economies and the CMEA (Council for Mutual Economic Assistance); Third World demand for new international economic order; Globalisation of the world economy.","sub":[
+ ["From Bretton Woods to WTO",66],["Socialist economies and the CMEA",66],["Third World demand for NIEO",66],["Globalisation of the world economy",66]]},
+{"id":"2A.9","sec":"2A","line":"United Nations: Envisaged role and actual record; specialized UN agencies - aims and functioning; need for UN reforms.","sub":[
+ ["Envisaged role and actual record",67],["Specialised agencies: aims and functioning",67],["Need for UN reforms",67]]},
+{"id":"2A.10","sec":"2A","line":"Regionalisation of World Politics: EU, ASEAN, APEC, SAARC, NAFTA.","sub":[
+ ["EU",68],["ASEAN",68],["APEC",68],["SAARC",68],["NAFTA/USMCA",68],["Other regional organisations (AU, MERCOSUR, Latin American groupings, SCO, IORA)",68]]},
+{"id":"2A.11","sec":"2A","line":"Contemporary Global Concerns: Democracy, human rights, environment, gender justice, terrorism, nuclear proliferation.","sub":[
+ ["Democracy",69],["Human rights",69],["Gender justice",69],["Environment",70],["Climate regime (UNFCCC, Paris) and India's position",70],["Terrorism",70],["Nuclear proliferation (including the nuclear taboo and epistemic communities)",70]]},
+{"id":"2B.1","sec":"2B","line":"Indian Foreign Policy: Determinants of foreign policy; institutions of policy-making; continuity and change.","sub":[
+ ["Determinants of foreign policy",71],["Institutions of policy-making",71],["Soft power and the diaspora",71],["Maritime security and the Indian Ocean Region",71],["Continuity and change",72]]},
+{"id":"2B.2","sec":"2B","line":"India's Contribution to the Non-Alignment Movement: Different phases; current role.","sub":[
+ ["Different phases",73],["Current role",73]]},
+{"id":"2B.3","sec":"2B","line":"India and South Asia: (a) Regional Co-operation: SAARC - past performance and future prospects. (b) South Asia as a Free Trade Area. (c) India's 'Look East' policy. (d) Impediments to regional co-operation: river water disputes; illegal cross-border migration; ethnic conflicts and insurgencies; border disputes.","sub":[
+ ["SAARC: past performance and future prospects",74],["BIMSTEC and other sub-regional cooperation",74],["South Asia as a free trade area",74],["Look East policy",75],
+ ["River water disputes",76],["Illegal cross-border migration",76],["Ethnic conflicts and insurgencies",76],["Border disputes",76],
+ ["Bilateral relations with neighbours",77],["India and Pakistan",77]]},
+{"id":"2B.4","sec":"2B","line":"India and the Global South: Relations with Africa and Latin America; leadership role in the demand for NIEO and WTO negotiations.","sub":[
+ ["Relations with Africa",78],["Relations with Latin America",78],["Leadership role in demand for NIEO",78],["WTO negotiations",78]]},
+{"id":"2B.5","sec":"2B","line":"India and the Global Centres of Power: USA, EU, Japan, China and Russia.","sub":[
+ ["USA",79],["China",80],["Russia",81],["EU",82],["Japan",82]]},
+{"id":"2B.6","sec":"2B","line":"India and the UN System: Role in UN Peace-keeping; demand for Permanent Seat in the Security Council.","sub":[
+ ["Role in UN peacekeeping",83],["Demand for permanent seat in the Security Council",83]]},
+{"id":"2B.7","sec":"2B","line":"India and the Nuclear Question: Changing perceptions and policy.","sub":[
+ ["Changing perceptions and policy",84]]},
+{"id":"2B.8","sec":"2B","line":"Recent developments in Indian Foreign policy: India's position on the recent crises in Afghanistan, Iraq and West Asia, growing relations with US and Israel; vision of a new world order.","sub":[
+ ["Afghanistan",85],["Iraq and West Asia",85],["Growing relations with US and Israel",85],["Vision of a new world order",85],["Indo-Pacific and the Quad",85],["Energy security",85],["Central Asia",85],["BRICS, SCO, G20 and multilateralism; cyber and technology",85]]}
+]

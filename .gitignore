@@ -1,0 +1,5 @@
+out/
+backup/
+*.tmp
+*.part
+__pycache__/
