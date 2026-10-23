@@ -21,13 +21,19 @@
 | 2 | learner screens, kids + parent screens | All routes |
 | 3 | QA (browser end to end + fixes), code reviewer | Bug fixes |
 
+## Added on 2026-10-23
+
+- **Cloud sync (optional):** Supabase free tier. A household sync code, no account or email; progress from every device is merged. See [launch/README.md](launch/README.md#2-cloud-sync-supabase).
+- **Privacy policy:** in the app at `/privacy` (English and Hindi).
+- **Launch kit:** web hosting on Vercel, Android/Google Play config with EAS, the Play listing in English and Hindi, an original parrot icon set and screenshots. See [launch/](launch/README.md).
+- **Volunteer outreach drafts:** see [outreach/](outreach/README.md).
+
 ## Not built (needs a decision, money or volunteers)
 
 - **Audio:** no Sanskrit TTS passed the bar, and there's no budget for voices. Needs volunteer recordings (`CONTRIBUTING.md`).
-- **Accounts and cloud sync:** needs a backend decision. A Supabase free tier fits the plan, but creating it is an external action.
 - **Daily reminder notifications:** need a device build (expo-notifications).
 - **Speech scoring (P1):** needs on-device ASR or donated compute.
-- **Store listings:** need the Google Play (US$25) and Apple (US$99/yr or nonprofit waiver) accounts.
+- **Apple App Store:** deferred (decision of 2026-10-23); web and Google Play first.
 - **Hindi-medium fast track:** sequencing that skips the script path and uses cognates.
 
 ## Questions for human Sanskrit reviewers

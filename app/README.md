@@ -7,7 +7,7 @@ npm install
 npm run web            # or: npm run android / npm run ios (Expo Go)
 npm run typecheck
 npm test               # all src/**/*.test.ts: engines, answer checking, builders, kids logic
-npm run build:web      # static site in dist/ (deployable to GitHub Pages / Cloudflare Pages)
+npm run build:web      # static site in dist/ (Vercel config in vercel.json; see docs/launch)
 npm run build:preview  # one self-contained HTML file in dist-preview/ (shareable as a Claude Artifact)
 ```
 
@@ -61,6 +61,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
   - the PIN;
   - switching or deleting profiles.
 - **Persistence:** saved to AsyncStorage (localStorage on web), versioned, with field-level recovery from corrupt data.
+- **Cloud sync (optional):** off by default. A household sync code opens a cloud copy on Supabase; each sync merges progress from both sides (`src/lib/sync/`, schema in `supabase/migrations/`). Privacy policy at `/privacy`.
 
 All lesson content is a **draft** until human Sanskrit reviewers approve it. Lessons show a "Sample content · not yet reviewed" label until then.
 
@@ -68,7 +69,6 @@ All lesson content is a **draft** until human Sanskrit reviewers approve it. Les
 
 - **Audio:** waiting on volunteer recordings or a TTS that passes the listening test.
 - **Speech exercises** (ASR).
-- **Accounts and cloud sync:** needs a backend decision.
 - **Daily reminder notifications:** needs a device build.
 - **Hindi-medium sequencing:** a cognate-based fast track that skips the script path for Hindi readers.
 - **Later PRD items:** leagues, friends, stories, the Śloka track, sandhi exercises, the dictionary.
@@ -79,6 +79,7 @@ All lesson content is a **draft** until human Sanskrit reviewers approve it. Les
 |---|---|
 | `src/app/` | Routes (Expo Router), see `docs/app-architecture.md` |
 | `src/lib/progress/` | Learner state: engine, FSRS, streaks, quests, badges, persistence, React store |
+| `src/lib/sync/` | Optional cloud sync: sync codes, merge, Supabase RPC client |
 | `src/lib/lesson/`, `src/lib/answer.ts` | Exercise builders, session logic, answer checking |
 | `src/components/lesson/` | Lesson player, exercise views, Sanskrit keyboard |
 | `src/components/screens/`, `src/components/kids/` | Learner screens; kids and parent screens |

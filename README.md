@@ -11,6 +11,8 @@ A free, nonprofit, Duolingo-style app for learning Sanskrit, for adults and kids
 | Base lexicon (50,000 words) | [data/lexicon](data/lexicon/README.md) |
 | Course content and format | [content](content/README.md) |
 | App (Expo: Android, iOS, Web) | [app](app/README.md) |
+| Launch: web, Google Play, cloud sync | [docs/launch](docs/launch/README.md) |
+| Volunteer outreach drafts | [docs/outreach](docs/outreach/README.md) |
 | Contributing (reviewers, voices, developers) | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 Code: MIT. Content and data: CC BY-NC-SA (see [LICENSE](LICENSE)).
