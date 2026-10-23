@@ -775,5 +775,97 @@
    "a": "Vishaka (1997) used CEDAW for workplace harassment guidelines; Puttaswamy (2017) relied on ICCPR Article 17 for privacy; also NALSA (2014) and the Yogyakarta Principles",
    "added_ed": 8
   }
+ ],
+ "09": [
+  {
+   "id": "09-01",
+   "q": "Schumpeter's book, year, and his definition of the democratic method",
+   "a": "Capitalism, Socialism and Democracy (1942); 'that institutional arrangement for arriving at political decisions in which individuals acquire the power to decide by means of a competitive struggle for the people's vote'",
+   "added_ed": 9
+  },
+  {
+   "id": "09-02",
+   "q": "Rousseau on representation and the English (book, year)",
+   "a": "The Social Contract (1762), III.15: sovereignty cannot be represented; the English are free only during the election of members of parliament, then slavery overtakes them",
+   "added_ed": 9
+  },
+  {
+   "id": "09-03",
+   "q": "Bentham's and James Mill's democratic works and the label Macpherson gives them",
+   "a": "Bentham: A Fragment on Government (1776), Plan of Parliamentary Reform (1817), Constitutional Code (1830); James Mill: 'Government' (1820); protective democracy",
+   "added_ed": 9
+  },
+  {
+   "id": "09-04",
+   "q": "Mosca's book, years and three key terms",
+   "a": "Elementi di scienza politica (1896; The Ruling Class, 1939); political class, organised minority, political formula",
+   "added_ed": 9
+  },
+  {
+   "id": "09-05",
+   "q": "Pareto's book, years and key ideas on elites",
+   "a": "Trattato di sociologia generale (1916; The Mind and Society, 1935); governing and non-governing elite; lions and foxes; circulation of elites; 'History is a graveyard of aristocracies'",
+   "added_ed": 9
+  },
+  {
+   "id": "09-06",
+   "q": "Michels's book, year, case and law",
+   "a": "Political Parties (1911); the German SPD; iron law of oligarchy: 'Who says organization, says oligarchy'",
+   "added_ed": 9
+  },
+  {
+   "id": "09-07",
+   "q": "C. Wright Mills's book, year and the three hierarchies",
+   "a": "The Power Elite (1956); corporate, military and political directorate, above a passive mass society",
+   "added_ed": 9
+  },
+  {
+   "id": "09-08",
+   "q": "Dahl's Polyarchy (1971): two dimensions and four regime types",
+   "a": "Public contestation and inclusiveness; closed hegemony, competitive oligarchy, inclusive hegemony, polyarchy (term coined with Lindblom, 1953)",
+   "added_ed": 9
+  },
+  {
+   "id": "09-09",
+   "q": "Dahl's five criteria and seven institutions of polyarchy (1989)",
+   "a": "Effective participation, voting equality, enlightened understanding, control of the agenda, inclusion of adults; elected officials, free and fair elections, inclusive suffrage, right to run, free expression, alternative information, associational autonomy",
+   "added_ed": 9
+  },
+  {
+   "id": "09-10",
+   "q": "Macpherson's four models of liberal democracy, book and year",
+   "a": "The Life and Times of Liberal Democracy (1977): protective (Bentham, James Mill), developmental (J.S. Mill; 20th-century), equilibrium (Schumpeter, Dahl), participatory",
+   "added_ed": 9
+  },
+  {
+   "id": "09-11",
+   "q": "Argument: Macpherson's view on power",
+   "a": "Developmental power (ability to use one's human capacities) versus extractive power (over others); capitalism makes a net transfer of powers from non-owners to owners; democracy should maximise equal developmental power (Democratic Theory, 1973)",
+   "added_ed": 9
+  },
+  {
+   "id": "09-12",
+   "q": "Argument: does elitism deny rule of the people?",
+   "a": "Classical elitists deny it (Mosca, Pareto, Michels, Mills); Schumpeter redefines it as choosing and removing rulers; pluralists and participatory theorists (Dahl, Bachrach 1967) reply that power is plural and participation can be widened",
+   "added_ed": 9
+  },
+  {
+   "id": "09-13",
+   "q": "Argument: Dahl's self-critique ('deformed polyarchy') and remedy",
+   "a": "Organisational pluralism stabilises inequalities, deforms civic consciousness, distorts the agenda, alienates final control (Dilemmas, 1982); root is unequal economic resources; Lindblom's privileged position of business (1977); remedy economic democracy (1985)",
+   "added_ed": 9
+  },
+  {
+   "id": "09-14",
+   "q": "Argument: procedural versus substantive democracy",
+   "a": "Procedural: rules and competitive elections (Schumpeter; Przeworski 1991); substantive: equality, rights, social democracy (Ambedkar, 25 Nov 1949); procedures necessary but not sufficient; 'people's democracies' show the danger of substance without procedure",
+   "added_ed": 9
+  },
+  {
+   "id": "09-15",
+   "q": "Argument: why the State limiting its own power matters, and its limit",
+   "a": "Madison, Federalist 51 (1788): government must control itself; constitutionalism, separation of powers, rights, independent institutions; threats: illiberal democracy (Zakaria 1997), backsliding (Levitsky and Ziblatt 2018); India: Emergency, 44th Amendment, basic structure; but a capable state and external enforcement are also needed",
+   "added_ed": 9
+  }
  ]
 }
