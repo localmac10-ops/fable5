@@ -73,6 +73,23 @@ export function deleteProfile(s: AppState, id: string): AppState {
   return { ...s, profiles, progress, activeId, deletedIds: [...s.deletedIds, id] };
 }
 
+/**
+ * Start a profile over: same settings, fresh progress, under a new id. The old id is recorded
+ * as deleted, so cloud sync drops its old progress instead of merging it back.
+ */
+export function resetProfile(s: AppState, id: string, newId: string): AppState {
+  const old = s.profiles.find((p) => p.id === id);
+  if (!old) return s;
+  const { [id]: _gone, ...progress } = s.progress;
+  return {
+    ...s,
+    profiles: s.profiles.map((p) => (p.id === id ? { ...p, id: newId } : p)),
+    progress: { ...progress, [newId]: newProfileProgress() },
+    activeId: s.activeId === id ? newId : s.activeId,
+    deletedIds: [...s.deletedIds, id],
+  };
+}
+
 export function isValidPin(pin: string): boolean {
   return /^\d{4}$/.test(pin);
 }

@@ -4,7 +4,7 @@ import { test } from 'node:test';
 
 import { applySession, newAppState } from '../progress/engine.ts';
 import type { AppState } from '../progress/model.ts';
-import { addProfile, deleteProfile, makeProfile, updateActiveProfile } from '../progress/profiles.ts';
+import { addProfile, deleteProfile, makeProfile, resetProfile, updateActiveProfile } from '../progress/profiles.ts';
 import { adult, at, kid, ok, session, synthetic } from '../progress/testkit.ts';
 import { forget, syncOnce, SyncError, type Fetch, type SyncServer } from './client.ts';
 import { formatSyncCode, newSyncCode, parseSyncCode } from './code.ts';
@@ -88,6 +88,17 @@ test('merge: profiles are united, deletions stick, local settings win', () => {
   assert.ok(!m2.profiles.some((p) => p.id === kid.id), 'a profile deleted on one device stays deleted');
   assert.ok(!(kid.id in m2.progress));
   assert.deepEqual(m2.deletedIds, [kid.id]);
+});
+
+test('merge: a reset profile does not get its old progress back', () => {
+  const base = played(addProfile(newAppState(), adult), adult.id, 'u1', 20);
+  const reset = resetProfile(base, adult.id, 'p-adult-2');
+  assert.equal(reset.activeId, 'p-adult-2');
+  assert.equal(reset.profiles[0].name, adult.name);
+  const m = mergeStates(reset, base);
+  assert.deepEqual(m.profiles.map((p) => p.id), ['p-adult-2']);
+  assert.equal(m.progress['p-adult-2'].xp, 0);
+  assert.deepEqual(mergeStates(base, reset).profiles.map((p) => p.id), ['p-adult-2'], 'from the other side too');
 });
 
 test('syncOnce: create, join from a second device, both end up with the union', async () => {

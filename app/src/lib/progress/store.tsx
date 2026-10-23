@@ -16,7 +16,7 @@ import { parseSyncCode } from '../sync/code.ts';
 import { loadDeviceSync, makeSyncCode, saveDeviceSync, server, type DeviceSync } from '../sync/device.ts';
 import { mergeStates } from '../sync/merge.ts';
 import type { Pack, Unit } from '../types.ts';
-import { addReport, applySession, buyFreeze as buyFreezeIn, newAppState, newProfileProgress, type SessionSummary } from './engine.ts';
+import { addReport, applySession, buyFreeze as buyFreezeIn, newAppState, type SessionSummary } from './engine.ts';
 import type { AppState, Profile, ProfileProgress, Report } from './model.ts';
 import { serialize } from './persist.ts';
 import {
@@ -26,6 +26,7 @@ import {
   deleteProfile as deleteProfileIn,
   makeProfile,
   newProfileId,
+  resetProfile,
   setParentPin as setParentPinIn,
   switchProfile as switchProfileIn,
   updateActiveProfile,
@@ -254,7 +255,10 @@ export function AppProvider({ children, units = DEFAULT_UNITS }: { children: Rea
     [commit],
   );
 
-  const resetProgress = useCallback(() => commit(updateActiveProgress(stateRef.current, () => newProfileProgress())), [commit]);
+  const resetProgress = useCallback(() => {
+    const s = stateRef.current;
+    if (s.activeId) commit(resetProfile(s, s.activeId, newProfileId(Date.now())));
+  }, [commit]);
 
   const startSync = useCallback(() => runSync(makeSyncCode(), 'create'), [runSync]);
   const joinSync = useCallback(
