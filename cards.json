@@ -499,5 +499,97 @@
    "a": "Redistribution (economic) and recognition (cultural), standard of parity of participation; caste needs both: reservation and Article 17",
    "added_ed": 5
   }
+ ],
+ "06": [
+  {
+   "id": "06-01",
+   "q": "Tawney's line on liberty and equality, book and year",
+   "a": "'Freedom for the pike is death for the minnows'; Equality (1931)",
+   "added_ed": 6
+  },
+  {
+   "id": "06-02",
+   "q": "Harrington's book, year, thesis and remedy",
+   "a": "The Commonwealth of Oceana (1656); empire follows the balance of property; equality of estates causes equality of power, which is liberty; an agrarian law capping estates",
+   "added_ed": 6
+  },
+  {
+   "id": "06-03",
+   "q": "Tocqueville's book, years, and two key ideas on equality",
+   "a": "Democracy in America (1835, 1840); 'equality of conditions'; democratic peoples love equality more than liberty (tyranny of the majority, soft despotism)",
+   "added_ed": 6
+  },
+  {
+   "id": "06-04",
+   "q": "Bernard Williams's 1962 essay and its two arguments",
+   "a": "'The Idea of Equality'; common humanity and relevant reasons (medical care by ill health); the warrior-class example against merely formal opportunity",
+   "added_ed": 6
+  },
+  {
+   "id": "06-05",
+   "q": "Dworkin's principle, its 1977 source, and his 1981/2000 theory",
+   "a": "'Equal concern and respect' (Taking Rights Seriously); equality of resources: auction, envy test, hypothetical insurance; ambition-sensitive, endowment-insensitive (Sovereign Virtue)",
+   "added_ed": 6
+  },
+  {
+   "id": "06-06",
+   "q": "Sen's 1992 book and its claim about all theories of equality",
+   "a": "Inequality Reexamined; every theory is egalitarian in some 'space'; the question is which: Sen's answer is capability",
+   "added_ed": 6
+  },
+  {
+   "id": "06-07",
+   "q": "Kymlicka's 1995 book, three group rights and the key distinction",
+   "a": "Multicultural Citizenship; self-government, polyethnic, special representation rights; external protections (allowed) versus internal restrictions (not)",
+   "added_ed": 6
+  },
+  {
+   "id": "06-08",
+   "q": "Anderson's 1999 article and her idea of equality",
+   "a": "'What Is the Point of Equality?'; democratic (relational) equality: end oppression so people can stand as equals, not compensate brute luck",
+   "added_ed": 6
+  },
+  {
+   "id": "06-09",
+   "q": "The US origin of the phrase 'affirmative action'",
+   "a": "Kennedy's Executive Order 10925 (1961); Johnson's Executive Order 11246 (1965)",
+   "added_ed": 6
+  },
+  {
+   "id": "06-10",
+   "q": "Five Indian reservation cases and years",
+   "a": "Champakam Dorairajan (1951); Indra Sawhney (1992: creamy layer, 50%); M. Nagaraj (2006); Janhit Abhiyan (2022: EWS upheld 3–2); Davinder Singh (2024: SC sub-classification, 6–1)",
+   "added_ed": 6
+  },
+  {
+   "id": "06-11",
+   "q": "Argument: how equality and liberty can be complementary",
+   "a": "Liberty as effective choice needs resources (Tawney, Laski); concentrated wealth becomes power (Harrington, Rousseau); Rawls's fair value of political liberties; Sen's capability is real freedom",
+   "added_ed": 6
+  },
+  {
+   "id": "06-12",
+   "q": "Argument: the levelling-down objection and the answer to it",
+   "a": "Equality could be reached by making the better-off worse off with no gain to anyone; answer: prioritarianism, or equality as relational standing rather than identical shares",
+   "added_ed": 6
+  },
+  {
+   "id": "06-13",
+   "q": "Argument: why 'fair treatment' can require unequal treatment",
+   "a": "Treating people as equals (equal concern and respect) means attending to relevant differences: ramps, maternity leave, turban exemption, reservation; Aristotle's proportional equality; reasonable classification",
+   "added_ed": 6
+  },
+  {
+   "id": "06-14",
+   "q": "Argument: three ways to refine affirmative action in India",
+   "a": "Target the most disadvantaged (creamy layer, sub-classification); base it on data (Nagaraj, Rohini Commission); pair it with universal education and health",
+   "added_ed": 6
+  },
+  {
+   "id": "06-15",
+   "q": "Argument: the multicultural view of equality and liberty",
+   "a": "Difference-blind rules carry majority norms; liberty needs a secure societal culture (Kymlicka); equality in difference (Parekh, turban); limit: no internal restrictions on women and dissenters (Okin, Barry)",
+   "added_ed": 6
+  }
  ]
 }
