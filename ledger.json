@@ -934,5 +934,119 @@
   "ch": 6,
   "date": "2026-10-22",
   "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "Name Hohfeld's four jural relations and the correlative of each, with one example.",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "How do the will theory and the interest theory of rights differ, and which handles children's rights better?",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "Give Burke's objection to abstract rights and one weakness of the historical theory.",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "What did Marx mean by \"political emancipation\", and why did he think it insufficient?",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "Why, for Dworkin, must external preferences be filtered out, and how do rights do it?",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "task",
+  "key": "I 2026 2a",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "task",
+  "key": "I 2020 2c",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2017 3a",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2015 1a",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2013 4a",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2009 2b",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 7 of 7: Directive decoding)",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "model",
+  "text": "Discuss the doctrine of 'rights as trumps'.",
+  "key": "I 2019 4b",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "model",
+  "text": "Multicultural perspective on rights",
+  "key": "I 2023 1b",
+  "ed": 7,
+  "ch": 7,
+  "date": "2026-10-22",
+  "logged": "2026-10-23"
  }
 ]
