@@ -407,5 +407,97 @@
    "a": "Contrast: Rawls's hypothetical contract and pure procedural justice versus Ambedkar's start from real caste hierarchy and substantive remedies; agreement: both put the worst-off first and see fraternity as part of justice",
    "added_ed": 4
   }
+ ],
+ "05": [
+  {
+   "id": "05-01",
+   "q": "Nozick's 1974 book and the three principles of his entitlement theory",
+   "a": "Anarchy, State, and Utopia: justice in acquisition (with a Lockean proviso), justice in transfer, rectification of injustice",
+   "added_ed": 5
+  },
+  {
+   "id": "05-02",
+   "q": "Nozick's Wilt Chamberlain figures and the lesson he drew",
+   "a": "25 cents a ticket, one million spectators, $250,000; liberty upsets patterns",
+   "added_ed": 5
+  },
+  {
+   "id": "05-03",
+   "q": "Nozick's two classifications of principles of justice and where his theory falls",
+   "a": "Historical versus end-state; patterned versus unpatterned; entitlement theory is historical and unpatterned",
+   "added_ed": 5
+  },
+  {
+   "id": "05-04",
+   "q": "Sandel's 1982 book and his phrase for Rawls's self (with the 1984 essay)",
+   "a": "Liberalism and the Limits of Justice; the 'unencumbered self' ('The Procedural Republic and the Unencumbered Self', 1984)",
+   "added_ed": 5
+  },
+  {
+   "id": "05-05",
+   "q": "MacIntyre's two books on virtue and justice, with years, and three key concepts",
+   "a": "After Virtue (1981); Whose Justice? Which Rationality? (1988); practices, narrative unity of a life, tradition",
+   "added_ed": 5
+  },
+  {
+   "id": "05-06",
+   "q": "Taylor's 1979 essay and its central thesis; his 1992 essay",
+   "a": "'Atomism': the social thesis, autonomy develops only in society; 'The Politics of Recognition'",
+   "added_ed": 5
+  },
+  {
+   "id": "05-07",
+   "q": "Walzer's 1983 book; his distinction between monopoly and dominance; his ideal",
+   "a": "Spheres of Justice; monopoly = one group holds most of a good within a sphere, dominance = a good converts into advantage in other spheres; complex equality",
+   "added_ed": 5
+  },
+  {
+   "id": "05-08",
+   "q": "Sen's 1979 Tanner Lecture and the two concepts it introduced",
+   "a": "'Equality of What?' (published 1980); functionings (beings and doings) and capabilities (real freedom to achieve them)",
+   "added_ed": 5
+  },
+  {
+   "id": "05-09",
+   "q": "Nussbaum's ten central capabilities",
+   "a": "Life; bodily health; bodily integrity; senses, imagination and thought; emotions; practical reason; affiliation; other species; play; control over one's environment",
+   "added_ed": 5
+  },
+  {
+   "id": "05-10",
+   "q": "Okin's 1989 book and Young's five faces of oppression (1990)",
+   "a": "Justice, Gender, and the Family; exploitation, marginalisation, powerlessness, cultural imperialism, violence (Justice and the Politics of Difference)",
+   "added_ed": 5
+  },
+  {
+   "id": "05-11",
+   "q": "Argument: the strongest objection to Nozick's entitlement theory",
+   "a": "Almost all present holdings descend from unjust acquisition (conquest, slavery, caste exclusion), so rectification would itself demand large redistribution; property is a legal creation",
+   "added_ed": 5
+  },
+  {
+   "id": "05-12",
+   "q": "Argument: Sandel's internal critique of the difference principle",
+   "a": "Treating talents as a common asset presupposes a constitutive community, which Rawls's unencumbered self rules out",
+   "added_ed": 5
+  },
+  {
+   "id": "05-13",
+   "q": "Argument: the liberal reply to communitarians",
+   "a": "The veil is a device of representation, not a theory of the self; people can revise inherited ends; communities can oppress (Okin); Rawls's Political Liberalism (1993) absorbed the point",
+   "added_ed": 5
+  },
+  {
+   "id": "05-14",
+   "q": "Argument: why Sen rejects primary goods as the metric",
+   "a": "They are means; people differ in converting them into functionings (disability, pregnancy, climate), so equal goods can mean unequal freedom",
+   "added_ed": 5
+  },
+  {
+   "id": "05-15",
+   "q": "Argument: Fraser's two dimensions of justice and the Indian bivalent case",
+   "a": "Redistribution (economic) and recognition (cultural), standard of parity of participation; caste needs both: reservation and Article 17",
+   "added_ed": 5
+  }
  ]
 }
