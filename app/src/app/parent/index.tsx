@@ -1,6 +1,6 @@
 // Parent area (behind the parent gate, PRD §8): a private, read-only dashboard for each child,
 // and profile management — switch to any profile (the only way out of Kids World into a grown-up
-// profile), add a child, the parent PIN, and a privacy note.
+// profile), add a child, the parent PIN, cloud sync, and a privacy note.
 
 import { router } from 'expo-router';
 import { StyleSheet, View } from 'react-native';
@@ -11,6 +11,7 @@ import { kidProfiles, profileReport, fmtMinutes } from '@/components/kids/logic'
 import { GrownUpGate } from '@/components/kids/ParentGate';
 import { ReportStats, WeekBars } from '@/components/kids/Report';
 import { kidsT } from '@/components/kids/strings';
+import { SyncCard } from '@/components/screens/SyncCard';
 import { Button, colors, Pill } from '@/components/ui';
 import { localDay, newProfileProgress } from '@/lib/progress/engine';
 import type { Profile } from '@/lib/progress/model';
@@ -102,9 +103,12 @@ function ParentDashboard() {
         <RowButton label={state.parentPin ? t.pinChange : t.pinSet} emoji="🔢" onPress={() => router.push('/parent/pin')} />
       </Card>
 
+      <SyncCard lang={lang} />
+
       <SectionTitle>{t.privacyTitle}</SectionTitle>
       <Card style={{ backgroundColor: colors.greenLight, borderColor: colors.greenLight }}>
         <T>🛡️ {t.privacy}</T>
+        <RowButton label={t.privacyPolicy} emoji="📄" onPress={() => router.push('/privacy')} />
       </Card>
 
       <Button label={t.done} onPress={done} />

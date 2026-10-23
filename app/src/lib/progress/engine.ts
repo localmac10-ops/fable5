@@ -76,7 +76,7 @@ export function newProfileProgress(): ProfileProgress {
 }
 
 export function newAppState(): AppState {
-  return { version: 1, profiles: [], activeId: null, progress: {}, parentPin: null };
+  return { version: 1, profiles: [], activeId: null, progress: {}, parentPin: null, deletedIds: [] };
 }
 
 // ---------------------------------------------------------------------------------------------

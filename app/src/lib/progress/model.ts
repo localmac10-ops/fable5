@@ -1,5 +1,5 @@
-// Persisted learner state. Everything lives on the device (no account needed); a later sync
-// layer can upload it. Bump `version` and add a migration in progress/persist.ts (migrate) when the shape changes.
+// Persisted learner state. Everything lives on the device (no account needed); optional cloud
+// sync (lib/sync) uploads it. Bump `version` and add a migration in progress/persist.ts (migrate) when the shape changes.
 
 import type { Course, Lang } from '../types.ts';
 
@@ -75,4 +75,5 @@ export type AppState = {
   activeId: string | null;
   progress: Record<string, ProfileProgress>; // by profile id
   parentPin: string | null; // optional 4-digit PIN; without it the gate uses an arithmetic question
+  deletedIds: string[]; // deleted profile ids, so cloud sync does not bring them back
 };

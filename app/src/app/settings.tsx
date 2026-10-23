@@ -1,13 +1,14 @@
 // Settings for adult profiles: instruction language, romanization, daily goal, problem reports,
-// reset progress (confirmed in the page: alert/confirm do not work in the web preview), about.
+// cloud sync, reset progress (confirmed in the page: alert/confirm do not work in the web preview), about.
 // Kid profiles have their settings behind the parent gate in Kids World.
 
 import Constants from 'expo-constants';
-import { Redirect } from 'expo-router';
+import { Redirect, router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { reportedItem } from '@/components/screens/content';
+import { SyncCard } from '@/components/screens/SyncCard';
 import { Card, H, Muted, Page, Segmented, Splash, TopBar } from '@/components/screens/kit';
 import { goBack } from '@/components/screens/nav';
 import { DAILY_GOAL_OPTIONS, fmt, sT } from '@/components/screens/strings';
@@ -75,6 +76,8 @@ export default function Settings() {
         />
       </Card>
 
+      <SyncCard lang={profile.lang} />
+
       <Card>
         <H size={18}>⚑ {t.reports}</H>
         {reports.length === 0 ? (
@@ -133,6 +136,7 @@ export default function Settings() {
         <H size={18}>🦜 {t.about}</H>
         <T>{t.aboutFree}</T>
         <Muted>{t.privacy}</Muted>
+        <Button label={t.privacyPolicy} tone="plain" onPress={() => router.push('/privacy')} />
         <T bold>{t.licenses}</T>
         <T>• {t.licenseCode}</T>
         <T>• {t.licenseContent}</T>

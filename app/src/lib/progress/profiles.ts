@@ -70,7 +70,7 @@ export function deleteProfile(s: AppState, id: string): AppState {
   const profiles = s.profiles.filter((p) => p.id !== id);
   const { [id]: _gone, ...progress } = s.progress;
   const activeId = s.activeId === id ? (profiles[0]?.id ?? null) : s.activeId;
-  return { ...s, profiles, progress, activeId };
+  return { ...s, profiles, progress, activeId, deletedIds: [...s.deletedIds, id] };
 }
 
 export function isValidPin(pin: string): boolean {

@@ -39,7 +39,7 @@ test('factories: empty progress and app state', () => {
   assert.equal(p.xp, 0);
   assert.deepEqual(p.streak, { current: 0, longest: 0, lastDay: null, freezes: 0 });
   assert.notEqual(newProfileProgress().units, p.units, 'fresh objects each call');
-  assert.deepEqual(newAppState(), { version: 1, profiles: [], activeId: null, progress: {}, parentPin: null });
+  assert.deepEqual(newAppState(), { version: 1, profiles: [], activeId: null, progress: {}, parentPin: null, deletedIds: [] });
 });
 
 // ---------------------------------------------------------------------------------------------

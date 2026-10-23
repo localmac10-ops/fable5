@@ -99,7 +99,8 @@ const en = {
   pinNote: "If you forget the PIN, tap 'Forgot the PIN?' on the lock screen and answer a harder maths question.",
   privacyTitle: 'Privacy',
   privacy:
-    'Everything stays on this device. Shuka has no ads, no tracking and no social features, and only needs a first name or nickname for a child.',
+    'Everything stays on this device unless you turn on cloud sync. Shuka has no ads, no tracking and no social features, and only needs a first name or nickname for a child.',
+  privacyPolicy: 'Privacy policy',
   settings: 'Settings',
   instructionLang: 'Instruction language',
   romanize: 'Show romanization (IAST)',
@@ -229,7 +230,8 @@ const hi: KidsStrings = {
   pinNote: "पिन भूल जाएँ तो लॉक स्क्रीन पर 'पिन भूल गए?' दबाएँ और गणित का एक कठिन प्रश्न हल करें।",
   privacyTitle: 'निजता',
   privacy:
-    'सारा डेटा इसी डिवाइस पर रहता है। शुक में कोई विज्ञापन, ट्रैकिंग या सोशल फ़ीचर नहीं है, और बच्चे के लिए केवल पहला नाम या उपनाम चाहिए।',
+    'जब तक आप क्लाउड सिंक चालू न करें, सारा डेटा इसी डिवाइस पर रहता है। शुक में कोई विज्ञापन, ट्रैकिंग या सोशल फ़ीचर नहीं है, और बच्चे के लिए केवल पहला नाम या उपनाम चाहिए।',
+  privacyPolicy: 'निजता नीति',
   settings: 'सेटिंग्स',
   instructionLang: 'निर्देशों की भाषा',
   romanize: 'रोमन लिपि (IAST) दिखाएँ',

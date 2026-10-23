@@ -189,7 +189,8 @@ export function normalizeState(data: unknown): AppState | null {
   for (const p of profiles) progress[p.id] = normProgress(stored[p.id]);
   const activeId = typeof d.activeId === 'string' && seen.has(d.activeId) ? d.activeId : (profiles[0]?.id ?? null);
   const parentPin = typeof d.parentPin === 'string' && /^\d{4}$/.test(d.parentPin) ? d.parentPin : null;
-  return { version: STATE_VERSION, profiles, activeId, progress, parentPin };
+  const deletedIds = [...new Set(strings(d.deletedIds))].filter((id) => !seen.has(id));
+  return { version: STATE_VERSION, profiles, activeId, progress, parentPin, deletedIds };
 }
 
 export function serialize(s: AppState): string {
