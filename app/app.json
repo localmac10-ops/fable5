@@ -2,7 +2,7 @@
   "expo": {
     "name": "Shuka",
     "slug": "shuka",
-    "version": "0.1.0",
+    "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "scheme": "shuka",
@@ -11,8 +11,16 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "io.github.localmac10ops.shuka",
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ],
       "adaptiveIcon": {
-        "backgroundColor": "#E8F6EE",
+        "backgroundColor": "#F9C74F",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -21,8 +29,23 @@
     },
     "web": {
       "output": "single",
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Shuka · शुकः",
+      "shortName": "Shuka",
+      "description": "Learn Sanskrit free: a nonprofit, Duolingo-style course for grown-ups and kids, in English and Hindi.",
+      "themeColor": "#1F9D63",
+      "backgroundColor": "#FFFFFF",
+      "lang": "en"
     },
-    "plugins": [["expo-router", { "asyncRoutes": false }], "expo-font"]
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": false
+        }
+      ],
+      "expo-font"
+    ],
+    "description": "Learn Sanskrit free: a nonprofit, Duolingo-style course for grown-ups and kids, in English and Hindi."
   }
 }
