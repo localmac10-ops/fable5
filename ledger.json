@@ -1048,5 +1048,261 @@
   "ch": 7,
   "date": "2026-10-22",
   "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "Give Donnelly's definition of human rights and explain his \"possession paradox\".",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "Name three ways in which the \"generations\" scheme misdescribes the history or nature of human rights.",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "What did the American Anthropological Association argue in 1947, and what is Donnelly's distinction between weak and strong relativism?",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "How did Sen answer the \"Asian values\" argument? Give two historical examples he used.",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "check",
+  "text": "Describe the boomerang pattern and the spiral model of human rights change.",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Who defined politics as the authoritative allocation of values for a society, and in which book and year? Who then gave behaviouralism its eight \"intellectual foundation stones\", and which one keeps values apart from facts? 01-01 · 01-02",
+  "cards": [
+   "01-01",
+   "01-02"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Who announced in 1956 that political philosophy was \"for the moment, anyway\" dead, and in the introduction to which collection? Which two articles of 1951 and 1953, by whom, explained the decline, and what did the 1951 article blame? 01-03 · 01-05 · 01-06",
+  "cards": [
+   "01-03",
+   "01-05",
+   "01-06"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Which essay, by whom, in which years (French and English), answered that political theory survives as long as people disagree about ends? Which 1969 address, in which journal and month, launched post-behaviouralism, and with which two watchwords? 01-07 · 01-04",
+  "cards": [
+   "01-07",
+   "01-04"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the two kinds of input, the output and the loop in Easton's model, and the Chicago-school pioneers whose books of 1925 and 1936 began behaviouralism. 01-08 · 01-09",
+  "cards": [
+   "01-08",
+   "01-09"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Who called behaviouralism \"a successful protest\" and in which journal, issue and year? Who had attacked it two years earlier, and in which book? To whom does UPSC 2014 attribute \"an arduous calling\", and which article of his appeared in 1960? 01-10 · 01-11",
+  "cards": [
+   "01-10",
+   "01-11"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Who drafted \"The Personal Is Political\", in which year, and where was it published? Which two authors named three new institutionalisms in 1996, and which three? 01-12 · 01-13",
+  "cards": [
+   "01-12",
+   "01-13"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Which 1937 essay founded critical theory and who wrote it? Which 1979 book defined the postmodern as incredulity towards metanarratives? Who wrote \"The Poverty of Indian Political Theory\", and which 1986 book called nationalist thought \"derivative\"? 01-14 · 01-15 · 01-16",
+  "cards": [
+   "01-14",
+   "01-15",
+   "01-16"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Which school's methods survived the decline of behaviouralism, and which leader's address of which year kept them while demanding relevance? Which method, whose, bridges norms and facts, and what declined in the 1950s if not political theory itself? 01-17 · 01-18 · 01-19",
+  "cards": [
+   "01-17",
+   "01-18",
+   "01-19"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "In which months and years were India's farm laws passed and repealed, and which parts of which thinker's model do they illustrate? Which 1984 authors define institutions as rules shaping behaviour, and which Indian law shows it? 01-20 · 01-21",
+  "cards": [
+   "01-20",
+   "01-21"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Nozick's *Anarchy, State, and \\_\\_\\_\\_\\_\\_\\_\\_* (1974) rests justice on acquisition, \\_\\_\\_\\_\\_\\_\\_\\_ and rectification; his Wilt Chamberlain earns \\_\\_\\_\\_ cents from each of one \\_\\_\\_\\_\\_\\_\\_\\_ fans, and liberty upsets \\_\\_\\_\\_\\_\\_\\_\\_. His theory is historical and \\_\\_\\_\\_\\_\\_\\_\\_. 05-01 · 05-02 · 05-03",
+  "cards": [
+   "05-01",
+   "05-02",
+   "05-03"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Sandel's 1982 book is *Liberalism and the \\_\\_\\_\\_\\_\\_\\_\\_ of Justice*, and its self is \\_\\_\\_\\_\\_\\_\\_\\_; MacIntyre's *After \\_\\_\\_\\_\\_\\_\\_\\_* (1981) relies on practices, narrative and \\_\\_\\_\\_\\_\\_\\_\\_; Taylor's 1979 essay \"\\_\\_\\_\\_\\_\\_\\_\\_\" gives the social thesis. 05-04 · 05-05 · 05-06",
+  "cards": [
+   "05-04",
+   "05-05",
+   "05-06"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "recall",
+  "text": "Walzer (1983) separates monopoly within a sphere from \\_\\_\\_\\_\\_\\_\\_\\_ across spheres and seeks \\_\\_\\_\\_\\_\\_\\_\\_ equality. Sen's 1979 lecture \"Equality of \\_\\_\\_\\_\\_\\_\\_\\_?\" set capabilities against goods, and Nussbaum's list begins with life, bodily \\_\\_\\_\\_\\_\\_\\_\\_ and bodily \\_\\_\\_\\_\\_\\_\\_\\_ and ends with control over one's \\_\\_\\_\\_\\_\\_\\_\\_. 05-07 · 05-08 · 05-09",
+  "cards": [
+   "05-07",
+   "05-08",
+   "05-09"
+  ],
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "task",
+  "key": "I 2024 3a",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "task",
+  "key": "I 2016 3c",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2022 1b",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2013 3a",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2010 4b",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 1 of 7: Openings and closings)",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "model",
+  "text": "What do you understand by three generations of Human Rights?",
+  "key": "I 2018 3a",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
+ },
+ {
+  "kind": "model",
+  "text": "Can there be universal conception of human rights? Give your arguments.",
+  "key": "I 2021 2c",
+  "ed": 8,
+  "ch": 8,
+  "date": "2026-10-23",
+  "logged": "2026-10-23"
  }
 ]
