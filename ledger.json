@@ -447,5 +447,87 @@
   "ch": 3,
   "date": "2026-10-21",
   "logged": "2026-10-21"
+ },
+ {
+  "kind": "check",
+  "text": "State Plato's definition of justice in the *Republic* and the three definitions he rejects before reaching it.",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "check",
+  "text": "Distinguish Aristotle's distributive and corrective justice, naming the kind of proportion each follows.",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "check",
+  "text": "What are Hume's circumstances of justice, and how does Rawls use them?",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "check",
+  "text": "Give Rawls's two principles in their 1971 final form and explain the lexical order 1, 2b, 2a.",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "check",
+  "text": "How does an overlapping consensus differ from a modus vivendi, and why did Rawls need the idea?",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "task",
+  "key": "I 2013 1b",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "task",
+  "key": "I 2017 2a",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 4 of 7: Compare)",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "model",
+  "text": "How has Rawls enriched the idea of justice in liberalism?",
+  "key": "I 2021 2a",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
+ },
+ {
+  "kind": "model",
+  "text": "'Difference Principle' in Rawls' Theory of Justice",
+  "key": "I 2015 1c",
+  "ed": 4,
+  "ch": 4,
+  "date": "2026-10-21",
+  "logged": "2026-10-22"
  }
 ]
