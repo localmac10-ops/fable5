@@ -121,3 +121,5 @@ Fresh scheduled sessions cannot reach the repo. The recurring task "PSIR book: s
 - Run `python3 state.py next --due` and repeat sections 1-5 until it prints wait_until, so a missed slot is caught up in order rather than skipped.
 - Drive uploads by file reference work only from /home/user (not /mnt/project-files): copy the drive_html.py output to /home/user/psir-upload/ first.
 - Hand the PDF to the user by copying it to /mnt/project-files/psir-book/ and attaching it to the thread reply (this replaces SendUserFile).
+- If a step fails (clone, push, build, Drive upload or read-back), retry it once before reporting a stop; report the stop in one line only if the retry also fails.
+- Backup: if the thread's session is gone, the recurring task starts a fresh session on the same task (fable5 is a default repo of the project), which follows this section from the first bullet.
