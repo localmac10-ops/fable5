@@ -1,8 +1,9 @@
 """Re-date the programme after the pause (user choice, 17 Dec 2026: 2 chapters a day).
 
 Keeps rows 1-9 (already written) exactly as they are, then rebuilds every later row:
-- Chapters 10-85 at 06:00 and 21:00 IST from Fri 18 Dec 2026 (on Sundays at 06:00 and 13:30,
-  with the weekly revision of that week's chapters at 21:00).
+- Chapters 10-85 at 06:00 and 21:00 IST from Fri 18 Dec 2026, with the weekly revision of that
+  week's chapters on Sundays at 21:15. Current affairs and monthly tests are also at 21:15, so every
+  item falls due at one of the two daily runs (05:20 and 20:20 IST).
 - Then the 4 core mock papers and the core audit, two a day.
 - Then revision cycles to Aug 2027 with the original phase rules (daily sheets to 17 Feb, Mon/Wed/Fri
   sheets to Prelims on 23 May, daily sheets after), full mocks, audits on 17 Feb, 23 May and 15 Aug,
@@ -41,14 +42,14 @@ CH_KEYS = ("ch", "sec", "title", "pyq_tags", "pyq_kw")
 d = dt.date(2026, 12, 18); nextch = 10; week = []
 while nextch <= 85:
     sunday = d.weekday() == 6
-    for slot in (("06:00", "13:30") if sunday else ("06:00", "21:00")):
+    for slot in ("06:00", "21:00"):
         if nextch > 85: break
         c = chrow[nextch]; add(d, slot, "ch", **{k: c[k] for k in CH_KEYS}); week.append(nextch); nextch += 1
     if sunday or nextch > 85:
         if nextch > 85 and not sunday:
             pass
         first = 1 if not any(r["kind"] == "rev" for r in rows) else week[0]
-        add(d, "21:00" if sunday else "13:30", "rev", chapters=list(range(first, week[-1] + 1)),
+        add(d, "21:15", "rev", chapters=list(range(first, week[-1] + 1)),
             title=f"Weekly revision: chapters {first:02d}–{week[-1]:02d}")
         week = []
     d += dt.timedelta(days=1)
@@ -91,9 +92,9 @@ while d <= last:
 for y, m in [(2027, 1), (2027, 2), (2027, 3), (2027, 4), (2027, 5), (2027, 6), (2027, 7), (2027, 8)]:
     dd = dt.date(y, m, 1); month = (dd - dt.timedelta(days=1)).strftime("%B %Y")
     if (y, m) == (2027, 1): month = "November and December 2026"
-    add(dd, "13:30", "ca", month=month, title=f"PSIR current affairs: {month}")
+    add(dd, "21:15", "ca", month=month, title=f"PSIR current affairs: {month}")
 for i, (y, m) in enumerate([(2027, 1), (2027, 2), (2027, 3), (2027, 4), (2027, 5), (2027, 6), (2027, 7), (2027, 8)], 1):
-    add(dt.date(y, m, 15), "18:00", "mt", title=f"Monthly cumulative test {i}: all chapters to date")
+    add(dt.date(y, m, 15), "21:15", "mt", title=f"Monthly cumulative test {i}: all chapters to date")
 
 rows.sort(key=lambda r: r["slot_utc"])
 assert len({r["slot_utc"] for r in rows}) == len(rows), "two rows in one slot"
