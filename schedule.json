@@ -1,7 +1,7 @@
 {
  "title": "PSIR Optional — The Complete Book",
  "started": "2026-10-20",
- "rebuilt": "2026-10-20 (fresh build from zero, user choice)",
+ "rebuilt": "2026-10-20 (fresh build from zero, user choice); re-dated 17 Dec 2026 after pause: 2 chapters a day from 18 Dec (user choice)",
  "mains_from": "2027-08-20",
  "rows": [
   {
@@ -150,11 +150,11 @@
   },
   {
    "ed": 10,
-   "date": "2026-10-23",
+   "date": "2026-12-18",
    "day": "Fri",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-10-23T15:30Z",
-   "send_later_at": "2026-10-23T14:50:00Z",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-18T00:30Z",
+   "send_later_at": "2026-12-17T23:50:00Z",
    "kind": "ch",
    "ch": 10,
    "sec": "1A",
@@ -166,11 +166,11 @@
   },
   {
    "ed": 11,
-   "date": "2026-10-24",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-10-24T00:30Z",
-   "send_later_at": "2026-10-23T23:50:00Z",
+   "date": "2026-12-18",
+   "day": "Fri",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-18T15:30Z",
+   "send_later_at": "2026-12-18T14:50:00Z",
    "kind": "ch",
    "ch": 11,
    "sec": "1A",
@@ -182,11 +182,11 @@
   },
   {
    "ed": 12,
-   "date": "2026-10-24",
+   "date": "2026-12-19",
    "day": "Sat",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-10-24T08:00Z",
-   "send_later_at": "2026-10-24T07:20:00Z",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-19T00:30Z",
+   "send_later_at": "2026-12-18T23:50:00Z",
    "kind": "ch",
    "ch": 12,
    "sec": "1A",
@@ -198,11 +198,11 @@
   },
   {
    "ed": 13,
-   "date": "2026-10-24",
+   "date": "2026-12-19",
    "day": "Sat",
    "slot_ist": "21:00",
-   "slot_utc": "2026-10-24T15:30Z",
-   "send_later_at": "2026-10-24T14:50:00Z",
+   "slot_utc": "2026-12-19T15:30Z",
+   "send_later_at": "2026-12-19T14:50:00Z",
    "kind": "ch",
    "ch": 13,
    "sec": "1A",
@@ -214,11 +214,11 @@
   },
   {
    "ed": 14,
-   "date": "2026-10-25",
+   "date": "2026-12-20",
    "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2026-10-25T00:30Z",
-   "send_later_at": "2026-10-24T23:50:00Z",
+   "slot_utc": "2026-12-20T00:30Z",
+   "send_later_at": "2026-12-19T23:50:00Z",
    "kind": "ch",
    "ch": 14,
    "sec": "1A",
@@ -230,11 +230,11 @@
   },
   {
    "ed": 15,
-   "date": "2026-10-25",
+   "date": "2026-12-20",
    "day": "Sun",
    "slot_ist": "13:30",
-   "slot_utc": "2026-10-25T08:00Z",
-   "send_later_at": "2026-10-25T07:20:00Z",
+   "slot_utc": "2026-12-20T08:00Z",
+   "send_later_at": "2026-12-20T07:20:00Z",
    "kind": "ch",
    "ch": 15,
    "sec": "1A",
@@ -246,13 +246,12 @@
   },
   {
    "ed": 16,
-   "date": "2026-10-25",
+   "date": "2026-12-20",
    "day": "Sun",
    "slot_ist": "21:00",
-   "slot_utc": "2026-10-25T15:30Z",
-   "send_later_at": "2026-10-25T14:50:00Z",
+   "slot_utc": "2026-12-20T15:30Z",
+   "send_later_at": "2026-12-20T14:50:00Z",
    "kind": "rev",
-   "title": "Weekly revision: chapters 01–15",
    "chapters": [
     1,
     2,
@@ -269,15 +268,16 @@
     13,
     14,
     15
-   ]
+   ],
+   "title": "Weekly revision: chapters 01–15"
   },
   {
    "ed": 17,
-   "date": "2026-10-26",
+   "date": "2026-12-21",
    "day": "Mon",
    "slot_ist": "06:00",
-   "slot_utc": "2026-10-26T00:30Z",
-   "send_later_at": "2026-10-25T23:50:00Z",
+   "slot_utc": "2026-12-21T00:30Z",
+   "send_later_at": "2026-12-20T23:50:00Z",
    "kind": "ch",
    "ch": 16,
    "sec": "1A",
@@ -289,11 +289,11 @@
   },
   {
    "ed": 18,
-   "date": "2026-10-26",
+   "date": "2026-12-21",
    "day": "Mon",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-10-26T08:00Z",
-   "send_later_at": "2026-10-26T07:20:00Z",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-21T15:30Z",
+   "send_later_at": "2026-12-21T14:50:00Z",
    "kind": "ch",
    "ch": 17,
    "sec": "1A",
@@ -305,11 +305,11 @@
   },
   {
    "ed": 19,
-   "date": "2026-10-26",
-   "day": "Mon",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-10-26T15:30Z",
-   "send_later_at": "2026-10-26T14:50:00Z",
+   "date": "2026-12-22",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-22T00:30Z",
+   "send_later_at": "2026-12-21T23:50:00Z",
    "kind": "ch",
    "ch": 18,
    "sec": "1A",
@@ -321,11 +321,11 @@
   },
   {
    "ed": 20,
-   "date": "2026-10-27",
+   "date": "2026-12-22",
    "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-10-27T00:30Z",
-   "send_later_at": "2026-10-26T23:50:00Z",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-22T15:30Z",
+   "send_later_at": "2026-12-22T14:50:00Z",
    "kind": "ch",
    "ch": 19,
    "sec": "1A",
@@ -337,11 +337,11 @@
   },
   {
    "ed": 21,
-   "date": "2026-10-27",
-   "day": "Tue",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-10-27T08:00Z",
-   "send_later_at": "2026-10-27T07:20:00Z",
+   "date": "2026-12-23",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-23T00:30Z",
+   "send_later_at": "2026-12-22T23:50:00Z",
    "kind": "ch",
    "ch": 20,
    "sec": "1A",
@@ -353,11 +353,11 @@
   },
   {
    "ed": 22,
-   "date": "2026-10-27",
-   "day": "Tue",
+   "date": "2026-12-23",
+   "day": "Wed",
    "slot_ist": "21:00",
-   "slot_utc": "2026-10-27T15:30Z",
-   "send_later_at": "2026-10-27T14:50:00Z",
+   "slot_utc": "2026-12-23T15:30Z",
+   "send_later_at": "2026-12-23T14:50:00Z",
    "kind": "ch",
    "ch": 21,
    "sec": "1A",
@@ -369,11 +369,11 @@
   },
   {
    "ed": 23,
-   "date": "2026-10-28",
-   "day": "Wed",
+   "date": "2026-12-24",
+   "day": "Thu",
    "slot_ist": "06:00",
-   "slot_utc": "2026-10-28T00:30Z",
-   "send_later_at": "2026-10-27T23:50:00Z",
+   "slot_utc": "2026-12-24T00:30Z",
+   "send_later_at": "2026-12-23T23:50:00Z",
    "kind": "ch",
    "ch": 22,
    "sec": "1A",
@@ -385,11 +385,11 @@
   },
   {
    "ed": 24,
-   "date": "2026-10-28",
-   "day": "Wed",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-10-28T08:00Z",
-   "send_later_at": "2026-10-28T07:20:00Z",
+   "date": "2026-12-24",
+   "day": "Thu",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-24T15:30Z",
+   "send_later_at": "2026-12-24T14:50:00Z",
    "kind": "ch",
    "ch": 23,
    "sec": "1A",
@@ -401,11 +401,11 @@
   },
   {
    "ed": 25,
-   "date": "2026-10-28",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-10-28T15:30Z",
-   "send_later_at": "2026-10-28T14:50:00Z",
+   "date": "2026-12-25",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-25T00:30Z",
+   "send_later_at": "2026-12-24T23:50:00Z",
    "kind": "ch",
    "ch": 24,
    "sec": "1A",
@@ -417,11 +417,11 @@
   },
   {
    "ed": 26,
-   "date": "2026-10-29",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-10-29T00:30Z",
-   "send_later_at": "2026-10-28T23:50:00Z",
+   "date": "2026-12-25",
+   "day": "Fri",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-25T15:30Z",
+   "send_later_at": "2026-12-25T14:50:00Z",
    "kind": "ch",
    "ch": 25,
    "sec": "1A",
@@ -433,11 +433,11 @@
   },
   {
    "ed": 27,
-   "date": "2026-10-29",
-   "day": "Thu",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-10-29T08:00Z",
-   "send_later_at": "2026-10-29T07:20:00Z",
+   "date": "2026-12-26",
+   "day": "Sat",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-26T00:30Z",
+   "send_later_at": "2026-12-25T23:50:00Z",
    "kind": "ch",
    "ch": 26,
    "sec": "1A",
@@ -449,11 +449,11 @@
   },
   {
    "ed": 28,
-   "date": "2026-10-29",
-   "day": "Thu",
+   "date": "2026-12-26",
+   "day": "Sat",
    "slot_ist": "21:00",
-   "slot_utc": "2026-10-29T15:30Z",
-   "send_later_at": "2026-10-29T14:50:00Z",
+   "slot_utc": "2026-12-26T15:30Z",
+   "send_later_at": "2026-12-26T14:50:00Z",
    "kind": "ch",
    "ch": 27,
    "sec": "1A",
@@ -465,11 +465,11 @@
   },
   {
    "ed": 29,
-   "date": "2026-10-30",
-   "day": "Fri",
+   "date": "2026-12-27",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2026-10-30T00:30Z",
-   "send_later_at": "2026-10-29T23:50:00Z",
+   "slot_utc": "2026-12-27T00:30Z",
+   "send_later_at": "2026-12-26T23:50:00Z",
    "kind": "ch",
    "ch": 28,
    "sec": "1A",
@@ -481,11 +481,11 @@
   },
   {
    "ed": 30,
-   "date": "2026-10-30",
-   "day": "Fri",
+   "date": "2026-12-27",
+   "day": "Sun",
    "slot_ist": "13:30",
-   "slot_utc": "2026-10-30T08:00Z",
-   "send_later_at": "2026-10-30T07:20:00Z",
+   "slot_utc": "2026-12-27T08:00Z",
+   "send_later_at": "2026-12-27T07:20:00Z",
    "kind": "ch",
    "ch": 29,
    "sec": "1A",
@@ -497,109 +497,12 @@
   },
   {
    "ed": 31,
-   "date": "2026-10-30",
-   "day": "Fri",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-10-30T15:30Z",
-   "send_later_at": "2026-10-30T14:50:00Z",
-   "kind": "ch",
-   "ch": 30,
-   "sec": "1A",
-   "title": "Hobbes",
-   "pyq_tags": [
-    "10 WPT – Hobbes"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 32,
-   "date": "2026-10-31",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-10-31T00:30Z",
-   "send_later_at": "2026-10-30T23:50:00Z",
-   "kind": "ch",
-   "ch": 31,
-   "sec": "1A",
-   "title": "Locke",
-   "pyq_tags": [
-    "10 WPT – Locke"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 33,
-   "date": "2026-10-31",
-   "day": "Sat",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-10-31T08:00Z",
-   "send_later_at": "2026-10-31T07:20:00Z",
-   "kind": "ch",
-   "ch": 32,
-   "sec": "1A",
-   "title": "John Stuart Mill",
-   "pyq_tags": [
-    "10 WPT – J.S. Mill"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 34,
-   "date": "2026-10-31",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-10-31T15:30Z",
-   "send_later_at": "2026-10-31T14:50:00Z",
-   "kind": "ch",
-   "ch": 33,
-   "sec": "1A",
-   "title": "Karl Marx",
-   "pyq_tags": [
-    "10 WPT – Marx"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 35,
-   "date": "2026-11-01",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-01T00:30Z",
-   "send_later_at": "2026-10-31T23:50:00Z",
-   "kind": "ch",
-   "ch": 34,
-   "sec": "1A",
-   "title": "Antonio Gramsci",
-   "pyq_tags": [
-    "10 WPT – Gramsci"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 36,
-   "date": "2026-11-01",
-   "day": "Sun",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-01T08:00Z",
-   "send_later_at": "2026-11-01T07:20:00Z",
-   "kind": "ch",
-   "ch": 35,
-   "sec": "1A",
-   "title": "Hannah Arendt",
-   "pyq_tags": [
-    "10 WPT – Arendt"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 37,
-   "date": "2026-11-01",
+   "date": "2026-12-27",
    "day": "Sun",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-01T15:30Z",
-   "send_later_at": "2026-11-01T14:50:00Z",
+   "slot_utc": "2026-12-27T15:30Z",
+   "send_later_at": "2026-12-27T14:50:00Z",
    "kind": "rev",
-   "title": "Weekly revision: chapters 16–35",
    "chapters": [
     16,
     17,
@@ -614,22 +517,113 @@
     26,
     27,
     28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35
-   ]
+    29
+   ],
+   "title": "Weekly revision: chapters 16–29"
+  },
+  {
+   "ed": 32,
+   "date": "2026-12-28",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-28T00:30Z",
+   "send_later_at": "2026-12-27T23:50:00Z",
+   "kind": "ch",
+   "ch": 30,
+   "sec": "1A",
+   "title": "Hobbes",
+   "pyq_tags": [
+    "10 WPT – Hobbes"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 33,
+   "date": "2026-12-28",
+   "day": "Mon",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-28T15:30Z",
+   "send_later_at": "2026-12-28T14:50:00Z",
+   "kind": "ch",
+   "ch": 31,
+   "sec": "1A",
+   "title": "Locke",
+   "pyq_tags": [
+    "10 WPT – Locke"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 34,
+   "date": "2026-12-29",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-29T00:30Z",
+   "send_later_at": "2026-12-28T23:50:00Z",
+   "kind": "ch",
+   "ch": 32,
+   "sec": "1A",
+   "title": "John Stuart Mill",
+   "pyq_tags": [
+    "10 WPT – J.S. Mill"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 35,
+   "date": "2026-12-29",
+   "day": "Tue",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-29T15:30Z",
+   "send_later_at": "2026-12-29T14:50:00Z",
+   "kind": "ch",
+   "ch": 33,
+   "sec": "1A",
+   "title": "Karl Marx",
+   "pyq_tags": [
+    "10 WPT – Marx"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 36,
+   "date": "2026-12-30",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2026-12-30T00:30Z",
+   "send_later_at": "2026-12-29T23:50:00Z",
+   "kind": "ch",
+   "ch": 34,
+   "sec": "1A",
+   "title": "Antonio Gramsci",
+   "pyq_tags": [
+    "10 WPT – Gramsci"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 37,
+   "date": "2026-12-30",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-30T15:30Z",
+   "send_later_at": "2026-12-30T14:50:00Z",
+   "kind": "ch",
+   "ch": 35,
+   "sec": "1A",
+   "title": "Hannah Arendt",
+   "pyq_tags": [
+    "10 WPT – Arendt"
+   ],
+   "pyq_kw": null
   },
   {
    "ed": 38,
-   "date": "2026-11-02",
-   "day": "Mon",
+   "date": "2026-12-31",
+   "day": "Thu",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-02T00:30Z",
-   "send_later_at": "2026-11-01T23:50:00Z",
+   "slot_utc": "2026-12-31T00:30Z",
+   "send_later_at": "2026-12-30T23:50:00Z",
    "kind": "ch",
    "ch": 36,
    "sec": "1B",
@@ -641,11 +635,11 @@
   },
   {
    "ed": 39,
-   "date": "2026-11-02",
-   "day": "Mon",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-02T08:00Z",
-   "send_later_at": "2026-11-02T07:20:00Z",
+   "date": "2026-12-31",
+   "day": "Thu",
+   "slot_ist": "21:00",
+   "slot_utc": "2026-12-31T15:30Z",
+   "send_later_at": "2026-12-31T14:50:00Z",
    "kind": "ch",
    "ch": 37,
    "sec": "1B",
@@ -657,11 +651,11 @@
   },
   {
    "ed": 40,
-   "date": "2026-11-02",
-   "day": "Mon",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-02T15:30Z",
-   "send_later_at": "2026-11-02T14:50:00Z",
+   "date": "2027-01-01",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-01T00:30Z",
+   "send_later_at": "2026-12-31T23:50:00Z",
    "kind": "ch",
    "ch": 38,
    "sec": "1B",
@@ -673,11 +667,22 @@
   },
   {
    "ed": 41,
-   "date": "2026-11-03",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-03T00:30Z",
-   "send_later_at": "2026-11-02T23:50:00Z",
+   "date": "2027-01-01",
+   "day": "Fri",
+   "slot_ist": "13:30",
+   "slot_utc": "2027-01-01T08:00Z",
+   "send_later_at": "2027-01-01T07:20:00Z",
+   "kind": "ca",
+   "month": "November and December 2026",
+   "title": "PSIR current affairs: November and December 2026"
+  },
+  {
+   "ed": 42,
+   "date": "2027-01-01",
+   "day": "Fri",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-01T15:30Z",
+   "send_later_at": "2027-01-01T14:50:00Z",
    "kind": "ch",
    "ch": 39,
    "sec": "1B",
@@ -689,12 +694,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 42,
-   "date": "2026-11-03",
-   "day": "Tue",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-03T08:00Z",
-   "send_later_at": "2026-11-03T07:20:00Z",
+   "ed": 43,
+   "date": "2027-01-02",
+   "day": "Sat",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-02T00:30Z",
+   "send_later_at": "2027-01-01T23:50:00Z",
    "kind": "ch",
    "ch": 40,
    "sec": "1B",
@@ -706,12 +711,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 43,
-   "date": "2026-11-03",
-   "day": "Tue",
+   "ed": 44,
+   "date": "2027-01-02",
+   "day": "Sat",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-03T15:30Z",
-   "send_later_at": "2026-11-03T14:50:00Z",
+   "slot_utc": "2027-01-02T15:30Z",
+   "send_later_at": "2027-01-02T14:50:00Z",
    "kind": "ch",
    "ch": 41,
    "sec": "1B",
@@ -722,12 +727,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 44,
-   "date": "2026-11-04",
-   "day": "Wed",
+   "ed": 45,
+   "date": "2027-01-03",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-04T00:30Z",
-   "send_later_at": "2026-11-03T23:50:00Z",
+   "slot_utc": "2027-01-03T00:30Z",
+   "send_later_at": "2027-01-02T23:50:00Z",
    "kind": "ch",
    "ch": 42,
    "sec": "1B",
@@ -738,12 +743,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 45,
-   "date": "2026-11-04",
-   "day": "Wed",
+   "ed": 46,
+   "date": "2027-01-03",
+   "day": "Sun",
    "slot_ist": "13:30",
-   "slot_utc": "2026-11-04T08:00Z",
-   "send_later_at": "2026-11-04T07:20:00Z",
+   "slot_utc": "2027-01-03T08:00Z",
+   "send_later_at": "2027-01-03T07:20:00Z",
    "kind": "ch",
    "ch": 43,
    "sec": "1B",
@@ -754,22 +759,38 @@
    "pyq_kw": null
   },
   {
-   "ed": 46,
-   "date": "2026-11-04",
-   "day": "Wed",
-   "slot_ist": "18:00",
-   "slot_utc": "2026-11-04T12:30Z",
-   "send_later_at": "2026-11-04T11:50:00Z",
-   "kind": "mt",
-   "title": "Monthly cumulative test 1: all chapters to date"
+   "ed": 47,
+   "date": "2027-01-03",
+   "day": "Sun",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-03T15:30Z",
+   "send_later_at": "2027-01-03T14:50:00Z",
+   "kind": "rev",
+   "chapters": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ],
+   "title": "Weekly revision: chapters 30–43"
   },
   {
-   "ed": 47,
-   "date": "2026-11-04",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-04T15:30Z",
-   "send_later_at": "2026-11-04T14:50:00Z",
+   "ed": 48,
+   "date": "2027-01-04",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-04T00:30Z",
+   "send_later_at": "2027-01-03T23:50:00Z",
    "kind": "ch",
    "ch": 44,
    "sec": "1B",
@@ -780,12 +801,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 48,
-   "date": "2026-11-05",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-05T00:30Z",
-   "send_later_at": "2026-11-04T23:50:00Z",
+   "ed": 49,
+   "date": "2027-01-04",
+   "day": "Mon",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-04T15:30Z",
+   "send_later_at": "2027-01-04T14:50:00Z",
    "kind": "ch",
    "ch": 45,
    "sec": "1B",
@@ -798,12 +819,12 @@
    "pyq_kw": "(?i)Governor|Chief Minister|High Court|State [Ll]egislat|Legislative Council"
   },
   {
-   "ed": 49,
-   "date": "2026-11-05",
-   "day": "Thu",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-05T08:00Z",
-   "send_later_at": "2026-11-05T07:20:00Z",
+   "ed": 50,
+   "date": "2027-01-05",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-05T00:30Z",
+   "send_later_at": "2027-01-04T23:50:00Z",
    "kind": "ch",
    "ch": 46,
    "sec": "1B",
@@ -814,12 +835,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 50,
-   "date": "2026-11-05",
-   "day": "Thu",
+   "ed": 51,
+   "date": "2027-01-05",
+   "day": "Tue",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-05T15:30Z",
-   "send_later_at": "2026-11-05T14:50:00Z",
+   "slot_utc": "2027-01-05T15:30Z",
+   "send_later_at": "2027-01-05T14:50:00Z",
    "kind": "ch",
    "ch": 47,
    "sec": "1B",
@@ -830,12 +851,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 51,
-   "date": "2026-11-06",
-   "day": "Fri",
+   "ed": 52,
+   "date": "2027-01-06",
+   "day": "Wed",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-06T00:30Z",
-   "send_later_at": "2026-11-05T23:50:00Z",
+   "slot_utc": "2027-01-06T00:30Z",
+   "send_later_at": "2027-01-05T23:50:00Z",
    "kind": "ch",
    "ch": 48,
    "sec": "1B",
@@ -846,12 +867,12 @@
    "pyq_kw": "(?i)Scheduled|Women|Human Rights|NHRC|Minorit|Backward|NCW|NCSC|NCST"
   },
   {
-   "ed": 52,
-   "date": "2026-11-06",
-   "day": "Fri",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-06T08:00Z",
-   "send_later_at": "2026-11-06T07:20:00Z",
+   "ed": 53,
+   "date": "2027-01-06",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-06T15:30Z",
+   "send_later_at": "2027-01-06T14:50:00Z",
    "kind": "ch",
    "ch": 49,
    "sec": "1B",
@@ -862,12 +883,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 53,
-   "date": "2026-11-06",
-   "day": "Fri",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-06T15:30Z",
-   "send_later_at": "2026-11-06T14:50:00Z",
+   "ed": 54,
+   "date": "2027-01-07",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-07T00:30Z",
+   "send_later_at": "2027-01-06T23:50:00Z",
    "kind": "ch",
    "ch": 50,
    "sec": "1B",
@@ -878,12 +899,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 54,
-   "date": "2026-11-07",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-07T00:30Z",
-   "send_later_at": "2026-11-06T23:50:00Z",
+   "ed": 55,
+   "date": "2027-01-07",
+   "day": "Thu",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-07T15:30Z",
+   "send_later_at": "2027-01-07T14:50:00Z",
    "kind": "ch",
    "ch": 51,
    "sec": "1B",
@@ -894,12 +915,12 @@
    "pyq_kw": "(?i)Green Revolution|[Ll]and|[Aa]grar|[Aa]gricultur|[Ll]iberali|[Rr]eform"
   },
   {
-   "ed": 55,
-   "date": "2026-11-07",
-   "day": "Sat",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-07T08:00Z",
-   "send_later_at": "2026-11-07T07:20:00Z",
+   "ed": 56,
+   "date": "2027-01-08",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-08T00:30Z",
+   "send_later_at": "2027-01-07T23:50:00Z",
    "kind": "ch",
    "ch": 52,
    "sec": "1B",
@@ -910,12 +931,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 56,
-   "date": "2026-11-07",
-   "day": "Sat",
+   "ed": 57,
+   "date": "2027-01-08",
+   "day": "Fri",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-07T15:30Z",
-   "send_later_at": "2026-11-07T14:50:00Z",
+   "slot_utc": "2027-01-08T15:30Z",
+   "send_later_at": "2027-01-08T14:50:00Z",
    "kind": "ch",
    "ch": 53,
    "sec": "1B",
@@ -926,12 +947,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 57,
-   "date": "2026-11-08",
-   "day": "Sun",
+   "ed": 58,
+   "date": "2027-01-09",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-08T00:30Z",
-   "send_later_at": "2026-11-07T23:50:00Z",
+   "slot_utc": "2027-01-09T00:30Z",
+   "send_later_at": "2027-01-08T23:50:00Z",
    "kind": "ch",
    "ch": 54,
    "sec": "1B",
@@ -944,12 +965,12 @@
    "pyq_kw": "(?i)legislators|pressure groups?|electoral behaviour|voting behaviour|subvention|electoral process"
   },
   {
-   "ed": 58,
-   "date": "2026-11-08",
-   "day": "Sun",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-08T08:00Z",
-   "send_later_at": "2026-11-08T07:20:00Z",
+   "ed": 59,
+   "date": "2027-01-09",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-09T15:30Z",
+   "send_later_at": "2027-01-09T14:50:00Z",
    "kind": "ch",
    "ch": 55,
    "sec": "1B",
@@ -960,44 +981,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 59,
-   "date": "2026-11-08",
-   "day": "Sun",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-08T15:30Z",
-   "send_later_at": "2026-11-08T14:50:00Z",
-   "kind": "rev",
-   "title": "Weekly revision: chapters 36–55",
-   "chapters": [
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55
-   ]
-  },
-  {
    "ed": 60,
-   "date": "2026-11-09",
-   "day": "Mon",
+   "date": "2027-01-10",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-09T00:30Z",
-   "send_later_at": "2026-11-08T23:50:00Z",
+   "slot_utc": "2027-01-10T00:30Z",
+   "send_later_at": "2027-01-09T23:50:00Z",
    "kind": "ch",
    "ch": 56,
    "sec": "2A",
@@ -1009,11 +998,11 @@
   },
   {
    "ed": 61,
-   "date": "2026-11-09",
-   "day": "Mon",
+   "date": "2027-01-10",
+   "day": "Sun",
    "slot_ist": "13:30",
-   "slot_utc": "2026-11-09T08:00Z",
-   "send_later_at": "2026-11-09T07:20:00Z",
+   "slot_utc": "2027-01-10T08:00Z",
+   "send_later_at": "2027-01-10T07:20:00Z",
    "kind": "ch",
    "ch": 57,
    "sec": "2A",
@@ -1025,11 +1014,37 @@
   },
   {
    "ed": 62,
-   "date": "2026-11-09",
-   "day": "Mon",
+   "date": "2027-01-10",
+   "day": "Sun",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-09T15:30Z",
-   "send_later_at": "2026-11-09T14:50:00Z",
+   "slot_utc": "2027-01-10T15:30Z",
+   "send_later_at": "2027-01-10T14:50:00Z",
+   "kind": "rev",
+   "chapters": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "title": "Weekly revision: chapters 44–57"
+  },
+  {
+   "ed": 63,
+   "date": "2027-01-11",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-11T00:30Z",
+   "send_later_at": "2027-01-10T23:50:00Z",
    "kind": "ch",
    "ch": 58,
    "sec": "2A",
@@ -1040,12 +1055,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 63,
-   "date": "2026-11-10",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-10T00:30Z",
-   "send_later_at": "2026-11-09T23:50:00Z",
+   "ed": 64,
+   "date": "2027-01-11",
+   "day": "Mon",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-11T15:30Z",
+   "send_later_at": "2027-01-11T14:50:00Z",
    "kind": "ch",
    "ch": 59,
    "sec": "2A",
@@ -1056,12 +1071,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 64,
-   "date": "2026-11-10",
+   "ed": 65,
+   "date": "2027-01-12",
    "day": "Tue",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-10T08:00Z",
-   "send_later_at": "2026-11-10T07:20:00Z",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-12T00:30Z",
+   "send_later_at": "2027-01-11T23:50:00Z",
    "kind": "ch",
    "ch": 60,
    "sec": "2A",
@@ -1073,12 +1088,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 65,
-   "date": "2026-11-10",
+   "ed": 66,
+   "date": "2027-01-12",
    "day": "Tue",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-10T15:30Z",
-   "send_later_at": "2026-11-10T14:50:00Z",
+   "slot_utc": "2027-01-12T15:30Z",
+   "send_later_at": "2027-01-12T14:50:00Z",
    "kind": "ch",
    "ch": 61,
    "sec": "2A",
@@ -1090,12 +1105,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 66,
-   "date": "2026-11-11",
+   "ed": 67,
+   "date": "2027-01-13",
    "day": "Wed",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-11T00:30Z",
-   "send_later_at": "2026-11-10T23:50:00Z",
+   "slot_utc": "2027-01-13T00:30Z",
+   "send_later_at": "2027-01-12T23:50:00Z",
    "kind": "ch",
    "ch": 62,
    "sec": "2A",
@@ -1109,12 +1124,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 67,
-   "date": "2026-11-11",
+   "ed": 68,
+   "date": "2027-01-13",
    "day": "Wed",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-11T08:00Z",
-   "send_later_at": "2026-11-11T07:20:00Z",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-13T15:30Z",
+   "send_later_at": "2027-01-13T14:50:00Z",
    "kind": "ch",
    "ch": 63,
    "sec": "2A",
@@ -1127,12 +1142,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 68,
-   "date": "2026-11-11",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-11T15:30Z",
-   "send_later_at": "2026-11-11T14:50:00Z",
+   "ed": 69,
+   "date": "2027-01-14",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-14T00:30Z",
+   "send_later_at": "2027-01-13T23:50:00Z",
    "kind": "ch",
    "ch": 64,
    "sec": "2A",
@@ -1143,12 +1158,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 69,
-   "date": "2026-11-12",
+   "ed": 70,
+   "date": "2027-01-14",
    "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-12T00:30Z",
-   "send_later_at": "2026-11-11T23:50:00Z",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-14T15:30Z",
+   "send_later_at": "2027-01-14T14:50:00Z",
    "kind": "ch",
    "ch": 65,
    "sec": "2A",
@@ -1160,12 +1175,12 @@
    "pyq_kw": "(?i)NAM|[Nn]on[- ]?[Aa]lign|[Uu]nipolar|hegemon|[Cc]ollapse|Soviet [Uu]nion|[Pp]ower transition|post-Cold|bipolarity"
   },
   {
-   "ed": 70,
-   "date": "2026-11-12",
-   "day": "Thu",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-12T08:00Z",
-   "send_later_at": "2026-11-12T07:20:00Z",
+   "ed": 71,
+   "date": "2027-01-15",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-15T00:30Z",
+   "send_later_at": "2027-01-14T23:50:00Z",
    "kind": "ch",
    "ch": 66,
    "sec": "2A",
@@ -1176,12 +1191,22 @@
    "pyq_kw": null
   },
   {
-   "ed": 71,
-   "date": "2026-11-12",
-   "day": "Thu",
+   "ed": 72,
+   "date": "2027-01-15",
+   "day": "Fri",
+   "slot_ist": "18:00",
+   "slot_utc": "2027-01-15T12:30Z",
+   "send_later_at": "2027-01-15T11:50:00Z",
+   "kind": "mt",
+   "title": "Monthly cumulative test 1: all chapters to date"
+  },
+  {
+   "ed": 73,
+   "date": "2027-01-15",
+   "day": "Fri",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-12T15:30Z",
-   "send_later_at": "2026-11-12T14:50:00Z",
+   "slot_utc": "2027-01-15T15:30Z",
+   "send_later_at": "2027-01-15T14:50:00Z",
    "kind": "ch",
    "ch": 67,
    "sec": "2A",
@@ -1192,12 +1217,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 72,
-   "date": "2026-11-13",
-   "day": "Fri",
+   "ed": 74,
+   "date": "2027-01-16",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-13T00:30Z",
-   "send_later_at": "2026-11-12T23:50:00Z",
+   "slot_utc": "2027-01-16T00:30Z",
+   "send_later_at": "2027-01-15T23:50:00Z",
    "kind": "ch",
    "ch": 68,
    "sec": "2A",
@@ -1208,12 +1233,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 73,
-   "date": "2026-11-13",
-   "day": "Fri",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-13T08:00Z",
-   "send_later_at": "2026-11-13T07:20:00Z",
+   "ed": 75,
+   "date": "2027-01-16",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-16T15:30Z",
+   "send_later_at": "2027-01-16T14:50:00Z",
    "kind": "ch",
    "ch": 69,
    "sec": "2A",
@@ -1225,12 +1250,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 74,
-   "date": "2026-11-13",
-   "day": "Fri",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-13T15:30Z",
-   "send_later_at": "2026-11-13T14:50:00Z",
+   "ed": 76,
+   "date": "2027-01-17",
+   "day": "Sun",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-17T00:30Z",
+   "send_later_at": "2027-01-16T23:50:00Z",
    "kind": "ch",
    "ch": 70,
    "sec": "2A",
@@ -1243,12 +1268,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 75,
-   "date": "2026-11-14",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-14T00:30Z",
-   "send_later_at": "2026-11-13T23:50:00Z",
+   "ed": 77,
+   "date": "2027-01-17",
+   "day": "Sun",
+   "slot_ist": "13:30",
+   "slot_utc": "2027-01-17T08:00Z",
+   "send_later_at": "2027-01-17T07:20:00Z",
    "kind": "ch",
    "ch": 71,
    "sec": "2B",
@@ -1260,81 +1285,14 @@
    "pyq_kw": null
   },
   {
-   "ed": 76,
-   "date": "2026-11-14",
-   "day": "Sat",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-14T08:00Z",
-   "send_later_at": "2026-11-14T07:20:00Z",
-   "kind": "ch",
-   "ch": 72,
-   "sec": "2B",
-   "title": "Indian Foreign Policy II: Continuity and Change",
-   "pyq_tags": [
-    "01 Foreign policy – continuity & change"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 77,
-   "date": "2026-11-14",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-14T15:30Z",
-   "send_later_at": "2026-11-14T14:50:00Z",
-   "kind": "ch",
-   "ch": 73,
-   "sec": "2B",
-   "title": "India and the Non-Aligned Movement",
-   "pyq_tags": [
-    "02 India & NAM"
-   ],
-   "pyq_kw": null
-  },
-  {
    "ed": 78,
-   "date": "2026-11-15",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-15T00:30Z",
-   "send_later_at": "2026-11-14T23:50:00Z",
-   "kind": "ch",
-   "ch": 74,
-   "sec": "2B",
-   "title": "SAARC and South Asia as a Free Trade Area",
-   "pyq_tags": [
-    "03 South Asia – regional cooperation/SAARC/SAFTA"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 79,
-   "date": "2026-11-15",
-   "day": "Sun",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-15T08:00Z",
-   "send_later_at": "2026-11-15T07:20:00Z",
-   "kind": "ch",
-   "ch": 75,
-   "sec": "2B",
-   "title": "Look East to Act East",
-   "pyq_tags": [
-    "03 South Asia – Look/Act East, NE, migration"
-   ],
-   "pyq_kw": null
-  },
-  {
-   "ed": 80,
-   "date": "2026-11-15",
+   "date": "2027-01-17",
    "day": "Sun",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-15T15:30Z",
-   "send_later_at": "2026-11-15T14:50:00Z",
+   "slot_utc": "2027-01-17T15:30Z",
+   "send_later_at": "2027-01-17T14:50:00Z",
    "kind": "rev",
-   "title": "Weekly revision: chapters 56–75",
    "chapters": [
-    56,
-    57,
     58,
     59,
     60,
@@ -1348,20 +1306,81 @@
     68,
     69,
     70,
-    71,
-    72,
-    73,
-    74,
-    75
-   ]
+    71
+   ],
+   "title": "Weekly revision: chapters 58–71"
+  },
+  {
+   "ed": 79,
+   "date": "2027-01-18",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-18T00:30Z",
+   "send_later_at": "2027-01-17T23:50:00Z",
+   "kind": "ch",
+   "ch": 72,
+   "sec": "2B",
+   "title": "Indian Foreign Policy II: Continuity and Change",
+   "pyq_tags": [
+    "01 Foreign policy – continuity & change"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 80,
+   "date": "2027-01-18",
+   "day": "Mon",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-18T15:30Z",
+   "send_later_at": "2027-01-18T14:50:00Z",
+   "kind": "ch",
+   "ch": 73,
+   "sec": "2B",
+   "title": "India and the Non-Aligned Movement",
+   "pyq_tags": [
+    "02 India & NAM"
+   ],
+   "pyq_kw": null
   },
   {
    "ed": 81,
-   "date": "2026-11-16",
-   "day": "Mon",
+   "date": "2027-01-19",
+   "day": "Tue",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-16T00:30Z",
-   "send_later_at": "2026-11-15T23:50:00Z",
+   "slot_utc": "2027-01-19T00:30Z",
+   "send_later_at": "2027-01-18T23:50:00Z",
+   "kind": "ch",
+   "ch": 74,
+   "sec": "2B",
+   "title": "SAARC and South Asia as a Free Trade Area",
+   "pyq_tags": [
+    "03 South Asia – regional cooperation/SAARC/SAFTA"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 82,
+   "date": "2027-01-19",
+   "day": "Tue",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-19T15:30Z",
+   "send_later_at": "2027-01-19T14:50:00Z",
+   "kind": "ch",
+   "ch": 75,
+   "sec": "2B",
+   "title": "Look East to Act East",
+   "pyq_tags": [
+    "03 South Asia – Look/Act East, NE, migration"
+   ],
+   "pyq_kw": null
+  },
+  {
+   "ed": 83,
+   "date": "2027-01-20",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-20T00:30Z",
+   "send_later_at": "2027-01-19T23:50:00Z",
    "kind": "ch",
    "ch": 76,
    "sec": "2B",
@@ -1372,12 +1391,12 @@
    "pyq_kw": "(?i)[Mm]igra|[Rr]efugee|[Ii]nsurgen|[Ee]thnic|[Bb]order|[Ww]ater"
   },
   {
-   "ed": 82,
-   "date": "2026-11-16",
-   "day": "Mon",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-16T08:00Z",
-   "send_later_at": "2026-11-16T07:20:00Z",
+   "ed": 84,
+   "date": "2027-01-20",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-20T15:30Z",
+   "send_later_at": "2027-01-20T14:50:00Z",
    "kind": "ch",
    "ch": 77,
    "sec": "2B",
@@ -1393,12 +1412,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 83,
-   "date": "2026-11-16",
-   "day": "Mon",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-16T15:30Z",
-   "send_later_at": "2026-11-16T14:50:00Z",
+   "ed": 85,
+   "date": "2027-01-21",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-21T00:30Z",
+   "send_later_at": "2027-01-20T23:50:00Z",
    "kind": "ch",
    "ch": 78,
    "sec": "2B",
@@ -1411,12 +1430,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 84,
-   "date": "2026-11-17",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-17T00:30Z",
-   "send_later_at": "2026-11-16T23:50:00Z",
+   "ed": 86,
+   "date": "2027-01-21",
+   "day": "Thu",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-21T15:30Z",
+   "send_later_at": "2027-01-21T14:50:00Z",
    "kind": "ch",
    "ch": 79,
    "sec": "2B",
@@ -1427,12 +1446,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 85,
-   "date": "2026-11-17",
-   "day": "Tue",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-17T08:00Z",
-   "send_later_at": "2026-11-17T07:20:00Z",
+   "ed": 87,
+   "date": "2027-01-22",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-22T00:30Z",
+   "send_later_at": "2027-01-21T23:50:00Z",
    "kind": "ch",
    "ch": 80,
    "sec": "2B",
@@ -1443,12 +1462,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 86,
-   "date": "2026-11-17",
-   "day": "Tue",
+   "ed": 88,
+   "date": "2027-01-22",
+   "day": "Fri",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-17T15:30Z",
-   "send_later_at": "2026-11-17T14:50:00Z",
+   "slot_utc": "2027-01-22T15:30Z",
+   "send_later_at": "2027-01-22T14:50:00Z",
    "kind": "ch",
    "ch": 81,
    "sec": "2B",
@@ -1459,12 +1478,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 87,
-   "date": "2026-11-18",
-   "day": "Wed",
+   "ed": 89,
+   "date": "2027-01-23",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-18T00:30Z",
-   "send_later_at": "2026-11-17T23:50:00Z",
+   "slot_utc": "2027-01-23T00:30Z",
+   "send_later_at": "2027-01-22T23:50:00Z",
    "kind": "ch",
    "ch": 82,
    "sec": "2B",
@@ -1476,12 +1495,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 88,
-   "date": "2026-11-18",
-   "day": "Wed",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-18T08:00Z",
-   "send_later_at": "2026-11-18T07:20:00Z",
+   "ed": 90,
+   "date": "2027-01-23",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-23T15:30Z",
+   "send_later_at": "2027-01-23T14:50:00Z",
    "kind": "ch",
    "ch": 83,
    "sec": "2B",
@@ -1492,12 +1511,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 89,
-   "date": "2026-11-18",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-18T15:30Z",
-   "send_later_at": "2026-11-18T14:50:00Z",
+   "ed": 91,
+   "date": "2027-01-24",
+   "day": "Sun",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-24T00:30Z",
+   "send_later_at": "2027-01-23T23:50:00Z",
    "kind": "ch",
    "ch": 84,
    "sec": "2B",
@@ -1508,12 +1527,12 @@
    "pyq_kw": null
   },
   {
-   "ed": 90,
-   "date": "2026-11-19",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-19T00:30Z",
-   "send_later_at": "2026-11-18T23:50:00Z",
+   "ed": 92,
+   "date": "2027-01-24",
+   "day": "Sun",
+   "slot_ist": "13:30",
+   "slot_utc": "2027-01-24T08:00Z",
+   "send_later_at": "2027-01-24T07:20:00Z",
    "kind": "ch",
    "ch": 85,
    "sec": "2B",
@@ -1525,67 +1544,93 @@
    "pyq_kw": null
   },
   {
-   "ed": 91,
-   "date": "2026-11-19",
-   "day": "Thu",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-19T08:00Z",
-   "send_later_at": "2026-11-19T07:20:00Z",
+   "ed": 93,
+   "date": "2027-01-24",
+   "day": "Sun",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-24T15:30Z",
+   "send_later_at": "2027-01-24T14:50:00Z",
+   "kind": "rev",
+   "chapters": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+   ],
+   "title": "Weekly revision: chapters 72–85"
+  },
+  {
+   "ed": 94,
+   "date": "2027-01-25",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-25T00:30Z",
+   "send_later_at": "2027-01-24T23:50:00Z",
    "kind": "mock",
    "paper": "I",
    "title": "Mock 1: Paper I: Political Theory and Indian Politics"
   },
   {
-   "ed": 92,
-   "date": "2026-11-19",
-   "day": "Thu",
+   "ed": 95,
+   "date": "2027-01-25",
+   "day": "Mon",
    "slot_ist": "21:00",
-   "slot_utc": "2026-11-19T15:30Z",
-   "send_later_at": "2026-11-19T14:50:00Z",
+   "slot_utc": "2027-01-25T15:30Z",
+   "send_later_at": "2027-01-25T14:50:00Z",
    "kind": "mock",
    "paper": "II",
    "title": "Mock 2: Paper II: Comparative Politics and International Relations; India and the World"
   },
   {
-   "ed": 93,
-   "date": "2026-11-20",
-   "day": "Fri",
+   "ed": 96,
+   "date": "2027-01-26",
+   "day": "Tue",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-20T00:30Z",
-   "send_later_at": "2026-11-19T23:50:00Z",
+   "slot_utc": "2027-01-26T00:30Z",
+   "send_later_at": "2027-01-25T23:50:00Z",
    "kind": "mock",
    "paper": "I",
    "title": "Mock 3: Paper I: Political Theory and Indian Politics"
   },
   {
-   "ed": 94,
-   "date": "2026-11-20",
-   "day": "Fri",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-11-20T08:00Z",
-   "send_later_at": "2026-11-20T07:20:00Z",
+   "ed": 97,
+   "date": "2027-01-26",
+   "day": "Tue",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-26T15:30Z",
+   "send_later_at": "2027-01-26T14:50:00Z",
    "kind": "mock",
    "paper": "II",
    "title": "Mock 4: Paper II: Comparative Politics and International Relations; India and the World"
   },
   {
-   "ed": 95,
-   "date": "2026-11-20",
-   "day": "Fri",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-20T15:30Z",
-   "send_later_at": "2026-11-20T14:50:00Z",
+   "ed": 98,
+   "date": "2027-01-27",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-01-27T00:30Z",
+   "send_later_at": "2027-01-26T23:50:00Z",
    "kind": "audit",
    "title": "Audit: every syllabus subtopic and every PYQ 2013–2026 against the book",
    "scope": "core"
   },
   {
-   "ed": 96,
-   "date": "2026-11-21",
-   "day": "Sat",
+   "ed": 99,
+   "date": "2027-01-28",
+   "day": "Thu",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-21T00:30Z",
-   "send_later_at": "2026-11-20T23:50:00Z",
+   "slot_utc": "2027-01-28T00:30Z",
+   "send_later_at": "2027-01-27T23:50:00Z",
    "kind": "rv",
    "chapters": [
     1,
@@ -1594,23 +1639,12 @@
    "title": "Revision sheet: chapters 01 and 02"
   },
   {
-   "ed": 97,
-   "date": "2026-11-21",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-21T15:30Z",
-   "send_later_at": "2026-11-21T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 5: Paper I"
-  },
-  {
-   "ed": 98,
-   "date": "2026-11-22",
-   "day": "Sun",
+   "ed": 100,
+   "date": "2027-01-29",
+   "day": "Fri",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-22T00:30Z",
-   "send_later_at": "2026-11-21T23:50:00Z",
+   "slot_utc": "2027-01-29T00:30Z",
+   "send_later_at": "2027-01-28T23:50:00Z",
    "kind": "rv",
    "chapters": [
     3,
@@ -1619,12 +1653,12 @@
    "title": "Revision sheet: chapters 03 and 04"
   },
   {
-   "ed": 99,
-   "date": "2026-11-23",
-   "day": "Mon",
+   "ed": 101,
+   "date": "2027-01-30",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-23T00:30Z",
-   "send_later_at": "2026-11-22T23:50:00Z",
+   "slot_utc": "2027-01-30T00:30Z",
+   "send_later_at": "2027-01-29T23:50:00Z",
    "kind": "rv",
    "chapters": [
     5,
@@ -1633,12 +1667,23 @@
    "title": "Revision sheet: chapters 05 and 06"
   },
   {
-   "ed": 100,
-   "date": "2026-11-24",
-   "day": "Tue",
+   "ed": 102,
+   "date": "2027-01-30",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-01-30T15:30Z",
+   "send_later_at": "2027-01-30T14:50:00Z",
+   "kind": "fm",
+   "paper": "I",
+   "title": "Full mock 5: Paper I"
+  },
+  {
+   "ed": 103,
+   "date": "2027-01-31",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-24T00:30Z",
-   "send_later_at": "2026-11-23T23:50:00Z",
+   "slot_utc": "2027-01-31T00:30Z",
+   "send_later_at": "2027-01-30T23:50:00Z",
    "kind": "rv",
    "chapters": [
     7,
@@ -1647,12 +1692,12 @@
    "title": "Revision sheet: chapters 07 and 08"
   },
   {
-   "ed": 101,
-   "date": "2026-11-25",
-   "day": "Wed",
+   "ed": 104,
+   "date": "2027-02-01",
+   "day": "Mon",
    "slot_ist": "06:00",
-   "slot_utc": "2026-11-25T00:30Z",
-   "send_later_at": "2026-11-24T23:50:00Z",
+   "slot_utc": "2027-02-01T00:30Z",
+   "send_later_at": "2027-01-31T23:50:00Z",
    "kind": "rv",
    "chapters": [
     9,
@@ -1661,1111 +1706,7 @@
    "title": "Revision sheet: chapters 09 and 10"
   },
   {
-   "ed": 102,
-   "date": "2026-11-26",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-26T00:30Z",
-   "send_later_at": "2026-11-25T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    11,
-    12
-   ],
-   "title": "Revision sheet: chapters 11 and 12"
-  },
-  {
-   "ed": 103,
-   "date": "2026-11-27",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-27T00:30Z",
-   "send_later_at": "2026-11-26T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    13,
-    14
-   ],
-   "title": "Revision sheet: chapters 13 and 14"
-  },
-  {
-   "ed": 104,
-   "date": "2026-11-28",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-28T00:30Z",
-   "send_later_at": "2026-11-27T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    15,
-    16
-   ],
-   "title": "Revision sheet: chapters 15 and 16"
-  },
-  {
    "ed": 105,
-   "date": "2026-11-28",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-11-28T15:30Z",
-   "send_later_at": "2026-11-28T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 6: Paper II"
-  },
-  {
-   "ed": 106,
-   "date": "2026-11-29",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-29T00:30Z",
-   "send_later_at": "2026-11-28T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    17,
-    18
-   ],
-   "title": "Revision sheet: chapters 17 and 18"
-  },
-  {
-   "ed": 107,
-   "date": "2026-11-30",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-11-30T00:30Z",
-   "send_later_at": "2026-11-29T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    19,
-    20
-   ],
-   "title": "Revision sheet: chapters 19 and 20"
-  },
-  {
-   "ed": 108,
-   "date": "2026-12-01",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-01T00:30Z",
-   "send_later_at": "2026-11-30T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    21,
-    22
-   ],
-   "title": "Revision sheet: chapters 21 and 22"
-  },
-  {
-   "ed": 109,
-   "date": "2026-12-01",
-   "day": "Tue",
-   "slot_ist": "13:30",
-   "slot_utc": "2026-12-01T08:00Z",
-   "send_later_at": "2026-12-01T07:20:00Z",
-   "kind": "ca",
-   "month": "November 2026",
-   "title": "PSIR current affairs: November 2026"
-  },
-  {
-   "ed": 110,
-   "date": "2026-12-02",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-02T00:30Z",
-   "send_later_at": "2026-12-01T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    23,
-    24
-   ],
-   "title": "Revision sheet: chapters 23 and 24"
-  },
-  {
-   "ed": 111,
-   "date": "2026-12-03",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-03T00:30Z",
-   "send_later_at": "2026-12-02T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    25,
-    26
-   ],
-   "title": "Revision sheet: chapters 25 and 26"
-  },
-  {
-   "ed": 112,
-   "date": "2026-12-04",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-04T00:30Z",
-   "send_later_at": "2026-12-03T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    27,
-    28
-   ],
-   "title": "Revision sheet: chapters 27 and 28"
-  },
-  {
-   "ed": 113,
-   "date": "2026-12-05",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-05T00:30Z",
-   "send_later_at": "2026-12-04T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    29,
-    30
-   ],
-   "title": "Revision sheet: chapters 29 and 30"
-  },
-  {
-   "ed": 114,
-   "date": "2026-12-05",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-12-05T15:30Z",
-   "send_later_at": "2026-12-05T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 7: Paper I"
-  },
-  {
-   "ed": 115,
-   "date": "2026-12-06",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-06T00:30Z",
-   "send_later_at": "2026-12-05T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    31,
-    32
-   ],
-   "title": "Revision sheet: chapters 31 and 32"
-  },
-  {
-   "ed": 116,
-   "date": "2026-12-07",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-07T00:30Z",
-   "send_later_at": "2026-12-06T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    33,
-    34
-   ],
-   "title": "Revision sheet: chapters 33 and 34"
-  },
-  {
-   "ed": 117,
-   "date": "2026-12-08",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-08T00:30Z",
-   "send_later_at": "2026-12-07T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    35,
-    36
-   ],
-   "title": "Revision sheet: chapters 35 and 36"
-  },
-  {
-   "ed": 118,
-   "date": "2026-12-09",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-09T00:30Z",
-   "send_later_at": "2026-12-08T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    37,
-    38
-   ],
-   "title": "Revision sheet: chapters 37 and 38"
-  },
-  {
-   "ed": 119,
-   "date": "2026-12-10",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-10T00:30Z",
-   "send_later_at": "2026-12-09T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    39,
-    40
-   ],
-   "title": "Revision sheet: chapters 39 and 40"
-  },
-  {
-   "ed": 120,
-   "date": "2026-12-11",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-11T00:30Z",
-   "send_later_at": "2026-12-10T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    41,
-    42
-   ],
-   "title": "Revision sheet: chapters 41 and 42"
-  },
-  {
-   "ed": 121,
-   "date": "2026-12-12",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-12T00:30Z",
-   "send_later_at": "2026-12-11T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    43,
-    44
-   ],
-   "title": "Revision sheet: chapters 43 and 44"
-  },
-  {
-   "ed": 122,
-   "date": "2026-12-12",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-12-12T15:30Z",
-   "send_later_at": "2026-12-12T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 8: Paper II"
-  },
-  {
-   "ed": 123,
-   "date": "2026-12-13",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-13T00:30Z",
-   "send_later_at": "2026-12-12T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    45,
-    46
-   ],
-   "title": "Revision sheet: chapters 45 and 46"
-  },
-  {
-   "ed": 124,
-   "date": "2026-12-14",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-14T00:30Z",
-   "send_later_at": "2026-12-13T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    47,
-    48
-   ],
-   "title": "Revision sheet: chapters 47 and 48"
-  },
-  {
-   "ed": 125,
-   "date": "2026-12-15",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-15T00:30Z",
-   "send_later_at": "2026-12-14T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    49,
-    50
-   ],
-   "title": "Revision sheet: chapters 49 and 50"
-  },
-  {
-   "ed": 126,
-   "date": "2026-12-15",
-   "day": "Tue",
-   "slot_ist": "18:00",
-   "slot_utc": "2026-12-15T12:30Z",
-   "send_later_at": "2026-12-15T11:50:00Z",
-   "kind": "mt",
-   "title": "Monthly cumulative test 2: all chapters to date"
-  },
-  {
-   "ed": 127,
-   "date": "2026-12-16",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-16T00:30Z",
-   "send_later_at": "2026-12-15T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    51,
-    52
-   ],
-   "title": "Revision sheet: chapters 51 and 52"
-  },
-  {
-   "ed": 128,
-   "date": "2026-12-17",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-17T00:30Z",
-   "send_later_at": "2026-12-16T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    53,
-    54
-   ],
-   "title": "Revision sheet: chapters 53 and 54"
-  },
-  {
-   "ed": 129,
-   "date": "2026-12-18",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-18T00:30Z",
-   "send_later_at": "2026-12-17T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    55,
-    56
-   ],
-   "title": "Revision sheet: chapters 55 and 56"
-  },
-  {
-   "ed": 130,
-   "date": "2026-12-19",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-19T00:30Z",
-   "send_later_at": "2026-12-18T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    57,
-    58
-   ],
-   "title": "Revision sheet: chapters 57 and 58"
-  },
-  {
-   "ed": 131,
-   "date": "2026-12-19",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-12-19T15:30Z",
-   "send_later_at": "2026-12-19T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 9: Paper I"
-  },
-  {
-   "ed": 132,
-   "date": "2026-12-20",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-20T00:30Z",
-   "send_later_at": "2026-12-19T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    59,
-    60
-   ],
-   "title": "Revision sheet: chapters 59 and 60"
-  },
-  {
-   "ed": 133,
-   "date": "2026-12-21",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-21T00:30Z",
-   "send_later_at": "2026-12-20T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    61,
-    62
-   ],
-   "title": "Revision sheet: chapters 61 and 62"
-  },
-  {
-   "ed": 134,
-   "date": "2026-12-22",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-22T00:30Z",
-   "send_later_at": "2026-12-21T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    63,
-    64
-   ],
-   "title": "Revision sheet: chapters 63 and 64"
-  },
-  {
-   "ed": 135,
-   "date": "2026-12-23",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-23T00:30Z",
-   "send_later_at": "2026-12-22T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    65,
-    66
-   ],
-   "title": "Revision sheet: chapters 65 and 66"
-  },
-  {
-   "ed": 136,
-   "date": "2026-12-24",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-24T00:30Z",
-   "send_later_at": "2026-12-23T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    67,
-    68
-   ],
-   "title": "Revision sheet: chapters 67 and 68"
-  },
-  {
-   "ed": 137,
-   "date": "2026-12-25",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-25T00:30Z",
-   "send_later_at": "2026-12-24T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    69,
-    70
-   ],
-   "title": "Revision sheet: chapters 69 and 70"
-  },
-  {
-   "ed": 138,
-   "date": "2026-12-26",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-26T00:30Z",
-   "send_later_at": "2026-12-25T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    71,
-    72
-   ],
-   "title": "Revision sheet: chapters 71 and 72"
-  },
-  {
-   "ed": 139,
-   "date": "2026-12-26",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2026-12-26T15:30Z",
-   "send_later_at": "2026-12-26T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 10: Paper II"
-  },
-  {
-   "ed": 140,
-   "date": "2026-12-27",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-27T00:30Z",
-   "send_later_at": "2026-12-26T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    73,
-    74
-   ],
-   "title": "Revision sheet: chapters 73 and 74"
-  },
-  {
-   "ed": 141,
-   "date": "2026-12-28",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-28T00:30Z",
-   "send_later_at": "2026-12-27T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    75,
-    76
-   ],
-   "title": "Revision sheet: chapters 75 and 76"
-  },
-  {
-   "ed": 142,
-   "date": "2026-12-29",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-29T00:30Z",
-   "send_later_at": "2026-12-28T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    77,
-    78
-   ],
-   "title": "Revision sheet: chapters 77 and 78"
-  },
-  {
-   "ed": 143,
-   "date": "2026-12-30",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-30T00:30Z",
-   "send_later_at": "2026-12-29T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    79,
-    80
-   ],
-   "title": "Revision sheet: chapters 79 and 80"
-  },
-  {
-   "ed": 144,
-   "date": "2026-12-31",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2026-12-31T00:30Z",
-   "send_later_at": "2026-12-30T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    81,
-    82
-   ],
-   "title": "Revision sheet: chapters 81 and 82"
-  },
-  {
-   "ed": 145,
-   "date": "2027-01-01",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-01T00:30Z",
-   "send_later_at": "2026-12-31T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    83,
-    84
-   ],
-   "title": "Revision sheet: chapters 83 and 84"
-  },
-  {
-   "ed": 146,
-   "date": "2027-01-01",
-   "day": "Fri",
-   "slot_ist": "13:30",
-   "slot_utc": "2027-01-01T08:00Z",
-   "send_later_at": "2027-01-01T07:20:00Z",
-   "kind": "ca",
-   "month": "December 2026",
-   "title": "PSIR current affairs: December 2026"
-  },
-  {
-   "ed": 147,
-   "date": "2027-01-02",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-02T00:30Z",
-   "send_later_at": "2027-01-01T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    85,
-    1
-   ],
-   "title": "Revision sheet: chapters 85 and 01"
-  },
-  {
-   "ed": 148,
-   "date": "2027-01-02",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-01-02T15:30Z",
-   "send_later_at": "2027-01-02T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 11: Paper I"
-  },
-  {
-   "ed": 149,
-   "date": "2027-01-03",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-03T00:30Z",
-   "send_later_at": "2027-01-02T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    2,
-    3
-   ],
-   "title": "Revision sheet: chapters 02 and 03"
-  },
-  {
-   "ed": 150,
-   "date": "2027-01-04",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-04T00:30Z",
-   "send_later_at": "2027-01-03T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    4,
-    5
-   ],
-   "title": "Revision sheet: chapters 04 and 05"
-  },
-  {
-   "ed": 151,
-   "date": "2027-01-05",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-05T00:30Z",
-   "send_later_at": "2027-01-04T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    6,
-    7
-   ],
-   "title": "Revision sheet: chapters 06 and 07"
-  },
-  {
-   "ed": 152,
-   "date": "2027-01-06",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-06T00:30Z",
-   "send_later_at": "2027-01-05T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    8,
-    9
-   ],
-   "title": "Revision sheet: chapters 08 and 09"
-  },
-  {
-   "ed": 153,
-   "date": "2027-01-07",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-07T00:30Z",
-   "send_later_at": "2027-01-06T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    10,
-    11
-   ],
-   "title": "Revision sheet: chapters 10 and 11"
-  },
-  {
-   "ed": 154,
-   "date": "2027-01-08",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-08T00:30Z",
-   "send_later_at": "2027-01-07T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    12,
-    13
-   ],
-   "title": "Revision sheet: chapters 12 and 13"
-  },
-  {
-   "ed": 155,
-   "date": "2027-01-09",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-09T00:30Z",
-   "send_later_at": "2027-01-08T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    14,
-    15
-   ],
-   "title": "Revision sheet: chapters 14 and 15"
-  },
-  {
-   "ed": 156,
-   "date": "2027-01-09",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-01-09T15:30Z",
-   "send_later_at": "2027-01-09T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 12: Paper II"
-  },
-  {
-   "ed": 157,
-   "date": "2027-01-10",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-10T00:30Z",
-   "send_later_at": "2027-01-09T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    16,
-    17
-   ],
-   "title": "Revision sheet: chapters 16 and 17"
-  },
-  {
-   "ed": 158,
-   "date": "2027-01-11",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-11T00:30Z",
-   "send_later_at": "2027-01-10T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    18,
-    19
-   ],
-   "title": "Revision sheet: chapters 18 and 19"
-  },
-  {
-   "ed": 159,
-   "date": "2027-01-12",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-12T00:30Z",
-   "send_later_at": "2027-01-11T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    20,
-    21
-   ],
-   "title": "Revision sheet: chapters 20 and 21"
-  },
-  {
-   "ed": 160,
-   "date": "2027-01-13",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-13T00:30Z",
-   "send_later_at": "2027-01-12T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    22,
-    23
-   ],
-   "title": "Revision sheet: chapters 22 and 23"
-  },
-  {
-   "ed": 161,
-   "date": "2027-01-14",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-14T00:30Z",
-   "send_later_at": "2027-01-13T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    24,
-    25
-   ],
-   "title": "Revision sheet: chapters 24 and 25"
-  },
-  {
-   "ed": 162,
-   "date": "2027-01-15",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-15T00:30Z",
-   "send_later_at": "2027-01-14T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    26,
-    27
-   ],
-   "title": "Revision sheet: chapters 26 and 27"
-  },
-  {
-   "ed": 163,
-   "date": "2027-01-15",
-   "day": "Fri",
-   "slot_ist": "18:00",
-   "slot_utc": "2027-01-15T12:30Z",
-   "send_later_at": "2027-01-15T11:50:00Z",
-   "kind": "mt",
-   "title": "Monthly cumulative test 3: all chapters to date"
-  },
-  {
-   "ed": 164,
-   "date": "2027-01-16",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-16T00:30Z",
-   "send_later_at": "2027-01-15T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    28,
-    29
-   ],
-   "title": "Revision sheet: chapters 28 and 29"
-  },
-  {
-   "ed": 165,
-   "date": "2027-01-16",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-01-16T15:30Z",
-   "send_later_at": "2027-01-16T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 13: Paper I"
-  },
-  {
-   "ed": 166,
-   "date": "2027-01-17",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-17T00:30Z",
-   "send_later_at": "2027-01-16T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    30,
-    31
-   ],
-   "title": "Revision sheet: chapters 30 and 31"
-  },
-  {
-   "ed": 167,
-   "date": "2027-01-18",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-18T00:30Z",
-   "send_later_at": "2027-01-17T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    32,
-    33
-   ],
-   "title": "Revision sheet: chapters 32 and 33"
-  },
-  {
-   "ed": 168,
-   "date": "2027-01-19",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-19T00:30Z",
-   "send_later_at": "2027-01-18T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    34,
-    35
-   ],
-   "title": "Revision sheet: chapters 34 and 35"
-  },
-  {
-   "ed": 169,
-   "date": "2027-01-20",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-20T00:30Z",
-   "send_later_at": "2027-01-19T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    36,
-    37
-   ],
-   "title": "Revision sheet: chapters 36 and 37"
-  },
-  {
-   "ed": 170,
-   "date": "2027-01-21",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-21T00:30Z",
-   "send_later_at": "2027-01-20T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    38,
-    39
-   ],
-   "title": "Revision sheet: chapters 38 and 39"
-  },
-  {
-   "ed": 171,
-   "date": "2027-01-22",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-22T00:30Z",
-   "send_later_at": "2027-01-21T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    40,
-    41
-   ],
-   "title": "Revision sheet: chapters 40 and 41"
-  },
-  {
-   "ed": 172,
-   "date": "2027-01-23",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-23T00:30Z",
-   "send_later_at": "2027-01-22T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    42,
-    43
-   ],
-   "title": "Revision sheet: chapters 42 and 43"
-  },
-  {
-   "ed": 173,
-   "date": "2027-01-23",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-01-23T15:30Z",
-   "send_later_at": "2027-01-23T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 14: Paper II"
-  },
-  {
-   "ed": 174,
-   "date": "2027-01-24",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-24T00:30Z",
-   "send_later_at": "2027-01-23T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    44,
-    45
-   ],
-   "title": "Revision sheet: chapters 44 and 45"
-  },
-  {
-   "ed": 175,
-   "date": "2027-01-25",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-25T00:30Z",
-   "send_later_at": "2027-01-24T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    46,
-    47
-   ],
-   "title": "Revision sheet: chapters 46 and 47"
-  },
-  {
-   "ed": 176,
-   "date": "2027-01-26",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-26T00:30Z",
-   "send_later_at": "2027-01-25T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    48,
-    49
-   ],
-   "title": "Revision sheet: chapters 48 and 49"
-  },
-  {
-   "ed": 177,
-   "date": "2027-01-27",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-27T00:30Z",
-   "send_later_at": "2027-01-26T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    50,
-    51
-   ],
-   "title": "Revision sheet: chapters 50 and 51"
-  },
-  {
-   "ed": 178,
-   "date": "2027-01-28",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-28T00:30Z",
-   "send_later_at": "2027-01-27T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    52,
-    53
-   ],
-   "title": "Revision sheet: chapters 52 and 53"
-  },
-  {
-   "ed": 179,
-   "date": "2027-01-29",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-29T00:30Z",
-   "send_later_at": "2027-01-28T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    54,
-    55
-   ],
-   "title": "Revision sheet: chapters 54 and 55"
-  },
-  {
-   "ed": 180,
-   "date": "2027-01-30",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-30T00:30Z",
-   "send_later_at": "2027-01-29T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    56,
-    57
-   ],
-   "title": "Revision sheet: chapters 56 and 57"
-  },
-  {
-   "ed": 181,
-   "date": "2027-01-30",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-01-30T15:30Z",
-   "send_later_at": "2027-01-30T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 15: Paper I"
-  },
-  {
-   "ed": 182,
-   "date": "2027-01-31",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-01-31T00:30Z",
-   "send_later_at": "2027-01-30T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    58,
-    59
-   ],
-   "title": "Revision sheet: chapters 58 and 59"
-  },
-  {
-   "ed": 183,
-   "date": "2027-02-01",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-02-01T00:30Z",
-   "send_later_at": "2027-01-31T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    60,
-    61
-   ],
-   "title": "Revision sheet: chapters 60 and 61"
-  },
-  {
-   "ed": 184,
    "date": "2027-02-01",
    "day": "Mon",
    "slot_ist": "13:30",
@@ -2776,7 +1717,7 @@
    "title": "PSIR current affairs: January 2027"
   },
   {
-   "ed": 185,
+   "ed": 106,
    "date": "2027-02-02",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -2784,13 +1725,13 @@
    "send_later_at": "2027-02-01T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    62,
-    63
+    11,
+    12
    ],
-   "title": "Revision sheet: chapters 62 and 63"
+   "title": "Revision sheet: chapters 11 and 12"
   },
   {
-   "ed": 186,
+   "ed": 107,
    "date": "2027-02-03",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -2798,13 +1739,13 @@
    "send_later_at": "2027-02-02T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    64,
-    65
+    13,
+    14
    ],
-   "title": "Revision sheet: chapters 64 and 65"
+   "title": "Revision sheet: chapters 13 and 14"
   },
   {
-   "ed": 187,
+   "ed": 108,
    "date": "2027-02-04",
    "day": "Thu",
    "slot_ist": "06:00",
@@ -2812,13 +1753,13 @@
    "send_later_at": "2027-02-03T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    66,
-    67
+    15,
+    16
    ],
-   "title": "Revision sheet: chapters 66 and 67"
+   "title": "Revision sheet: chapters 15 and 16"
   },
   {
-   "ed": 188,
+   "ed": 109,
    "date": "2027-02-05",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -2826,13 +1767,13 @@
    "send_later_at": "2027-02-04T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    68,
-    69
+    17,
+    18
    ],
-   "title": "Revision sheet: chapters 68 and 69"
+   "title": "Revision sheet: chapters 17 and 18"
   },
   {
-   "ed": 189,
+   "ed": 110,
    "date": "2027-02-06",
    "day": "Sat",
    "slot_ist": "06:00",
@@ -2840,13 +1781,13 @@
    "send_later_at": "2027-02-05T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    70,
-    71
+    19,
+    20
    ],
-   "title": "Revision sheet: chapters 70 and 71"
+   "title": "Revision sheet: chapters 19 and 20"
   },
   {
-   "ed": 190,
+   "ed": 111,
    "date": "2027-02-06",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -2854,10 +1795,10 @@
    "send_later_at": "2027-02-06T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 16: Paper II"
+   "title": "Full mock 6: Paper II"
   },
   {
-   "ed": 191,
+   "ed": 112,
    "date": "2027-02-07",
    "day": "Sun",
    "slot_ist": "06:00",
@@ -2865,13 +1806,13 @@
    "send_later_at": "2027-02-06T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    72,
-    73
+    21,
+    22
    ],
-   "title": "Revision sheet: chapters 72 and 73"
+   "title": "Revision sheet: chapters 21 and 22"
   },
   {
-   "ed": 192,
+   "ed": 113,
    "date": "2027-02-08",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -2879,13 +1820,13 @@
    "send_later_at": "2027-02-07T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    74,
-    75
+    23,
+    24
    ],
-   "title": "Revision sheet: chapters 74 and 75"
+   "title": "Revision sheet: chapters 23 and 24"
   },
   {
-   "ed": 193,
+   "ed": 114,
    "date": "2027-02-09",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -2893,13 +1834,13 @@
    "send_later_at": "2027-02-08T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    76,
-    77
+    25,
+    26
    ],
-   "title": "Revision sheet: chapters 76 and 77"
+   "title": "Revision sheet: chapters 25 and 26"
   },
   {
-   "ed": 194,
+   "ed": 115,
    "date": "2027-02-10",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -2907,13 +1848,13 @@
    "send_later_at": "2027-02-09T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    78,
-    79
+    27,
+    28
    ],
-   "title": "Revision sheet: chapters 78 and 79"
+   "title": "Revision sheet: chapters 27 and 28"
   },
   {
-   "ed": 195,
+   "ed": 116,
    "date": "2027-02-11",
    "day": "Thu",
    "slot_ist": "06:00",
@@ -2921,13 +1862,13 @@
    "send_later_at": "2027-02-10T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    80,
-    81
+    29,
+    30
    ],
-   "title": "Revision sheet: chapters 80 and 81"
+   "title": "Revision sheet: chapters 29 and 30"
   },
   {
-   "ed": 196,
+   "ed": 117,
    "date": "2027-02-12",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -2935,13 +1876,13 @@
    "send_later_at": "2027-02-11T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    82,
-    83
+    31,
+    32
    ],
-   "title": "Revision sheet: chapters 82 and 83"
+   "title": "Revision sheet: chapters 31 and 32"
   },
   {
-   "ed": 197,
+   "ed": 118,
    "date": "2027-02-13",
    "day": "Sat",
    "slot_ist": "06:00",
@@ -2949,13 +1890,13 @@
    "send_later_at": "2027-02-12T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    84,
-    85
+    33,
+    34
    ],
-   "title": "Revision sheet: chapters 84 and 85"
+   "title": "Revision sheet: chapters 33 and 34"
   },
   {
-   "ed": 198,
+   "ed": 119,
    "date": "2027-02-13",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -2963,10 +1904,10 @@
    "send_later_at": "2027-02-13T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 17: Paper I"
+   "title": "Full mock 7: Paper I"
   },
   {
-   "ed": 199,
+   "ed": 120,
    "date": "2027-02-14",
    "day": "Sun",
    "slot_ist": "06:00",
@@ -2974,13 +1915,13 @@
    "send_later_at": "2027-02-13T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    1,
-    2
+    35,
+    36
    ],
-   "title": "Revision sheet: chapters 01 and 02"
+   "title": "Revision sheet: chapters 35 and 36"
   },
   {
-   "ed": 200,
+   "ed": 121,
    "date": "2027-02-15",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -2988,23 +1929,23 @@
    "send_later_at": "2027-02-14T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    3,
-    4
+    37,
+    38
    ],
-   "title": "Revision sheet: chapters 03 and 04"
+   "title": "Revision sheet: chapters 37 and 38"
   },
   {
-   "ed": 201,
+   "ed": 122,
    "date": "2027-02-15",
    "day": "Mon",
    "slot_ist": "18:00",
    "slot_utc": "2027-02-15T12:30Z",
    "send_later_at": "2027-02-15T11:50:00Z",
    "kind": "mt",
-   "title": "Monthly cumulative test 4: all chapters to date"
+   "title": "Monthly cumulative test 2: all chapters to date"
   },
   {
-   "ed": 202,
+   "ed": 123,
    "date": "2027-02-16",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -3012,13 +1953,13 @@
    "send_later_at": "2027-02-15T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    5,
-    6
+    39,
+    40
    ],
-   "title": "Revision sheet: chapters 05 and 06"
+   "title": "Revision sheet: chapters 39 and 40"
   },
   {
-   "ed": 203,
+   "ed": 124,
    "date": "2027-02-17",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3026,13 +1967,13 @@
    "send_later_at": "2027-02-16T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    7,
-    8
+    41,
+    42
    ],
-   "title": "Revision sheet: chapters 07 and 08"
+   "title": "Revision sheet: chapters 41 and 42"
   },
   {
-   "ed": 204,
+   "ed": 125,
    "date": "2027-02-17",
    "day": "Wed",
    "slot_ist": "21:00",
@@ -3043,7 +1984,7 @@
    "scope": "full"
   },
   {
-   "ed": 205,
+   "ed": 126,
    "date": "2027-02-19",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3051,13 +1992,13 @@
    "send_later_at": "2027-02-18T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    9,
-    10
+    43,
+    44
    ],
-   "title": "Revision sheet: chapters 09 and 10"
+   "title": "Revision sheet: chapters 43 and 44"
   },
   {
-   "ed": 206,
+   "ed": 127,
    "date": "2027-02-20",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3065,10 +2006,10 @@
    "send_later_at": "2027-02-20T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 18: Paper II"
+   "title": "Full mock 8: Paper II"
   },
   {
-   "ed": 207,
+   "ed": 128,
    "date": "2027-02-22",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3076,13 +2017,13 @@
    "send_later_at": "2027-02-21T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    11,
-    12
+    45,
+    46
    ],
-   "title": "Revision sheet: chapters 11 and 12"
+   "title": "Revision sheet: chapters 45 and 46"
   },
   {
-   "ed": 208,
+   "ed": 129,
    "date": "2027-02-24",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3090,13 +2031,13 @@
    "send_later_at": "2027-02-23T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    13,
-    14
+    47,
+    48
    ],
-   "title": "Revision sheet: chapters 13 and 14"
+   "title": "Revision sheet: chapters 47 and 48"
   },
   {
-   "ed": 209,
+   "ed": 130,
    "date": "2027-02-26",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3104,13 +2045,13 @@
    "send_later_at": "2027-02-25T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    15,
-    16
+    49,
+    50
    ],
-   "title": "Revision sheet: chapters 15 and 16"
+   "title": "Revision sheet: chapters 49 and 50"
   },
   {
-   "ed": 210,
+   "ed": 131,
    "date": "2027-03-01",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3118,13 +2059,13 @@
    "send_later_at": "2027-02-28T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    17,
-    18
+    51,
+    52
    ],
-   "title": "Revision sheet: chapters 17 and 18"
+   "title": "Revision sheet: chapters 51 and 52"
   },
   {
-   "ed": 211,
+   "ed": 132,
    "date": "2027-03-01",
    "day": "Mon",
    "slot_ist": "13:30",
@@ -3135,7 +2076,7 @@
    "title": "PSIR current affairs: February 2027"
   },
   {
-   "ed": 212,
+   "ed": 133,
    "date": "2027-03-03",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3143,13 +2084,13 @@
    "send_later_at": "2027-03-02T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    19,
-    20
+    53,
+    54
    ],
-   "title": "Revision sheet: chapters 19 and 20"
+   "title": "Revision sheet: chapters 53 and 54"
   },
   {
-   "ed": 213,
+   "ed": 134,
    "date": "2027-03-05",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3157,13 +2098,13 @@
    "send_later_at": "2027-03-04T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    21,
-    22
+    55,
+    56
    ],
-   "title": "Revision sheet: chapters 21 and 22"
+   "title": "Revision sheet: chapters 55 and 56"
   },
   {
-   "ed": 214,
+   "ed": 135,
    "date": "2027-03-06",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3171,10 +2112,10 @@
    "send_later_at": "2027-03-06T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 19: Paper I"
+   "title": "Full mock 9: Paper I"
   },
   {
-   "ed": 215,
+   "ed": 136,
    "date": "2027-03-08",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3182,13 +2123,13 @@
    "send_later_at": "2027-03-07T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    23,
-    24
+    57,
+    58
    ],
-   "title": "Revision sheet: chapters 23 and 24"
+   "title": "Revision sheet: chapters 57 and 58"
   },
   {
-   "ed": 216,
+   "ed": 137,
    "date": "2027-03-10",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3196,13 +2137,13 @@
    "send_later_at": "2027-03-09T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    25,
-    26
+    59,
+    60
    ],
-   "title": "Revision sheet: chapters 25 and 26"
+   "title": "Revision sheet: chapters 59 and 60"
   },
   {
-   "ed": 217,
+   "ed": 138,
    "date": "2027-03-12",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3210,13 +2151,13 @@
    "send_later_at": "2027-03-11T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    27,
-    28
+    61,
+    62
    ],
-   "title": "Revision sheet: chapters 27 and 28"
+   "title": "Revision sheet: chapters 61 and 62"
   },
   {
-   "ed": 218,
+   "ed": 139,
    "date": "2027-03-15",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3224,23 +2165,23 @@
    "send_later_at": "2027-03-14T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    29,
-    30
+    63,
+    64
    ],
-   "title": "Revision sheet: chapters 29 and 30"
+   "title": "Revision sheet: chapters 63 and 64"
   },
   {
-   "ed": 219,
+   "ed": 140,
    "date": "2027-03-15",
    "day": "Mon",
    "slot_ist": "18:00",
    "slot_utc": "2027-03-15T12:30Z",
    "send_later_at": "2027-03-15T11:50:00Z",
    "kind": "mt",
-   "title": "Monthly cumulative test 5: all chapters to date"
+   "title": "Monthly cumulative test 3: all chapters to date"
   },
   {
-   "ed": 220,
+   "ed": 141,
    "date": "2027-03-17",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3248,13 +2189,13 @@
    "send_later_at": "2027-03-16T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    31,
-    32
+    65,
+    66
    ],
-   "title": "Revision sheet: chapters 31 and 32"
+   "title": "Revision sheet: chapters 65 and 66"
   },
   {
-   "ed": 221,
+   "ed": 142,
    "date": "2027-03-19",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3262,13 +2203,13 @@
    "send_later_at": "2027-03-18T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    33,
-    34
+    67,
+    68
    ],
-   "title": "Revision sheet: chapters 33 and 34"
+   "title": "Revision sheet: chapters 67 and 68"
   },
   {
-   "ed": 222,
+   "ed": 143,
    "date": "2027-03-20",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3276,10 +2217,10 @@
    "send_later_at": "2027-03-20T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 20: Paper II"
+   "title": "Full mock 10: Paper II"
   },
   {
-   "ed": 223,
+   "ed": 144,
    "date": "2027-03-22",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3287,13 +2228,13 @@
    "send_later_at": "2027-03-21T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    35,
-    36
+    69,
+    70
    ],
-   "title": "Revision sheet: chapters 35 and 36"
+   "title": "Revision sheet: chapters 69 and 70"
   },
   {
-   "ed": 224,
+   "ed": 145,
    "date": "2027-03-24",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3301,13 +2242,13 @@
    "send_later_at": "2027-03-23T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    37,
-    38
+    71,
+    72
    ],
-   "title": "Revision sheet: chapters 37 and 38"
+   "title": "Revision sheet: chapters 71 and 72"
   },
   {
-   "ed": 225,
+   "ed": 146,
    "date": "2027-03-26",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3315,13 +2256,13 @@
    "send_later_at": "2027-03-25T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    39,
-    40
+    73,
+    74
    ],
-   "title": "Revision sheet: chapters 39 and 40"
+   "title": "Revision sheet: chapters 73 and 74"
   },
   {
-   "ed": 226,
+   "ed": 147,
    "date": "2027-03-29",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3329,13 +2270,13 @@
    "send_later_at": "2027-03-28T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    41,
-    42
+    75,
+    76
    ],
-   "title": "Revision sheet: chapters 41 and 42"
+   "title": "Revision sheet: chapters 75 and 76"
   },
   {
-   "ed": 227,
+   "ed": 148,
    "date": "2027-03-31",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3343,13 +2284,13 @@
    "send_later_at": "2027-03-30T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    43,
-    44
+    77,
+    78
    ],
-   "title": "Revision sheet: chapters 43 and 44"
+   "title": "Revision sheet: chapters 77 and 78"
   },
   {
-   "ed": 228,
+   "ed": 149,
    "date": "2027-04-01",
    "day": "Thu",
    "slot_ist": "13:30",
@@ -3360,7 +2301,7 @@
    "title": "PSIR current affairs: March 2027"
   },
   {
-   "ed": 229,
+   "ed": 150,
    "date": "2027-04-02",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3368,13 +2309,13 @@
    "send_later_at": "2027-04-01T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    45,
-    46
+    79,
+    80
    ],
-   "title": "Revision sheet: chapters 45 and 46"
+   "title": "Revision sheet: chapters 79 and 80"
   },
   {
-   "ed": 230,
+   "ed": 151,
    "date": "2027-04-03",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3382,10 +2323,10 @@
    "send_later_at": "2027-04-03T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 21: Paper I"
+   "title": "Full mock 11: Paper I"
   },
   {
-   "ed": 231,
+   "ed": 152,
    "date": "2027-04-05",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3393,13 +2334,13 @@
    "send_later_at": "2027-04-04T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    47,
-    48
+    81,
+    82
    ],
-   "title": "Revision sheet: chapters 47 and 48"
+   "title": "Revision sheet: chapters 81 and 82"
   },
   {
-   "ed": 232,
+   "ed": 153,
    "date": "2027-04-07",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3407,13 +2348,13 @@
    "send_later_at": "2027-04-06T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    49,
-    50
+    83,
+    84
    ],
-   "title": "Revision sheet: chapters 49 and 50"
+   "title": "Revision sheet: chapters 83 and 84"
   },
   {
-   "ed": 233,
+   "ed": 154,
    "date": "2027-04-09",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3421,13 +2362,13 @@
    "send_later_at": "2027-04-08T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    51,
-    52
+    85,
+    1
    ],
-   "title": "Revision sheet: chapters 51 and 52"
+   "title": "Revision sheet: chapters 85 and 01"
   },
   {
-   "ed": 234,
+   "ed": 155,
    "date": "2027-04-12",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3435,13 +2376,13 @@
    "send_later_at": "2027-04-11T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    53,
-    54
+    2,
+    3
    ],
-   "title": "Revision sheet: chapters 53 and 54"
+   "title": "Revision sheet: chapters 02 and 03"
   },
   {
-   "ed": 235,
+   "ed": 156,
    "date": "2027-04-14",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3449,23 +2390,23 @@
    "send_later_at": "2027-04-13T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    55,
-    56
+    4,
+    5
    ],
-   "title": "Revision sheet: chapters 55 and 56"
+   "title": "Revision sheet: chapters 04 and 05"
   },
   {
-   "ed": 236,
+   "ed": 157,
    "date": "2027-04-15",
    "day": "Thu",
    "slot_ist": "18:00",
    "slot_utc": "2027-04-15T12:30Z",
    "send_later_at": "2027-04-15T11:50:00Z",
    "kind": "mt",
-   "title": "Monthly cumulative test 6: all chapters to date"
+   "title": "Monthly cumulative test 4: all chapters to date"
   },
   {
-   "ed": 237,
+   "ed": 158,
    "date": "2027-04-16",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3473,13 +2414,13 @@
    "send_later_at": "2027-04-15T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    57,
-    58
+    6,
+    7
    ],
-   "title": "Revision sheet: chapters 57 and 58"
+   "title": "Revision sheet: chapters 06 and 07"
   },
   {
-   "ed": 238,
+   "ed": 159,
    "date": "2027-04-17",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3487,10 +2428,10 @@
    "send_later_at": "2027-04-17T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 22: Paper II"
+   "title": "Full mock 12: Paper II"
   },
   {
-   "ed": 239,
+   "ed": 160,
    "date": "2027-04-19",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3498,13 +2439,13 @@
    "send_later_at": "2027-04-18T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    59,
-    60
+    8,
+    9
    ],
-   "title": "Revision sheet: chapters 59 and 60"
+   "title": "Revision sheet: chapters 08 and 09"
   },
   {
-   "ed": 240,
+   "ed": 161,
    "date": "2027-04-21",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3512,13 +2453,13 @@
    "send_later_at": "2027-04-20T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    61,
-    62
+    10,
+    11
    ],
-   "title": "Revision sheet: chapters 61 and 62"
+   "title": "Revision sheet: chapters 10 and 11"
   },
   {
-   "ed": 241,
+   "ed": 162,
    "date": "2027-04-23",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3526,13 +2467,13 @@
    "send_later_at": "2027-04-22T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    63,
-    64
+    12,
+    13
    ],
-   "title": "Revision sheet: chapters 63 and 64"
+   "title": "Revision sheet: chapters 12 and 13"
   },
   {
-   "ed": 242,
+   "ed": 163,
    "date": "2027-04-26",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3540,13 +2481,13 @@
    "send_later_at": "2027-04-25T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    65,
-    66
+    14,
+    15
    ],
-   "title": "Revision sheet: chapters 65 and 66"
+   "title": "Revision sheet: chapters 14 and 15"
   },
   {
-   "ed": 243,
+   "ed": 164,
    "date": "2027-04-28",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3554,13 +2495,13 @@
    "send_later_at": "2027-04-27T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    67,
-    68
+    16,
+    17
    ],
-   "title": "Revision sheet: chapters 67 and 68"
+   "title": "Revision sheet: chapters 16 and 17"
   },
   {
-   "ed": 244,
+   "ed": 165,
    "date": "2027-04-30",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3568,13 +2509,13 @@
    "send_later_at": "2027-04-29T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    69,
-    70
+    18,
+    19
    ],
-   "title": "Revision sheet: chapters 69 and 70"
+   "title": "Revision sheet: chapters 18 and 19"
   },
   {
-   "ed": 245,
+   "ed": 166,
    "date": "2027-05-01",
    "day": "Sat",
    "slot_ist": "13:30",
@@ -3585,7 +2526,7 @@
    "title": "PSIR current affairs: April 2027"
   },
   {
-   "ed": 246,
+   "ed": 167,
    "date": "2027-05-01",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3593,10 +2534,10 @@
    "send_later_at": "2027-05-01T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 23: Paper I"
+   "title": "Full mock 13: Paper I"
   },
   {
-   "ed": 247,
+   "ed": 168,
    "date": "2027-05-03",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3604,13 +2545,13 @@
    "send_later_at": "2027-05-02T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    71,
-    72
+    20,
+    21
    ],
-   "title": "Revision sheet: chapters 71 and 72"
+   "title": "Revision sheet: chapters 20 and 21"
   },
   {
-   "ed": 248,
+   "ed": 169,
    "date": "2027-05-05",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3618,13 +2559,13 @@
    "send_later_at": "2027-05-04T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    73,
-    74
+    22,
+    23
    ],
-   "title": "Revision sheet: chapters 73 and 74"
+   "title": "Revision sheet: chapters 22 and 23"
   },
   {
-   "ed": 249,
+   "ed": 170,
    "date": "2027-05-07",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3632,13 +2573,13 @@
    "send_later_at": "2027-05-06T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    75,
-    76
+    24,
+    25
    ],
-   "title": "Revision sheet: chapters 75 and 76"
+   "title": "Revision sheet: chapters 24 and 25"
   },
   {
-   "ed": 250,
+   "ed": 171,
    "date": "2027-05-10",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3646,13 +2587,13 @@
    "send_later_at": "2027-05-09T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    77,
-    78
+    26,
+    27
    ],
-   "title": "Revision sheet: chapters 77 and 78"
+   "title": "Revision sheet: chapters 26 and 27"
   },
   {
-   "ed": 251,
+   "ed": 172,
    "date": "2027-05-12",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3660,13 +2601,13 @@
    "send_later_at": "2027-05-11T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    79,
-    80
+    28,
+    29
    ],
-   "title": "Revision sheet: chapters 79 and 80"
+   "title": "Revision sheet: chapters 28 and 29"
   },
   {
-   "ed": 252,
+   "ed": 173,
    "date": "2027-05-14",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3674,23 +2615,23 @@
    "send_later_at": "2027-05-13T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    81,
-    82
+    30,
+    31
    ],
-   "title": "Revision sheet: chapters 81 and 82"
+   "title": "Revision sheet: chapters 30 and 31"
   },
   {
-   "ed": 253,
+   "ed": 174,
    "date": "2027-05-15",
    "day": "Sat",
    "slot_ist": "18:00",
    "slot_utc": "2027-05-15T12:30Z",
    "send_later_at": "2027-05-15T11:50:00Z",
    "kind": "mt",
-   "title": "Monthly cumulative test 7: all chapters to date"
+   "title": "Monthly cumulative test 5: all chapters to date"
   },
   {
-   "ed": 254,
+   "ed": 175,
    "date": "2027-05-15",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3698,10 +2639,10 @@
    "send_later_at": "2027-05-15T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 24: Paper II"
+   "title": "Full mock 14: Paper II"
   },
   {
-   "ed": 255,
+   "ed": 176,
    "date": "2027-05-17",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3709,13 +2650,13 @@
    "send_later_at": "2027-05-16T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    83,
-    84
+    32,
+    33
    ],
-   "title": "Revision sheet: chapters 83 and 84"
+   "title": "Revision sheet: chapters 32 and 33"
   },
   {
-   "ed": 256,
+   "ed": 177,
    "date": "2027-05-19",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3723,13 +2664,13 @@
    "send_later_at": "2027-05-18T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    85,
-    1
+    34,
+    35
    ],
-   "title": "Revision sheet: chapters 85 and 01"
+   "title": "Revision sheet: chapters 34 and 35"
   },
   {
-   "ed": 257,
+   "ed": 178,
    "date": "2027-05-21",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3737,13 +2678,13 @@
    "send_later_at": "2027-05-20T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    2,
-    3
+    36,
+    37
    ],
-   "title": "Revision sheet: chapters 02 and 03"
+   "title": "Revision sheet: chapters 36 and 37"
   },
   {
-   "ed": 258,
+   "ed": 179,
    "date": "2027-05-23",
    "day": "Sun",
    "slot_ist": "21:00",
@@ -3754,7 +2695,7 @@
    "scope": "full"
   },
   {
-   "ed": 259,
+   "ed": 180,
    "date": "2027-05-24",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3762,13 +2703,13 @@
    "send_later_at": "2027-05-23T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    4,
-    5
+    38,
+    39
    ],
-   "title": "Revision sheet: chapters 04 and 05"
+   "title": "Revision sheet: chapters 38 and 39"
   },
   {
-   "ed": 260,
+   "ed": 181,
    "date": "2027-05-25",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -3776,13 +2717,13 @@
    "send_later_at": "2027-05-24T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    6,
-    7
+    40,
+    41
    ],
-   "title": "Revision sheet: chapters 06 and 07"
+   "title": "Revision sheet: chapters 40 and 41"
   },
   {
-   "ed": 261,
+   "ed": 182,
    "date": "2027-05-26",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -3790,13 +2731,13 @@
    "send_later_at": "2027-05-25T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    8,
-    9
+    42,
+    43
    ],
-   "title": "Revision sheet: chapters 08 and 09"
+   "title": "Revision sheet: chapters 42 and 43"
   },
   {
-   "ed": 262,
+   "ed": 183,
    "date": "2027-05-26",
    "day": "Wed",
    "slot_ist": "21:00",
@@ -3804,10 +2745,10 @@
    "send_later_at": "2027-05-26T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 25: Paper I"
+   "title": "Full mock 15: Paper I"
   },
   {
-   "ed": 263,
+   "ed": 184,
    "date": "2027-05-27",
    "day": "Thu",
    "slot_ist": "06:00",
@@ -3815,13 +2756,13 @@
    "send_later_at": "2027-05-26T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    10,
-    11
+    44,
+    45
    ],
-   "title": "Revision sheet: chapters 10 and 11"
+   "title": "Revision sheet: chapters 44 and 45"
   },
   {
-   "ed": 264,
+   "ed": 185,
    "date": "2027-05-28",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -3829,13 +2770,13 @@
    "send_later_at": "2027-05-27T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    12,
-    13
+    46,
+    47
    ],
-   "title": "Revision sheet: chapters 12 and 13"
+   "title": "Revision sheet: chapters 46 and 47"
   },
   {
-   "ed": 265,
+   "ed": 186,
    "date": "2027-05-29",
    "day": "Sat",
    "slot_ist": "06:00",
@@ -3843,13 +2784,13 @@
    "send_later_at": "2027-05-28T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    14,
-    15
+    48,
+    49
    ],
-   "title": "Revision sheet: chapters 14 and 15"
+   "title": "Revision sheet: chapters 48 and 49"
   },
   {
-   "ed": 266,
+   "ed": 187,
    "date": "2027-05-29",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -3857,10 +2798,10 @@
    "send_later_at": "2027-05-29T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 26: Paper II"
+   "title": "Full mock 16: Paper II"
   },
   {
-   "ed": 267,
+   "ed": 188,
    "date": "2027-05-30",
    "day": "Sun",
    "slot_ist": "06:00",
@@ -3868,13 +2809,13 @@
    "send_later_at": "2027-05-29T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    16,
-    17
+    50,
+    51
    ],
-   "title": "Revision sheet: chapters 16 and 17"
+   "title": "Revision sheet: chapters 50 and 51"
   },
   {
-   "ed": 268,
+   "ed": 189,
    "date": "2027-05-31",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -3882,13 +2823,13 @@
    "send_later_at": "2027-05-30T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    18,
-    19
+    52,
+    53
    ],
-   "title": "Revision sheet: chapters 18 and 19"
+   "title": "Revision sheet: chapters 52 and 53"
   },
   {
-   "ed": 269,
+   "ed": 190,
    "date": "2027-06-01",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -3896,13 +2837,13 @@
    "send_later_at": "2027-05-31T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    20,
-    21
+    54,
+    55
    ],
-   "title": "Revision sheet: chapters 20 and 21"
+   "title": "Revision sheet: chapters 54 and 55"
   },
   {
-   "ed": 270,
+   "ed": 191,
    "date": "2027-06-01",
    "day": "Tue",
    "slot_ist": "13:30",
@@ -3913,315 +2854,12 @@
    "title": "PSIR current affairs: May 2027"
   },
   {
-   "ed": 271,
+   "ed": 192,
    "date": "2027-06-02",
    "day": "Wed",
    "slot_ist": "06:00",
    "slot_utc": "2027-06-02T00:30Z",
    "send_later_at": "2027-06-01T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    22,
-    23
-   ],
-   "title": "Revision sheet: chapters 22 and 23"
-  },
-  {
-   "ed": 272,
-   "date": "2027-06-02",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-06-02T15:30Z",
-   "send_later_at": "2027-06-02T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 27: Paper I"
-  },
-  {
-   "ed": 273,
-   "date": "2027-06-03",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-03T00:30Z",
-   "send_later_at": "2027-06-02T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    24,
-    25
-   ],
-   "title": "Revision sheet: chapters 24 and 25"
-  },
-  {
-   "ed": 274,
-   "date": "2027-06-04",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-04T00:30Z",
-   "send_later_at": "2027-06-03T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    26,
-    27
-   ],
-   "title": "Revision sheet: chapters 26 and 27"
-  },
-  {
-   "ed": 275,
-   "date": "2027-06-05",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-05T00:30Z",
-   "send_later_at": "2027-06-04T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    28,
-    29
-   ],
-   "title": "Revision sheet: chapters 28 and 29"
-  },
-  {
-   "ed": 276,
-   "date": "2027-06-05",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-06-05T15:30Z",
-   "send_later_at": "2027-06-05T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 28: Paper II"
-  },
-  {
-   "ed": 277,
-   "date": "2027-06-06",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-06T00:30Z",
-   "send_later_at": "2027-06-05T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    30,
-    31
-   ],
-   "title": "Revision sheet: chapters 30 and 31"
-  },
-  {
-   "ed": 278,
-   "date": "2027-06-07",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-07T00:30Z",
-   "send_later_at": "2027-06-06T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    32,
-    33
-   ],
-   "title": "Revision sheet: chapters 32 and 33"
-  },
-  {
-   "ed": 279,
-   "date": "2027-06-08",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-08T00:30Z",
-   "send_later_at": "2027-06-07T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    34,
-    35
-   ],
-   "title": "Revision sheet: chapters 34 and 35"
-  },
-  {
-   "ed": 280,
-   "date": "2027-06-09",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-09T00:30Z",
-   "send_later_at": "2027-06-08T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    36,
-    37
-   ],
-   "title": "Revision sheet: chapters 36 and 37"
-  },
-  {
-   "ed": 281,
-   "date": "2027-06-09",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-06-09T15:30Z",
-   "send_later_at": "2027-06-09T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 29: Paper I"
-  },
-  {
-   "ed": 282,
-   "date": "2027-06-10",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-10T00:30Z",
-   "send_later_at": "2027-06-09T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    38,
-    39
-   ],
-   "title": "Revision sheet: chapters 38 and 39"
-  },
-  {
-   "ed": 283,
-   "date": "2027-06-11",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-11T00:30Z",
-   "send_later_at": "2027-06-10T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    40,
-    41
-   ],
-   "title": "Revision sheet: chapters 40 and 41"
-  },
-  {
-   "ed": 284,
-   "date": "2027-06-12",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-12T00:30Z",
-   "send_later_at": "2027-06-11T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    42,
-    43
-   ],
-   "title": "Revision sheet: chapters 42 and 43"
-  },
-  {
-   "ed": 285,
-   "date": "2027-06-12",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-06-12T15:30Z",
-   "send_later_at": "2027-06-12T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 30: Paper II"
-  },
-  {
-   "ed": 286,
-   "date": "2027-06-13",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-13T00:30Z",
-   "send_later_at": "2027-06-12T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    44,
-    45
-   ],
-   "title": "Revision sheet: chapters 44 and 45"
-  },
-  {
-   "ed": 287,
-   "date": "2027-06-14",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-14T00:30Z",
-   "send_later_at": "2027-06-13T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    46,
-    47
-   ],
-   "title": "Revision sheet: chapters 46 and 47"
-  },
-  {
-   "ed": 288,
-   "date": "2027-06-15",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-15T00:30Z",
-   "send_later_at": "2027-06-14T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    48,
-    49
-   ],
-   "title": "Revision sheet: chapters 48 and 49"
-  },
-  {
-   "ed": 289,
-   "date": "2027-06-15",
-   "day": "Tue",
-   "slot_ist": "18:00",
-   "slot_utc": "2027-06-15T12:30Z",
-   "send_later_at": "2027-06-15T11:50:00Z",
-   "kind": "mt",
-   "title": "Monthly cumulative test 8: all chapters to date"
-  },
-  {
-   "ed": 290,
-   "date": "2027-06-16",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-16T00:30Z",
-   "send_later_at": "2027-06-15T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    50,
-    51
-   ],
-   "title": "Revision sheet: chapters 50 and 51"
-  },
-  {
-   "ed": 291,
-   "date": "2027-06-16",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-06-16T15:30Z",
-   "send_later_at": "2027-06-16T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 31: Paper I"
-  },
-  {
-   "ed": 292,
-   "date": "2027-06-17",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-17T00:30Z",
-   "send_later_at": "2027-06-16T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    52,
-    53
-   ],
-   "title": "Revision sheet: chapters 52 and 53"
-  },
-  {
-   "ed": 293,
-   "date": "2027-06-18",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-18T00:30Z",
-   "send_later_at": "2027-06-17T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    54,
-    55
-   ],
-   "title": "Revision sheet: chapters 54 and 55"
-  },
-  {
-   "ed": 294,
-   "date": "2027-06-19",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-06-19T00:30Z",
-   "send_later_at": "2027-06-18T23:50:00Z",
    "kind": "rv",
    "chapters": [
     56,
@@ -4230,23 +2868,23 @@
    "title": "Revision sheet: chapters 56 and 57"
   },
   {
-   "ed": 295,
-   "date": "2027-06-19",
-   "day": "Sat",
+   "ed": 193,
+   "date": "2027-06-02",
+   "day": "Wed",
    "slot_ist": "21:00",
-   "slot_utc": "2027-06-19T15:30Z",
-   "send_later_at": "2027-06-19T14:50:00Z",
+   "slot_utc": "2027-06-02T15:30Z",
+   "send_later_at": "2027-06-02T14:50:00Z",
    "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 32: Paper II"
+   "paper": "I",
+   "title": "Full mock 17: Paper I"
   },
   {
-   "ed": 296,
-   "date": "2027-06-20",
-   "day": "Sun",
+   "ed": 194,
+   "date": "2027-06-03",
+   "day": "Thu",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-20T00:30Z",
-   "send_later_at": "2027-06-19T23:50:00Z",
+   "slot_utc": "2027-06-03T00:30Z",
+   "send_later_at": "2027-06-02T23:50:00Z",
    "kind": "rv",
    "chapters": [
     58,
@@ -4255,12 +2893,12 @@
    "title": "Revision sheet: chapters 58 and 59"
   },
   {
-   "ed": 297,
-   "date": "2027-06-21",
-   "day": "Mon",
+   "ed": 195,
+   "date": "2027-06-04",
+   "day": "Fri",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-21T00:30Z",
-   "send_later_at": "2027-06-20T23:50:00Z",
+   "slot_utc": "2027-06-04T00:30Z",
+   "send_later_at": "2027-06-03T23:50:00Z",
    "kind": "rv",
    "chapters": [
     60,
@@ -4269,12 +2907,12 @@
    "title": "Revision sheet: chapters 60 and 61"
   },
   {
-   "ed": 298,
-   "date": "2027-06-22",
-   "day": "Tue",
+   "ed": 196,
+   "date": "2027-06-05",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-22T00:30Z",
-   "send_later_at": "2027-06-21T23:50:00Z",
+   "slot_utc": "2027-06-05T00:30Z",
+   "send_later_at": "2027-06-04T23:50:00Z",
    "kind": "rv",
    "chapters": [
     62,
@@ -4283,12 +2921,23 @@
    "title": "Revision sheet: chapters 62 and 63"
   },
   {
-   "ed": 299,
-   "date": "2027-06-23",
-   "day": "Wed",
+   "ed": 197,
+   "date": "2027-06-05",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-06-05T15:30Z",
+   "send_later_at": "2027-06-05T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 18: Paper II"
+  },
+  {
+   "ed": 198,
+   "date": "2027-06-06",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-23T00:30Z",
-   "send_later_at": "2027-06-22T23:50:00Z",
+   "slot_utc": "2027-06-06T00:30Z",
+   "send_later_at": "2027-06-05T23:50:00Z",
    "kind": "rv",
    "chapters": [
     64,
@@ -4297,23 +2946,12 @@
    "title": "Revision sheet: chapters 64 and 65"
   },
   {
-   "ed": 300,
-   "date": "2027-06-23",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-06-23T15:30Z",
-   "send_later_at": "2027-06-23T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 33: Paper I"
-  },
-  {
-   "ed": 301,
-   "date": "2027-06-24",
-   "day": "Thu",
+   "ed": 199,
+   "date": "2027-06-07",
+   "day": "Mon",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-24T00:30Z",
-   "send_later_at": "2027-06-23T23:50:00Z",
+   "slot_utc": "2027-06-07T00:30Z",
+   "send_later_at": "2027-06-06T23:50:00Z",
    "kind": "rv",
    "chapters": [
     66,
@@ -4322,12 +2960,12 @@
    "title": "Revision sheet: chapters 66 and 67"
   },
   {
-   "ed": 302,
-   "date": "2027-06-25",
-   "day": "Fri",
+   "ed": 200,
+   "date": "2027-06-08",
+   "day": "Tue",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-25T00:30Z",
-   "send_later_at": "2027-06-24T23:50:00Z",
+   "slot_utc": "2027-06-08T00:30Z",
+   "send_later_at": "2027-06-07T23:50:00Z",
    "kind": "rv",
    "chapters": [
     68,
@@ -4336,12 +2974,12 @@
    "title": "Revision sheet: chapters 68 and 69"
   },
   {
-   "ed": 303,
-   "date": "2027-06-26",
-   "day": "Sat",
+   "ed": 201,
+   "date": "2027-06-09",
+   "day": "Wed",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-26T00:30Z",
-   "send_later_at": "2027-06-25T23:50:00Z",
+   "slot_utc": "2027-06-09T00:30Z",
+   "send_later_at": "2027-06-08T23:50:00Z",
    "kind": "rv",
    "chapters": [
     70,
@@ -4350,23 +2988,23 @@
    "title": "Revision sheet: chapters 70 and 71"
   },
   {
-   "ed": 304,
-   "date": "2027-06-26",
-   "day": "Sat",
+   "ed": 202,
+   "date": "2027-06-09",
+   "day": "Wed",
    "slot_ist": "21:00",
-   "slot_utc": "2027-06-26T15:30Z",
-   "send_later_at": "2027-06-26T14:50:00Z",
+   "slot_utc": "2027-06-09T15:30Z",
+   "send_later_at": "2027-06-09T14:50:00Z",
    "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 34: Paper II"
+   "paper": "I",
+   "title": "Full mock 19: Paper I"
   },
   {
-   "ed": 305,
-   "date": "2027-06-27",
-   "day": "Sun",
+   "ed": 203,
+   "date": "2027-06-10",
+   "day": "Thu",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-27T00:30Z",
-   "send_later_at": "2027-06-26T23:50:00Z",
+   "slot_utc": "2027-06-10T00:30Z",
+   "send_later_at": "2027-06-09T23:50:00Z",
    "kind": "rv",
    "chapters": [
     72,
@@ -4375,12 +3013,12 @@
    "title": "Revision sheet: chapters 72 and 73"
   },
   {
-   "ed": 306,
-   "date": "2027-06-28",
-   "day": "Mon",
+   "ed": 204,
+   "date": "2027-06-11",
+   "day": "Fri",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-28T00:30Z",
-   "send_later_at": "2027-06-27T23:50:00Z",
+   "slot_utc": "2027-06-11T00:30Z",
+   "send_later_at": "2027-06-10T23:50:00Z",
    "kind": "rv",
    "chapters": [
     74,
@@ -4389,12 +3027,12 @@
    "title": "Revision sheet: chapters 74 and 75"
   },
   {
-   "ed": 307,
-   "date": "2027-06-29",
-   "day": "Tue",
+   "ed": 205,
+   "date": "2027-06-12",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-29T00:30Z",
-   "send_later_at": "2027-06-28T23:50:00Z",
+   "slot_utc": "2027-06-12T00:30Z",
+   "send_later_at": "2027-06-11T23:50:00Z",
    "kind": "rv",
    "chapters": [
     76,
@@ -4403,12 +3041,23 @@
    "title": "Revision sheet: chapters 76 and 77"
   },
   {
-   "ed": 308,
-   "date": "2027-06-30",
-   "day": "Wed",
+   "ed": 206,
+   "date": "2027-06-12",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-06-12T15:30Z",
+   "send_later_at": "2027-06-12T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 20: Paper II"
+  },
+  {
+   "ed": 207,
+   "date": "2027-06-13",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2027-06-30T00:30Z",
-   "send_later_at": "2027-06-29T23:50:00Z",
+   "slot_utc": "2027-06-13T00:30Z",
+   "send_later_at": "2027-06-12T23:50:00Z",
    "kind": "rv",
    "chapters": [
     78,
@@ -4417,23 +3066,12 @@
    "title": "Revision sheet: chapters 78 and 79"
   },
   {
-   "ed": 309,
-   "date": "2027-06-30",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-06-30T15:30Z",
-   "send_later_at": "2027-06-30T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 35: Paper I"
-  },
-  {
-   "ed": 310,
-   "date": "2027-07-01",
-   "day": "Thu",
+   "ed": 208,
+   "date": "2027-06-14",
+   "day": "Mon",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-01T00:30Z",
-   "send_later_at": "2027-06-30T23:50:00Z",
+   "slot_utc": "2027-06-14T00:30Z",
+   "send_later_at": "2027-06-13T23:50:00Z",
    "kind": "rv",
    "chapters": [
     80,
@@ -4442,7 +3080,310 @@
    "title": "Revision sheet: chapters 80 and 81"
   },
   {
-   "ed": 311,
+   "ed": 209,
+   "date": "2027-06-15",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-15T00:30Z",
+   "send_later_at": "2027-06-14T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    82,
+    83
+   ],
+   "title": "Revision sheet: chapters 82 and 83"
+  },
+  {
+   "ed": 210,
+   "date": "2027-06-15",
+   "day": "Tue",
+   "slot_ist": "18:00",
+   "slot_utc": "2027-06-15T12:30Z",
+   "send_later_at": "2027-06-15T11:50:00Z",
+   "kind": "mt",
+   "title": "Monthly cumulative test 6: all chapters to date"
+  },
+  {
+   "ed": 211,
+   "date": "2027-06-16",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-16T00:30Z",
+   "send_later_at": "2027-06-15T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    84,
+    85
+   ],
+   "title": "Revision sheet: chapters 84 and 85"
+  },
+  {
+   "ed": 212,
+   "date": "2027-06-16",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-06-16T15:30Z",
+   "send_later_at": "2027-06-16T14:50:00Z",
+   "kind": "fm",
+   "paper": "I",
+   "title": "Full mock 21: Paper I"
+  },
+  {
+   "ed": 213,
+   "date": "2027-06-17",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-17T00:30Z",
+   "send_later_at": "2027-06-16T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    1,
+    2
+   ],
+   "title": "Revision sheet: chapters 01 and 02"
+  },
+  {
+   "ed": 214,
+   "date": "2027-06-18",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-18T00:30Z",
+   "send_later_at": "2027-06-17T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    3,
+    4
+   ],
+   "title": "Revision sheet: chapters 03 and 04"
+  },
+  {
+   "ed": 215,
+   "date": "2027-06-19",
+   "day": "Sat",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-19T00:30Z",
+   "send_later_at": "2027-06-18T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    5,
+    6
+   ],
+   "title": "Revision sheet: chapters 05 and 06"
+  },
+  {
+   "ed": 216,
+   "date": "2027-06-19",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-06-19T15:30Z",
+   "send_later_at": "2027-06-19T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 22: Paper II"
+  },
+  {
+   "ed": 217,
+   "date": "2027-06-20",
+   "day": "Sun",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-20T00:30Z",
+   "send_later_at": "2027-06-19T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    7,
+    8
+   ],
+   "title": "Revision sheet: chapters 07 and 08"
+  },
+  {
+   "ed": 218,
+   "date": "2027-06-21",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-21T00:30Z",
+   "send_later_at": "2027-06-20T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    9,
+    10
+   ],
+   "title": "Revision sheet: chapters 09 and 10"
+  },
+  {
+   "ed": 219,
+   "date": "2027-06-22",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-22T00:30Z",
+   "send_later_at": "2027-06-21T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    11,
+    12
+   ],
+   "title": "Revision sheet: chapters 11 and 12"
+  },
+  {
+   "ed": 220,
+   "date": "2027-06-23",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-23T00:30Z",
+   "send_later_at": "2027-06-22T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    13,
+    14
+   ],
+   "title": "Revision sheet: chapters 13 and 14"
+  },
+  {
+   "ed": 221,
+   "date": "2027-06-23",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-06-23T15:30Z",
+   "send_later_at": "2027-06-23T14:50:00Z",
+   "kind": "fm",
+   "paper": "I",
+   "title": "Full mock 23: Paper I"
+  },
+  {
+   "ed": 222,
+   "date": "2027-06-24",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-24T00:30Z",
+   "send_later_at": "2027-06-23T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    15,
+    16
+   ],
+   "title": "Revision sheet: chapters 15 and 16"
+  },
+  {
+   "ed": 223,
+   "date": "2027-06-25",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-25T00:30Z",
+   "send_later_at": "2027-06-24T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    17,
+    18
+   ],
+   "title": "Revision sheet: chapters 17 and 18"
+  },
+  {
+   "ed": 224,
+   "date": "2027-06-26",
+   "day": "Sat",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-26T00:30Z",
+   "send_later_at": "2027-06-25T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    19,
+    20
+   ],
+   "title": "Revision sheet: chapters 19 and 20"
+  },
+  {
+   "ed": 225,
+   "date": "2027-06-26",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-06-26T15:30Z",
+   "send_later_at": "2027-06-26T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 24: Paper II"
+  },
+  {
+   "ed": 226,
+   "date": "2027-06-27",
+   "day": "Sun",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-27T00:30Z",
+   "send_later_at": "2027-06-26T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    21,
+    22
+   ],
+   "title": "Revision sheet: chapters 21 and 22"
+  },
+  {
+   "ed": 227,
+   "date": "2027-06-28",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-28T00:30Z",
+   "send_later_at": "2027-06-27T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    23,
+    24
+   ],
+   "title": "Revision sheet: chapters 23 and 24"
+  },
+  {
+   "ed": 228,
+   "date": "2027-06-29",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-29T00:30Z",
+   "send_later_at": "2027-06-28T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    25,
+    26
+   ],
+   "title": "Revision sheet: chapters 25 and 26"
+  },
+  {
+   "ed": 229,
+   "date": "2027-06-30",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-06-30T00:30Z",
+   "send_later_at": "2027-06-29T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    27,
+    28
+   ],
+   "title": "Revision sheet: chapters 27 and 28"
+  },
+  {
+   "ed": 230,
+   "date": "2027-06-30",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-06-30T15:30Z",
+   "send_later_at": "2027-06-30T14:50:00Z",
+   "kind": "fm",
+   "paper": "I",
+   "title": "Full mock 25: Paper I"
+  },
+  {
+   "ed": 231,
+   "date": "2027-07-01",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-01T00:30Z",
+   "send_later_at": "2027-06-30T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    29,
+    30
+   ],
+   "title": "Revision sheet: chapters 29 and 30"
+  },
+  {
+   "ed": 232,
    "date": "2027-07-01",
    "day": "Thu",
    "slot_ist": "13:30",
@@ -4453,315 +3394,12 @@
    "title": "PSIR current affairs: June 2027"
   },
   {
-   "ed": 312,
+   "ed": 233,
    "date": "2027-07-02",
    "day": "Fri",
    "slot_ist": "06:00",
    "slot_utc": "2027-07-02T00:30Z",
    "send_later_at": "2027-07-01T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    82,
-    83
-   ],
-   "title": "Revision sheet: chapters 82 and 83"
-  },
-  {
-   "ed": 313,
-   "date": "2027-07-03",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-03T00:30Z",
-   "send_later_at": "2027-07-02T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    84,
-    85
-   ],
-   "title": "Revision sheet: chapters 84 and 85"
-  },
-  {
-   "ed": 314,
-   "date": "2027-07-03",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-07-03T15:30Z",
-   "send_later_at": "2027-07-03T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 36: Paper II"
-  },
-  {
-   "ed": 315,
-   "date": "2027-07-04",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-04T00:30Z",
-   "send_later_at": "2027-07-03T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    1,
-    2
-   ],
-   "title": "Revision sheet: chapters 01 and 02"
-  },
-  {
-   "ed": 316,
-   "date": "2027-07-05",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-05T00:30Z",
-   "send_later_at": "2027-07-04T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    3,
-    4
-   ],
-   "title": "Revision sheet: chapters 03 and 04"
-  },
-  {
-   "ed": 317,
-   "date": "2027-07-06",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-06T00:30Z",
-   "send_later_at": "2027-07-05T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    5,
-    6
-   ],
-   "title": "Revision sheet: chapters 05 and 06"
-  },
-  {
-   "ed": 318,
-   "date": "2027-07-07",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-07T00:30Z",
-   "send_later_at": "2027-07-06T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    7,
-    8
-   ],
-   "title": "Revision sheet: chapters 07 and 08"
-  },
-  {
-   "ed": 319,
-   "date": "2027-07-07",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-07-07T15:30Z",
-   "send_later_at": "2027-07-07T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 37: Paper I"
-  },
-  {
-   "ed": 320,
-   "date": "2027-07-08",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-08T00:30Z",
-   "send_later_at": "2027-07-07T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    9,
-    10
-   ],
-   "title": "Revision sheet: chapters 09 and 10"
-  },
-  {
-   "ed": 321,
-   "date": "2027-07-09",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-09T00:30Z",
-   "send_later_at": "2027-07-08T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    11,
-    12
-   ],
-   "title": "Revision sheet: chapters 11 and 12"
-  },
-  {
-   "ed": 322,
-   "date": "2027-07-10",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-10T00:30Z",
-   "send_later_at": "2027-07-09T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    13,
-    14
-   ],
-   "title": "Revision sheet: chapters 13 and 14"
-  },
-  {
-   "ed": 323,
-   "date": "2027-07-10",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-07-10T15:30Z",
-   "send_later_at": "2027-07-10T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 38: Paper II"
-  },
-  {
-   "ed": 324,
-   "date": "2027-07-11",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-11T00:30Z",
-   "send_later_at": "2027-07-10T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    15,
-    16
-   ],
-   "title": "Revision sheet: chapters 15 and 16"
-  },
-  {
-   "ed": 325,
-   "date": "2027-07-12",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-12T00:30Z",
-   "send_later_at": "2027-07-11T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    17,
-    18
-   ],
-   "title": "Revision sheet: chapters 17 and 18"
-  },
-  {
-   "ed": 326,
-   "date": "2027-07-13",
-   "day": "Tue",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-13T00:30Z",
-   "send_later_at": "2027-07-12T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    19,
-    20
-   ],
-   "title": "Revision sheet: chapters 19 and 20"
-  },
-  {
-   "ed": 327,
-   "date": "2027-07-14",
-   "day": "Wed",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-14T00:30Z",
-   "send_later_at": "2027-07-13T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    21,
-    22
-   ],
-   "title": "Revision sheet: chapters 21 and 22"
-  },
-  {
-   "ed": 328,
-   "date": "2027-07-14",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-07-14T15:30Z",
-   "send_later_at": "2027-07-14T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 39: Paper I"
-  },
-  {
-   "ed": 329,
-   "date": "2027-07-15",
-   "day": "Thu",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-15T00:30Z",
-   "send_later_at": "2027-07-14T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    23,
-    24
-   ],
-   "title": "Revision sheet: chapters 23 and 24"
-  },
-  {
-   "ed": 330,
-   "date": "2027-07-15",
-   "day": "Thu",
-   "slot_ist": "18:00",
-   "slot_utc": "2027-07-15T12:30Z",
-   "send_later_at": "2027-07-15T11:50:00Z",
-   "kind": "mt",
-   "title": "Monthly cumulative test 9: all chapters to date"
-  },
-  {
-   "ed": 331,
-   "date": "2027-07-16",
-   "day": "Fri",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-16T00:30Z",
-   "send_later_at": "2027-07-15T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    25,
-    26
-   ],
-   "title": "Revision sheet: chapters 25 and 26"
-  },
-  {
-   "ed": 332,
-   "date": "2027-07-17",
-   "day": "Sat",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-17T00:30Z",
-   "send_later_at": "2027-07-16T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    27,
-    28
-   ],
-   "title": "Revision sheet: chapters 27 and 28"
-  },
-  {
-   "ed": 333,
-   "date": "2027-07-17",
-   "day": "Sat",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-07-17T15:30Z",
-   "send_later_at": "2027-07-17T14:50:00Z",
-   "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 40: Paper II"
-  },
-  {
-   "ed": 334,
-   "date": "2027-07-18",
-   "day": "Sun",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-18T00:30Z",
-   "send_later_at": "2027-07-17T23:50:00Z",
-   "kind": "rv",
-   "chapters": [
-    29,
-    30
-   ],
-   "title": "Revision sheet: chapters 29 and 30"
-  },
-  {
-   "ed": 335,
-   "date": "2027-07-19",
-   "day": "Mon",
-   "slot_ist": "06:00",
-   "slot_utc": "2027-07-19T00:30Z",
-   "send_later_at": "2027-07-18T23:50:00Z",
    "kind": "rv",
    "chapters": [
     31,
@@ -4770,12 +3408,12 @@
    "title": "Revision sheet: chapters 31 and 32"
   },
   {
-   "ed": 336,
-   "date": "2027-07-20",
-   "day": "Tue",
+   "ed": 234,
+   "date": "2027-07-03",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-20T00:30Z",
-   "send_later_at": "2027-07-19T23:50:00Z",
+   "slot_utc": "2027-07-03T00:30Z",
+   "send_later_at": "2027-07-02T23:50:00Z",
    "kind": "rv",
    "chapters": [
     33,
@@ -4784,12 +3422,23 @@
    "title": "Revision sheet: chapters 33 and 34"
   },
   {
-   "ed": 337,
-   "date": "2027-07-21",
-   "day": "Wed",
+   "ed": 235,
+   "date": "2027-07-03",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-07-03T15:30Z",
+   "send_later_at": "2027-07-03T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 26: Paper II"
+  },
+  {
+   "ed": 236,
+   "date": "2027-07-04",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-21T00:30Z",
-   "send_later_at": "2027-07-20T23:50:00Z",
+   "slot_utc": "2027-07-04T00:30Z",
+   "send_later_at": "2027-07-03T23:50:00Z",
    "kind": "rv",
    "chapters": [
     35,
@@ -4798,23 +3447,12 @@
    "title": "Revision sheet: chapters 35 and 36"
   },
   {
-   "ed": 338,
-   "date": "2027-07-21",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-07-21T15:30Z",
-   "send_later_at": "2027-07-21T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 41: Paper I"
-  },
-  {
-   "ed": 339,
-   "date": "2027-07-22",
-   "day": "Thu",
+   "ed": 237,
+   "date": "2027-07-05",
+   "day": "Mon",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-22T00:30Z",
-   "send_later_at": "2027-07-21T23:50:00Z",
+   "slot_utc": "2027-07-05T00:30Z",
+   "send_later_at": "2027-07-04T23:50:00Z",
    "kind": "rv",
    "chapters": [
     37,
@@ -4823,12 +3461,12 @@
    "title": "Revision sheet: chapters 37 and 38"
   },
   {
-   "ed": 340,
-   "date": "2027-07-23",
-   "day": "Fri",
+   "ed": 238,
+   "date": "2027-07-06",
+   "day": "Tue",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-23T00:30Z",
-   "send_later_at": "2027-07-22T23:50:00Z",
+   "slot_utc": "2027-07-06T00:30Z",
+   "send_later_at": "2027-07-05T23:50:00Z",
    "kind": "rv",
    "chapters": [
     39,
@@ -4837,12 +3475,12 @@
    "title": "Revision sheet: chapters 39 and 40"
   },
   {
-   "ed": 341,
-   "date": "2027-07-24",
-   "day": "Sat",
+   "ed": 239,
+   "date": "2027-07-07",
+   "day": "Wed",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-24T00:30Z",
-   "send_later_at": "2027-07-23T23:50:00Z",
+   "slot_utc": "2027-07-07T00:30Z",
+   "send_later_at": "2027-07-06T23:50:00Z",
    "kind": "rv",
    "chapters": [
     41,
@@ -4851,23 +3489,23 @@
    "title": "Revision sheet: chapters 41 and 42"
   },
   {
-   "ed": 342,
-   "date": "2027-07-24",
-   "day": "Sat",
+   "ed": 240,
+   "date": "2027-07-07",
+   "day": "Wed",
    "slot_ist": "21:00",
-   "slot_utc": "2027-07-24T15:30Z",
-   "send_later_at": "2027-07-24T14:50:00Z",
+   "slot_utc": "2027-07-07T15:30Z",
+   "send_later_at": "2027-07-07T14:50:00Z",
    "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 42: Paper II"
+   "paper": "I",
+   "title": "Full mock 27: Paper I"
   },
   {
-   "ed": 343,
-   "date": "2027-07-25",
-   "day": "Sun",
+   "ed": 241,
+   "date": "2027-07-08",
+   "day": "Thu",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-25T00:30Z",
-   "send_later_at": "2027-07-24T23:50:00Z",
+   "slot_utc": "2027-07-08T00:30Z",
+   "send_later_at": "2027-07-07T23:50:00Z",
    "kind": "rv",
    "chapters": [
     43,
@@ -4876,12 +3514,12 @@
    "title": "Revision sheet: chapters 43 and 44"
   },
   {
-   "ed": 344,
-   "date": "2027-07-26",
-   "day": "Mon",
+   "ed": 242,
+   "date": "2027-07-09",
+   "day": "Fri",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-26T00:30Z",
-   "send_later_at": "2027-07-25T23:50:00Z",
+   "slot_utc": "2027-07-09T00:30Z",
+   "send_later_at": "2027-07-08T23:50:00Z",
    "kind": "rv",
    "chapters": [
     45,
@@ -4890,12 +3528,12 @@
    "title": "Revision sheet: chapters 45 and 46"
   },
   {
-   "ed": 345,
-   "date": "2027-07-27",
-   "day": "Tue",
+   "ed": 243,
+   "date": "2027-07-10",
+   "day": "Sat",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-27T00:30Z",
-   "send_later_at": "2027-07-26T23:50:00Z",
+   "slot_utc": "2027-07-10T00:30Z",
+   "send_later_at": "2027-07-09T23:50:00Z",
    "kind": "rv",
    "chapters": [
     47,
@@ -4904,12 +3542,23 @@
    "title": "Revision sheet: chapters 47 and 48"
   },
   {
-   "ed": 346,
-   "date": "2027-07-28",
-   "day": "Wed",
+   "ed": 244,
+   "date": "2027-07-10",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-07-10T15:30Z",
+   "send_later_at": "2027-07-10T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 28: Paper II"
+  },
+  {
+   "ed": 245,
+   "date": "2027-07-11",
+   "day": "Sun",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-28T00:30Z",
-   "send_later_at": "2027-07-27T23:50:00Z",
+   "slot_utc": "2027-07-11T00:30Z",
+   "send_later_at": "2027-07-10T23:50:00Z",
    "kind": "rv",
    "chapters": [
     49,
@@ -4918,23 +3567,12 @@
    "title": "Revision sheet: chapters 49 and 50"
   },
   {
-   "ed": 347,
-   "date": "2027-07-28",
-   "day": "Wed",
-   "slot_ist": "21:00",
-   "slot_utc": "2027-07-28T15:30Z",
-   "send_later_at": "2027-07-28T14:50:00Z",
-   "kind": "fm",
-   "paper": "I",
-   "title": "Full mock 43: Paper I"
-  },
-  {
-   "ed": 348,
-   "date": "2027-07-29",
-   "day": "Thu",
+   "ed": 246,
+   "date": "2027-07-12",
+   "day": "Mon",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-29T00:30Z",
-   "send_later_at": "2027-07-28T23:50:00Z",
+   "slot_utc": "2027-07-12T00:30Z",
+   "send_later_at": "2027-07-11T23:50:00Z",
    "kind": "rv",
    "chapters": [
     51,
@@ -4943,12 +3581,12 @@
    "title": "Revision sheet: chapters 51 and 52"
   },
   {
-   "ed": 349,
-   "date": "2027-07-30",
-   "day": "Fri",
+   "ed": 247,
+   "date": "2027-07-13",
+   "day": "Tue",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-30T00:30Z",
-   "send_later_at": "2027-07-29T23:50:00Z",
+   "slot_utc": "2027-07-13T00:30Z",
+   "send_later_at": "2027-07-12T23:50:00Z",
    "kind": "rv",
    "chapters": [
     53,
@@ -4957,12 +3595,12 @@
    "title": "Revision sheet: chapters 53 and 54"
   },
   {
-   "ed": 350,
-   "date": "2027-07-31",
-   "day": "Sat",
+   "ed": 248,
+   "date": "2027-07-14",
+   "day": "Wed",
    "slot_ist": "06:00",
-   "slot_utc": "2027-07-31T00:30Z",
-   "send_later_at": "2027-07-30T23:50:00Z",
+   "slot_utc": "2027-07-14T00:30Z",
+   "send_later_at": "2027-07-13T23:50:00Z",
    "kind": "rv",
    "chapters": [
     55,
@@ -4971,23 +3609,23 @@
    "title": "Revision sheet: chapters 55 and 56"
   },
   {
-   "ed": 351,
-   "date": "2027-07-31",
-   "day": "Sat",
+   "ed": 249,
+   "date": "2027-07-14",
+   "day": "Wed",
    "slot_ist": "21:00",
-   "slot_utc": "2027-07-31T15:30Z",
-   "send_later_at": "2027-07-31T14:50:00Z",
+   "slot_utc": "2027-07-14T15:30Z",
+   "send_later_at": "2027-07-14T14:50:00Z",
    "kind": "fm",
-   "paper": "II",
-   "title": "Full mock 44: Paper II"
+   "paper": "I",
+   "title": "Full mock 29: Paper I"
   },
   {
-   "ed": 352,
-   "date": "2027-08-01",
-   "day": "Sun",
+   "ed": 250,
+   "date": "2027-07-15",
+   "day": "Thu",
    "slot_ist": "06:00",
-   "slot_utc": "2027-08-01T00:30Z",
-   "send_later_at": "2027-07-31T23:50:00Z",
+   "slot_utc": "2027-07-15T00:30Z",
+   "send_later_at": "2027-07-14T23:50:00Z",
    "kind": "rv",
    "chapters": [
     57,
@@ -4996,7 +3634,310 @@
    "title": "Revision sheet: chapters 57 and 58"
   },
   {
-   "ed": 353,
+   "ed": 251,
+   "date": "2027-07-15",
+   "day": "Thu",
+   "slot_ist": "18:00",
+   "slot_utc": "2027-07-15T12:30Z",
+   "send_later_at": "2027-07-15T11:50:00Z",
+   "kind": "mt",
+   "title": "Monthly cumulative test 7: all chapters to date"
+  },
+  {
+   "ed": 252,
+   "date": "2027-07-16",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-16T00:30Z",
+   "send_later_at": "2027-07-15T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    59,
+    60
+   ],
+   "title": "Revision sheet: chapters 59 and 60"
+  },
+  {
+   "ed": 253,
+   "date": "2027-07-17",
+   "day": "Sat",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-17T00:30Z",
+   "send_later_at": "2027-07-16T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    61,
+    62
+   ],
+   "title": "Revision sheet: chapters 61 and 62"
+  },
+  {
+   "ed": 254,
+   "date": "2027-07-17",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-07-17T15:30Z",
+   "send_later_at": "2027-07-17T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 30: Paper II"
+  },
+  {
+   "ed": 255,
+   "date": "2027-07-18",
+   "day": "Sun",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-18T00:30Z",
+   "send_later_at": "2027-07-17T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    63,
+    64
+   ],
+   "title": "Revision sheet: chapters 63 and 64"
+  },
+  {
+   "ed": 256,
+   "date": "2027-07-19",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-19T00:30Z",
+   "send_later_at": "2027-07-18T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    65,
+    66
+   ],
+   "title": "Revision sheet: chapters 65 and 66"
+  },
+  {
+   "ed": 257,
+   "date": "2027-07-20",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-20T00:30Z",
+   "send_later_at": "2027-07-19T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    67,
+    68
+   ],
+   "title": "Revision sheet: chapters 67 and 68"
+  },
+  {
+   "ed": 258,
+   "date": "2027-07-21",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-21T00:30Z",
+   "send_later_at": "2027-07-20T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    69,
+    70
+   ],
+   "title": "Revision sheet: chapters 69 and 70"
+  },
+  {
+   "ed": 259,
+   "date": "2027-07-21",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-07-21T15:30Z",
+   "send_later_at": "2027-07-21T14:50:00Z",
+   "kind": "fm",
+   "paper": "I",
+   "title": "Full mock 31: Paper I"
+  },
+  {
+   "ed": 260,
+   "date": "2027-07-22",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-22T00:30Z",
+   "send_later_at": "2027-07-21T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    71,
+    72
+   ],
+   "title": "Revision sheet: chapters 71 and 72"
+  },
+  {
+   "ed": 261,
+   "date": "2027-07-23",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-23T00:30Z",
+   "send_later_at": "2027-07-22T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    73,
+    74
+   ],
+   "title": "Revision sheet: chapters 73 and 74"
+  },
+  {
+   "ed": 262,
+   "date": "2027-07-24",
+   "day": "Sat",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-24T00:30Z",
+   "send_later_at": "2027-07-23T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    75,
+    76
+   ],
+   "title": "Revision sheet: chapters 75 and 76"
+  },
+  {
+   "ed": 263,
+   "date": "2027-07-24",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-07-24T15:30Z",
+   "send_later_at": "2027-07-24T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 32: Paper II"
+  },
+  {
+   "ed": 264,
+   "date": "2027-07-25",
+   "day": "Sun",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-25T00:30Z",
+   "send_later_at": "2027-07-24T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    77,
+    78
+   ],
+   "title": "Revision sheet: chapters 77 and 78"
+  },
+  {
+   "ed": 265,
+   "date": "2027-07-26",
+   "day": "Mon",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-26T00:30Z",
+   "send_later_at": "2027-07-25T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    79,
+    80
+   ],
+   "title": "Revision sheet: chapters 79 and 80"
+  },
+  {
+   "ed": 266,
+   "date": "2027-07-27",
+   "day": "Tue",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-27T00:30Z",
+   "send_later_at": "2027-07-26T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    81,
+    82
+   ],
+   "title": "Revision sheet: chapters 81 and 82"
+  },
+  {
+   "ed": 267,
+   "date": "2027-07-28",
+   "day": "Wed",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-28T00:30Z",
+   "send_later_at": "2027-07-27T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    83,
+    84
+   ],
+   "title": "Revision sheet: chapters 83 and 84"
+  },
+  {
+   "ed": 268,
+   "date": "2027-07-28",
+   "day": "Wed",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-07-28T15:30Z",
+   "send_later_at": "2027-07-28T14:50:00Z",
+   "kind": "fm",
+   "paper": "I",
+   "title": "Full mock 33: Paper I"
+  },
+  {
+   "ed": 269,
+   "date": "2027-07-29",
+   "day": "Thu",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-29T00:30Z",
+   "send_later_at": "2027-07-28T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    85,
+    1
+   ],
+   "title": "Revision sheet: chapters 85 and 01"
+  },
+  {
+   "ed": 270,
+   "date": "2027-07-30",
+   "day": "Fri",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-30T00:30Z",
+   "send_later_at": "2027-07-29T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    2,
+    3
+   ],
+   "title": "Revision sheet: chapters 02 and 03"
+  },
+  {
+   "ed": 271,
+   "date": "2027-07-31",
+   "day": "Sat",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-07-31T00:30Z",
+   "send_later_at": "2027-07-30T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    4,
+    5
+   ],
+   "title": "Revision sheet: chapters 04 and 05"
+  },
+  {
+   "ed": 272,
+   "date": "2027-07-31",
+   "day": "Sat",
+   "slot_ist": "21:00",
+   "slot_utc": "2027-07-31T15:30Z",
+   "send_later_at": "2027-07-31T14:50:00Z",
+   "kind": "fm",
+   "paper": "II",
+   "title": "Full mock 34: Paper II"
+  },
+  {
+   "ed": 273,
+   "date": "2027-08-01",
+   "day": "Sun",
+   "slot_ist": "06:00",
+   "slot_utc": "2027-08-01T00:30Z",
+   "send_later_at": "2027-07-31T23:50:00Z",
+   "kind": "rv",
+   "chapters": [
+    6,
+    7
+   ],
+   "title": "Revision sheet: chapters 06 and 07"
+  },
+  {
+   "ed": 274,
    "date": "2027-08-01",
    "day": "Sun",
    "slot_ist": "13:30",
@@ -5007,7 +3948,7 @@
    "title": "PSIR current affairs: July 2027"
   },
   {
-   "ed": 354,
+   "ed": 275,
    "date": "2027-08-02",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -5015,13 +3956,13 @@
    "send_later_at": "2027-08-01T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    59,
-    60
+    8,
+    9
    ],
-   "title": "Revision sheet: chapters 59 and 60"
+   "title": "Revision sheet: chapters 08 and 09"
   },
   {
-   "ed": 355,
+   "ed": 276,
    "date": "2027-08-03",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -5029,13 +3970,13 @@
    "send_later_at": "2027-08-02T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    61,
-    62
+    10,
+    11
    ],
-   "title": "Revision sheet: chapters 61 and 62"
+   "title": "Revision sheet: chapters 10 and 11"
   },
   {
-   "ed": 356,
+   "ed": 277,
    "date": "2027-08-04",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -5043,13 +3984,13 @@
    "send_later_at": "2027-08-03T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    63,
-    64
+    12,
+    13
    ],
-   "title": "Revision sheet: chapters 63 and 64"
+   "title": "Revision sheet: chapters 12 and 13"
   },
   {
-   "ed": 357,
+   "ed": 278,
    "date": "2027-08-04",
    "day": "Wed",
    "slot_ist": "21:00",
@@ -5057,10 +3998,10 @@
    "send_later_at": "2027-08-04T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 45: Paper I"
+   "title": "Full mock 35: Paper I"
   },
   {
-   "ed": 358,
+   "ed": 279,
    "date": "2027-08-05",
    "day": "Thu",
    "slot_ist": "06:00",
@@ -5068,13 +4009,13 @@
    "send_later_at": "2027-08-04T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    65,
-    66
+    14,
+    15
    ],
-   "title": "Revision sheet: chapters 65 and 66"
+   "title": "Revision sheet: chapters 14 and 15"
   },
   {
-   "ed": 359,
+   "ed": 280,
    "date": "2027-08-06",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -5082,13 +4023,13 @@
    "send_later_at": "2027-08-05T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    67,
-    68
+    16,
+    17
    ],
-   "title": "Revision sheet: chapters 67 and 68"
+   "title": "Revision sheet: chapters 16 and 17"
   },
   {
-   "ed": 360,
+   "ed": 281,
    "date": "2027-08-07",
    "day": "Sat",
    "slot_ist": "06:00",
@@ -5096,13 +4037,13 @@
    "send_later_at": "2027-08-06T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    69,
-    70
+    18,
+    19
    ],
-   "title": "Revision sheet: chapters 69 and 70"
+   "title": "Revision sheet: chapters 18 and 19"
   },
   {
-   "ed": 361,
+   "ed": 282,
    "date": "2027-08-07",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -5110,10 +4051,10 @@
    "send_later_at": "2027-08-07T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 46: Paper II"
+   "title": "Full mock 36: Paper II"
   },
   {
-   "ed": 362,
+   "ed": 283,
    "date": "2027-08-08",
    "day": "Sun",
    "slot_ist": "06:00",
@@ -5121,13 +4062,13 @@
    "send_later_at": "2027-08-07T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    71,
-    72
+    20,
+    21
    ],
-   "title": "Revision sheet: chapters 71 and 72"
+   "title": "Revision sheet: chapters 20 and 21"
   },
   {
-   "ed": 363,
+   "ed": 284,
    "date": "2027-08-09",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -5135,13 +4076,13 @@
    "send_later_at": "2027-08-08T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    73,
-    74
+    22,
+    23
    ],
-   "title": "Revision sheet: chapters 73 and 74"
+   "title": "Revision sheet: chapters 22 and 23"
   },
   {
-   "ed": 364,
+   "ed": 285,
    "date": "2027-08-10",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -5149,13 +4090,13 @@
    "send_later_at": "2027-08-09T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    75,
-    76
+    24,
+    25
    ],
-   "title": "Revision sheet: chapters 75 and 76"
+   "title": "Revision sheet: chapters 24 and 25"
   },
   {
-   "ed": 365,
+   "ed": 286,
    "date": "2027-08-11",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -5163,13 +4104,13 @@
    "send_later_at": "2027-08-10T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    77,
-    78
+    26,
+    27
    ],
-   "title": "Revision sheet: chapters 77 and 78"
+   "title": "Revision sheet: chapters 26 and 27"
   },
   {
-   "ed": 366,
+   "ed": 287,
    "date": "2027-08-11",
    "day": "Wed",
    "slot_ist": "21:00",
@@ -5177,10 +4118,10 @@
    "send_later_at": "2027-08-11T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 47: Paper I"
+   "title": "Full mock 37: Paper I"
   },
   {
-   "ed": 367,
+   "ed": 288,
    "date": "2027-08-12",
    "day": "Thu",
    "slot_ist": "06:00",
@@ -5188,13 +4129,13 @@
    "send_later_at": "2027-08-11T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    79,
-    80
+    28,
+    29
    ],
-   "title": "Revision sheet: chapters 79 and 80"
+   "title": "Revision sheet: chapters 28 and 29"
   },
   {
-   "ed": 368,
+   "ed": 289,
    "date": "2027-08-13",
    "day": "Fri",
    "slot_ist": "06:00",
@@ -5202,13 +4143,13 @@
    "send_later_at": "2027-08-12T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    81,
-    82
+    30,
+    31
    ],
-   "title": "Revision sheet: chapters 81 and 82"
+   "title": "Revision sheet: chapters 30 and 31"
   },
   {
-   "ed": 369,
+   "ed": 290,
    "date": "2027-08-14",
    "day": "Sat",
    "slot_ist": "06:00",
@@ -5216,13 +4157,13 @@
    "send_later_at": "2027-08-13T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    83,
-    84
+    32,
+    33
    ],
-   "title": "Revision sheet: chapters 83 and 84"
+   "title": "Revision sheet: chapters 32 and 33"
   },
   {
-   "ed": 370,
+   "ed": 291,
    "date": "2027-08-14",
    "day": "Sat",
    "slot_ist": "21:00",
@@ -5230,10 +4171,10 @@
    "send_later_at": "2027-08-14T14:50:00Z",
    "kind": "fm",
    "paper": "II",
-   "title": "Full mock 48: Paper II"
+   "title": "Full mock 38: Paper II"
   },
   {
-   "ed": 371,
+   "ed": 292,
    "date": "2027-08-15",
    "day": "Sun",
    "slot_ist": "06:00",
@@ -5241,23 +4182,23 @@
    "send_later_at": "2027-08-14T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    85,
-    1
+    34,
+    35
    ],
-   "title": "Revision sheet: chapters 85 and 01"
+   "title": "Revision sheet: chapters 34 and 35"
   },
   {
-   "ed": 372,
+   "ed": 293,
    "date": "2027-08-15",
    "day": "Sun",
    "slot_ist": "18:00",
    "slot_utc": "2027-08-15T12:30Z",
    "send_later_at": "2027-08-15T11:50:00Z",
    "kind": "mt",
-   "title": "Monthly cumulative test 10: all chapters to date"
+   "title": "Monthly cumulative test 8: all chapters to date"
   },
   {
-   "ed": 373,
+   "ed": 294,
    "date": "2027-08-15",
    "day": "Sun",
    "slot_ist": "21:00",
@@ -5268,7 +4209,7 @@
    "scope": "full"
   },
   {
-   "ed": 374,
+   "ed": 295,
    "date": "2027-08-16",
    "day": "Mon",
    "slot_ist": "06:00",
@@ -5276,13 +4217,13 @@
    "send_later_at": "2027-08-15T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    2,
-    3
+    36,
+    37
    ],
-   "title": "Revision sheet: chapters 02 and 03"
+   "title": "Revision sheet: chapters 36 and 37"
   },
   {
-   "ed": 375,
+   "ed": 296,
    "date": "2027-08-17",
    "day": "Tue",
    "slot_ist": "06:00",
@@ -5290,13 +4231,13 @@
    "send_later_at": "2027-08-16T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    4,
-    5
+    38,
+    39
    ],
-   "title": "Revision sheet: chapters 04 and 05"
+   "title": "Revision sheet: chapters 38 and 39"
   },
   {
-   "ed": 376,
+   "ed": 297,
    "date": "2027-08-18",
    "day": "Wed",
    "slot_ist": "06:00",
@@ -5304,13 +4245,13 @@
    "send_later_at": "2027-08-17T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    6,
-    7
+    40,
+    41
    ],
-   "title": "Revision sheet: chapters 06 and 07"
+   "title": "Revision sheet: chapters 40 and 41"
   },
   {
-   "ed": 377,
+   "ed": 298,
    "date": "2027-08-18",
    "day": "Wed",
    "slot_ist": "21:00",
@@ -5318,10 +4259,10 @@
    "send_later_at": "2027-08-18T14:50:00Z",
    "kind": "fm",
    "paper": "I",
-   "title": "Full mock 49: Paper I"
+   "title": "Full mock 39: Paper I"
   },
   {
-   "ed": 378,
+   "ed": 299,
    "date": "2027-08-19",
    "day": "Thu",
    "slot_ist": "06:00",
@@ -5329,10 +4270,10 @@
    "send_later_at": "2027-08-18T23:50:00Z",
    "kind": "rv",
    "chapters": [
-    8,
-    9
+    42,
+    43
    ],
-   "title": "Revision sheet: chapters 08 and 09"
+   "title": "Revision sheet: chapters 42 and 43"
   }
  ]
 }

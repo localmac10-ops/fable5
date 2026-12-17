@@ -2,7 +2,7 @@
 
 Standing order (user, 20 Oct 2026): "the best PDF ever": all-inclusive, nothing left out, well audited, no hallucinations, no deviations, consistent and continuous, daily, weekly and monthly revision with exercises, never repetitive. Every unit is also stored in Google Drive.
 
-Programme: core chapters three times a day (06:00, 13:30 and 21:00 IST) until 20 Nov 2026. After that come revision sheets, timed papers, audits, monthly tests and monthly current-affairs editions, following schedule.json (to Aug 2027).
+Programme (re-dated 17 Dec 2026 after a pause from 23 Oct, user choice: 2 chapters a day): chapters 10-85 at 06:00 and 21:00 IST (Sundays 06:00 and 13:30, weekly revision at 21:00) from 18 Dec 2026 to 24 Jan 2027; then the 4 core mocks and the core audit; then revision sheets, timed papers, audits, monthly tests and monthly current-affairs editions, following schedule.json (to Aug 2027). tools/reschedule_2026_12.py made the new schedule.
 
 Reply in chat in caveman style, 2–3 lines. Anything the user must read goes through SendUserMessage.
 
@@ -110,5 +110,5 @@ On Sunday 21:00 rows, when a section (1A/1B/2A/2B) finishes, and after an audit,
 
 - Run `state.py set <ed> scheduled` (the recurring task is the schedule; nothing to book).
 - Run `sh /home/claude/book/git_sync.sh "ed <N>: <title>"`. It must print "git_sync: pushed" or "nothing to commit". If the push fails, retry once; if it still fails, tell the user in one line (state is then only in this run's machine and the Drive backup).
-- Never use send_later or create new scheduled tasks for the book: the recurring task "PSIR book: scheduled run" (fresh session at 23:50, 06:50 and 14:50 UTC daily) drives everything, and runs are independent of any chat.
+- Never use send_later or create new scheduled tasks for the book: the recurring task "PSIR book: scheduled run" (fresh session at 23:50 and 14:50 UTC daily, since 17 Dec 2026) drives everything, and runs are independent of any chat.
 - After the last row, say the programme is complete and disable the recurring task with update_trigger (enabled=false).
