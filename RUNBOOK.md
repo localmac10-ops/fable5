@@ -112,3 +112,12 @@ On Sunday 21:00 rows, when a section (1A/1B/2A/2B) finishes, and after an audit,
 - Run `sh /home/claude/book/git_sync.sh "ed <N>: <title>"`. It must print "git_sync: pushed" or "nothing to commit". If the push fails, retry once; if it still fails, tell the user in one line (state is then only in this run's machine and the Drive backup).
 - Never use send_later or create new scheduled tasks for the book: the recurring task "PSIR book: scheduled run" (fresh session at 23:50 and 14:50 UTC daily, since 17 Dec 2026) drives everything, and runs are independent of any chat.
 - After the last row, say the programme is complete and disable the recurring task with update_trigger (enabled=false).
+
+## 6. Runs in the task thread (since 17 Dec 2026)
+
+Fresh scheduled sessions cannot reach the repo. The recurring task "PSIR book: scheduled run" (05:20 and 20:20 IST) therefore only sends a note beginning "Scheduled PSIR slot" to the task thread of "Get the PSIR book back on schedule", and that thread's session does the run:
+
+- If /home/claude/book is missing (new container), run add_repo (localmac10-ops/fable5, access push), then `sh restore.sh` from a fresh clone of psir-book, then preflight.
+- Run `python3 state.py next --due` and repeat sections 1-5 until it prints wait_until, so a missed slot is caught up in order rather than skipped.
+- Drive uploads by file reference work only from /home/user (not /mnt/project-files): copy the drive_html.py output to /home/user/psir-upload/ first.
+- Hand the PDF to the user by copying it to /mnt/project-files/psir-book/ and attaching it to the thread reply (this replaces SendUserFile).
