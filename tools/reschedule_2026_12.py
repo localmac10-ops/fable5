@@ -1,7 +1,7 @@
 """Re-date the programme after the pause (user choice, 17 Dec 2026: 2 chapters a day).
 
 Keeps rows 1-9 (already written) exactly as they are, then rebuilds every later row:
-- Chapters 10-85 at 06:00 and 21:00 IST from Fri 18 Dec 2026, with the weekly revision of that
+- Chapters 10-85 at 06:00 and 21:00 IST (Ch10 at 12:00 on Thu 17 Dec 2026, user asked to start at once), with the weekly revision of that
   week's chapters on Sundays at 21:15. Current affairs and monthly tests are also at 21:15, so every
   item falls due at one of the two daily runs (05:20 and 20:20 IST).
 - Then the 4 core mock papers and the core audit, two a day.
@@ -39,10 +39,10 @@ def add(d, slot, kind, **kw):
 
 CH_KEYS = ("ch", "sec", "title", "pyq_tags", "pyq_kw")
 # Phase 1: chapters 10-85, two a day
-d = dt.date(2026, 12, 18); nextch = 10; week = []
+start = dt.date(2026, 12, 17); d = start; nextch = 10; week = []
 while nextch <= 85:
     sunday = d.weekday() == 6
-    for slot in ("06:00", "21:00"):
+    for slot in (("12:00", "21:00") if d == start else ("06:00", "21:00")):
         if nextch > 85: break
         c = chrow[nextch]; add(d, slot, "ch", **{k: c[k] for k in CH_KEYS}); week.append(nextch); nextch += 1
     if sunday or nextch > 85:
@@ -104,7 +104,7 @@ for i, r in enumerate(allrows, 1):
     r["ed"] = i
 assert [r["ch"] for r in allrows if r["kind"] == "ch"] == list(range(1, 86))
 sched["rows"] = allrows
-sched["rebuilt"] = sched["rebuilt"] + "; re-dated 17 Dec 2026 after pause: 2 chapters a day from 18 Dec (user choice)"
+sched["rebuilt"] = sched["rebuilt"] + "; re-dated 17 Dec 2026 after pause: 2 chapters a day from noon 17 Dec (user choice)"
 tmp = BOOK / "schedule.json.tmp"; tmp.write_text(json.dumps(sched, ensure_ascii=False, indent=1)); tmp.replace(BOOK / "schedule.json")
 from collections import Counter
 print(len(allrows), Counter(r["kind"] for r in allrows))

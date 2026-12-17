@@ -2,7 +2,7 @@
 
 Standing order (user, 20 Oct 2026): "the best PDF ever": all-inclusive, nothing left out, well audited, no hallucinations, no deviations, consistent and continuous, daily, weekly and monthly revision with exercises, never repetitive. Every unit is also stored in Google Drive.
 
-Programme (re-dated 17 Dec 2026 after a pause from 23 Oct, user choice: 2 chapters a day): chapters 10-85 at 06:00 and 21:00 IST (weekly revision Sundays 21:15; current affairs and monthly tests also at 21:15) from 18 Dec 2026 to 24 Jan 2027; then the 4 core mocks and the core audit; then revision sheets, timed papers, audits, monthly tests and monthly current-affairs editions, following schedule.json (to Aug 2027). tools/reschedule_2026_12.py made the new schedule.
+Programme (re-dated 17 Dec 2026 after a pause from 23 Oct, user choice: 2 chapters a day): chapters 10-85 at 06:00 and 21:00 IST (weekly revision Sundays 21:15; current affairs and monthly tests also at 21:15) from noon 17 Dec 2026 to 23 Jan 2027; then the 4 core mocks and the core audit; then revision sheets, timed papers, audits, monthly tests and monthly current-affairs editions, following schedule.json (to Aug 2027). tools/reschedule_2026_12.py made the new schedule.
 
 Reply in chat in caveman style, 2–3 lines. Anything the user must read goes through SendUserMessage.
 
