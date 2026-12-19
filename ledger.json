@@ -2240,5 +2240,237 @@
   "ch": 12,
   "date": "2026-12-18",
   "logged": "2026-12-18"
+ },
+ {
+  "kind": "check",
+  "text": "Why did Engels call the early socialists \"utopian\", and what was valuable in their work by his own account?",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "check",
+  "text": "Give five features of Fabian socialism and the origin of its name.",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "check",
+  "text": "How did guild socialism differ from Fabian collectivism?",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "check",
+  "text": "What did Crosland mean by saying ownership is not the essence of socialism?",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "check",
+  "text": "Name Lohia's idea of a four-pillar state and three of his seven revolutions.",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the American philosopher whose 1982 book named the liberal self \"unencumbered\" (with the 1984 essay), and the Scottish philosopher's two books of 1981 and 1988 with three of his key concepts. 05-04 · 05-05",
+  "cards": [
+   "05-04",
+   "05-05"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the Canadian's 1979 essay with its central thesis and his 1992 essay; then the 1983 book that separates monopoly from dominance, and the ideal it defends. 05-06 · 05-07",
+  "cards": [
+   "05-06",
+   "05-07"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the 1979 Tanner Lecture and its two concepts, and the philosopher who listed ten central capabilities (name at least six of them). 05-08 · 05-09",
+  "cards": [
+   "05-08",
+   "05-09"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the 1989 book on gender and the family and the 1990 book with five faces of oppression (name them); then state the strongest objection to Nozick's entitlement theory. 05-10 · 05-11",
+  "cards": [
+   "05-10",
+   "05-11"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the critic and argument: why treating talents as a common asset clashes with the unencumbered self; the liberal reply to communitarians (three points and the 1993 book). 05-12 · 05-13",
+  "cards": [
+   "05-12",
+   "05-13"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the economist-philosopher who rejects primary goods as a metric and why; and the theorist of redistribution and recognition, with her standard and an Indian case needing both. 05-14 · 05-15",
+  "cards": [
+   "05-14",
+   "05-15"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify who wrote of the pike and the minnows (book, year), who held that empire follows the balance of property (book, year, remedy), and the French writer who found democratic peoples love equality more than liberty (book, years). 06-01 · 06-02 · 06-03",
+  "cards": [
+   "06-01",
+   "06-02",
+   "06-03"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the 1962 essay with the warrior-class example, the source and principle of \"equal concern and respect\" with its later theory, and the 1992 book claiming every theory is egalitarian in some space. 06-04 · 06-05 · 06-06",
+  "cards": [
+   "06-04",
+   "06-05",
+   "06-06"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the 1995 book with three kinds of group rights and its key distinction; the 1999 article on the point of equality; and the two US executive orders behind \"affirmative action\". 06-07 · 06-08 · 06-09",
+  "cards": [
+   "06-07",
+   "06-08",
+   "06-09"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify five Indian reservation cases with years and holdings; then the arguments for (a) liberty and equality as complementary and (b) the answer to levelling down. 06-10 · 06-11 · 06-12",
+  "cards": [
+   "06-10",
+   "06-11",
+   "06-12"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the argument and examples: why fair treatment can mean unequal treatment; three refinements of affirmative action in India; the multicultural view of equality and liberty and its limit. 06-13 · 06-14 · 06-15",
+  "cards": [
+   "06-13",
+   "06-14",
+   "06-15"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the Fabian's definition of rights and his test of the state (book, year); the American jurist's four incidents with their correlatives; and the will and interest theories with one name each. 07-01 · 07-02 · 07-03",
+  "cards": [
+   "07-01",
+   "07-02",
+   "07-03"
+  ],
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "task",
+  "key": "I 2017 2c",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "task",
+  "key": "I 2014 2a",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 6 of 7: Rewrite)",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "model",
+  "text": "Discuss the key features of pre-Marxist socialist theory.",
+  "key": "I 2015 2b",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
+ },
+ {
+  "kind": "model",
+  "text": "\"Socialism is a much used hat, whose original shape no one can define.\" (C. E. M. Joad)",
+  "key": "I 2009 1d",
+  "ed": 13,
+  "ch": 13,
+  "date": "2026-12-18",
+  "logged": "2026-12-19"
  }
 ]
