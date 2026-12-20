@@ -3993,5 +3993,237 @@
   "ch": null,
   "date": "2026-12-20",
   "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "How did Shils distinguish ideological politics from civil politics?",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "What did Lipset mean when he said the fundamental political problems of the industrial revolution had been solved?",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "Which two forces drive history towards liberal democracy in Fukuyama's account?",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "What does Lyotard mean by performativity as a way of legitimating knowledge?",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "Why does Habermas accuse post-modernists of a performative contradiction?",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Lenin's *What Is to Be \\_\\_\\_\\_?* (\\_\\_\\_\\_) argued for a \\_\\_\\_\\_\\_\\_\\_\\_ party because workers alone reach only \\_\\_\\_\\_\\_-union consciousness; *Imperialism, the \\_\\_\\_\\_\\_\\_\\_ Stage of Capitalism* (\\_\\_\\_\\_) explained revolution at the \\_\\_\\_\\_\\_\\_\\_ link; *The State and \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_) said the bourgeois state must be \\_\\_\\_\\_\\_\\_\\_. 14-04",
+  "cards": [
+   "14-04"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "\"Revolution in permanence\" comes from Marx and Engels's \\_\\_\\_\\_\\_\\_\\_ of the Central Committee to the Communist League (\\_\\_\\_\\_\\_ 1850). Trotsky wrote *Results and \\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_) and *The Permanent Revolution* (\\_\\_\\_\\_), resting on combined and \\_\\_\\_\\_\\_\\_ development; his theses were a weak bourgeoisie, a democratic revolution that grows \\_\\_\\_\\_ into a socialist one, and the need to spread \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_, defeated by socialism in one \\_\\_\\_\\_\\_\\_\\_ (1924). 14-05 · 14-11",
+  "cards": [
+   "14-05",
+   "14-11"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Mao stressed peasant revolution, \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ people's war and the \\_\\_\\_\\_ line, in *On \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_) and *On New \\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_). Lukács's *History and Class \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_) introduced \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ and the gap between imputed and \\_\\_\\_\\_\\_\\_\\_\\_\\_ class consciousness. 14-06 · 14-07",
+  "cards": [
+   "14-06",
+   "14-07"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "The Institute for Social Research opened in \\_\\_\\_\\_; Horkheimer's 1937 essay was \"\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ and Critical Theory\"; Adorno and Horkheimer's *Dialectic of \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_* (1944/\\_\\_\\_\\_) attacked the culture \\_\\_\\_\\_\\_\\_\\_\\_ and instrumental \\_\\_\\_\\_\\_\\_. Marcuse wrote *Eros and \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_), *One-\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ Man* (\\_\\_\\_\\_) and *An Essay on \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_), with surplus \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_, the \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ principle, repressive \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ and the Great \\_\\_\\_\\_\\_\\_\\_. 14-08 · 14-09",
+  "cards": [
+   "14-08",
+   "14-09"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Althusser's *For \\_\\_\\_\\_* and *Reading \\_\\_\\_\\_\\_\\_\\_* (1965) gave the epistemological \\_\\_\\_\\_\\_, determination in the \\_\\_\\_\\_ instance and, in 1970, \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_; Habermas (1981) warned of the colonisation of the \\_\\_\\_\\_\\_\\_\\_\\_\\_. Marcuse reversed Freud's *Civilization and Its Discontents* (\\_\\_\\_\\_): much repression is \\_\\_\\_\\_\\_\\_\\_, serving domination, and abundance makes a non-repressive life possible. 14-10 · 14-12",
+  "cards": [
+   "14-10",
+   "14-12"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Marxism demands action (\\_\\_\\_\\_\\_\\_, the Manifesto, Lenin's party) but not strict \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_, since Lenin, Trotsky, Mao, Gramsci and Luxemburg all \\_\\_\\_\\_\\_\\_\\_ it, and rigidity produced \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_. Its relevance today: inequality (Piketty \\_\\_\\_\\_), the \\_\\_\\_\\_ crisis, the gig economy and ecology (the metabolic \\_\\_\\_\\_); its limits: failed communist states and class \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ that neglects caste and gender. Neo-Marxism shifts from economy to \\_\\_\\_\\_\\_\\_\\_ and ideology, from strict determination to relative \\_\\_\\_\\_\\_\\_\\_\\_, and from the proletariat to uncertain \\_\\_\\_\\_\\_\\_. 14-13 · 14-14 · 14-15",
+  "cards": [
+   "14-13",
+   "14-14",
+   "14-15"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "\"Fascism\" comes from the Italian *\\_\\_\\_\\_\\_* and the Roman *\\_\\_\\_\\_\\_\\_*, rods bound round an \\_\\_\\_. Its roots include Nietzsche, Sorel's *Reflections on \\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_), social Darwinism and the \\_\\_\\_\\_\\_ theorists. Italian dates: Fasci di \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (\\_\\_\\_\\_), March on \\_\\_\\_\\_ (October \\_\\_\\_\\_), the \\_\\_\\_\\_\\_\\_ Law (1923) and the murder of \\_\\_\\_\\_\\_\\_\\_\\_\\_ (1924), the \\_\\_\\_\\_\\_\\_\\_ Pacts (1929) and the racial laws (\\_\\_\\_\\_). 15-01 · 15-02",
+  "cards": [
+   "15-01",
+   "15-02"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "\"The Doctrine of Fascism\" (\\_\\_\\_\\_) appeared in the *Enciclopedia \\_\\_\\_\\_\\_\\_\\_\\_*; part one was by \\_\\_\\_\\_\\_\\_\\_ and part two by Mussolini; it called the present \"the century of the \\_\\_\\_\\_\\_\". Mussolini's 1925 formula: \"Everything in the State, nothing \\_\\_\\_\\_\\_\\_\\_ the State, nothing \\_\\_\\_\\_\\_\\_\\_ the State\"; Gentile offered actual \\_\\_\\_\\_\\_\\_\\_\\_ and the \\_\\_\\_\\_\\_\\_\\_ state, and wrote the Manifesto of the Fascist \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (\\_\\_\\_\\_). 15-03 · 15-04",
+  "cards": [
+   "15-03",
+   "15-04"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Nazi dates: *Mein Kampf* (\\_\\_\\_\\_–\\_\\_), largest party (\\_\\_\\_\\_ 1932), Chancellor \\_\\_ January \\_\\_\\_\\_, the \\_\\_\\_\\_\\_\\_\\_\\_ Act (March 1933) and the \\_\\_\\_\\_\\_\\_\\_\\_\\_ Laws (1935). Its ideas: *Volks\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_*, the *\\_\\_\\_\\_\\_\\_prinzip*, *\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_* and antisemitism. Schmitt's *The Crisis of \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ Democracy* (\\_\\_\\_\\_) and *The Concept of the \\_\\_\\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_) gave the \\_\\_\\_\\_\\_\\_–enemy distinction. 15-05 · 15-06 · 15-07",
+  "cards": [
+   "15-05",
+   "15-06",
+   "15-07"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Dimitrov (1935) called fascism \"the open \\_\\_\\_\\_\\_\\_\\_\\_\\_ dictatorship of the most reactionary ... elements of \\_\\_\\_\\_\\_\\_\\_ capital\"; Laski saw it as destroying liberal institutions in the interest of the owners of \\_\\_\\_\\_\\_\\_\\_\\_ power, which explains \\_\\_\\_\\_\\_\\_\\_\\_ support but not the mass base or racial aims. Griffin's *The Nature of Fascism* (\\_\\_\\_\\_) defined it as \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ populist ultranationalism; Paxton wrote *The \\_\\_\\_\\_\\_\\_\\_ of Fascism* (\\_\\_\\_\\_) and Eco \"\\_\\_-Fascism\" (\\_\\_\\_\\_). Reich wrote *The Mass \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ of Fascism* (\\_\\_\\_\\_), Fromm *Escape from \\_\\_\\_\\_\\_\\_\\_* (\\_\\_\\_\\_), Adorno and others *The \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ Personality* (\\_\\_\\_\\_). 15-08 · 15-14 · 15-09 · 15-10",
+  "cards": [
+   "15-08",
+   "15-14",
+   "15-09",
+   "15-10"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Italian Fascism put the \\_\\_\\_\\_\\_ first and Nazism the \\_\\_\\_\\_; racism was marginal in one and \\_\\_\\_\\_\\_\\_\\_ in the other; Italy shared power with the king and the \\_\\_\\_\\_\\_\\_. Fascism used \\_\\_\\_\\_\\_\\_\\_\\_\\_, coalitions and the Enabling Act, then abolished parties: ambivalent to democracy. Its state is an end in itself, permanent, nation above \\_\\_\\_\\_\\_; Marxism's state is a class \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ that withers away (Friedrich and Brzezinski, \\_\\_\\_\\_). Democracies can die by \\_\\_\\_\\_\\_ means (Levitsky and Ziblatt \\_\\_\\_\\_); India's defences include judicial review, the basic structure and the \\_\\_\\_\\_ Amendment. 15-11 · 15-12 · 15-13 · 15-15",
+  "cards": [
+   "15-11",
+   "15-12",
+   "15-13",
+   "15-15"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines Berlin's 1958 lecture, his two liberties and value pluralism; Gandhi's 1947 line on rights and duties, and to whom he wrote it; and in what senses Laski's rights are, and are not, independent of the state. 07-10 · 07-11 · 07-12",
+  "cards": [
+   "07-10",
+   "07-11",
+   "07-12"
+  ],
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "task",
+  "key": "I 2017 4b",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "task",
+  "key": "I 2019 1c",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 4 of 7: Compare)",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "model",
+  "text": "Examine the debate on the 'End of Ideology'.",
+  "key": "I 2011 3b",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "model",
+  "text": "Post-modernism",
+  "key": "I 2017 1c",
+  "ed": 19,
+  "ch": 18,
+  "date": "2026-12-21",
+  "logged": "2026-12-20"
  }
 ]
