@@ -2746,5 +2746,271 @@
   "ch": 14,
   "date": "2026-12-19",
   "logged": "2026-12-19"
+ },
+ {
+  "kind": "check",
+  "text": "Who wrote which part of \"The Doctrine of Fascism\", where and when was it published, and what did it say about the nineteenth and twentieth centuries?",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "Give four differences between Italian Fascism and German Nazism.",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "How did Hitler come to power legally, and what did the Enabling Act do?",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "State Griffin's definition of fascism and its three components.",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "check",
+  "text": "Why did Arendt treat Mussolini's Italy differently from Nazi Germany?",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines how Austin tested for the sovereign (work, year) and what Hart put in place of the habit of obedience (book, year). 02-04 · 02-16",
+  "cards": [
+   "02-04",
+   "02-16"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines the case of the 1944 book against planning and the limited roles of government in the 1962 book on capitalism and freedom. 02-05 · 02-06",
+  "cards": [
+   "02-05",
+   "02-06"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines the functions of the minimal state in the 1974 libertarian classic, and why neoliberalism changed rather than shrank the state. 02-07 · 02-17",
+  "cards": [
+   "02-07",
+   "02-17"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines who the British pluralists were, with Laski's three works of 1919–25, and why Dahl's New Haven study led to the term polyarchy (years). 02-08 · 02-09",
+  "cards": [
+   "02-08",
+   "02-09"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines Lindblom's concept of 1977, Schattschneider's line about the heavenly chorus (1960), and the main weakness of pluralism these point to. 02-10 · 02-14 · 02-18",
+  "cards": [
+   "02-10",
+   "02-14",
+   "02-18"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines the two 1990s books on the retreat of the state, the 1989 reform list for Latin America, and whether sovereignty is really declining. 02-11 · 02-12 · 02-19",
+  "cards": [
+   "02-11",
+   "02-12",
+   "02-19"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines Krasner's four meanings of sovereignty (1999) and Schmitter's 1974 contrast between corporatism and pluralism. 02-13 · 02-15",
+  "cards": [
+   "02-13",
+   "02-15"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines why India's Constitution is liberal but not laissez-faire, and why the welfare state began as a liberal idea. 02-20 · 02-21",
+  "cards": [
+   "02-20",
+   "02-21"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines the 1848 sentence on the executive of the modern state, Engels's 1884 account of the state's origin, and the idea later Marxists took from the 1852 work on Louis Bonaparte. 03-01 · 03-02 · 03-03",
+  "cards": [
+   "03-01",
+   "03-02",
+   "03-03"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines the instrumentalist book of 1969 and the structuralist reply (book and article of 1968–69), and why instrumentalism alone fails. 03-04 · 03-05 · 03-11",
+  "cards": [
+   "03-04",
+   "03-05",
+   "03-11"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines Gramsci's formula for the state and Althusser's two kinds of apparatus (1970). 03-06 · 03-07",
+  "cards": [
+   "03-06",
+   "03-07"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines Alavi's overdeveloped state (1972) and Chatterjee's distinction of 2004. 03-08 · 03-09",
+  "cards": [
+   "03-08",
+   "03-09"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines MacKinnon's line on the state (1989) with Pateman's book of 1988, and the strongest historical objection to the withering away of the state. 03-10 · 03-12",
+  "cards": [
+   "03-10",
+   "03-12"
+  ],
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "task",
+  "key": "I 2025 1d",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "task",
+  "key": "I 2023 3a",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2018 1e",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2014 3b",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "drill",
+  "key": "I 2008 1b",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 1 of 7: Openings and closings)",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "model",
+  "text": "\"Nothing against the State, nothing over it, nothing beyond it.\" – Mussolini",
+  "key": "I 2018 1e",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
+ },
+ {
+  "kind": "model",
+  "text": "\"Fascism is the destruction of liberal ideas and institutions in the interest of those who own the instruments of economic power.\" (Laski)",
+  "key": "I 2008 1b",
+  "ed": 15,
+  "ch": 15,
+  "date": "2026-12-19",
+  "logged": "2026-12-20"
  }
 ]
