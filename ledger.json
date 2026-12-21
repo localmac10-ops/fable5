@@ -6767,5 +6767,257 @@
   "ch": 29,
   "date": "2026-12-26",
   "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "What are Hobbes's three causes of quarrel?",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "Why is the state of nature a state of war even when no one is fighting?",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "Why is the sovereign not a party to the covenant, and what follows?",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "Where does the liberty of subjects lie, and what rights can never be given up?",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "What did Laslett show about the target of Locke's *Two Treatises*?",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines each: three objections to Fabian socialism; the signs of socialism's return as anti-capitalism and its limit; and what makes Indian socialism different from Western socialism. 13-13 · 13-14 · 13-15",
+  "cards": [
+   "13-13",
+   "13-14",
+   "13-15"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Who wrote *The Opium of the Intellectuals*, when, and what was its last chapter? Who reported the 1955 Milan conference, in which journal, and with which two kinds of politics? 18-01 · 18-02",
+  "cards": [
+   "18-01",
+   "18-02"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the 1960 book that ended with \"The End of Ideology?\" and its author's thesis; then the full title of Bell's 1960 book, his phrase for ideology and his three later works. 18-03 · 18-04",
+  "cards": [
+   "18-03",
+   "18-04"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify three critics of the end of ideology with their journals and years, and the 1989 article and 1992 book that announced the end of history. 18-05 · 18-06",
+  "cards": [
+   "18-05",
+   "18-06"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Who lectured on Hegel in Paris in the 1930s, and which battle did he take as history's end? Name Fukuyama's two engines of history and his three Greek terms. 18-07 · 18-08",
+  "cards": [
+   "18-07",
+   "18-08"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify Huntington's 1993 article and 1996 book, Derrida's 1993 reply, and the 1979 book that defined the postmodern with four key terms. 18-09 · 18-10",
+  "cards": [
+   "18-09",
+   "18-10"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the four grounds the end-of-ideology writers gave, and the critics who called the thesis an ideology itself. 18-11 · 18-12",
+  "cards": [
+   "18-11",
+   "18-12"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Name what survived of Fukuyama's thesis, two events that refuted it as prediction, and his own later revisions; then three contributions and three criticisms of post-modernism, with Habermas's 1980 charge. 18-13 · 18-14",
+  "cards": [
+   "18-13",
+   "18-14"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the Indian evidence for and against each of the three endings, with the 1982 and 1983 works. 18-15",
+  "cards": [
+   "18-15"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "From which root does dharma come, and which Upanishad calls it the ruler of the ruler? Identify Manu's four sources of dharma, with verse numbers, and Yajnavalkya's addition. 19-01 · 19-02",
+  "cards": [
+   "19-01",
+   "19-02"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Name the four Dharmasutra authors and their dates; the date, size and key chapters of the *Manusmriti*; and the three books of Yajnavalkya with the two schools of commentary. 19-03 · 19-04 · 19-05",
+  "cards": [
+   "19-03",
+   "19-04",
+   "19-05"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify Manu's account of the king's origin and of danda (with verses), his seven limbs, council size and tax share, and Kautilya's four feet of law with the line on the king's happiness. 19-06 · 19-07 · 19-08",
+  "cards": [
+   "19-06",
+   "19-07",
+   "19-08"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Who wrote the *History of Dharmaśāstra*, over which years, and what award followed? Identify the colonial codifiers of 1772–1810 and their works. 19-09 · 19-10",
+  "cards": [
+   "19-09",
+   "19-10"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify the three levels of the duty-centric worldview, and three limits on the king in Dharmashastra with their weakness. 19-11 · 19-12",
+  "cards": [
+   "19-11",
+   "19-12"
+  ],
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "task",
+  "key": "I 2023 1c",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "task",
+  "key": "I 2017 1e",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 2 of 7: Diagram)",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "model",
+  "text": "Individualism is inherent in Hobbes' absolutist ideology. Comment.",
+  "key": "I 2022 3c",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "model",
+  "text": "\"Covenants without swords are but words and of no strength to secure a man at all\" (Hobbes)",
+  "key": "I 2013 1c",
+  "ed": 31,
+  "ch": 30,
+  "date": "2026-12-27",
+  "logged": "2026-12-21"
  }
 ]
