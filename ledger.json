@@ -7980,5 +7980,247 @@
   "ch": 32,
   "date": "2026-12-28",
   "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "What are Lenin's three sources of Marxism?",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "What did Engels add to the base–superstructure idea in his 1890 letter?",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "Name the four forms of alienation.",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "How does surplus value arise?",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "What distinguishes the lower from the higher phase of communism?",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines each: Lenin's three works of 1902, 1916 and 1917 with one idea from each; the 1850 source of \"revolution in permanence\" and Trotsky's two books; and Mao's three ideas with two works. 14-04 · 14-05 · 14-06",
+  "cards": [
+   "14-04",
+   "14-05",
+   "14-06"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly Lukács's 1923 book and two concepts, and the Frankfurt School's founding, Horkheimer's 1937 essay and Adorno and Horkheimer's book. 14-07 · 14-08",
+  "cards": [
+   "14-07",
+   "14-08"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines: Marcuse's three books and four key terms, and Althusser's two books of 1965 with three ideas, plus Habermas's concept of 1981. 14-09 · 14-10",
+  "cards": [
+   "14-09",
+   "14-10"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly Trotsky's three theses and what became of them, and how Marcuse reversed Freud. 14-11 · 14-12",
+  "cards": [
+   "14-11",
+   "14-12"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines each: is Marxism a creed of strict compliance? Name five areas of its current relevance with two limits, and three contrasts between classical and neo-Marxism. 14-13 · 14-14 · 14-15",
+  "cards": [
+   "14-13",
+   "14-14",
+   "14-15"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly where the word fascism comes from with four intellectual roots, and five dates in Italian Fascism from 1919 to 1938. 15-01 · 15-02",
+  "cards": [
+   "15-01",
+   "15-02"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines: the 1932 \"Doctrine of Fascism\" with its authors and key line, Mussolini's 1925 formula and Gentile's two contributions. 15-03 · 15-04",
+  "cards": [
+   "15-03",
+   "15-04"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly five dates of Nazi Germany from 1925 to 1935 and four core Nazi ideas. 15-05 · 15-06",
+  "cards": [
+   "15-05",
+   "15-06"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines each: Schmitt's books of 1923 and 1932; Dimitrov's 1935 definition with Laski's view; and Griffin's fascist minimum with Paxton's and Eco's works. 15-07 · 15-08 · 15-09",
+  "cards": [
+   "15-07",
+   "15-08",
+   "15-09"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly three psychological accounts of fascism (1933, 1941, 1950) and four differences between Italian Fascism and Nazism. 15-10 · 15-11",
+  "cards": [
+   "15-10",
+   "15-11"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines: why fascism was ambivalent towards parliamentary democracy, and how its state differs from the Marxist state. 15-12 · 15-13",
+  "cards": [
+   "15-12",
+   "15-13"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly the strength and limits of Laski's class theory of fascism, and three lessons for democracies with an Indian case. 15-14 · 15-15",
+  "cards": [
+   "15-14",
+   "15-15"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Identify four limits of Buddhism in politics, three senses in which dhamma freed political action and who extended it, and the verdict and counterpoint on whether Buddhism gave a greater ethical foundation. 21-13 · 21-14 · 21-15",
+  "cards": [
+   "21-13",
+   "21-14",
+   "21-15"
+  ],
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "task",
+  "key": "I 2020 4c",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "task",
+  "key": "I 2017 3c",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 5 of 7: India hook)",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "model",
+  "text": "Explain Marx's understanding of Human Essence and Alienation.",
+  "key": "I 2016 3b",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "model",
+  "text": "Discuss the relationship between base and superstructure in Marxist theory.",
+  "key": "I 2015 3b",
+  "ed": 35,
+  "ch": 33,
+  "date": "2026-12-28",
+  "logged": "2026-12-21"
  }
 ]
