@@ -5828,5 +5828,228 @@
   "ch": 25,
   "date": "2026-12-24",
   "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "On what point did Roy's supplementary theses of 1920 differ from Lenin's draft theses?",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "Why did Roy call Gandhism reactionary?",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "How does Roy define freedom in his humanist phase?",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "Why did Roy reject the party system, and what did he put in its place?",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "check",
+  "text": "Which part of Marx did Roy keep, and which did he reject?",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Fill in: Buddhism's limits in politics: it accepted \\_\\_\\_\\_\\_\\_\\_\\_ and clan oligarchies, caste survived among the \\_\\_\\_\\_\\_, and the sangha depended on royal \\_\\_\\_\\_\\_\\_\\_\\_. Dhamma freed politics from priestly sanction, from \\_\\_\\_\\_\\_ hierarchy and from \\_\\_\\_\\_\\_\\_\\_\\_ (dhamma-vijaya), a line later extended by \\_\\_\\_\\_\\_\\_\\_\\_. Counterpoint to an ethical verdict: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ was ethical too, and Ashoka kept \\_\\_\\_\\_\\_. 21-13 · 21-14 · 21-15",
+  "cards": [
+   "21-13",
+   "21-14",
+   "21-15"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines, set Burke's 1774 words to the Bristol electors beside Madison's argument in Federalist No. 10 for a large republic. 10-01 · 10-02",
+  "cards": [
+   "10-01",
+   "10-02"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Briefly, what three institutional proposals did Mill make in 1861, and how did Pitkin in 1967 sort the meanings of representation? 10-03 · 10-04",
+  "cards": [
+   "10-03",
+   "10-04"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines Mansbridge's four forms of 2003, then contrast what Pateman (1970) and Barber (1984) wanted participation to do. 10-05 · 10-06 · 10-07",
+  "cards": [
+   "10-05",
+   "10-06",
+   "10-07"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines each: the three groups of rungs on Arnstein's 1969 ladder; Habermas's three books and the two-track model; Cohen's four marks of ideal deliberation (1989). 10-08 · 10-09 · 10-10",
+  "cards": [
+   "10-08",
+   "10-09",
+   "10-10"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly how Gutmann and Thompson treat moral disagreement, and what Young (2000) and Mouffe (2000) each object to in deliberative consensus. 10-11 · 10-12 · 10-13",
+  "cards": [
+   "10-11",
+   "10-12",
+   "10-13"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines, why do participation and deliberation need each other, and what strains does representative democracy face today, with India's anti-defection law as a case? 10-14 · 10-15",
+  "cards": [
+   "10-14",
+   "10-15"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain in two lines Weber's 1922 notion of power and of authority, Dahl's 1957 formula with his New Haven method, and the 1962 \"second face\" of power with its two terms. 11-01 · 11-02 · 11-03",
+  "cards": [
+   "11-01",
+   "11-02",
+   "11-03"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Briefly, how does Lukes's third dimension differ from the first two, and why does Arendt (1970) set power against violence? 11-04 · 11-05",
+  "cards": [
+   "11-04",
+   "11-05"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines each: four features of power in Foucault's two books of 1975–76; the bases of power listed by French and Raven, with Raven's later addition. 11-06 · 11-07",
+  "cards": [
+   "11-06",
+   "11-07"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "Explain briefly Gramsci's hegemony with its three companion terms, the 1845–46 sentence on ruling ideas, and Mannheim's two pairs of concepts. 11-08 · 11-09 · 11-10",
+  "cards": [
+   "11-08",
+   "11-09",
+   "11-10"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "recall",
+  "text": "In two lines, Beetham's three conditions of legitimacy with the breach of each (1991), and Habermas's four crisis tendencies (1973). 11-11 · 11-12",
+  "cards": [
+   "11-11",
+   "11-12"
+  ],
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "task",
+  "key": "I 2024 4c",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "task",
+  "key": "I 2009 5b",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "drilltype",
+  "text": "Today's drill (type 5 of 7: India hook)",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
+ },
+ {
+  "kind": "model",
+  "text": "Comment on the Marxist and Radical Humanist phases of M.N. Roy's thought.",
+  "key": "I 2012 2b",
+  "ed": 27,
+  "ch": 26,
+  "date": "2026-12-25",
+  "logged": "2026-12-21"
  }
 ]
