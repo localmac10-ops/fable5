@@ -5,7 +5,7 @@ import { size, T } from '@/components/ui';
 import { sameSanskrit } from '@/lib/answer';
 import { romanOf } from '@/lib/lesson';
 
-import { Choice, type ChoiceState, type ExerciseProps, Grid, Muted, Prompt, SanskritLine } from '../kit';
+import { cardSize, Choice, type ChoiceState, type ExerciseProps, Grid, Muted, Prompt, SanskritLine } from '../kit';
 
 /** A sentence with one word blank: pick the right form (the word plus wrong forms of it). */
 export function FillEnding({ ex, lang, romanize, kid, t, locked, onAnswer }: ExerciseProps<'fill_ending'>) {
@@ -42,7 +42,7 @@ export function FillEnding({ ex, lang, romanize, kid, t, locked, onAnswer }: Exe
               setPicked(o);
               onAnswer({ type: 'choice', value: o });
             }}>
-            <T sa style={{ fontSize: size.xl }}>{o}</T>
+            <T sa style={{ fontSize: cardSize(ex.options, size.xl) }}>{o}</T>
             {romanize ? <Muted style={{ fontSize: size.sm }}>{romanOf(o, romanize, ex.item)}</Muted> : null}
           </Choice>
         ))}

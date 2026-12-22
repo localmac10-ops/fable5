@@ -5,7 +5,7 @@ import { colors, Icon, Pic, radius, size, T } from '@/components/ui';
 
 import { readingOf } from '@/lib/translit';
 
-import { type ExerciseProps, Prompt } from '../kit';
+import { cardSize, type ExerciseProps, Prompt } from '../kit';
 
 type Cell = 'idle' | 'selected' | 'done' | 'wrong';
 
@@ -57,36 +57,33 @@ export function MatchPairs({ ex, romanize, kid, t, locked, onAnswer }: ExerciseP
     if (wrong && wrong[side === 'l' ? 0 : 1] === i) return 'wrong';
     return (side === 'l' ? left : right) === i ? 'selected' : 'idle';
   };
+  const leftSize = cardSize(ex.pairs.map((p) => p.sa), kid ? size.xxl : size.xl);
   const help = ex.right !== 'roman' && romanize;
-  // One height for both columns, so the rows line up.
-  const minHeight = (help ? 76 : 64) + (ex.right === 'picture' ? 12 : 0);
 
   return (
     <View style={{ gap: 16 }}>
       <Prompt kid={kid}>{t.matchPairs}</Prompt>
-      <View style={s.columns}>
-        <View style={s.column}>
-          {ex.pairs.map((p, i) => (
-            <PairCell key={p.sa} state={cell(i, 'l')} label={p.sa} t={t} minHeight={minHeight} onPress={() => tapLeft(i)}>
-              <T sa style={{ fontSize: kid ? size.xxl : size.xl, textAlign: 'center' }}>{p.sa}</T>
-              {help ? <T style={{ fontSize: size.xs, color: colors.muted }}>{readingOf(p.sa, help, p.iast)}</T> : null}
-            </PairCell>
-          ))}
-        </View>
-        <View style={s.column}>
-          {ex.order.map((i) => {
-            const p = ex.pairs[i];
-            return (
-              <PairCell key={p.right} state={cell(i, 'r')} label={p.right} t={t} minHeight={minHeight} onPress={() => tapRight(i)}>
+      {/* Rows, not columns: the two cards of a row always share one height, whatever is in them. */}
+      <View style={s.rows}>
+        {ex.pairs.map((p, i) => {
+          const j = ex.order[i];
+          const q = ex.pairs[j];
+          return (
+            <View key={p.sa} style={s.row}>
+              <PairCell state={cell(i, 'l')} label={p.sa} t={t} kid={kid} onPress={() => tapLeft(i)}>
+                <T sa style={{ fontSize: leftSize, lineHeight: kid ? 42 : 34, textAlign: 'center' }}>{p.sa}</T>
+                {help ? <T style={{ fontSize: size.xs, color: colors.muted, textAlign: 'center' }}>{readingOf(p.sa, help, p.iast)}</T> : null}
+              </PairCell>
+              <PairCell state={cell(j, 'r')} label={q.right} t={t} kid={kid} onPress={() => tapRight(j)}>
                 {ex.right === 'picture' ? (
-                  <Pic of={p.right} size={48} />
+                  <Pic of={q.right} size={48} />
                 ) : (
-                  <T style={{ fontSize: ex.right === 'roman' ? size.lg : size.md, textAlign: 'center' }}>{p.right}</T>
+                  <T style={{ fontSize: ex.right === 'roman' ? size.lg : size.md, textAlign: 'center' }}>{q.right}</T>
                 )}
               </PairCell>
-            );
-          })}
-        </View>
+            </View>
+          );
+        })}
       </View>
     </View>
   );
@@ -96,14 +93,14 @@ function PairCell({
   state,
   label,
   t,
-  minHeight,
+  kid,
   onPress,
   children,
 }: {
   state: Cell;
   label: string;
   t: { matched: string; selected: string };
-  minHeight: number;
+  kid: boolean;
   onPress(): void;
   children: ReactNode;
 }) {
@@ -118,7 +115,7 @@ function PairCell({
       aria-disabled={state === 'done'}
       disabled={state === 'done'}
       onPress={onPress}
-      style={[s.cell, { minHeight }, style]}>
+      style={[s.cell, { minHeight: kid ? 72 : 64 }, style]}>
       {children}
       {state === 'done' || state === 'wrong' ? (
         <View style={s.mark}>
@@ -130,16 +127,19 @@ function PairCell({
 }
 
 const s = StyleSheet.create({
-  columns: { flexDirection: 'row', gap: 12 },
-  column: { flex: 1, gap: 12 },
+  rows: { gap: 8 },
+  row: { flexDirection: 'row', gap: 12 },
   cell: {
+    flex: 1,
+    minWidth: 0,
     borderRadius: radius.md,
     borderWidth: 2,
     borderColor: colors.line,
     backgroundColor: colors.bg,
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 8,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
   },
   selected: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
   wrong: { borderColor: colors.red, backgroundColor: colors.redLight },

@@ -549,3 +549,132 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words the unit has taught, and names.
+story:
+  title: {en: "At Mīrā's house", hi: "मीरा के घर"}
+  lines:
+    - who: mira
+      sa: "नमस्ते। स्वागतम्। एतत् मम गृहम्।"
+      en: "Hello. Welcome. This is my house."
+      hi: "नमस्ते। स्वागत है। यह मेरा घर है।"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+    - who: ravi
+      sa: "धन्यवादः। एषः कः?"
+      en: "Thank you. Who is this?"
+      hi: "धन्यवाद। ये कौन हैं?"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+    - who: mira
+      sa: "एषः मम पिता। सः शिक्षकः।"
+      en: "This is my father. He is a teacher."
+      hi: "ये मेरे पिता हैं। वे शिक्षक हैं।"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that (masculine)", hi: "वह (पुं.)"}}
+        - {w: शिक्षकः, stem: Sikzaka, g: m, case: 1, num: 1, hint: {en: "teacher (man)", hi: "शिक्षक"}}
+    - who: ravi
+      sa: "एषा का?"
+      en: "Who is this?"
+      hi: "यह कौन है?"
+      words:
+        - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+        - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+    - who: mira
+      sa: "एषा मम सखी। तस्याः नाम लता।"
+      en: "This is my friend. Her name is Latā."
+      hi: "यह मेरी सहेली है। उसका नाम लता है।"
+      words:
+        - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+        - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+        - {w: सखी, stem: saKI, g: f, case: 1, num: 1, hint: {en: "friend (woman)", hi: "सहेली, सखी"}}
+        - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: लता, stem: latA, g: f, case: 1, num: 1, hint: {en: "Latā (a name)", hi: "लता"}}
+    - who: lata
+      sa: "नमस्ते। भवान् कः?"
+      en: "Hello. Who are you?"
+      hi: "नमस्ते। आप कौन हैं?"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+    - who: ravi
+      sa: "अहं रविः अस्मि। किं तत् फलम्?"
+      en: "I am Ravi. Is that a fruit?"
+      hi: "मैं रवि हूँ। क्या वह फल है?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: किम्, ind: true, hint: {en: "(question word: is…?)", hi: "क्या (प्रश्न)"}}
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that (neuter)", hi: "वह (नपुं.)"}}
+        - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+    - who: lata
+      sa: "न, तत् पुष्पम्।"
+      en: "No, that is a flower."
+      hi: "नहीं, वह फूल है।"
+      words:
+        - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that (neuter)", hi: "वह (नपुं.)"}}
+        - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
+    - who: ravi
+      sa: "किम् एतत् भवत्याः पुस्तकम्?"
+      en: "Is this your book?"
+      hi: "क्या यह आपकी पुस्तक है?"
+      words:
+        - {w: किम्, ind: true, hint: {en: "(question word: is…?)", hi: "क्या (प्रश्न)"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: भवत्याः, stem: BavatI, g: f, case: 6, num: 1, hint: {en: "your (to a woman, polite)", hi: "आपका (स्त्री से)"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक, किताब"}}
+    - who: lata
+      sa: "न, एतत् तस्याः पुस्तकम्।"
+      en: "No, this is her book."
+      hi: "नहीं, यह उसकी पुस्तक है।"
+      words:
+        - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक, किताब"}}
+    - who: mira
+      sa: "आम्, एतत् मम पुस्तकम्। धन्यवादः।"
+      en: "Yes, this is my book. Thank you."
+      hi: "हाँ, यह मेरी पुस्तक है। धन्यवाद।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक, किताब"}}
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+  questions:
+    - q: {en: "Who is the teacher?", hi: "शिक्षक कौन हैं?"}
+      options: [{en: "Latā", hi: "लता"}, {en: "Ravi", hi: "रवि"}, {en: "Mīrā's father", hi: "मीरा के पिता"}]
+      answer: 2
+    - q: {en: "Ravi asks if something is a fruit. What is it?", hi: "रवि पूछता है कि क्या वह फल है। वह क्या है?"}
+      options: [{en: "A flower", hi: "फूल"}, {en: "A tree", hi: "पेड़"}, {en: "A cup", hi: "प्याला"}]
+      answer: 0
+    - q: {en: "Whose book is it?", hi: "पुस्तक किसकी है?"}
+      options: [{en: "Latā's", hi: "लता की"}, {en: "Mīrā's", hi: "मीरा की"}, {en: "Ravi's", hi: "रवि की"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "तत् त्वम् असि।"
+  source:
+    en: "Chāndogya Upaniṣad 6.8.7: a father teaching his son. Written together: तत्त्वमसि"
+    hi: "छान्दोग्य उपनिषद् 6.8.7: पिता की अपने पुत्र को सीख। मिलाकर: तत्त्वमसि"
+  en: "You are that."
+  hi: "तुम वही हो।"
+  words:
+    - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that (neuter)", hi: "वह (नपुं.)"}}
+    - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+    - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}

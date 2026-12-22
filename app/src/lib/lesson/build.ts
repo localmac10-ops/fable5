@@ -11,7 +11,7 @@ import { alignWords, equivalentSanskrit, sameSanskrit, saNormalize, sentenceTarg
 import { kcsForItem, kcsForWord } from '../kc.ts';
 import { levelItems, levelStart } from '../plan.ts';
 import { type HelpScript, readingOf } from '../translit.ts';
-import type { ContrastItem, Item, Lang, LetterItem, SentenceItem, SyllableItem, Unit } from '../types.ts';
+import type { ContrastItem, Item, Lang, LetterItem, SentenceItem, SyllableItem, Unit, Word } from '../types.ts';
 import { type Exercise, type ExerciseKind, type MatchPair, shuffle, type TeachCard } from './exercise.ts';
 
 export const LEVEL_TARGET = 15; // exercises in a level (PRD §6.2: ~12–15)
@@ -206,12 +206,15 @@ function matchPairs(items: Item[], ctx: Ctx, shape: Item[] = items): Exercise | 
       if (s.picture && s.words.length === 1) add({ itemId: s.id, kcs: kcsForItem(s), sa: s.sa, iast: s.sa_iast, right: s.picture });
     }
   } else if (shape.some(isSentence)) {
-    for (const s of sentences) {
-      for (const w of s.words) {
-        const hint = w.hint?.[ctx.lang];
-        if (hint) add({ itemId: s.id, kcs: kcsForWord(w), sa: w.w, iast: w.iast, right: hint });
-      }
-    }
+    // "गीता = Gītā (a name)" teaches nothing: names only make up the numbers.
+    const words = sentences.flatMap((s) => s.words.map((w) => ({ s, w })));
+    const isName = (w: Word) => !!w.hint?.en.endsWith('(a name)');
+    const addWord = ({ s, w }: { s: SentenceItem; w: Word }) => {
+      const hint = w.hint?.[ctx.lang];
+      if (hint) add({ itemId: s.id, kcs: kcsForWord(w), sa: w.w, iast: w.iast, right: hint });
+    };
+    words.filter(({ w }) => !isName(w)).forEach(addWord);
+    for (const x of words) if (pairs.length < 4 && isName(x.w)) addWord(x);
   } else if (shape.some(isSymbol)) {
     right = 'roman';
     for (const l of items.filter(isSymbol)) {

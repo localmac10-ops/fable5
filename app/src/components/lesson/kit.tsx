@@ -232,14 +232,14 @@ export function SanskritLine({
           if (i === blank) {
             const color = fillState === 'right' ? colors.leafDark : fillState === 'wrong' ? colors.red : colors.ink;
             return (
-              <View key={i} style={[s.blank, { minWidth: fontSize * 2.6 }]} accessibilityLabel={fill ?? '_____'}>
+              <View key={i} style={[s.blank, { marginHorizontal: WORD_GAP / 2, minWidth: fontSize * 2.6 }]} accessibilityLabel={fill ?? '_____'}>
                 <T sa style={[big, { color }]}>{fill ?? ' '}</T>
               </View>
             );
           }
           if (!w.word) {
             return (
-              <T key={i} sa style={big}>
+              <T key={i} sa style={[big, { marginHorizontal: WORD_GAP / 2 }]}>
                 {w.text + w.after}
               </T>
             );
@@ -252,7 +252,7 @@ export function SanskritLine({
               accessibilityHint={t.tapWord}
               aria-expanded={tip === i}
               onPress={() => setTip(tip === i ? null : i)}
-              style={{ minHeight: target(kid), minWidth: target(kid), flexDirection: 'row', alignItems: 'center' }}>
+              style={{ minHeight: target(kid), paddingHorizontal: WORD_GAP / 2, flexDirection: 'row', alignItems: 'center' }}>
               <T sa style={[s.saWord, big, tip === i && { backgroundColor: colors.primaryLight }]}>
                 {w.text}
               </T>
@@ -276,6 +276,14 @@ export function SanskritLine({
     </View>
   );
 }
+
+/**
+ * One text size for a set of Sanskrit words in half-width cards. A long compound brings the whole
+ * set down, so it fits a small phone with enlarged text and the cards still match.
+ */
+export const cardSize = (words: string[], base: number) => (words.some((w) => w.length > 11) ? Math.min(base, size.lg) : base);
+
+const WORD_GAP = 14;
 
 export const s = StyleSheet.create({
   prompt: { fontFamily: font.bold, fontSize: size.xl, lineHeight: leading(size.xl), color: colors.ink },
@@ -308,7 +316,9 @@ export const s = StyleSheet.create({
   tileUsed: { backgroundColor: colors.line, borderColor: colors.line },
   answerLine: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, borderBottomWidth: 2, borderColor: colors.lineDark, paddingBottom: 8 },
   bank: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  sentence: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 12 },
+  // Every word carries half the gap on each side as part of its touch area: even spacing, and no
+  // extra room around short words.
+  sentence: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', marginHorizontal: -WORD_GAP / 2 },
   saWord: { borderBottomWidth: 2, borderColor: colors.muted, borderStyle: 'dashed' },
   blank: { borderBottomWidth: 3, borderColor: colors.ink, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
   wordTip: { backgroundColor: colors.card, borderRadius: radius.md, padding: 12, borderWidth: 1, borderColor: colors.line, gap: 2 },

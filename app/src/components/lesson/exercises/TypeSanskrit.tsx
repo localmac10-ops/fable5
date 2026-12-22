@@ -47,7 +47,7 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
   };
 
   return (
-    <View style={{ gap: 16 }}>
+    <View style={{ gap: 12 }}>
       {item.type === 'letter' || item.type === 'syllable' ? (
         <>
           <Prompt>{t.typeLetter}</Prompt>
@@ -71,7 +71,7 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
               accessibilityLabel={m === 'deva' ? t.devaKeyboard : t.romanKeyboard}
               onPress={() => switchTo(m)}
               style={[s.toggleBtn, mode === m && s.toggleOn]}>
-              <T bold style={{ color: mode === m ? colors.bg : colors.ink, fontSize: size.sm }}>
+              <T bold style={{ color: mode === m ? colors.bg : colors.ink, fontSize: size.sm, textAlign: 'center' }}>
                 {m === 'deva' ? t.devaKeyboard : t.romanKeyboard}
               </T>
             </Pressable>
@@ -87,16 +87,17 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
               <T style={{ color: colors.primary, fontSize: size.xl }}>|</T>
             </T>
           </View>
-          <SanskritKeyboard
-            value={deva}
-            disabled={locked}
-            digits={/[०-९]/.test(ex.answer)}
-            t={t}
-            onChange={(v) => {
-              setDeva(v);
-              send(v);
-            }}
-          />
+          {locked ? null : (
+            <SanskritKeyboard
+              value={deva}
+              digits={/[०-९]/.test(ex.answer)}
+              t={t}
+              onChange={(v) => {
+                setDeva(v);
+                send(v);
+              }}
+            />
+          )}
         </>
       ) : (
         <>
@@ -125,7 +126,7 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
               <T sa style={{ fontSize: size.xl }}>{preview}</T>
             </View>
           ) : null}
-          <View style={s.schemes}>
+          {roman.trim() && !locked ? <View style={s.schemes}>
             <Muted style={{ fontSize: size.xs }}>
               {t.scheme}: {SCHEME_NAMES[reading]}
             </Muted>
@@ -146,7 +147,7 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
                 </T>
               </Pressable>
             ))}
-          </View>
+          </View> : null}
         </>
       )}
     </View>
@@ -166,7 +167,7 @@ const s = StyleSheet.create({
     paddingHorizontal: 8,
   },
   toggleOn: { backgroundColor: colors.primary, borderColor: colors.primaryDark },
-  devaBox: { justifyContent: 'center' },
+  devaBox: { justifyContent: 'center', paddingVertical: 8 },
   preview: { backgroundColor: colors.primaryLight, borderRadius: radius.md, padding: 12 },
   schemes: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 8 },
   chip: {

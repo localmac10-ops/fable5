@@ -144,7 +144,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
   let footer: { label: string; onPress(): void; disabled: boolean };
   if (!ex) footer = { label: t.next, onPress: () => {}, disabled: true };
   else if (!graded || feedback) footer = { label: t.next, onPress: next, disabled: false };
-  else footer = { label: t.check, onPress: () => check(), disabled: !answer || ex.kind === 'match_pairs' };
+  else footer = { label: t.check, onPress: () => check(), disabled: !answer };
 
   return (
     <SafeAreaView style={s.fill}>
@@ -200,30 +200,33 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
           )}
         </ScrollView>
 
-        <View style={[s.footer, tone && { backgroundColor: tone.bg }]}>
-          <View style={s.footerInner}>
-            {feedback && ex && (
-              <FeedbackPanel
-                feedback={feedback}
-                ex={ex}
-                lang={lang}
-                romanize={roman}
-                kid={kid}
-                t={t}
-                requeued={requeued}
-                showWhy={showWhy}
-                onToggleWhy={() => setShowWhy((w) => !w)}
+        {/* Matching checks itself, pair by pair: no button until it is done. */}
+        {ex?.kind === 'match_pairs' && !feedback ? null : (
+          <View style={[s.footer, tone && { backgroundColor: tone.bg }]}>
+            <View style={s.footerInner}>
+              {feedback && ex && (
+                <FeedbackPanel
+                  feedback={feedback}
+                  ex={ex}
+                  lang={lang}
+                  romanize={roman}
+                  kid={kid}
+                  t={t}
+                  requeued={requeued}
+                  showWhy={showWhy}
+                  onToggleWhy={() => setShowWhy((w) => !w)}
+                />
+              )}
+              <Button
+                label={footer.label}
+                tone={feedback?.verdict === 'wrong' ? 'red' : feedback ? 'leaf' : 'primary'}
+                disabled={footer.disabled}
+                onPress={footer.onPress}
+                style={kid ? { minHeight: 60 } : undefined}
               />
-            )}
-            <Button
-              label={footer.label}
-              tone={feedback?.verdict === 'wrong' ? 'red' : feedback ? 'leaf' : 'primary'}
-              disabled={footer.disabled}
-              onPress={footer.onPress}
-              style={kid ? { minHeight: 60 } : undefined}
-            />
+            </View>
           </View>
-        </View>
+        )}
       </KeyboardAvoidingView>
 
       {quitOpen && (

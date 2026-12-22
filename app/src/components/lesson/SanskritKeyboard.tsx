@@ -6,78 +6,52 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { colors, Icon, radius, size, T } from '@/components/ui';
 import type { LessonStrings } from '@/lib/lesson';
-import { backspace, CONSONANT_ROWS, DIGITS, keyContext, pressKey, SIGNS, vowelLabel, VOWELS } from '@/lib/lesson/keyboard';
+import { backspace, CONSONANT_ROWS, DIGITS, keyContext, pressKey, SIGN_ROW, SIGNS, vowelLabel, VOWEL_ROW, VOWELS } from '@/lib/lesson/keyboard';
 
 export function SanskritKeyboard({
   value,
   onChange,
-  disabled,
   digits,
   t,
 }: {
   value: string;
   onChange(v: string): void;
-  disabled?: boolean;
   /** Show the numerals row (०–९). */
   digits?: boolean;
   t: LessonStrings;
 }) {
   const ctx = keyContext(value);
-  const press = (k: string) => !disabled && onChange(pressKey(value, k));
+  const key = (k: string) => {
+    const press = () => onChange(pressKey(value, k));
+    if (VOWELS.includes(k)) {
+      const noop = ctx === 'consonant' && k === 'अ'; // the consonant already includes a
+      return <Key key={k} label={vowelLabel(k, ctx)} a11y={noop ? `${k}: ${t.inherentA}` : k} disabled={noop} onPress={press} />;
+    }
+    const sign = SIGNS.find((x) => x.key === k);
+    return <Key key={k} label={sign && k !== 'ऽ' ? `◌${k}` : k} a11y={sign?.name ?? k} onPress={press} />;
+  };
+  const last = CONSONANT_ROWS.length - 1;
   return (
     <View style={s.board} accessibilityLabel={t.devaKeyboard}>
-      <T style={s.heading}>{t.vowels}</T>
+      {digits ? <View style={s.row}>{DIGITS.map(key)}</View> : null}
+      <View style={s.row}>{VOWEL_ROW.map(key)}</View>
       <View style={s.row}>
-        {VOWELS.map((v) => {
-          const sign = vowelLabel(v, ctx);
-          const noop = ctx === 'consonant' && v === 'अ'; // the consonant already includes a
-          return (
-            <Key
-              key={v}
-              label={sign}
-              a11y={noop ? `${v}: ${t.inherentA}` : v}
-              disabled={disabled || noop}
-              onPress={() => press(v)}
-            />
-          );
-        })}
+        {SIGN_ROW.map(key)}
+        <Key icon a11y={t.backspace} span={2} disabled={!value} onPress={() => onChange(backspace(value))} />
       </View>
-      <T style={s.heading}>{t.signs}</T>
-      <View style={s.row}>
-        {SIGNS.map(({ key, name }) => (
-          <Key key={key} label={key === 'ऽ' ? key : `◌${key}`} a11y={name} disabled={disabled} onPress={() => press(key)} />
-        ))}
-      </View>
-      <T style={s.heading}>{t.consonants}</T>
-      <View style={s.vargas}>
-        {CONSONANT_ROWS.map((row, i) => (
-          <View key={i} style={s.varga}>
-            {row.map((c) => (
-              <Key key={c} label={c} a11y={c} disabled={disabled} onPress={() => press(c)} />
-            ))}
-          </View>
-        ))}
-      </View>
-      {digits ? (
-        <>
-          <T style={s.heading}>{t.numerals}</T>
-          <View style={s.row}>
-            {DIGITS.map((d) => (
-              <Key key={d} label={d} a11y={d} disabled={disabled} onPress={() => press(d)} />
-            ))}
-          </View>
-        </>
-      ) : null}
-      <View style={[s.row, { marginTop: 4 }]}>
-        <Key label={t.space} a11y={t.space} wide disabled={disabled} onPress={() => press(' ')} />
-        <Key icon a11y={t.backspace} disabled={disabled || !value} onPress={() => !disabled && onChange(backspace(value))} />
-        <Key label={t.clear} a11y={t.clear} disabled={disabled || !value} onPress={() => !disabled && onChange('')} />
-      </View>
+      {CONSONANT_ROWS.map((row, i) => (
+        <View key={i} style={s.row}>
+          {row.map(key)}
+          {i === last ? <Key label={t.space} a11y={t.space} span={3} onPress={() => onChange(pressKey(value, ' '))} /> : null}
+        </View>
+      ))}
     </View>
   );
 }
 
-function Key({ label = '', icon, a11y, onPress, disabled, wide }: { label?: string; /** The delete key. */ icon?: boolean; a11y: string; onPress(): void; disabled?: boolean; wide?: boolean }) {
+const GAP = 4;
+
+function Key({ label = '', icon, a11y, onPress, disabled, span = 1 }: { label?: string; /** The delete key. */ icon?: boolean; a11y: string; onPress(): void; disabled?: boolean; /** Columns it takes. */ span?: number }) {
   return (
     <Pressable
       accessibilityRole="button"
@@ -85,22 +59,21 @@ function Key({ label = '', icon, a11y, onPress, disabled, wide }: { label?: stri
       aria-disabled={!!disabled}
       disabled={disabled}
       onPress={onPress}
-      style={({ pressed }) => [s.key, wide && { flexGrow: 1 }, disabled && { opacity: 0.4 }, pressed && { backgroundColor: colors.primaryLight }]}>
-      {icon ? <Icon name="delete" /> : <T style={{ fontSize: label.length > 3 ? size.sm : size.lg }}>{label}</T>}
+      // A wide key also covers the gaps between the columns it takes, so every column lines up.
+      style={({ pressed }) => [s.key, { flexGrow: span, flexBasis: (span - 1) * GAP }, disabled && { opacity: 0.4 }, pressed && { backgroundColor: colors.primaryLight }]}>
+      {icon ? <Icon name="delete" /> : <T style={{ fontSize: span > 1 ? size.sm : size.lg }}>{label}</T>}
     </Pressable>
   );
 }
 
 const s = StyleSheet.create({
-  board: { backgroundColor: colors.card, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, padding: 8, gap: 4 },
-  heading: { fontSize: size.xs, color: colors.muted, marginLeft: 4 },
-  row: { flexDirection: 'row', flexWrap: 'wrap', gap: 4 },
-  vargas: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 4 },
-  varga: { flexDirection: 'row', gap: 4 },
+  // Reaches into the page margin, so ten keys stay wide enough on a small phone.
+  board: { backgroundColor: colors.card, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, padding: 4, gap: GAP, marginHorizontal: -8 },
+  row: { flexDirection: 'row', gap: GAP },
   key: {
-    minWidth: 46,
-    minHeight: 48,
-    paddingHorizontal: 8,
+    flexShrink: 1,
+    minWidth: 0,
+    height: 46,
     borderRadius: radius.sm,
     borderWidth: 1,
     borderColor: colors.line,

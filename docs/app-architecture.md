@@ -149,6 +149,8 @@ type LessonPlayerProps = {
 
 **Kids get no typing exercises.** Mistakes are re-queued at the end of the session; there are no hearts. "Why?" explanations come from `explain.ts`.
 
+**Enlarged text:** many phones run at 115–130% text size. Cards that must match sit in one row (`flexDirection: 'row'`), never in two separate columns with a fixed height.
+
 ## Screens (Wave 2, as built)
 
 | Route | What it is |

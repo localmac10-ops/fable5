@@ -370,17 +370,34 @@ test('every word is taught, in this level or an earlier one, before it is asked'
   }
 });
 
-test('story: the conversation, its questions, then the verse; only words the unit taught, and names', () => {
+test('story: the conversation, its questions, then the verse; only words taught by then, and names', () => {
   const withStory = units.filter((u) => u.story);
   assert.ok(withStory.length > 0);
   for (const unit of withStory) {
     const list = buildStory(unit, 'hi');
     assert.deepEqual(list.map((e) => e.kind), ['story', ...unit.story!.questions.map(() => 'question'), ...(unit.verse ? ['verse'] : [])]);
     assertSession(list, 'hi', `${unit.unit} story`, true);
-    const taught = new Set(unit.items.flatMap((i) => ('words' in i ? i.words.map((w) => w.w) : [])));
+    const soFar = units.filter((u) => u.course === unit.course && u.order <= unit.order);
+    const taught = new Set(soFar.flatMap((u) => u.items).flatMap((i) => ('words' in i ? i.words.map((w) => w.w) : [])));
     for (const w of unit.story!.lines.flatMap((l) => l.words)) {
       assert.ok(taught.has(w.w) || w.hint?.en.includes('a name'), `${unit.unit} story: ${w.w}`);
     }
   }
   assert.deepEqual(buildStory({ ...withStory[0], story: undefined }, 'en'), []);
+});
+
+const ADULT = units.filter((u) => u.course === 'adult');
+test('matching asks for words, not for names that read the same on both sides', () => {
+  let matches = 0;
+  for (const unit of ADULT) {
+    for (let level = 0; level < levelCount(unit); level++) {
+      for (const e of buildLevel(unit, level, 'en', false, ADULT)) {
+        if (e.kind !== 'match_pairs') continue;
+        matches++;
+        const names = e.pairs.filter((p) => p.right.endsWith('(a name)'));
+        assert.ok(names.length === 0 || e.pairs.length === 4, `${unit.unit} level ${level}: ${names.map((p) => p.sa)}`);
+      }
+    }
+  }
+  assert.ok(matches > 0);
 });

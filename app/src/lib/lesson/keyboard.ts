@@ -16,16 +16,18 @@ export const SIGNS: { key: string; name: string }[] = [
   { key: 'ऽ', name: 'avagraha' },
 ];
 
-/** Consonants by varga (place of articulation), then semivowels, sibilants and common conjuncts. */
+/**
+ * The keyboard, row by row, ten columns wide like a phone keyboard. Vowels and signs come first,
+ * then the consonants in their traditional order, two vargas to a row. The last two rows are
+ * shorter: the keyboard adds the delete key and the space bar there.
+ */
+export const VOWEL_ROW = ['अ', 'आ', 'इ', 'ई', 'उ', 'ऊ', 'ए', 'ऐ', 'ओ', 'औ'];
+export const SIGN_ROW = ['ऋ', 'ॠ', 'ऌ', '्', 'ं', 'ः', 'ँ', 'ऽ'];
 export const CONSONANT_ROWS = [
-  ['क', 'ख', 'ग', 'घ', 'ङ'],
-  ['च', 'छ', 'ज', 'झ', 'ञ'],
-  ['ट', 'ठ', 'ड', 'ढ', 'ण'],
-  ['त', 'थ', 'द', 'ध', 'न'],
-  ['प', 'फ', 'ब', 'भ', 'म'],
-  ['य', 'र', 'ल', 'व'],
-  ['श', 'ष', 'स', 'ह'],
-  ['क्ष', 'त्र', 'ज्ञ', 'श्र'],
+  ['क', 'ख', 'ग', 'घ', 'ङ', 'च', 'छ', 'ज', 'झ', 'ञ'],
+  ['ट', 'ठ', 'ड', 'ढ', 'ण', 'त', 'थ', 'द', 'ध', 'न'],
+  ['प', 'फ', 'ब', 'भ', 'म', 'य', 'र', 'ल', 'व', 'ह'],
+  ['श', 'ष', 'स', 'क्ष', 'त्र', 'ज्ञ', 'श्र'],
 ];
 
 /** Devanagari numerals (Akṣara unit 10 asks for them). */

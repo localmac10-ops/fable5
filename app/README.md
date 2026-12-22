@@ -71,7 +71,7 @@ All lesson content is a **draft** until human Sanskrit reviewers approve it. A n
 - **Speech exercises** (ASR).
 - **Daily reminder notifications:** needs a device build.
 - **Hindi-medium sequencing:** a cognate-based fast track that skips the script path for Hindi readers.
-- **Later PRD items:** leagues, friends, stories for units 2–10, the Śloka track, sandhi exercises, the dictionary.
+- **Later PRD items:** leagues, friends, stories for units 3–10, the Śloka track, sandhi exercises, the dictionary.
 
 ## Code map
 
