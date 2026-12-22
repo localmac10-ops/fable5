@@ -541,3 +541,139 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A visitor on the lake", hi: "झील पर एक मेहमान"}
+  lines:
+    - who: lata
+      sa: "त्वं किं करोषि?"
+      en: "What are you doing?"
+      hi: "तुम क्या कर रहे हो?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    - who: ravi
+      sa: "अहं लिखामि। त्वं किं करोषि?"
+      en: "I am writing. What are you doing?"
+      hi: "मैं लिख रहा हूँ। तुम क्या कर रही हो?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: लिखामि, dhatu: "06.0092", lakara: lat, person: 1, num: 1, hint: {en: "(I) write", hi: "लिखता/लिखती हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    - who: lata
+      sa: "अहं शृणोमि। मीरा गायति।"
+      en: "I am listening. Mīrā is singing."
+      hi: "मैं सुन रही हूँ। मीरा गा रही है।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शृणोमि, dhatu: "01.1092", lakara: lat, person: 1, num: 1, hint: {en: "(I) listen, hear", hi: "सुनता/सुनती हूँ"}}
+        - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    - who: ravi
+      sa: "सा सम्यक् गायति।"
+      en: "She sings well."
+      hi: "वह अच्छा गाती है।"
+      words:
+        - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+        - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    - who: shuka
+      sa: "नमस्ते। त्वं कः असि?"
+      en: "Hello. Who are you?"
+      hi: "नमस्ते। तुम कौन हो?"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+        - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    - who: ravi
+      sa: "अहं रविः अस्मि। त्वं कः असि?"
+      en: "I am Ravi. Who are you?"
+      hi: "मैं रवि हूँ। तुम कौन हो?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+        - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    - who: shuka
+      sa: "अहं शुकः अस्मि। अहं वदामि!"
+      en: "I am Shuka. I can talk!"
+      hi: "मैं शुक हूँ। मैं बोलता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: वदामि, dhatu: "01.1164", lakara: lat, person: 1, num: 1, hint: {en: "(I) speak, say", hi: "बोलता/बोलती हूँ"}}
+    - who: lata
+      sa: "आम्, त्वं सम्यक् वदसि। किं त्वं पठसि?"
+      en: "Yes, you speak well. Do you read?"
+      hi: "हाँ, तुम अच्छा बोलते हो। क्या तुम पढ़ते हो?"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+        - {w: वदसि, dhatu: "01.1164", lakara: lat, person: 2, num: 1, hint: {en: "(you) speak, say", hi: "बोलते/कहते हो"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: पठसि, dhatu: "01.0381", lakara: lat, person: 2, num: 1, hint: {en: "(you) read", hi: "पढ़ते/पढ़ती हो"}}
+    - who: shuka
+      sa: "न, अहं न पठामि। त्वं पठसि, अहं शृणोमि।"
+      en: "No, I do not read. You read, I listen."
+      hi: "नहीं, मैं नहीं पढ़ता। तुम पढ़ती हो, मैं सुनता हूँ।"
+      words:
+        - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+        - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता/पढ़ती हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: पठसि, dhatu: "01.0381", lakara: lat, person: 2, num: 1, hint: {en: "(you) read", hi: "पढ़ते/पढ़ती हो"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शृणोमि, dhatu: "01.1092", lakara: lat, person: 1, num: 1, hint: {en: "(I) listen, hear", hi: "सुनता/सुनती हूँ"}}
+    - who: ravi
+      sa: "त्वं हससि!"
+      en: "You are laughing!"
+      hi: "तुम हँस रहे हो!"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: हससि, dhatu: "01.0822", lakara: lat, person: 2, num: 1, hint: {en: "(you) laugh", hi: "हँसते/हँसती हो"}}
+    - who: shuka
+      sa: "इदानीम् अहं गच्छामि। पुनः मिलामः।"
+      en: "Now I am going. See you again."
+      hi: "अब मैं जाता हूँ। फिर मिलेंगे।"
+      words:
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+        - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+        - {w: मिलामः, dhatu: "06.0091", lakara: lat, person: 1, num: 3, hint: {en: "(we) meet", hi: "(हम) मिलते हैं"}}
+  questions:
+    - q: {en: "Who is singing?", hi: "कौन गा रही है?"}
+      options: [{en: "Latā", hi: "लता"}, {en: "Mīrā", hi: "मीरा"}, {en: "Gītā", hi: "गीता"}]
+      answer: 1
+    - q: {en: "What was Ravi doing?", hi: "रवि क्या कर रहा था?"}
+      options: [{en: "Writing", hi: "लिख रहा था"}, {en: "Playing", hi: "खेल रहा था"}, {en: "Eating", hi: "खा रहा था"}]
+      answer: 0
+    - q: {en: "What does Shuka not do?", hi: "शुक क्या नहीं करता?"}
+      options: [{en: "Speak", hi: "बोलता नहीं"}, {en: "Listen", hi: "सुनता नहीं"}, {en: "Read", hi: "पढ़ता नहीं"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सत्यं वद। धर्मं चर।"
+  source:
+    en: "Taittirīya Upaniṣad 1.11.1: a teacher's advice to students leaving school"
+    hi: "तैत्तिरीय उपनिषद् 1.11.1: विदा होते छात्रों को गुरु की सीख"
+  en: "Speak the truth. Do what is right."
+  hi: "सत्य बोलो। धर्म का पालन करो।"
+  words:
+    - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "truth (object)", hi: "सत्य (कर्म)"}}
+    - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak!", hi: "बोलो"}}
+    - {w: धर्मम्, stem: Darma, g: m, case: 2, num: 1, hint: {en: "what is right, duty (object)", hi: "धर्म, कर्तव्य (कर्म)"}}
+    - {w: चर, dhatu: "01.0640", lakara: lot, person: 2, num: 1, hint: {en: "do, practise!", hi: "आचरण करो"}}

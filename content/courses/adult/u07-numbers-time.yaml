@@ -558,3 +558,145 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Morning at Konark", hi: "कोणार्क की सुबह"}
+  lines:
+    - who: lata
+      sa: "सुप्रभातम्। इदानीं कः समयः?"
+      en: "Good morning. What time is it now?"
+      hi: "सुप्रभात। अभी क्या समय है?"
+      words:
+        - {w: सुप्रभातम्, stem: supraBAta, g: n, case: 1, num: 1, hint: {en: "good morning", hi: "सुप्रभात"}}
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अभी, अब"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "what? (with समयः)", hi: "क्या? (समयः के साथ)"}}
+        - {w: समयः, stem: samaya, g: m, case: 1, num: 1, hint: {en: "time", hi: "समय"}}
+    - who: ravi
+      sa: "सुप्रभातम्। इदानीं सप्तवादनम्।"
+      en: "Good morning. It is seven o'clock now."
+      hi: "सुप्रभात। अभी सात बजे हैं।"
+      words:
+        - {w: सुप्रभातम्, stem: supraBAta, g: n, case: 1, num: 1, hint: {en: "good morning", hi: "सुप्रभात"}}
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अभी, अब"}}
+        - {w: सप्तवादनम्, stem: saptavAdana, g: n, case: 1, num: 1, hint: {en: "seven o'clock", hi: "सात बजे"}}
+    - who: lata
+      sa: "त्वं कदा धावसि?"
+      en: "When do you run?"
+      hi: "तुम कब दौड़ते हो?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: कदा, ind: true, hint: {en: "when?", hi: "कब?"}}
+        - {w: धावसि, dhatu: "01.0685", lakara: lat, person: 2, num: 1, hint: {en: "(you) run", hi: "दौड़ते/दौड़ती हो"}}
+    - who: ravi
+      sa: "अहं प्रतिदिनं षड्वादने धावामि। त्वं प्रातः किं करोषि?"
+      en: "I run every day at six o'clock. What do you do in the morning?"
+      hi: "मैं रोज़ छह बजे दौड़ता हूँ। तुम सुबह क्या करती हो?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+        - {w: षड्वादने, stem: zaqvAdana, g: n, case: 7, num: 1, hint: {en: "at six o'clock (time)", hi: "छह बजे (समय)"}}
+        - {w: धावामि, dhatu: "01.0685", lakara: lat, person: 1, num: 1, hint: {en: "(I) run", hi: "दौड़ता/दौड़ती हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह, प्रातः"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    - who: lata
+      sa: "अहं प्रातः पठामि। मम गृहे दश पुस्तकानि सन्ति।"
+      en: "I read in the morning. There are ten books in my house."
+      hi: "मैं सुबह पढ़ती हूँ। मेरे घर में दस पुस्तकें हैं।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह, प्रातः"}}
+        - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "in the house (place)", hi: "घर में (स्थान)"}}
+        - {w: दश, stem: daSan, g: n, case: 1, num: 3, hint: {en: "ten", hi: "दस"}}
+        - {w: पुस्तकानि, stem: pustaka, g: n, case: 1, num: 3, hint: {en: "books (more than one)", hi: "पुस्तकें (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (for more than two)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "अत्र कति फलानि सन्ति?"
+      en: "How many fruits are here?"
+      hi: "यहाँ कितने फल हैं?"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: कति, ind: true, hint: {en: "how many?", hi: "कितने?"}}
+        - {w: फलानि, stem: Pala, g: n, case: 1, num: 3, hint: {en: "fruits (more than one)", hi: "फल (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (for more than two)", hi: "हैं (बहुवचन)"}}
+    - who: lata
+      sa: "एकं द्वे त्रीणि चत्वारि पञ्च। अत्र पञ्च फलानि सन्ति।"
+      en: "One, two, three, four, five. There are five fruits here."
+      hi: "एक, दो, तीन, चार, पाँच। यहाँ पाँच फल हैं।"
+      words:
+        - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+        - {w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}
+        - {w: त्रीणि, stem: tri, g: n, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+        - {w: चत्वारि, stem: catur, g: n, case: 1, num: 3, hint: {en: "four", hi: "चार"}}
+        - {w: पञ्च, stem: paYcan, g: n, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: पञ्च, stem: paYcan, g: n, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+        - {w: फलानि, stem: Pala, g: n, case: 1, num: 3, hint: {en: "fruits (more than one)", hi: "फल (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (for more than two)", hi: "हैं (बहुवचन)"}}
+    - who: shuka
+      sa: "एकं फलं मम!"
+      en: "One fruit is mine!"
+      hi: "एक फल मेरा!"
+      words:
+        - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+        - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+    - who: ravi
+      sa: "शुकः कदा स्वपिति?"
+      en: "When does Shuka sleep?"
+      hi: "शुक कब सोता है?"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: कदा, ind: true, hint: {en: "when?", hi: "कब?"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    - who: lata
+      sa: "सः रात्रौ स्वपिति। प्रातः सः खादति।"
+      en: "He sleeps at night. In the morning he eats."
+      hi: "वह रात को सोता है। सुबह वह खाता है।"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+        - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह, प्रातः"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाती है"}}
+    - who: ravi
+      sa: "अद्य अहं ग्रामं गच्छामि। श्वः मिलामः।"
+      en: "Today I am going to the village. See you tomorrow."
+      hi: "आज मैं गाँव जा रहा हूँ। कल मिलेंगे।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: ग्रामम्, stem: grAma, g: m, case: 2, num: 1, hint: {en: "(to) the village (goal)", hi: "गाँव (को)"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: मिलामः, dhatu: "06.0091", lakara: lat, person: 1, num: 3, hint: {en: "(we) meet", hi: "(हम) मिलते हैं"}}
+  questions:
+    - q: {en: "When does Ravi run?", hi: "रवि कब दौड़ता है?"}
+      options: [{en: "At six o'clock", hi: "छह बजे"}, {en: "At seven o'clock", hi: "सात बजे"}, {en: "At ten o'clock", hi: "दस बजे"}]
+      answer: 0
+    - q: {en: "How many fruits are there?", hi: "कितने फल हैं?"}
+      options: [{en: "Ten", hi: "दस"}, {en: "Three", hi: "तीन"}, {en: "Five", hi: "पाँच"}]
+      answer: 2
+    - q: {en: "When does Shuka sleep?", hi: "शुक कब सोता है?"}
+      options: [{en: "In the morning", hi: "सुबह"}, {en: "At night", hi: "रात को"}, {en: "In the evening", hi: "शाम को"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "एकं सत् विप्राः बहुधा वदन्ति।"
+  source:
+    en: "Ṛgveda 1.164.46, about 3,000 years old. As recited: एकं सद्विप्रा बहुधा वदन्ति"
+    hi: "ऋग्वेद 1.164.46, लगभग 3,000 वर्ष पुराना। पाठ में: एकं सद्विप्रा बहुधा वदन्ति"
+  en: "What is real is one; the wise speak of it in many ways."
+  hi: "सत् एक है; ज्ञानी उसे अनेक प्रकार से कहते हैं।"
+  words:
+    - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+    - {w: सत्, stem: sat, g: n, case: 1, num: 1, hint: {en: "what is real, truth", hi: "सत्, जो सच में है"}}
+    - {w: विप्राः, stem: vipra, g: m, case: 1, num: 3, hint: {en: "the wise (plural)", hi: "ज्ञानी (बहुवचन)"}}
+    - {w: बहुधा, ind: true, hint: {en: "in many ways", hi: "अनेक प्रकार से"}}
+    - {w: वदन्ति, dhatu: "01.1164", lakara: lat, person: 3, num: 3, hint: {en: "(they) speak of", hi: "कहते हैं"}}

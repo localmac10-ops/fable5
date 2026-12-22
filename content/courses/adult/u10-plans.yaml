@@ -568,3 +568,138 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "By the sea at Kanyakumari", hi: "कन्याकुमारी में समुद्र के किनारे"}
+  lines:
+    - who: ravi
+      sa: "स्वागतम्। एषः समुद्रः।"
+      en: "Welcome. This is the sea."
+      hi: "स्वागत है। यह समुद्र है।"
+      words:
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: समुद्रः, stem: samudra, g: m, case: 1, num: 1, hint: {en: "sea, ocean", hi: "समुद्र"}}
+    - who: lata
+      sa: "किम् अद्य वर्षा भविष्यति?"
+      en: "Will it rain today?"
+      hi: "क्या आज वर्षा होगी?"
+      words:
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: वर्षा, stem: varzA, g: f, case: 1, num: 1, hint: {en: "rain", hi: "बारिश, वर्षा"}}
+        - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    - who: ravi
+      sa: "न, श्वः वर्षा भविष्यति।"
+      en: "No, it will rain tomorrow."
+      hi: "नहीं, कल वर्षा होगी।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: वर्षा, stem: varzA, g: f, case: 1, num: 1, hint: {en: "rain", hi: "बारिश, वर्षा"}}
+        - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    - who: mira
+      sa: "श्वः अवकाशः अस्ति। त्वं किं करिष्यसि?"
+      en: "Tomorrow is a holiday. What will you do?"
+      hi: "कल छुट्टी है। तुम क्या करोगे?"
+      words:
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: अवकाशः, stem: avakASa, g: m, case: 1, num: 1, hint: {en: "holiday, day off", hi: "छुट्टी, अवकाश"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: करिष्यसि, dhatu: "08.0010", lakara: lrt, person: 2, num: 1, hint: {en: "(you) will do", hi: "करोगे/करोगी"}}
+    - who: ravi
+      sa: "अहं गृहे पठिष्यामि। त्वं कदा गमिष्यसि?"
+      en: "I will study at home. When will you go?"
+      hi: "मैं घर पर पढ़ूँगा। तुम कब जाओगी?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home", hi: "घर पर, घर में"}}
+        - {w: पठिष्यामि, dhatu: "01.0381", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will study, will read", hi: "पढ़ूँगा/पढ़ूँगी"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: कदा, ind: true, hint: {en: "when?", hi: "कब?"}}
+        - {w: गमिष्यसि, dhatu: "01.1137", lakara: lrt, person: 2, num: 1, hint: {en: "(you) will go", hi: "जाओगे/जाओगी"}}
+    - who: mira
+      sa: "अहं परश्वः रेलयानेन गमिष्यामि।"
+      en: "I will go by train the day after tomorrow."
+      hi: "मैं परसों रेलगाड़ी से जाऊँगी।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: परश्वः, ind: true, hint: {en: "the day after tomorrow", hi: "परसों"}}
+        - {w: रेलयानेन, stem: relayAna, g: n, case: 3, num: 1, hint: {en: "by train (means)", hi: "रेलगाड़ी से (करण)"}}
+        - {w: गमिष्यामि, dhatu: "01.1137", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will go", hi: "जाऊँगा/जाऊँगी"}}
+    - who: arjuna
+      sa: "अहम् अपि गमिष्यामि। मम माता ओदनं पक्ष्यति।"
+      en: "I will go too. My mother will cook rice."
+      hi: "मैं भी जाऊँगा। मेरी माँ चावल पकाएँगी।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: गमिष्यामि, dhatu: "01.1137", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will go", hi: "जाऊँगा/जाऊँगी"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+        - {w: ओदनम्, stem: odana, g: m, case: 2, num: 1, hint: {en: "rice, cooked rice (object)", hi: "भात, चावल (कर्म)"}}
+        - {w: पक्ष्यति, dhatu: "01.1151", lakara: lrt, person: 3, num: 1, hint: {en: "will cook", hi: "पकाएगा"}}
+    - who: lata
+      sa: "अहं विमानेन गमिष्यामि।"
+      en: "I will go by plane."
+      hi: "मैं विमान से जाऊँगी।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: विमानेन, stem: vimAna, g: n, case: 3, num: 1, hint: {en: "by plane (means)", hi: "हवाई जहाज़ से (करण)"}}
+        - {w: गमिष्यामि, dhatu: "01.1137", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will go", hi: "जाऊँगा/जाऊँगी"}}
+    - who: shuka
+      sa: "अहम् इदानीं मोदकं खादिष्यामि!"
+      en: "I will eat a laddu now!"
+      hi: "मैं अभी लड्डू खाऊँगा!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "laddu, a round sweet (object)", hi: "लड्डू, मोदक (कर्म)"}}
+        - {w: खादिष्यामि, dhatu: "01.0051", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will eat", hi: "खाऊँगा/खाऊँगी"}}
+    - who: kabira
+      sa: "अद्य सायं वयं समुद्रं द्रक्ष्यामः।"
+      en: "This evening we will watch the sea."
+      hi: "आज शाम हम समुद्र देखेंगे।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: सायम्, ind: true, hint: {en: "in the evening", hi: "शाम को"}}
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: समुद्रम्, stem: samudra, g: m, case: 2, num: 1, hint: {en: "sea (object)", hi: "समुद्र (कर्म)"}}
+        - {w: द्रक्ष्यामः, dhatu: "01.1143", lakara: lrt, person: 1, num: 3, hint: {en: "(we) will see, will watch", hi: "देखेंगे"}}
+    - who: ravi
+      sa: "अस्तु। पुनः मिलामः।"
+      en: "All right. See you again."
+      hi: "ठीक है। फिर मिलेंगे।"
+      words:
+        - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+        - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+        - {w: मिलामः, dhatu: "06.0091", lakara: lat, person: 1, num: 3, hint: {en: "(we) meet", hi: "(हम) मिलते हैं"}}
+  questions:
+    - q: {en: "When will it rain?", hi: "वर्षा कब होगी?"}
+      options: [{en: "Today", hi: "आज"}, {en: "Tomorrow", hi: "कल"}, {en: "The day after tomorrow", hi: "परसों"}]
+      answer: 1
+    - q: {en: "How will Mīrā travel?", hi: "मीरा किससे जाएगी?"}
+      options: [{en: "By plane", hi: "विमान से"}, {en: "By bus", hi: "बस से"}, {en: "By train", hi: "रेलगाड़ी से"}]
+      answer: 2
+    - q: {en: "What will they watch this evening?", hi: "वे आज शाम क्या देखेंगे?"}
+      options: [{en: "The sea", hi: "समुद्र"}, {en: "A movie", hi: "चलचित्र"}, {en: "The rain", hi: "वर्षा"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः।"
+  source:
+    en: "An old wise saying (subhāṣita), kept in many collections. The Pañcatantra (2.136) has a close version"
+    hi: "एक पुराना सुभाषित, जो कई संग्रहों में मिलता है। पञ्चतन्त्र (2.136) में इससे मिलता-जुलता पाठ है"
+  en: "Work gets done by effort, not by wishes."
+  hi: "काम परिश्रम से पूरे होते हैं, केवल इच्छाओं से नहीं।"
+  words:
+    - {w: उद्यमेन, stem: udyama, g: m, case: 3, num: 1, hint: {en: "by effort", hi: "परिश्रम से"}}
+    - {w: हि, ind: true, hint: {en: "indeed", hi: "निश्चय ही"}}
+    - {w: सिध्यन्ति, dhatu: "04.0089", lakara: lat, person: 3, num: 3, hint: {en: "(they) get done, succeed", hi: "पूरे होते हैं"}}
+    - {w: कार्याणि, stem: kArya, g: n, case: 1, num: 3, hint: {en: "tasks, work (plural)", hi: "काम (बहुवचन)"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: मनोरथैः, stem: manoraTa, g: m, case: 3, num: 3, hint: {en: "by wishes", hi: "इच्छाओं से"}}

@@ -410,3 +410,137 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Evening in the white desert", hi: "सफ़ेद रण की शाम"}
+  lines:
+    - who: ravi
+      sa: "नमस्ते। भवती कथम् अस्ति?"
+      en: "Hello. How are you?"
+      hi: "नमस्ते। आप कैसी हैं?"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+        - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is (with भवान्: are)", hi: "है (भवान् के साथ: हैं)"}}
+    - who: mira
+      sa: "अहं कुशलिनी अस्मि। एषः मम भ्राता।"
+      en: "I am well. This is my brother."
+      hi: "मैं कुशल हूँ। यह मेरा भाई है।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: कुशलिनी, stem: kuSalin, g: f, case: 1, num: 1, hint: {en: "well, fine (said by a woman)", hi: "कुशल, ठीक (स्त्री)"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+    - who: ravi
+      sa: "सः किं करोति?"
+      en: "What is he doing?"
+      hi: "वह क्या कर रहा है?"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "does", hi: "करता है"}}
+    - who: mira
+      sa: "सः गायति। मम भगिनी नृत्यति।"
+      en: "He is singing. My sister is dancing."
+      hi: "वह गा रहा है। मेरी बहन नाच रही है।"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: भगिनी, stem: BaginI, g: f, case: 1, num: 1, hint: {en: "sister", hi: "बहन"}}
+        - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    - who: ravi
+      sa: "का हसति?"
+      en: "Who is laughing?"
+      hi: "कौन हँस रही है?"
+      words:
+        - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसती है"}}
+    - who: mira
+      sa: "मम माता हसति।"
+      en: "My mother is laughing."
+      hi: "मेरी माँ हँस रही हैं।"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसती है"}}
+    - who: ravi
+      sa: "किं भवत्याः पिता अपि गायति?"
+      en: "Is your father singing too?"
+      hi: "क्या आपके पिता भी गा रहे हैं?"
+      words:
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: भवत्याः, stem: BavatI, g: f, case: 6, num: 1, hint: {en: "your (to a woman, polite)", hi: "आपका (स्त्री से)"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    - who: mira
+      sa: "न, सः पचति।"
+      en: "No, he is cooking."
+      hi: "नहीं, वे खाना पका रहे हैं।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    - who: ravi
+      sa: "शिशुः किं करोति?"
+      en: "What is the baby doing?"
+      hi: "शिशु क्या कर रहा है?"
+      words:
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby, small child", hi: "शिशु, छोटा बच्चा"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "does", hi: "करता है"}}
+    - who: mira
+      sa: "शिशुः न स्वपिति। सः दुग्धं पिबति।"
+      en: "The baby is not sleeping. He is drinking milk."
+      hi: "शिशु सो नहीं रहा है। वह दूध पी रहा है।"
+      words:
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby, small child", hi: "शिशु, छोटा बच्चा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: दुग्धम्, stem: dugDa, g: n, case: 2, num: 1, hint: {en: "milk (object)", hi: "दूध (कर्म)"}}
+        - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    - who: ravi
+      sa: "कः धावति?"
+      en: "Who is running?"
+      hi: "कौन दौड़ रहा है?"
+      words:
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who?", hi: "कौन?"}}
+        - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs", hi: "दौड़ती है"}}
+    - who: mira
+      sa: "सः अर्जुनः। सः क्रीडति।"
+      en: "That is Arjuna. He is playing."
+      hi: "वह अर्जुन है। वह खेल रहा है।"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलता है"}}
+  questions:
+    - q: {en: "Who is dancing?", hi: "कौन नाच रही है?"}
+      options: [{en: "Mīrā's mother", hi: "मीरा की माँ"}, {en: "Mīrā's sister", hi: "मीरा की बहन"}, {en: "Gītā", hi: "गीता"}]
+      answer: 1
+    - q: {en: "What is Mīrā's father doing?", hi: "मीरा के पिता क्या कर रहे हैं?"}
+      options: [{en: "Cooking", hi: "खाना पका रहे हैं"}, {en: "Singing", hi: "गा रहे हैं"}, {en: "Running", hi: "दौड़ रहे हैं"}]
+      answer: 0
+    - q: {en: "What is the baby doing?", hi: "शिशु क्या कर रहा है?"}
+      options: [{en: "Sleeping", hi: "सो रहा है"}, {en: "Laughing", hi: "हँस रहा है"}, {en: "Drinking milk", hi: "दूध पी रहा है"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सत्यम् एव जयते।"
+  source:
+    en: "Muṇḍaka Upaniṣad 3.1.6, now the motto of India. Written together: सत्यमेव जयते"
+    hi: "मुण्डक उपनिषद् 3.1.6, आज भारत का आदर्श वाक्य। मिलाकर: सत्यमेव जयते"
+  en: "Truth alone wins."
+  hi: "सत्य की ही जीत होती है।"
+  words:
+    - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "truth", hi: "सत्य"}}
+    - {w: एव, ind: true, hint: {en: "only, alone", hi: "ही"}}
+    - {w: जयते, exception: jayate-mundaka, hint: {en: "wins", hi: "जीतता है"}}

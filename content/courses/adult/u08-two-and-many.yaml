@@ -542,3 +542,129 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "In the forest of Kaziranga", hi: "काज़ीरंगा के वन में"}
+  lines:
+    - who: lata
+      sa: "स्वागतम्। वने गजाः सन्ति।"
+      en: "Welcome. There are elephants in the forest."
+      hi: "स्वागत है। वन में हाथी हैं।"
+      words:
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "अत्र कति गजाः सन्ति?"
+      en: "How many elephants are here?"
+      hi: "यहाँ कितने हाथी हैं?"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: कति, ind: true, hint: {en: "how many?", hi: "कितने?"}}
+        - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: lata
+      sa: "अत्र पञ्च गजाः सन्ति।"
+      en: "There are five elephants here."
+      hi: "यहाँ पाँच हाथी हैं।"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: पञ्च, stem: paYcan, g: m, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+        - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "ते किं कुर्वन्ति?"
+      en: "What are they doing?"
+      hi: "वे क्या कर रहे हैं?"
+      words:
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: कुर्वन्ति, dhatu: "08.0010", lakara: lat, person: 3, num: 3, hint: {en: "(they) do", hi: "करते हैं"}}
+    - who: lata
+      sa: "ते नद्यां क्रीडन्ति।"
+      en: "They are playing in the river."
+      hi: "वे नदी में खेल रहे हैं।"
+      words:
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+        - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलते हैं"}}
+    - who: mira
+      sa: "खगौ कुत्र स्तः?"
+      en: "Where are the two birds?"
+      hi: "दोनों पक्षी कहाँ हैं?"
+      words:
+        - {w: खगौ, stem: Kaga, g: m, case: 1, num: 2, hint: {en: "two birds", hi: "दो पक्षी"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    - who: lata
+      sa: "खगौ वृक्षे स्तः।"
+      en: "The two birds are in the tree."
+      hi: "दोनों पक्षी पेड़ पर हैं।"
+      words:
+        - {w: खगौ, stem: Kaga, g: m, case: 1, num: 2, hint: {en: "two birds", hi: "दो पक्षी"}}
+        - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+        - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    - who: shuka
+      sa: "मम मित्राणि वने वसन्ति।"
+      en: "My friends live in the forest."
+      hi: "मेरे मित्र वन में रहते हैं।"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: मित्राणि, stem: mitra, g: n, case: 1, num: 3, hint: {en: "friends (three or more)", hi: "मित्र (बहुवचन)"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    - who: mira
+      sa: "बालिकाः हसन्ति। ताः धावन्ति।"
+      en: "The girls are laughing. They are running."
+      hi: "लड़कियाँ हँस रही हैं। वे दौड़ रही हैं।"
+      words:
+        - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls (three or more)", hi: "लड़कियाँ (बहुवचन)"}}
+        - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+        - {w: ताः, stem: tad, g: f, case: 1, num: 3, hint: {en: "they (fem., three or more)", hi: "वे (स्त्री., बहुवचन)"}}
+        - {w: धावन्ति, dhatu: "01.0685", lakara: lat, person: 3, num: 3, hint: {en: "(they) run", hi: "दौड़ते हैं"}}
+    - who: lata
+      sa: "द्वौ बालकौ अपि धावतः।"
+      en: "Two boys are running too."
+      hi: "दो लड़के भी दौड़ रहे हैं।"
+      words:
+        - {w: द्वौ, stem: dvi, g: m, case: 1, num: 2, hint: {en: "two (masc.)", hi: "दो (पुं.)"}}
+        - {w: बालकौ, stem: bAlaka, g: m, case: 1, num: 2, hint: {en: "two boys", hi: "दो लड़के"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: धावतः, dhatu: "01.0685", lakara: lat, person: 3, num: 2, hint: {en: "(two) run", hi: "(दो) दौड़ते हैं"}}
+    - who: ravi
+      sa: "मीरा लता च गच्छतः। अहम् अपि गच्छामि।"
+      en: "Mīrā and Latā are going. I am going too."
+      hi: "मीरा और लता जा रही हैं। मैं भी जा रहा हूँ।"
+      words:
+        - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+        - {w: लता, stem: latA, g: f, case: 1, num: 1, hint: {en: "Latā (a name)", hi: "लता"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: गच्छतः, dhatu: "01.1137", lakara: lat, person: 3, num: 2, hint: {en: "(two) go", hi: "(दो) जाती हैं"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+  questions:
+    - q: {en: "How many elephants are there?", hi: "कितने हाथी हैं?"}
+      options: [{en: "Two", hi: "दो"}, {en: "Five", hi: "पाँच"}, {en: "Seven", hi: "सात"}]
+      answer: 1
+    - q: {en: "Where are the elephants playing?", hi: "हाथी कहाँ खेल रहे हैं?"}
+      options: [{en: "In the river", hi: "नदी में"}, {en: "In the garden", hi: "बगीचे में"}, {en: "In the village", hi: "गाँव में"}]
+      answer: 0
+    - q: {en: "Where are the two birds?", hi: "दोनों पक्षी कहाँ हैं?"}
+      options: [{en: "In the river", hi: "नदी में"}, {en: "At home", hi: "घर में"}, {en: "In the tree", hi: "पेड़ पर"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सर्वे भवन्तु सुखिनः।"
+  source:
+    en: "A traditional prayer for everyone. Nobody knows who first wrote it"
+    hi: "सबके लिए एक पारंपरिक प्रार्थना। इसे सबसे पहले किसने लिखा, ज्ञात नहीं"
+  en: "May all be happy."
+  hi: "सब सुखी हों।"
+  words:
+    - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "all (plural)", hi: "सब (बहुवचन)"}}
+    - {w: भवन्तु, dhatu: "01.0001", lakara: lot, person: 3, num: 3, hint: {en: "may (they) be", hi: "हों"}}
+    - {w: सुखिनः, stem: suKin, g: m, case: 1, num: 3, hint: {en: "happy (plural)", hi: "सुखी (बहुवचन)"}}

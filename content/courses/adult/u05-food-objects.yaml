@@ -573,3 +573,127 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A meal at Arjuna's house", hi: "अर्जुन के घर भोजन"}
+  lines:
+    - who: arjuna
+      sa: "स्वागतम्। एतत् मम गृहम्।"
+      en: "Welcome. This is my house."
+      hi: "स्वागत है। यह मेरा घर है।"
+      words:
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home (neuter)", hi: "घर (नपुं.)"}}
+    - who: ravi
+      sa: "धन्यवादः। कः पचति?"
+      en: "Thank you. Who is cooking?"
+      hi: "धन्यवाद। खाना कौन पका रहा है?"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who?", hi: "कौन?"}}
+        - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाती है"}}
+    - who: arjuna
+      sa: "मम माता शाकं पचति। मम पिता ओदनं पचति।"
+      en: "My mother is cooking vegetables. My father is cooking rice."
+      hi: "मेरी माँ सब्ज़ी पका रही हैं। मेरे पिता चावल पका रहे हैं।"
+      words:
+        - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+        - {w: शाकम्, stem: SAka, g: n, case: 2, num: 1, hint: {en: "vegetable(s) (object)", hi: "सब्ज़ी (कर्म)"}}
+        - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाती है"}}
+        - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरी"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: ओदनम्, stem: odana, g: m, case: 2, num: 1, hint: {en: "rice (object)", hi: "चावल (कर्म)"}}
+        - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाती है"}}
+    - who: arjuna
+      sa: "त्वं किम् इच्छसि?"
+      en: "What do you want?"
+      hi: "तुम क्या चाहते हो?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: इच्छसि, dhatu: "06.0078", lakara: lat, person: 2, num: 1, hint: {en: "(you) want", hi: "चाहते/चाहती हो"}}
+    - who: ravi
+      sa: "अहं रोटिकाम् इच्छामि।"
+      en: "I want a roti."
+      hi: "मैं रोटी चाहता हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रोटिकाम्, stem: rowikA, g: f, case: 2, num: 1, hint: {en: "roti (object)", hi: "रोटी (कर्म)"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    - who: arjuna
+      sa: "मीरा किं पिबति?"
+      en: "What does Mīrā drink?"
+      hi: "मीरा क्या पीती है?"
+      words:
+        - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीता है"}}
+    - who: mira
+      sa: "अहं दुग्धं न पिबामि। अहं चायं पिबामि।"
+      en: "I do not drink milk. I drink tea."
+      hi: "मैं दूध नहीं पीती। मैं चाय पीती हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता/पीती हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: चायम्, stem: cAya, g: n, case: 1, num: 1, hint: {en: "tea", hi: "चाय"}}
+        - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता/पीती हूँ"}}
+    - who: mira
+      sa: "रविः मोदकं पश्यति!"
+      en: "Ravi is looking at the laddu!"
+      hi: "रवि लड्डू को देख रहा है!"
+      words:
+        - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+        - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "sweet, laddu (object)", hi: "लड्डू, मिठाई (कर्म)"}}
+        - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखती है"}}
+    - who: ravi
+      sa: "आम्, अहं मोदकम् अपि इच्छामि।"
+      en: "Yes, I want a laddu too."
+      hi: "हाँ, मैं लड्डू भी चाहता हूँ।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "sweet, laddu (object)", hi: "लड्डू, मिठाई (कर्म)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    - who: arjuna
+      sa: "अस्तु। त्वं मोदकं खादसि, अहम् आम्रं खादामि।"
+      en: "All right. You eat the laddu, I eat a mango."
+      hi: "ठीक है। तुम लड्डू खाओ, मैं आम खाता हूँ।"
+      words:
+        - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "sweet, laddu (object)", hi: "लड्डू, मिठाई (कर्म)"}}
+        - {w: खादसि, dhatu: "01.0051", lakara: lat, person: 2, num: 1, hint: {en: "(you) eat", hi: "खाते/खाती हो"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}
+        - {w: खादामि, dhatu: "01.0051", lakara: lat, person: 1, num: 1, hint: {en: "(I) eat", hi: "खाता/खाती हूँ"}}
+  questions:
+    - q: {en: "What is Arjuna's mother cooking?", hi: "अर्जुन की माँ क्या पका रही हैं?"}
+      options: [{en: "Vegetables", hi: "सब्ज़ी"}, {en: "Rice", hi: "चावल"}, {en: "Roti", hi: "रोटी"}]
+      answer: 0
+    - q: {en: "What does Mīrā drink?", hi: "मीरा क्या पीती है?"}
+      options: [{en: "Milk", hi: "दूध"}, {en: "Water", hi: "पानी"}, {en: "Tea", hi: "चाय"}]
+      answer: 2
+    - q: {en: "What is Ravi looking at?", hi: "रवि क्या देख रहा है?"}
+      options: [{en: "The mango", hi: "आम"}, {en: "The laddu", hi: "लड्डू"}, {en: "The book", hi: "पुस्तक"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अन्नं न निन्द्यात्।"
+  source:
+    en: "Taittirīya Upaniṣad 3.7"
+    hi: "तैत्तिरीय उपनिषद् 3.7"
+  en: "One should not speak ill of food."
+  hi: "अन्न की निंदा नहीं करनी चाहिए।"
+  words:
+    - {w: अन्नम्, stem: anna, g: n, case: 2, num: 1, hint: {en: "food (object)", hi: "अन्न (कर्म)"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: निन्द्यात्, exception: nindyat, hint: {en: "(one) should speak ill of", hi: "निंदा करे"}}

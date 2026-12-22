@@ -32,7 +32,8 @@
 
 - **A journey across India:** units are stops (Varanasi, Jaipur, Kutch, Srinagar …) with drawn scenes and recurring travellers. One type, spacing and colour system, own drawings, and one picture set replace mixed fonts and phone emoji.
 - **Words are taught before they are asked.** Each unit opens with its goal and one grammar point.
-- **Units 1 and 2 are complete:** lessons, then a conversation ("Morning by the river", "At Mīrā's house") with questions, then a line from an old text (Taittirīya and Chāndogya Upaniṣads). Units 3–10 still need a story and a verse.
+- **All ten units of the main course are complete:** lessons, then a conversation at that unit's place on the journey, with three questions, then a line from an old text. The conversations use only words taught by then, and names (a test checks this).
+- **The old lines and their sources:** Taittirīya Upaniṣad 1.11.2, 1.11.1 and 3.7; Chāndogya 6.8.7; Muṇḍaka 3.1.6; Ṛgveda 1.164.46; Pañcatantra; Hitopadeśa, introduction 6; and two lines whose first author is unknown (सर्वे भवन्तु सुखिनः and उद्यमेन हि सिध्यन्ति), which the app says. The wording was checked against online editions, not printed ones.
 - **Layout holds with enlarged phone text:** every kind of lesson screen was measured at 100%, 115% and 130% text size on 320 and 360 px phones.
 - **Reading help in the learner's own script**, for people who can't read Devanagari yet.
 - **One honest note** at the start and in settings says that no Sanskrit teacher has reviewed the course yet.
@@ -66,5 +67,5 @@ These come from the AI review passes. All items stay `draft` until a human appro
 3. **Genders:** ओदनः/ओदनम्, चायम्/चायः, नारिकेलम्/नारिकेलः.
 4. **Script path:** units 3–7 picture words carry ः/म् before unit 9 teaches the signs; reading drills use bare stems (गज, नगर). Some spellings use anusvāra (संतोष) where सन्तोष is the classical spelling.
 5. **Kids pictures:** brother/sister share the boy/girl pictures; is the river picture clear enough?
-6. **Unit 1 and 2 stories:** are the conversations natural Sanskrit, and are the forms of address right (an old man and a student; two students and a friend)?
-7. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो. Each needs a reviewer to confirm its derivation.
+6. **The ten stories:** are the conversations natural Sanskrit, and are the forms of address right (an old man and a student; friends among themselves)? The old lines are shown word by word, before sandhi; is that right for the Ṛgveda line in unit 7?
+7. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो, जयते, निन्द्यात्, विद्वान्, पूज्यते. Each needs a reviewer to confirm its derivation.

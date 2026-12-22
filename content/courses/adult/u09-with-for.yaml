@@ -600,3 +600,129 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A gift for a friend", hi: "मित्र के लिए उपहार"}
+  lines:
+    - who: ravi
+      sa: "त्वं केन सह गच्छसि?"
+      en: "Who are you going with?"
+      hi: "तुम किसके साथ जा रही हो?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: केन, stem: kim, g: m, case: 3, num: 1, hint: {en: "whom? (instrumental, with सह)", hi: "किस (तृतीया)"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते/जाती हो"}}
+    - who: mira
+      sa: "अहं मात्रा सह गच्छामि। त्वं केन गच्छसि?"
+      en: "I am going with my mother. How are you going?"
+      hi: "मैं माँ के साथ जा रही हूँ। तुम किससे जा रहे हो?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मात्रा, stem: mAtf, g: f, case: 3, num: 1, hint: {en: "mother (instrumental, with सह)", hi: "माँ (तृतीया)"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: केन, stem: kim, g: n, case: 3, num: 1, hint: {en: "with what? (instrument)", hi: "किससे? (करण)"}}
+        - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते/जाती हो"}}
+    - who: ravi
+      sa: "अहं लोकयानेन गच्छामि।"
+      en: "I am going by bus."
+      hi: "मैं बस से जा रहा हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: लोकयानेन, stem: lokayAna, g: n, case: 3, num: 1, hint: {en: "by bus (means)", hi: "बस से (करण)"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    - who: arjuna
+      sa: "अहं द्विचक्रिकया गच्छामि।"
+      en: "I am going by bicycle."
+      hi: "मैं साइकिल से जा रहा हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: द्विचक्रिकया, stem: dvicakrikA, g: f, case: 3, num: 1, hint: {en: "by bicycle (means)", hi: "साइकिल से (करण)"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    - who: mira
+      sa: "अहं मात्रे पुष्पं ददामि।"
+      en: "I am giving a flower to my mother."
+      hi: "मैं माँ को फूल दे रही हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मात्रे, stem: mAtf, g: f, case: 4, num: 1, hint: {en: "to mother (recipient)", hi: "माँ को (सम्प्रदान)"}}
+        - {w: पुष्पम्, stem: puzpa, g: n, case: 2, num: 1, hint: {en: "flower (object)", hi: "फूल (कर्म)"}}
+        - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+    - who: arjuna
+      sa: "अहं मित्राय पुस्तकं ददामि।"
+      en: "I am giving a book to a friend."
+      hi: "मैं मित्र को पुस्तक दे रहा हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मित्राय, stem: mitra, g: n, case: 4, num: 1, hint: {en: "to a friend (recipient)", hi: "मित्र को (सम्प्रदान)"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+        - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+    - who: ravi
+      sa: "कस्मै?"
+      en: "To whom?"
+      hi: "किसको?"
+      words:
+        - {w: कस्मै, stem: kim, g: m, case: 4, num: 1, hint: {en: "to whom? (recipient)", hi: "किसको? (सम्प्रदान)"}}
+    - who: arjuna
+      sa: "तुभ्यम्! त्वं मम सखा असि।"
+      en: "To you! You are my friend."
+      hi: "तुमको! तुम मेरे मित्र हो।"
+      words:
+        - {w: तुभ्यम्, stem: yuzmad, g: m, case: 4, num: 1, hint: {en: "to you (recipient)", hi: "तुम्हें (सम्प्रदान)"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: सखा, stem: saKi, g: m, case: 1, num: 1, hint: {en: "friend (man)", hi: "मित्र, दोस्त"}}
+        - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    - who: ravi
+      sa: "धन्यवादः। मह्यं पुस्तकं रोचते।"
+      en: "Thank you. I like the book."
+      hi: "धन्यवाद। मुझे पुस्तक पसंद है।"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (recipient)", hi: "मुझे (सम्प्रदान)"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    - who: shuka
+      sa: "मह्यं फलं रोचते!"
+      en: "I like fruit!"
+      hi: "मुझे फल पसंद है!"
+      words:
+        - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (recipient)", hi: "मुझे (सम्प्रदान)"}}
+        - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+        - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    - who: mira
+      sa: "अस्तु। अहं तुभ्यं फलं ददामि।"
+      en: "All right. I am giving you a fruit."
+      hi: "ठीक है। मैं तुम्हें फल देती हूँ।"
+      words:
+        - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: तुभ्यम्, stem: yuzmad, g: m, case: 4, num: 1, hint: {en: "to you (recipient)", hi: "तुम्हें (सम्प्रदान)"}}
+        - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+        - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+  questions:
+    - q: {en: "How is Arjuna going?", hi: "अर्जुन किससे जा रहा है?"}
+      options: [{en: "By bus", hi: "बस से"}, {en: "By bicycle", hi: "साइकिल से"}, {en: "By train", hi: "रेलगाड़ी से"}]
+      answer: 1
+    - q: {en: "Who gets the flower?", hi: "फूल किसको मिलता है?"}
+      options: [{en: "Mīrā's mother", hi: "मीरा की माँ को"}, {en: "Ravi", hi: "रवि को"}, {en: "Shuka", hi: "शुक को"}]
+      answer: 0
+    - q: {en: "Who gets the book?", hi: "पुस्तक किसको मिलती है?"}
+      options: [{en: "Mīrā", hi: "मीरा को"}, {en: "Arjuna", hi: "अर्जुन को"}, {en: "Ravi", hi: "रवि को"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "विद्या ददाति विनयम्।"
+  source:
+    en: "Hitopadeśa, introduction, verse 6: a book of stories that teach good sense"
+    hi: "हितोपदेश, प्रस्तावना, श्लोक 6: अच्छी समझ सिखाने वाली कथाओं का ग्रंथ"
+  en: "Knowledge gives humility."
+  hi: "विद्या विनम्रता देती है।"
+  words:
+    - {w: विद्या, stem: vidyA, g: f, case: 1, num: 1, hint: {en: "knowledge", hi: "विद्या"}}
+    - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    - {w: विनयम्, stem: vinaya, g: m, case: 2, num: 1, hint: {en: "humility (object)", hi: "विनम्रता (कर्म)"}}

@@ -589,3 +589,148 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Where is the book?", hi: "पुस्तक कहाँ है?"}
+  lines:
+    - who: kabira
+      sa: "नमस्ते। भवान् कुत्र वसति?"
+      en: "Hello. Where do you live?"
+      hi: "नमस्ते। आप कहाँ रहते हैं?"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "live(s) (with भवान्)", hi: "रहते हैं (भवान् के साथ)"}}
+    - who: ravi
+      sa: "अहं नगरे वसामि। भवतः गृहं कुत्र अस्ति?"
+      en: "I live in the city. Where is your house?"
+      hi: "मैं शहर में रहता हूँ। आपका घर कहाँ है?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: नगरे, stem: nagara, g: n, case: 7, num: 1, hint: {en: "in the city (place)", hi: "नगर में, शहर में (स्थान)"}}
+        - {w: वसामि, dhatu: "01.1160", lakara: lat, person: 1, num: 1, hint: {en: "(I) live", hi: "रहता/रहती हूँ"}}
+        - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "मम गृहं ग्रामे अस्ति। भवान् किं करोति?"
+      en: "My house is in the village. What are you doing?"
+      hi: "मेरा घर गाँव में है। आप क्या कर रहे हैं?"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+        - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (-ति form, used with भवान्)", hi: "करते हैं (भवान् के साथ -ति रूप)"}}
+    - who: ravi
+      sa: "अहं पुस्तकं न पश्यामि। मम पुस्तकं कुत्र अस्ति?"
+      en: "I do not see the book. Where is my book?"
+      hi: "मुझे पुस्तक नहीं दिख रही। मेरी पुस्तक कहाँ है?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "किं पुस्तकं गृहे अस्ति?"
+      en: "Is the book at home?"
+      hi: "क्या पुस्तक घर में है?"
+      words:
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home, in the house (place)", hi: "घर में, घर पर (स्थान)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: ravi
+      sa: "अहं न जानामि।"
+      en: "I do not know."
+      hi: "मैं नहीं जानता।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: जानामि, dhatu: "09.0043", lakara: lat, person: 1, num: 1, hint: {en: "(I) know", hi: "जानता/जानती हूँ"}}
+    - who: kabira
+      sa: "किं पुस्तकं नद्याम् अस्ति?"
+      en: "Is the book in the river?"
+      hi: "क्या पुस्तक नदी में है?"
+      words:
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: ravi
+      sa: "न, मत्स्यः न पठति!"
+      en: "No, a fish does not read!"
+      hi: "नहीं, मछली नहीं पढ़ती!"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads, studies", hi: "पढ़ती है"}}
+    - who: mira
+      sa: "पुस्तकम् उद्याने अस्ति। शुकः चित्रं पश्यति।"
+      en: "The book is in the garden. Shuka is looking at a picture."
+      hi: "पुस्तक बगीचे में है। शुक चित्र देख रहा है।"
+      words:
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: चित्रम्, stem: citra, g: n, case: 2, num: 1, hint: {en: "picture (object)", hi: "चित्र, तस्वीर (कर्म)"}}
+        - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees, looks at", hi: "देखती है"}}
+    - who: ravi
+      sa: "उद्यानं कुत्र अस्ति?"
+      en: "Where is the garden?"
+      hi: "बगीचा कहाँ है?"
+      words:
+        - {w: उद्यानम्, stem: udyAna, g: n, case: 1, num: 1, hint: {en: "garden, park", hi: "उद्यान, बगीचा"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "उद्यानं तत्र अस्ति।"
+      en: "The garden is there."
+      hi: "बगीचा वहाँ है।"
+      words:
+        - {w: उद्यानम्, stem: udyAna, g: n, case: 1, num: 1, hint: {en: "garden, park", hi: "उद्यान, बगीचा"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: ravi
+      sa: "धन्यवादः। अहं शीघ्रं धावामि!"
+      en: "Thank you. I am running fast!"
+      hi: "धन्यवाद। मैं तेज़ दौड़ता हूँ!"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शीघ्रम्, ind: true, hint: {en: "fast, quickly", hi: "तेज़, जल्दी"}}
+        - {w: धावामि, dhatu: "01.0685", lakara: lat, person: 1, num: 1, hint: {en: "(I) run", hi: "दौड़ता/दौड़ती हूँ"}}
+  questions:
+    - q: {en: "Where does Kabīra live?", hi: "कबीर कहाँ रहते हैं?"}
+      options: [{en: "In the city", hi: "शहर में"}, {en: "In a village", hi: "गाँव में"}, {en: "In the forest", hi: "जंगल में"}]
+      answer: 1
+    - q: {en: "Where is the book?", hi: "पुस्तक कहाँ है?"}
+      options: [{en: "In the river", hi: "नदी में"}, {en: "At home", hi: "घर में"}, {en: "In the garden", hi: "बगीचे में"}]
+      answer: 2
+    - q: {en: "Who is looking at a picture?", hi: "चित्र कौन देख रहा है?"}
+      options: [{en: "Shuka", hi: "शुक"}, {en: "Mīrā", hi: "मीरा"}, {en: "Kabīra", hi: "कबीर"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "विद्वान् सर्वत्र पूज्यते।"
+  source:
+    en: "Pañcatantra, a book of animal stories. The line before it: a king is honoured only in his own country"
+    hi: "पञ्चतन्त्र, पशु-पक्षियों की कथाओं का ग्रंथ। इससे पहले की पंक्ति: राजा का मान केवल अपने देश में होता है"
+  en: "A learned person is honoured everywhere."
+  hi: "विद्वान का सम्मान सब जगह होता है।"
+  words:
+    - {w: विद्वान्, exception: vidvan, hint: {en: "a learned person", hi: "विद्वान"}}
+    - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+    - {w: पूज्यते, exception: pujyate, hint: {en: "is honoured", hi: "पूजा जाता है, सम्मान पाता है"}}

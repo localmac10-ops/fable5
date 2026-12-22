@@ -18,7 +18,7 @@ export function StoryRead({ ex, ...rest }: ExerciseProps<'story'>) {
       </View>
       {ex.story.lines.map((line, i) => (
         <View key={i} style={[s.turn, line.who !== first && { flexDirection: 'row-reverse' }]}>
-          {line.who === 'shuka' ? <Shuka size={48} /> : <Person id={line.who as PersonId} size={48} />}
+          <View style={s.face}>{line.who === 'shuka' ? <Shuka size={48} /> : <Person id={line.who as PersonId} size={48} />}</View>
           <View style={[s.bubble, line.who !== first && { backgroundColor: colors.primaryLight, borderColor: colors.primaryLight }]}>
             <SanskritLine item={line} compact {...rest} />
             <Meaning text={line[lang]} {...rest} />
@@ -37,7 +37,7 @@ function Meaning({ text, t }: { text: string; t: ExerciseProps<'story'>['t'] }) 
       accessibilityLabel={open ? t.hideMeaning : t.showMeaning}
       aria-expanded={open}
       onPress={() => setOpen(!open)}
-      style={{ minHeight: 44, justifyContent: 'center' }}>
+      style={{ minHeight: 44, justifyContent: 'center', paddingVertical: 8 }}>
       {open ? (
         <T>{text}</T>
       ) : (
@@ -96,6 +96,8 @@ export function VerseRead({ ex, ...rest }: ExerciseProps<'verse'>) {
 
 const s = StyleSheet.create({
   turn: { flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
+  /** One width for everyone, so all the bubbles match. */
+  face: { width: 48, alignItems: 'center' },
   bubble: { flex: 1, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, paddingHorizontal: 16, paddingTop: 8, backgroundColor: colors.bg },
   verse: { gap: 12, backgroundColor: colors.card, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, padding: 16 },
 });
