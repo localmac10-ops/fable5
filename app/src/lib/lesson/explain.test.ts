@@ -55,6 +55,15 @@ test('"to do" and "having done" forms are explained as forms that never change',
   for (const w of [gantum, krtva]) for (const lang of ['en', 'hi'] as const) assert.ok(role(w, lang) && whyForm(w, lang).endsWith(w.w));
 });
 
+test('participles and the passive are explained in both languages', () => {
+  const words = items.flatMap((i) => ('words' in i ? i.words : []));
+  const forms = ['ktavatu', 'kta', 'Satf', 'tavya', 'anIyar'].map((k) => words.find((w) => w.krt === k)!);
+  const passive = words.find((w) => w.passive)!;
+  assert.match(grammar(forms[0], 'en'), /masculine, nominative .*singular/);
+  assert.match(grammar(passive, 'en'), /passive/);
+  for (const w of [...forms, passive]) for (const lang of ['en', 'hi'] as const) assert.ok(grammar(w, lang) && role(w, lang) && whyForm(w, lang).endsWith(w.w));
+});
+
 test('a prefixed verb is a word of its own: आगच्छति is not गच्छति', () => {
   const words = items.flatMap((i) => ('words' in i ? i.words : []));
   const lex = (form: string) => lexeme(words.find((w) => w.w === form)!);

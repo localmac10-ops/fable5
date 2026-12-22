@@ -4,6 +4,8 @@ export type Lang = 'en' | 'hi';
 export type Course = 'akshara' | 'adult' | 'kids';
 export type Localized = Record<Lang, string>;
 
+export type Participle = 'kta' | 'ktavatu' | 'Satf' | 'tavya' | 'anIyar';
+
 export type Word = {
   w: string;
   iast: string;
@@ -15,9 +17,11 @@ export type Word = {
   num?: number;
   dhatu?: string;
   pre?: string[]; // prefixes (upasarga, SLP1): आ + गम् in आगच्छति
-  krt?: 'tumun' | 'ktvA'; // "to do" or "having done": forms that never change
+  // "to do" and "having done" never change; the participles (done, has done, doing, to be done) take g, case and num.
+  krt?: 'tumun' | 'ktvA' | Participle;
   lakara?: string;
   person?: number;
+  passive?: boolean; // "is read", not "reads"
   ind?: boolean;
   exception?: string;
   distractors?: string[]; // other forms of the same stem/root (engine-generated), wrong in this sentence

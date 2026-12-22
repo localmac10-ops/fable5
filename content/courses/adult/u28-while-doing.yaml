@@ -1,0 +1,590 @@
+unit: adult-u28
+course: adult
+section: 3
+order: 8
+title: {en: "While doing", hi: "करते-करते"}
+goal:
+  en: "Say two things at once: he sings as he walks, she laughs as she speaks."
+  hi: "एक साथ दो काम बताएँ: वह चलते-चलते गाता है, वह हँसते हुए बोलती है।"
+tip:
+  en: "For something going on at the same time, take the verb and end it in -न् for a man, -न्ती for a woman: गच्छन् 'while going' (he), गच्छन्ती 'while going' (she). It also describes: हसन्ती बालिका 'the laughing girl'. If that person is the object, it changes too: धावन्तम् अश्वं पश्यामि 'I see the running horse'."
+  hi: "साथ-साथ चल रहे काम के लिए क्रिया के अंत में पुरुष के लिए -न् और स्त्री के लिए -न्ती लगता है: गच्छन् 'जाते हुए' (वह, पुरुष), गच्छन्ती 'जाते हुए' (वह, स्त्री)। इससे विशेषता भी बताते हैं: हसन्ती बालिका 'हँसती हुई लड़की'। वह व्यक्ति कर्म हो तो रूप बदलता है: धावन्तम् अश्वं पश्यामि 'दौड़ते घोड़े को देखता हूँ'।"
+items:
+  - id: adult-u28-001
+    type: picture_choice
+    picture: "🔔"
+    sa: "घण्टा"
+    en: ["a bell", "the bell", "bell"]
+    hi: ["घंटी", "घंटा", "घण्टा"]
+    words:
+      - {w: घण्टा, stem: GaRwA, g: f, case: 1, num: 1, hint: {en: "bell", hi: "घंटी, घंटा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-002
+    type: picture_choice
+    picture: "🐐"
+    sa: "अजः"
+    en: ["a goat", "the goat", "goat"]
+    hi: ["बकरी", "बकरा"]
+    words:
+      - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-003
+    type: translate
+    sa: "सः गायन् गच्छति।"
+    en: ["He goes along singing.", "He walks along singing.", "He sings as he goes.", "He goes singing.", "He sings while walking.", "Singing, he goes.", "Singing he goes.", "While singing, he goes.", "While singing he goes."]
+    hi: ["वह गाते हुए जाता है।", "वह गाते हुए जा रहा है।", "वह गाता हुआ जाता है।", "वह गाता हुआ जा रहा है।", "वह गाते-गाते जाता है।", "वह गाते-गाते जा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गायन्, dhatu: "01.1065", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while singing (he)", hi: "गाते हुए (पु.)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-004
+    type: translate
+    sa: "सा हसन्ती वदति।"
+    en: ["She speaks laughing.", "She laughs as she speaks.", "She speaks while laughing.", "Laughing, she speaks.", "Laughing she speaks.", "While laughing, she speaks.", "While laughing she speaks."]
+    hi: ["वह हँसते हुए बोलती है।", "वह हँसते हुए बोल रही है।", "वह हँसते हुए कहती है।", "वह हँसती हुई बोलती है।", "वह हँसती हुई बोल रही है।", "वह हँसती हुई कहती है।", "वह हँसते-हँसते बोलती है।", "वह हँसते-हँसते बोल रही है।", "वह हँसते-हँसते कहती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: हसन्ती, dhatu: "01.0822", krt: Satf, g: f, case: 1, num: 1, hint: {en: "while laughing (she)", hi: "हँसते हुए (स्त्री)"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-005
+    type: translate
+    sa: "बालकः धावन् पतति।"
+    en: ["The boy falls while running.", "The boy falls running.", "The boy is falling while running.", "While running, the boy falls.", "While running the boy falls."]
+    hi: ["लड़का दौड़ते हुए गिरता है।", "लड़का दौड़ते हुए गिर जाता है।", "लड़का दौड़ता हुआ गिरता है।", "लड़का दौड़ता हुआ गिर जाता है।", "लड़का दौड़ते-दौड़ते गिरता है।", "लड़का दौड़ते-दौड़ते गिर जाता है।", "बालक दौड़ते हुए गिरता है।", "बालक दौड़ते हुए गिर जाता है।", "बालक दौड़ता हुआ गिरता है।", "बालक दौड़ता हुआ गिर जाता है।", "बालक दौड़ते-दौड़ते गिरता है।", "बालक दौड़ते-दौड़ते गिर जाता है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: धावन्, dhatu: "01.0685", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while running (he)", hi: "दौड़ते हुए (पु.)"}}
+      - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls", hi: "गिरता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-006
+    type: translate
+    sa: "सः पठन् खादति।"
+    en: ["He eats while reading.", "He reads as he eats.", "He is eating while reading.", "While reading, he eats.", "While reading he eats."]
+    hi: ["वह पढ़ते हुए खाता है।", "वह पढ़ते हुए खा रहा है।", "वह पढ़ता हुआ खाता है।", "वह पढ़ता हुआ खा रहा है।", "वह पढ़ते-पढ़ते खाता है।", "वह पढ़ते-पढ़ते खा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: पठन्, dhatu: "01.0381", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while reading (he)", hi: "पढ़ते हुए (पु.)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-007
+    type: translate
+    sa: "खादन् मा वद।"
+    en: ["Don't talk while eating.", "Don't speak while eating.", "Do not talk while eating.", "Do not speak while eating."]
+    hi: ["खाते हुए मत बोलो।", "खाते-खाते मत बोलो।", "खाते समय मत बोलो।"]
+    word_order: free
+    words:
+      - {w: खादन्, dhatu: "01.0051", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while eating (he)", hi: "खाते हुए (पु.)"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-008
+    type: translate
+    sa: "माता पचन्ती गायति।"
+    en: ["Mother sings while cooking.", "Mother sings as she cooks.", "Mother is singing while cooking.", "The mother sings while cooking.", "The mother sings as she cooks.", "The mother is singing while cooking."]
+    hi: ["माँ पकाते हुए गाती है।", "माँ पकाते हुए गा रही है।", "माँ पकाते हुए गाती हैं।", "माँ खाना पकाते हुए गाती है।", "माँ खाना पकाते हुए गा रही है।", "माँ खाना पकाते हुए गाती हैं।", "माँ पकाते-पकाते गाती है।", "माँ पकाते-पकाते गा रही है।", "माँ पकाते-पकाते गाती हैं।", "माता पकाते हुए गाती है।", "माता पकाते हुए गा रही है।", "माता पकाते हुए गाती हैं।", "माता खाना पकाते हुए गाती है।", "माता खाना पकाते हुए गा रही है।", "माता खाना पकाते हुए गाती हैं।", "माता पकाते-पकाते गाती है।", "माता पकाते-पकाते गा रही है।", "माता पकाते-पकाते गाती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: पचन्ती, dhatu: "01.1151", krt: Satf, g: f, case: 1, num: 1, hint: {en: "while cooking (she)", hi: "पकाते हुए (स्त्री)"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-009
+    type: translate
+    sa: "सः कार्यं कुर्वन् गायति।"
+    en: ["He sings while working.", "He sings as he works.", "He sings while doing the work."]
+    hi: ["वह काम करते हुए गाता है।", "वह काम करते हुए गा रहा है।", "वह काम करता हुआ गाता है।", "वह काम करता हुआ गा रहा है।", "वह काम करते-करते गाता है।", "वह काम करते-करते गा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+      - {w: कुर्वन्, dhatu: "08.0010", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while doing (he)", hi: "करते हुए (पु.)"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-010
+    type: translate
+    sa: "सा गीतं शृण्वती नृत्यति।"
+    en: ["She dances listening to the song.", "She dances listening to a song.", "She dances while listening to the song.", "She dances while listening to a song.", "She is dancing listening to the song.", "She is dancing listening to a song.", "She is dancing while listening to the song.", "She is dancing while listening to a song."]
+    hi: ["वह गीत सुनते हुए नाचती है।", "वह गीत सुनते हुए नाच रही है।", "वह गीत सुनती हुई नाचती है।", "वह गीत सुनती हुई नाच रही है।", "वह गीत सुनते-सुनते नाचती है।", "वह गीत सुनते-सुनते नाच रही है।", "वह गाना सुनते हुए नाचती है।", "वह गाना सुनते हुए नाच रही है।", "वह गाना सुनती हुई नाचती है।", "वह गाना सुनती हुई नाच रही है।", "वह गाना सुनते-सुनते नाचती है।", "वह गाना सुनते-सुनते नाच रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: शृण्वती, dhatu: "01.1092", krt: Satf, g: f, case: 1, num: 1, hint: {en: "while listening (she)", hi: "सुनते हुए (स्त्री)"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-011
+    type: translate
+    sa: "कः हसन् आगच्छति?"
+    en: ["Who comes laughing?", "Who is coming laughing?"]
+    hi: ["कौन हँसते हुए आता है?", "कौन हँसते हुए आ रहा है?", "कौन हँसता हुआ आता है?", "कौन हँसता हुआ आ रहा है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: हसन्, dhatu: "01.0822", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while laughing (he)", hi: "हँसते हुए (पु.)"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-012
+    type: translate
+    sa: "हसन्ती बालिका उमा अस्ति।"
+    en: ["The laughing girl is Umā.", "The smiling girl is Umā."]
+    hi: ["हँसती हुई लड़की उमा है।", "हँसती हुई बालिका उमा है।", "हँसती लड़की उमा है।", "हँसती बालिका उमा है।"]
+    word_order: free
+    words:
+      - {w: हसन्ती, dhatu: "01.0822", krt: Satf, g: f, case: 1, num: 1, hint: {en: "while laughing (she)", hi: "हँसते हुए (स्त्री)"}}
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: उमा, stem: umA, g: f, case: 1, num: 1, hint: {en: "Umā (a name)", hi: "उमा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-013
+    type: translate
+    sa: "गायन् बालकः मम भ्राता अस्ति।"
+    en: ["The singing boy is my brother.", "The boy singing is my brother."]
+    hi: ["गाता हुआ लड़का मेरा भाई है।", "गाता हुआ बालक मेरा भाई है।", "गा रहा लड़का मेरा भाई है।", "गा रहा बालक मेरा भाई है।"]
+    word_order: free
+    words:
+      - {w: गायन्, dhatu: "01.1065", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while singing (he)", hi: "गाते हुए (पु.)"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-014
+    type: translate
+    sa: "अहं धावन्तम् अश्वं पश्यामि।"
+    en: ["I see a running horse.", "I see the running horse.", "I am watching a running horse.", "I am watching the running horse.", "I see a horse running.", "I see the horse running."]
+    hi: ["मैं दौड़ते हुए घोड़े को देखता हूँ।", "मैं दौड़ते हुए घोड़े को देखती हूँ।", "मैं दौड़ते घोड़े को देखता हूँ।", "मैं दौड़ते घोड़े को देखती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: धावन्तम्, dhatu: "01.0685", krt: Satf, g: m, case: 2, num: 1, hint: {en: "running (him, object)", hi: "दौड़ते हुए को"}}
+      - {w: अश्वम्, stem: aSva, g: m, case: 2, num: 1, hint: {en: "horse (object)", hi: "घोड़ा (कर्म)"}}
+      - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-015
+    type: translate
+    sa: "माता क्रीडन्तं शिशुं पश्यति।"
+    en: ["Mother sees the playing baby.", "Mother watches the playing baby.", "Mother is watching the playing baby.", "The mother sees the playing baby.", "The mother watches the playing baby.", "The mother is watching the playing baby.", "Mother watches the baby playing.", "Mother is watching the baby playing."]
+    hi: ["माँ खेलते हुए शिशु को देखती है।", "माँ खेलते हुए शिशु को देख रही है।", "माँ खेलते हुए शिशु को देखती हैं।", "माँ खेलते हुए बच्चे को देखती है।", "माँ खेलते हुए बच्चे को देख रही है।", "माँ खेलते हुए बच्चे को देखती हैं।", "माँ खेलते शिशु को देखती है।", "माँ खेलते शिशु को देख रही है।", "माँ खेलते शिशु को देखती हैं।", "माँ खेलते बच्चे को देखती है।", "माँ खेलते बच्चे को देख रही है।", "माँ खेलते बच्चे को देखती हैं।", "माता खेलते हुए शिशु को देखती है।", "माता खेलते हुए शिशु को देख रही है।", "माता खेलते हुए शिशु को देखती हैं।", "माता खेलते हुए बच्चे को देखती है।", "माता खेलते हुए बच्चे को देख रही है।", "माता खेलते हुए बच्चे को देखती हैं।", "माता खेलते शिशु को देखती है।", "माता खेलते शिशु को देख रही है।", "माता खेलते शिशु को देखती हैं।", "माता खेलते बच्चे को देखती है।", "माता खेलते बच्चे को देख रही है।", "माता खेलते बच्चे को देखती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: क्रीडन्तम्, dhatu: "01.0405", krt: Satf, g: m, case: 2, num: 1, hint: {en: "playing (him, object)", hi: "खेलते हुए को"}}
+      - {w: शिशुम्, stem: SiSu, g: m, case: 2, num: 1, hint: {en: "baby (object)", hi: "शिशु (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-016
+    type: translate
+    sa: "सीता विद्यालयं गच्छन्ती मित्रम् अपश्यत्।"
+    en: ["While going to school, Sītā saw a friend.", "While going to school, Sītā saw the friend.", "While going to school, Sītā saw her friend.", "While going to school Sītā saw a friend.", "While going to school Sītā saw the friend.", "While going to school Sītā saw her friend.", "Going to school, Sītā saw a friend.", "Going to school, Sītā saw the friend.", "Going to school, Sītā saw her friend.", "Going to school Sītā saw a friend.", "Going to school Sītā saw the friend.", "Going to school Sītā saw her friend.", "Sītā saw a friend while going to school.", "Sītā saw her friend while going to school."]
+    hi: ["विद्यालय जाते हुए सीता ने मित्र को देखा।", "विद्यालय जाते हुए सीता ने दोस्त को देखा।", "विद्यालय जाते हुए सीता ने एक मित्र को देखा।", "स्कूल जाते हुए सीता ने मित्र को देखा।", "स्कूल जाते हुए सीता ने दोस्त को देखा।", "स्कूल जाते हुए सीता ने एक मित्र को देखा।", "सीता ने विद्यालय जाते हुए मित्र को देखा।", "सीता ने स्कूल जाते हुए मित्र को देखा।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "(to) school", hi: "विद्यालय (को)"}}
+      - {w: गच्छन्ती, dhatu: "01.1137", krt: Satf, g: f, case: 1, num: 1, hint: {en: "while going (she)", hi: "जाते हुए (स्त्री)"}}
+      - {w: मित्रम्, stem: mitra, g: n, case: 2, num: 1, hint: {en: "friend (object)", hi: "मित्र (कर्म)"}}
+      - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-017
+    type: translate
+    sa: "मार्गे गच्छन् सः गजम् अपश्यत्।"
+    en: ["While going on the road, he saw an elephant.", "While going on the road he saw an elephant.", "While going along the road, he saw an elephant.", "While going along the road he saw an elephant.", "Going on the road, he saw an elephant.", "Going on the road he saw an elephant.", "Going along the road, he saw an elephant.", "Going along the road he saw an elephant.", "Walking on the road, he saw an elephant.", "Walking on the road he saw an elephant.", "Walking along the road, he saw an elephant.", "Walking along the road he saw an elephant.", "He saw an elephant while going on the road.", "He saw an elephant while going along the road."]
+    hi: ["रास्ते में जाते हुए उसने हाथी देखा।", "उसने रास्ते में जाते हुए हाथी देखा।"]
+    word_order: free
+    words:
+      - {w: मार्गे, stem: mArga, g: m, case: 7, num: 1, hint: {en: "on the road (place)", hi: "सड़क पर"}}
+      - {w: गच्छन्, dhatu: "01.1137", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while going (he)", hi: "जाते हुए (पु.)"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गजम्, stem: gaja, g: m, case: 2, num: 1, hint: {en: "elephant (object)", hi: "हाथी (कर्म)"}}
+      - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-018
+    type: translate
+    sa: "रेलयानं शनैः चलति।"
+    en: ["The train moves slowly.", "The train is moving slowly.", "The train goes slowly."]
+    hi: ["रेलगाड़ी धीरे-धीरे चलती है।", "रेलगाड़ी धीरे-धीरे चल रही है।", "रेलगाड़ी धीरे चलती है।", "रेलगाड़ी धीरे चल रही है।", "ट्रेन धीरे-धीरे चलती है।", "ट्रेन धीरे-धीरे चल रही है।", "ट्रेन धीरे चलती है।", "ट्रेन धीरे चल रही है।"]
+    word_order: free
+    words:
+      - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-019
+    type: translate
+    sa: "रेलयानं सुरङ्गां प्रविशति।"
+    en: ["The train enters the tunnel.", "The train enters a tunnel.", "The train is entering the tunnel.", "The train is entering a tunnel.", "The train goes into the tunnel.", "The train goes into a tunnel."]
+    hi: ["रेलगाड़ी सुरंग में प्रवेश करती है।", "रेलगाड़ी सुरंग में घुसती है।", "रेलगाड़ी सुरंग में जाती है।", "ट्रेन सुरंग में प्रवेश करती है।", "ट्रेन सुरंग में घुसती है।", "ट्रेन सुरंग में जाती है।"]
+    word_order: free
+    words:
+      - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+      - {w: सुरङ्गाम्, stem: suraNgA, g: f, case: 2, num: 1, hint: {en: "tunnel (object)", hi: "सुरंग (कर्म)"}}
+      - {w: प्रविशति, pre: [pra], dhatu: "06.0160", lakara: lat, person: 3, num: 1, hint: {en: "enters", hi: "प्रवेश करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-020
+    type: translate
+    sa: "सुरङ्गायाम् अन्धकारः अस्ति।"
+    en: ["It is dark in the tunnel.", "There is darkness in the tunnel."]
+    hi: ["सुरंग में अँधेरा है।", "सुरंग में अंधेरा है।", "सुरंग में अंधकार है।"]
+    word_order: free
+    words:
+      - {w: सुरङ्गायाम्, stem: suraNgA, g: f, case: 7, num: 1, hint: {en: "in the tunnel", hi: "सुरंग में"}}
+      - {w: अन्धकारः, stem: anDakAra, g: m, case: 1, num: 1, hint: {en: "darkness", hi: "अँधेरा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-021
+    type: translate
+    sa: "यात्रिकाः वातायनात् पर्वतान् पश्यन्ति।"
+    en: ["The travellers see the mountains from the window.", "The travellers look at the mountains from the window.", "The travellers watch the mountains from the window.", "Travellers see the mountains from the window.", "Travellers look at the mountains from the window.", "Travellers watch the mountains from the window.", "The travelers see the mountains from the window.", "The travelers look at the mountains from the window.", "The travelers watch the mountains from the window.", "The passengers see the mountains from the window.", "The passengers look at the mountains from the window.", "The passengers watch the mountains from the window."]
+    hi: ["यात्री खिड़की से पहाड़ देखते हैं।", "यात्री खिड़की से पहाड़ देख रहे हैं।", "यात्री खिड़की से पर्वत देखते हैं।", "यात्री खिड़की से पर्वत देख रहे हैं।", "यात्रीगण खिड़की से पहाड़ देखते हैं।", "यात्रीगण खिड़की से पहाड़ देख रहे हैं।", "यात्रीगण खिड़की से पर्वत देखते हैं।", "यात्रीगण खिड़की से पर्वत देख रहे हैं।"]
+    word_order: free
+    words:
+      - {w: यात्रिकाः, stem: yAtrika, g: m, case: 1, num: 3, hint: {en: "travellers", hi: "यात्री (अनेक)"}}
+      - {w: वातायनात्, stem: vAtAyana, g: n, case: 5, num: 1, hint: {en: "from the window", hi: "खिड़की से"}}
+      - {w: पर्वतान्, stem: parvata, g: m, case: 2, num: 3, hint: {en: "mountains (object)", hi: "पहाड़ (कर्म)"}}
+      - {w: पश्यन्ति, dhatu: "01.1143", lakara: lat, person: 3, num: 3, hint: {en: "(they) see, look", hi: "देखते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-022
+    type: translate
+    sa: "रेलस्थानके यात्रिकाः तिष्ठन्ति।"
+    en: ["The travellers stand at the station.", "The travellers are standing at the station.", "The travellers wait at the station.", "The travellers are waiting at the station.", "Travellers stand at the station.", "Travellers are standing at the station.", "Travellers wait at the station.", "Travellers are waiting at the station.", "The travelers stand at the station.", "The travelers are standing at the station.", "The travelers wait at the station.", "The travelers are waiting at the station.", "The passengers stand at the station.", "The passengers are standing at the station.", "The passengers wait at the station.", "The passengers are waiting at the station."]
+    hi: ["रेलवे स्टेशन पर यात्री खड़े हैं।", "रेलवे स्टेशन पर यात्री ठहरते हैं।", "रेलवे स्टेशन पर यात्री रुके हैं।", "स्टेशन पर यात्री खड़े हैं।", "स्टेशन पर यात्री ठहरते हैं।", "स्टेशन पर यात्री रुके हैं।"]
+    word_order: free
+    words:
+      - {w: रेलस्थानके, stem: relasTAnaka, g: n, case: 7, num: 1, hint: {en: "at the railway station", hi: "रेलवे स्टेशन पर"}}
+      - {w: यात्रिकाः, stem: yAtrika, g: m, case: 1, num: 3, hint: {en: "travellers", hi: "यात्री (अनेक)"}}
+      - {w: तिष्ठन्ति, dhatu: "01.1077", lakara: lat, person: 3, num: 3, hint: {en: "(they) stand, wait", hi: "खड़े हैं, ठहरते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-023
+    type: translate
+    sa: "घण्टायाः शब्दः श्रूयते।"
+    en: ["The sound of the bell is heard.", "The sound of a bell is heard.", "The bell can be heard."]
+    hi: ["घंटी की आवाज़ सुनाई देती है।", "घंटी की आवाज़ सुनी जाती है।", "घंटे की आवाज़ सुनाई देती है।", "घंटे की आवाज़ सुनी जाती है।"]
+    word_order: free
+    words:
+      - {w: घण्टायाः, stem: GaRwA, g: f, case: 6, num: 1, hint: {en: "of the bell", hi: "घंटी की"}}
+      - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+      - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-024
+    type: translate
+    sa: "अजः पर्वतम् आरोहति।"
+    en: ["The goat climbs the mountain.", "The goat is climbing the mountain."]
+    hi: ["बकरी पहाड़ पर चढ़ती है।", "बकरी पहाड़ पर चढ़ रही है।", "बकरी पहाड़ पर चढ़ता है।", "बकरी पहाड़ पर चढ़ रहा है।", "बकरी पर्वत पर चढ़ती है।", "बकरी पर्वत पर चढ़ रही है।", "बकरी पर्वत पर चढ़ता है।", "बकरी पर्वत पर चढ़ रहा है।", "बकरा पहाड़ पर चढ़ती है।", "बकरा पहाड़ पर चढ़ रही है।", "बकरा पहाड़ पर चढ़ता है।", "बकरा पहाड़ पर चढ़ रहा है।", "बकरा पर्वत पर चढ़ती है।", "बकरा पर्वत पर चढ़ रही है।", "बकरा पर्वत पर चढ़ता है।", "बकरा पर्वत पर चढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+      - {w: पर्वतम्, stem: parvata, g: m, case: 2, num: 1, hint: {en: "mountain (object)", hi: "पहाड़ (कर्म)"}}
+      - {w: आरोहति, pre: [AN], dhatu: "01.0995", lakara: lat, person: 3, num: 1, hint: {en: "climbs", hi: "चढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-025
+    type: translate
+    sa: "अजः तृणं खादति।"
+    en: ["The goat eats grass.", "The goat is eating grass."]
+    hi: ["बकरी घास खाती है।", "बकरी घास खा रही है।", "बकरी घास खाता है।", "बकरी घास खा रहा है।", "बकरा घास खाती है।", "बकरा घास खा रही है।", "बकरा घास खाता है।", "बकरा घास खा रहा है।"]
+    word_order: free
+    words:
+      - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+      - {w: तृणम्, stem: tfRa, g: n, case: 2, num: 1, hint: {en: "grass (object)", hi: "घास (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-026
+    type: translate
+    sa: "सः सर्वदा हसति।"
+    en: ["He always laughs.", "He is always laughing."]
+    hi: ["वह हमेशा हँसता है।", "वह हमेशा हँसता रहता है।", "वह सदा हँसता है।", "वह सदा हँसता रहता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: सर्वदा, ind: true, hint: {en: "always", hi: "हमेशा"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-027
+    type: translate
+    sa: "सः कदापि असत्यं न वदति।"
+    en: ["He never tells lies.", "He never lies.", "He never tells a lie."]
+    hi: ["वह कभी झूठ नहीं बोलता।", "वह कभी झूठ नहीं बोलता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कदापि, ind: true, hint: {en: "ever (with न: never)", hi: "कभी (न के साथ: कभी नहीं)"}}
+      - {w: असत्यम्, stem: asatya, g: n, case: 2, num: 1, hint: {en: "a lie, untruth (object)", hi: "झूठ (कर्म)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-028
+    type: translate
+    sa: "कदाचित् अहं चलचित्रं पश्यामि।"
+    en: ["Sometimes I watch a film.", "Sometimes I watch films.", "Sometimes I watch a movie.", "Sometimes I watch movies.", "Sometimes I see a film.", "Sometimes I see films.", "Sometimes I see a movie.", "Sometimes I see movies.", "I sometimes watch a film.", "I sometimes watch films."]
+    hi: ["कभी-कभी मैं फ़िल्म देखता हूँ।", "कभी-कभी मैं फ़िल्म देखती हूँ।", "कभी-कभी मैं फिल्म देखता हूँ।", "कभी-कभी मैं फिल्म देखती हूँ।", "मैं कभी-कभी फ़िल्म देखता हूँ।", "मैं कभी-कभी फ़िल्म देखती हूँ।", "मैं कभी-कभी फिल्म देखता हूँ।", "मैं कभी-कभी फिल्म देखती हूँ।"]
+    word_order: free
+    words:
+      - {w: कदाचित्, ind: true, hint: {en: "sometimes", hi: "कभी-कभी"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: चलचित्रम्, stem: calacitra, g: n, case: 2, num: 1, hint: {en: "movie (object)", hi: "फ़िल्म (कर्म)"}}
+      - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-029
+    type: translate
+    sa: "ध्यानेन शृणोतु।"
+    en: ["Listen attentively.", "Listen carefully.", "Please listen attentively.", "Please listen carefully."]
+    hi: ["ध्यान से सुनिए।", "ध्यान से सुनें।"]
+    word_order: free
+    words:
+      - {w: ध्यानेन, stem: DyAna, g: n, case: 3, num: 1, hint: {en: "attentively, with attention", hi: "ध्यान से"}}
+      - {w: शृणोतु, dhatu: "01.1092", lakara: lot, person: 3, num: 1, hint: {en: "please listen", hi: "सुनिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-030
+    type: translate
+    sa: "गृहकार्यं कुरु।"
+    en: ["Do your homework.", "Do the homework."]
+    hi: ["गृहकार्य करो।", "होमवर्क करो।"]
+    word_order: free
+    words:
+      - {w: गृहकार्यम्, stem: gfhakArya, g: n, case: 2, num: 1, hint: {en: "homework (object)", hi: "गृहकार्य (कर्म)"}}
+      - {w: कुरु, dhatu: "08.0010", lakara: lot, person: 2, num: 1, hint: {en: "do, make (to a friend)", hi: "करो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-031
+    type: translate
+    sa: "यात्रिकः पर्वतं गच्छति।"
+    en: ["The traveller goes to the mountain.", "The traveller is going to the mountain.", "The traveler goes to the mountain.", "The traveler is going to the mountain."]
+    hi: ["यात्री पहाड़ पर जाता है।", "यात्री पहाड़ पर जा रहा है।", "यात्री पहाड़ को जाता है।", "यात्री पहाड़ को जा रहा है।", "यात्री पर्वत पर जाता है।", "यात्री पर्वत पर जा रहा है।", "यात्री पर्वत को जाता है।", "यात्री पर्वत को जा रहा है।"]
+    word_order: free
+    words:
+      - {w: यात्रिकः, stem: yAtrika, g: m, case: 1, num: 1, hint: {en: "traveller", hi: "यात्री"}}
+      - {w: पर्वतम्, stem: parvata, g: m, case: 2, num: 1, hint: {en: "mountain (object)", hi: "पहाड़ (कर्म)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-032
+    type: picture_choice
+    picture: "🦚"
+    sa: "मयूरः"
+    en: ["a peacock", "the peacock", "peacock"]
+    hi: ["मोर", "मयूर"]
+    words:
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u28-033
+    type: translate
+    sa: "नृत्यन् मयूरः सुन्दरः अस्ति।"
+    en: ["The dancing peacock is beautiful."]
+    hi: ["नाचता हुआ मोर सुंदर है।", "नाचता हुआ मोर सुन्दर है।", "नाचता हुआ मयूर सुंदर है।", "नाचता हुआ मयूर सुन्दर है।", "नाचता मोर सुंदर है।", "नाचता मोर सुन्दर है।", "नाचता मयूर सुंदर है।", "नाचता मयूर सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: नृत्यन्, dhatu: "04.0010", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while dancing (he)", hi: "नाचते हुए (पु.)"}}
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+      - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The little train", hi: "छोटी रेलगाड़ी"}
+  lines:
+    - who: lata
+      sa: "रेलयानं शनैः चलति। अहं वातायनात् पर्वतान् पश्यामि।"
+      en: "The train goes slowly. I can see the mountains from the window."
+      hi: "रेलगाड़ी धीरे चलती है। मैं खिड़की से पहाड़ देख रही हूँ।"
+      words:
+        - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+        - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: वातायनात्, stem: vAtAyana, g: n, case: 5, num: 1, hint: {en: "from the window", hi: "खिड़की से"}}
+        - {w: पर्वतान्, stem: parvata, g: m, case: 2, num: 3, hint: {en: "mountains (object)", hi: "पहाड़ (कर्म)"}}
+        - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    - who: ravi
+      sa: "पश्यतु! अजः पर्वतम् आरोहति।"
+      en: "Look! A goat is climbing the mountain."
+      hi: "देखिए! बकरी पहाड़ पर चढ़ रही है।"
+      words:
+        - {w: पश्यतु, dhatu: "01.1143", lakara: lot, person: 3, num: 1, hint: {en: "please look", hi: "देखिए"}}
+        - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+        - {w: पर्वतम्, stem: parvata, g: m, case: 2, num: 1, hint: {en: "mountain (object)", hi: "पहाड़ (कर्म)"}}
+        - {w: आरोहति, pre: [AN], dhatu: "01.0995", lakara: lat, person: 3, num: 1, hint: {en: "climbs", hi: "चढ़ता है"}}
+    - who: lata
+      sa: "सः खादन् आरोहति!"
+      en: "It is eating as it climbs!"
+      hi: "वह खाते-खाते चढ़ रही है!"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: खादन्, dhatu: "01.0051", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while eating (he)", hi: "खाते हुए (पु.)"}}
+        - {w: आरोहति, pre: [AN], dhatu: "01.0995", lakara: lat, person: 3, num: 1, hint: {en: "climbs", hi: "चढ़ता है"}}
+    - who: ravi
+      sa: "घण्टायाः शब्दः श्रूयते। रेलयानं सुरङ्गां प्रविशति।"
+      en: "I hear the bell. The train is going into a tunnel."
+      hi: "घंटी की आवाज़ आ रही है। रेलगाड़ी सुरंग में जा रही है।"
+      words:
+        - {w: घण्टायाः, stem: GaRwA, g: f, case: 6, num: 1, hint: {en: "of the bell", hi: "घंटी की"}}
+        - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+        - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+        - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+        - {w: सुरङ्गाम्, stem: suraNgA, g: f, case: 2, num: 1, hint: {en: "tunnel (object)", hi: "सुरंग (कर्म)"}}
+        - {w: प्रविशति, pre: [pra], dhatu: "06.0160", lakara: lat, person: 3, num: 1, hint: {en: "enters", hi: "प्रवेश करता है"}}
+    - who: shuka
+      sa: "अन्धकारः! अहं न पश्यामि!"
+      en: "It's dark! I can't see!"
+      hi: "अँधेरा! मुझे नहीं दिखता!"
+      words:
+        - {w: अन्धकारः, stem: anDakAra, g: m, case: 1, num: 1, hint: {en: "darkness", hi: "अँधेरा"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    - who: lata
+      sa: "शुक, त्वं गायन् तिष्ठ।"
+      en: "Shuka, keep singing."
+      hi: "शुक, तुम गाते रहो।"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: गायन्, dhatu: "01.1065", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while singing (he)", hi: "गाते हुए (पु.)"}}
+        - {w: तिष्ठ, dhatu: "01.1077", lakara: lot, person: 2, num: 1, hint: {en: "stay (to a friend)", hi: "रहो, ठहरो"}}
+    - who: shuka
+      sa: "अहं सर्वदा गायन् गच्छामि!"
+      en: "I always sing as I go!"
+      hi: "मैं तो हमेशा गाते हुए चलता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: सर्वदा, ind: true, hint: {en: "always", hi: "हमेशा"}}
+        - {w: गायन्, dhatu: "01.1065", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while singing (he)", hi: "गाते हुए (पु.)"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    - who: ravi
+      sa: "पश्यतु, सूर्यः! अन्धकारः गतवान्।"
+      en: "Look, the sun! The dark has gone."
+      hi: "देखिए, सूरज! अँधेरा चला गया।"
+      words:
+        - {w: पश्यतु, dhatu: "01.1143", lakara: lot, person: 3, num: 1, hint: {en: "please look", hi: "देखिए"}}
+        - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+        - {w: अन्धकारः, stem: anDakAra, g: m, case: 1, num: 1, hint: {en: "darkness", hi: "अँधेरा"}}
+        - {w: गतवान्, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has gone (he)", hi: "गया"}}
+  questions:
+    - q: {en: "What is the goat doing as it climbs?", hi: "चढ़ते हुए बकरी क्या कर रही है?"}
+      options: [{en: "Sleeping", hi: "सो रही है"}, {en: "Eating", hi: "खा रही है"}, {en: "Singing", hi: "गा रही है"}]
+      answer: 1
+    - q: {en: "Where is it dark?", hi: "अँधेरा कहाँ है?"}
+      options: [{en: "In the tunnel", hi: "सुरंग में"}, {en: "At the station", hi: "स्टेशन पर"}, {en: "In the forest", hi: "वन में"}]
+      answer: 0
+    - q: {en: "What does Latā tell Shuka to do?", hi: "लता शुक से क्या करने को कहती है?"}
+      options: [{en: "Look at the goat", hi: "बकरी देखना"}, {en: "Sleep", hi: "सोना"}, {en: "Keep singing", hi: "गाते रहना"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "पश्यन् शृण्वन् स्पृशन् जिघ्रन् अश्नन् गच्छन् स्वपन् श्वसन्।"
+  source:
+    en: "Bhagavad Gītā 5.8"
+    hi: "भगवद्गीता 5.8"
+  en: "Seeing, hearing, touching, smelling, eating, walking, sleeping, breathing."
+  hi: "देखते, सुनते, छूते, सूँघते, खाते, चलते, सोते और साँस लेते हुए।"
+  words:
+    - {w: पश्यन्, dhatu: "01.1143", krt: Satf, g: m, case: 1, num: 1, hint: {en: "seeing", hi: "देखते हुए"}}
+    - {w: शृण्वन्, dhatu: "01.1092", krt: Satf, g: m, case: 1, num: 1, hint: {en: "hearing", hi: "सुनते हुए"}}
+    - {w: स्पृशन्, dhatu: "06.0158", krt: Satf, g: m, case: 1, num: 1, hint: {en: "touching", hi: "छूते हुए"}}
+    - {w: जिघ्रन्, dhatu: "01.1075", krt: Satf, g: m, case: 1, num: 1, hint: {en: "smelling", hi: "सूँघते हुए"}}
+    - {w: अश्नन्, dhatu: "09.0059", krt: Satf, g: m, case: 1, num: 1, hint: {en: "eating", hi: "खाते हुए"}}
+    - {w: गच्छन्, dhatu: "01.1137", krt: Satf, g: m, case: 1, num: 1, hint: {en: "walking", hi: "चलते हुए"}}
+    - {w: स्वपन्, dhatu: "02.0063", krt: Satf, g: m, case: 1, num: 1, hint: {en: "sleeping", hi: "सोते हुए"}}
+    - {w: श्वसन्, dhatu: "02.0064", krt: Satf, g: m, case: 1, num: 1, hint: {en: "breathing", hi: "साँस लेते हुए"}}

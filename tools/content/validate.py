@@ -3,8 +3,8 @@
 For every unit file under content/courses/ it checks:
   - schema: required fields, allowed values, unique ids;
   - grammar: every Sanskrit word is derived by vidyut-prakriya from its stated analysis
-    (stem + gender/case/number, or dhatu code + lakara/person/number or an infinitive/absolutive,
-    with any prefixes), or is a listed exception;
+    (stem + gender/case/number, or dhatu code + lakara/person/number, active or passive, or an
+    infinitive/absolutive/participle, with any prefixes), or is a listed exception;
   - vocabulary: every stem/root is in the base lexicon or a reviewed supplement
     (data/lexicon/supplement/*.tsv);
   - spelling: the sentence equals its words, with म् written as ं before a consonant;
@@ -50,6 +50,10 @@ LAKARAS = {"lat": Lakara.Lat, "lrt": Lakara.Lrt, "lot": Lakara.Lot, "lan": Lakar
            "vidhilin": Lakara.VidhiLin}
 # Verb forms that never change: "to do" (tumun) and "having done" (ktvA; -ya after a prefix, 7.1.37).
 KRTS = {"tumun": Krt.tumun, "ktvA": Krt.ktvA}
+# Participles, which take gender, case and number: "gone" (kta), "has gone" (ktavatu), "going" (Satf),
+# "to be done" (tavya, anIyar).
+PARTICIPLES = {"kta": Krt.kta, "ktavatu": Krt.ktavatu, "Satf": Krt.Satf, "tavya": Krt.tavya,
+               "anIyar": Krt.anIyar}
 GANAS = [Gana.Bhvadi, Gana.Adadi, Gana.Juhotyadi, Gana.Divadi, Gana.Svadi, Gana.Tudadi,
          Gana.Rudhadi, Gana.Tanadi, Gana.Kryadi, Gana.Curadi]
 # Grammar-engine stems whose DCS lemma is spelled differently.
@@ -137,9 +141,15 @@ class Validator:
     def derive_krt(self, code, krt, prefixes=()):
         return {p.text for p in self.v.derive(Pratipadika.krdanta(self.dhatu(code, prefixes), KRTS[krt]))}
 
-    def derive_verb(self, code, lakara, person, number, prefixes=()):
+    def derive_participle(self, code, krt, gender, case, number, prefixes=()):
+        prati = Pratipadika.krdanta(self.dhatu(code, prefixes), PARTICIPLES[krt])
+        pada = Pada.Subanta(prati, GENDERS[gender], CASES[case], NUMBERS[number])
+        return {p.text for p in self.v.derive(pada)}
+
+    def derive_verb(self, code, lakara, person, number, prefixes=(), passive=False):
         dhatu = self.dhatu(code, prefixes)
-        pada = Pada.Tinanta(dhatu=dhatu, prayoga=Prayoga.Kartari, lakara=LAKARAS[lakara],
+        prayoga = Prayoga.Karmani if passive else Prayoga.Kartari
+        pada = Pada.Tinanta(dhatu=dhatu, prayoga=prayoga, lakara=LAKARAS[lakara],
                             purusha=PERSONS[person], vacana=NUMBERS[number])
         return {p.text for p in self.v.derive(pada)}
 
@@ -147,9 +157,13 @@ class Validator:
         """Every correct form of the word's own analysis (paWatu also has paWatAt)."""
         if "stem" in word:
             return self.derive_nominal(word["stem"], word["g"], word["case"], word["num"])
+        pre = word.get("pre", [])
+        if word.get("krt") in PARTICIPLES:
+            return self.derive_participle(word["dhatu"], word["krt"], word["g"], word["case"], word["num"], pre)
         if "krt" in word:
-            return self.derive_krt(word["dhatu"], word["krt"], word.get("pre", []))
-        return self.derive_verb(word["dhatu"], word["lakara"], word["person"], word["num"], word.get("pre", []))
+            return self.derive_krt(word["dhatu"], word["krt"], pre)
+        return self.derive_verb(word["dhatu"], word["lakara"], word["person"], word["num"], pre,
+                                word.get("passive", False))
 
     def check_word(self, where, word):
         w = word.get("w")
@@ -344,6 +358,13 @@ class Validator:
                     continue
                 for num in NUMBERS:
                     forms |= self.derive_nominal(word["stem"], word["g"], case, num)
+        elif word.get("krt") in PARTICIPLES:  # other cases, and the other genders of the doer
+            for num in NUMBERS:
+                for case in CASES:
+                    if case != 8:
+                        forms |= self.derive_participle(word["dhatu"], word["krt"], word["g"], case, num, word.get("pre", []))
+            for g in GENDERS:
+                forms |= self.derive_participle(word["dhatu"], word["krt"], g, word["case"], word["num"], word.get("pre", []))
         elif "krt" in word:  # "to read" against "having read", "reads", "will read"
             pre = word.get("pre", [])
             for krt in KRTS:
@@ -353,7 +374,10 @@ class Validator:
         elif "dhatu" in word:
             for person in PERSONS:
                 for num in NUMBERS:
-                    forms |= self.derive_verb(word["dhatu"], word["lakara"], person, num, word.get("pre", []))
+                    forms |= self.derive_verb(word["dhatu"], word["lakara"], person, num, word.get("pre", []),
+                                              word.get("passive", False))
+            if word.get("passive"):  # "is read" against "reads"
+                forms |= self.derive_verb(word["dhatu"], word["lakara"], 3, word["num"], word.get("pre", []))
         if "stem" in word or "dhatu" in word:
             forms -= self.own_forms(word)  # an equally right form is not a wrong answer (etad for etat)
         forms.discard(slp1(word["w"]))

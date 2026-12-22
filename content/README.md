@@ -50,6 +50,11 @@ Every word in `sa` needs an analysis in `words`, in order. The validator re-deri
 - {w: आगच्छति, dhatu: "01.1137", pre: [AN], lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है"}}
 # "to do" (krt: tumun) and "having done" (krt: ktvA; becomes -य after a prefix)
 - {w: गन्तुम्, dhatu: "01.1137", krt: tumun, hint: {en: "to go", hi: "जाना"}}
+# participles agree like adjectives, so they need g, case and num. krt: ktavatu "has done",
+# kta "was done", Satf "while doing", tavya and anIyar "must be done"
+- {w: गतवान्, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has gone (he)", hi: "गया"}}
+# passive verb
+- {w: पठ्यते, dhatu: "01.0381", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is read", hi: "पढ़ा जाता है"}}
 # indeclinable: must be an `ind` in the lexicon
 - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
 # correct form the engine can't derive yet: reviewed entry in content/exceptions/*.yaml
@@ -59,7 +64,7 @@ Every word in `sa` needs an analysis in `words`, in order. The validator re-deri
 More rules:
 
 - Each stem or root must be in the base lexicon (`data/lexicon/lexicon.tsv`) or a reviewed supplement (`data/lexicon/supplement/*.tsv`). Add modern words to a supplement file.
-- **Spacing and sandhi (Sections 1 and 2):** words are written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
+- **Spacing and sandhi (Sections 1 to 3):** words are written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
 - Every word needs `hint.en` and `hint.hi`: the word-tap meaning in the app, in both instruction languages.
 - The export adds `distractors` to each word: other forms of the same stem/root from the grammar engine, used for "pick the right ending" exercises.
 

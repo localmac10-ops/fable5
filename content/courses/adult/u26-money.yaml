@@ -1,0 +1,590 @@
+unit: adult-u26
+course: adult
+section: 3
+order: 6
+title: {en: "How much is it?", hi: "कितने का है?"}
+goal:
+  en: "Shop with bigger numbers: twenty, fifty, a hundred, a thousand, first and second."
+  hi: "बड़ी संख्याओं के साथ खरीदारी करें: बीस, पचास, सौ, हज़ार, पहला और दूसरा।"
+tip:
+  en: "To ask a price, say एतस्य मूल्यं कियत्? 'How much is this?' From twenty up, the number does not change to match: विंशतिः बालकाः 'twenty boys', शतं रूप्यकाणि 'a hundred rupees'. 'I have money' is 'money is near me': मम समीपे धनम् अस्ति. First, second, third are प्रथमः, द्वितीयः, तृतीयः for a man, and end in -आ for a woman."
+  hi: "दाम पूछने के लिए एतस्य मूल्यं कियत्? 'इसका दाम कितना है?' बीस और उससे ऊपर की संख्या साथ वाले शब्द के अनुसार नहीं बदलती: विंशतिः बालकाः 'बीस लड़के', शतं रूप्यकाणि 'सौ रुपये'। 'मेरे पास पैसा है' के लिए मम समीपे धनम् अस्ति। प्रथमः, द्वितीयः, तृतीयः पुरुष के लिए हैं; स्त्री के लिए अंत में -आ आता है।"
+items:
+  - id: adult-u26-001
+    type: picture_choice
+    picture: "💯"
+    sa: "शतम्"
+    en: ["a hundred", "one hundred", "hundred"]
+    hi: ["सौ", "शत", "एक सौ"]
+    words:
+      - {w: शतम्, stem: Sata, g: n, case: 1, num: 1, hint: {en: "a hundred", hi: "सौ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-002
+    type: picture_choice
+    picture: "🪙"
+    sa: "रूप्यकम्"
+    en: ["a rupee", "a coin", "the rupee", "the coin", "rupee", "coin"]
+    hi: ["रुपया", "सिक्का", "रुपये का सिक्का"]
+    words:
+      - {w: रूप्यकम्, stem: rUpyaka, g: n, case: 1, num: 1, hint: {en: "rupee", hi: "रुपया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-003
+    type: picture_choice
+    picture: "🥇"
+    sa: "प्रथमः"
+    en: ["first", "the first"]
+    hi: ["पहला", "प्रथम"]
+    words:
+      - {w: प्रथमः, stem: praTama, g: m, case: 1, num: 1, hint: {en: "first", hi: "पहला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-004
+    type: translate
+    sa: "एतस्य मूल्यं कियत्?"
+    en: ["How much is this?", "How much does this cost?", "What is the price of this?"]
+    hi: ["इसका दाम कितना है?", "इसका मूल्य कितना है?", "यह कितने का है?", "इसकी क़ीमत कितनी है?", "इसकी कीमत कितनी है?"]
+    word_order: free
+    words:
+      - {w: एतस्य, stem: etad, g: n, case: 6, num: 1, hint: {en: "of this", hi: "इसका"}}
+      - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+      - {w: कियत्, stem: kiyat, g: n, case: 1, num: 1, hint: {en: "how much", hi: "कितना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-005
+    type: translate
+    sa: "मूल्यं पञ्चाशत् रूप्यकाणि।"
+    en: ["The price is fifty rupees.", "It is fifty rupees.", "It costs fifty rupees.", "Fifty rupees."]
+    hi: ["दाम पचास रुपये है।", "दाम पचास रुपए है।", "मूल्य पचास रुपये है।", "मूल्य पचास रुपए है।", "पचास रुपये।", "पचास रुपए।"]
+    word_order: free
+    words:
+      - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+      - {w: पञ्चाशत्, stem: paYcASat, g: f, case: 1, num: 1, hint: {en: "fifty", hi: "पचास"}}
+      - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-006
+    type: translate
+    sa: "मूल्यम् अधिकम् अस्ति।"
+    en: ["The price is high.", "The price is too high.", "The price is too much.", "It is high.", "It is too high.", "It is too much."]
+    hi: ["दाम ज़्यादा है।", "दाम ज्यादा है।", "दाम अधिक है।", "मूल्य ज़्यादा है।", "मूल्य ज्यादा है।", "मूल्य अधिक है।"]
+    word_order: free
+    words:
+      - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+      - {w: अधिकम्, stem: aDika, g: n, case: 1, num: 1, hint: {en: "great, more", hi: "अधिक, ज़्यादा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-007
+    type: translate
+    sa: "कृपया मूल्यं न्यूनं करोतु।"
+    en: ["Please lower the price.", "Please reduce the price.", "Please bring down the price."]
+    hi: ["कृपया दाम कम कीजिए।", "कृपया दाम कम करें।", "कृपया मूल्य कम कीजिए।", "कृपया मूल्य कम करें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: मूल्यम्, stem: mUlya, g: n, case: 2, num: 1, hint: {en: "price (object)", hi: "दाम (कर्म)"}}
+      - {w: न्यूनम्, stem: nyUna, g: n, case: 2, num: 1, hint: {en: "less (object)", hi: "कम (कर्म)"}}
+      - {w: करोतु, dhatu: "08.0010", lakara: lot, person: 3, num: 1, hint: {en: "please do", hi: "कीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-008
+    type: translate
+    sa: "एतत् वस्त्रं बहुमूल्यम् अस्ति।"
+    en: ["This cloth is expensive.", "This cloth is precious.", "This garment is expensive.", "This garment is precious."]
+    hi: ["यह कपड़ा महँगा है।", "यह कपड़ा महंगा है।", "यह कपड़ा क़ीमती है।", "यह कपड़ा कीमती है।", "यह कपड़ा बहुमूल्य है।", "यह वस्त्र महँगा है।", "यह वस्त्र महंगा है।", "यह वस्त्र क़ीमती है।", "यह वस्त्र कीमती है।", "यह वस्त्र बहुमूल्य है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: वस्त्रम्, stem: vastra, g: n, case: 1, num: 1, hint: {en: "cloth, garment", hi: "कपड़ा, वस्त्र"}}
+      - {w: बहुमूल्यम्, stem: bahumUlya, g: n, case: 1, num: 1, hint: {en: "expensive, precious", hi: "महँगा, क़ीमती"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-009
+    type: translate
+    sa: "किम् अन्यत् वस्त्रम् अस्ति?"
+    en: ["Is there another cloth?", "Is there another garment?", "Is there a different cloth?", "Is there a different garment?"]
+    hi: ["क्या दूसरा कपड़ा है?", "क्या दूसरा वस्त्र है?", "क्या और कपड़ा है?", "क्या और वस्त्र है?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+      - {w: अन्यत्, stem: anya, g: n, case: 1, num: 1, hint: {en: "another (thing)", hi: "दूसरा (चीज़)"}}
+      - {w: वस्त्रम्, stem: vastra, g: n, case: 1, num: 1, hint: {en: "cloth, garment", hi: "कपड़ा, वस्त्र"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-010
+    type: translate
+    sa: "मूल्यं न्यूनम् अस्ति।"
+    en: ["The price is low."]
+    hi: ["दाम कम है।", "मूल्य कम है।"]
+    word_order: free
+    words:
+      - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+      - {w: न्यूनम्, stem: nyUna, g: n, case: 1, num: 1, hint: {en: "less, low", hi: "कम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-011
+    type: translate
+    sa: "कति रूप्यकाणि?"
+    en: ["How many rupees?"]
+    hi: ["कितने रुपये?", "कितने रुपए?"]
+    word_order: free
+    words:
+      - {w: कति, ind: true, hint: {en: "how many?", hi: "कितने?"}}
+      - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-012
+    type: translate
+    sa: "विंशतिः रूप्यकाणि।"
+    en: ["Twenty rupees."]
+    hi: ["बीस रुपये।", "बीस रुपए।"]
+    word_order: free
+    words:
+      - {w: विंशतिः, stem: viMSati, g: f, case: 1, num: 1, hint: {en: "twenty", hi: "बीस"}}
+      - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-013
+    type: translate
+    sa: "मम समीपे धनं न अस्ति।"
+    en: ["I have no money.", "I don't have money.", "I do not have money.", "I don't have any money."]
+    hi: ["मेरे पास पैसा नहीं है।", "मेरे पास पैसा नहीं हैं।", "मेरे पास धन नहीं है।", "मेरे पास धन नहीं हैं।", "मेरे पास पैसे नहीं है।", "मेरे पास पैसे नहीं हैं।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: समीपे, stem: samIpa, g: n, case: 7, num: 1, hint: {en: "near", hi: "पास"}}
+      - {w: धनम्, stem: Dana, g: n, case: 1, num: 1, hint: {en: "money, wealth", hi: "धन, पैसा"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-014
+    type: translate
+    sa: "मम समीपे शतं रूप्यकाणि सन्ति।"
+    en: ["I have a hundred rupees.", "I have one hundred rupees."]
+    hi: ["मेरे पास सौ रुपये हैं।", "मेरे पास सौ रुपए हैं।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: समीपे, stem: samIpa, g: n, case: 7, num: 1, hint: {en: "near", hi: "पास"}}
+      - {w: शतम्, stem: Sata, g: n, case: 1, num: 1, hint: {en: "a hundred", hi: "सौ"}}
+      - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-015
+    type: translate
+    sa: "भवतः समीपे कति रूप्यकाणि सन्ति?"
+    en: ["How many rupees do you have?"]
+    hi: ["आपके पास कितने रुपये हैं?", "आपके पास कितने रुपए हैं?"]
+    word_order: free
+    words:
+      - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
+      - {w: समीपे, stem: samIpa, g: n, case: 7, num: 1, hint: {en: "near", hi: "पास"}}
+      - {w: कति, ind: true, hint: {en: "how many?", hi: "कितने?"}}
+      - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-016
+    type: translate
+    sa: "सः धनं गणयति।"
+    en: ["He counts the money.", "He counts money.", "He is counting the money.", "He is counting money."]
+    hi: ["वह पैसा गिनता है।", "वह पैसा गिन रहा है।", "वह पैसे गिनता है।", "वह पैसे गिन रहा है।", "वह धन गिनता है।", "वह धन गिन रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: धनम्, stem: Dana, g: n, case: 2, num: 1, hint: {en: "money (object)", hi: "पैसा (कर्म)"}}
+      - {w: गणयति, dhatu: "10.0391", lakara: lat, person: 3, num: 1, hint: {en: "counts", hi: "गिनता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-017
+    type: translate
+    sa: "फलानि गणय।"
+    en: ["Count the fruits.", "Count the fruit."]
+    hi: ["फल गिनो।", "फल गिन।"]
+    word_order: free
+    words:
+      - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+      - {w: गणय, dhatu: "10.0391", lakara: lot, person: 2, num: 1, hint: {en: "count (to a friend)", hi: "गिनो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-018
+    type: translate
+    sa: "आपणिकः वस्त्राणि विक्रीणीते।"
+    en: ["The shopkeeper sells clothes.", "The shopkeeper sells the clothes.", "The shopkeeper is selling clothes.", "The shopkeeper is selling the clothes."]
+    hi: ["दुकानदार कपड़े बेचता है।", "दुकानदार कपड़े बेच रहा है।", "दुकानदार वस्त्र बेचता है।", "दुकानदार वस्त्र बेच रहा है।"]
+    word_order: free
+    words:
+      - {w: आपणिकः, stem: ApaRika, g: m, case: 1, num: 1, hint: {en: "shopkeeper", hi: "दुकानदार"}}
+      - {w: वस्त्राणि, stem: vastra, g: n, case: 2, num: 3, hint: {en: "clothes (object)", hi: "कपड़े (कर्म)"}}
+      - {w: विक्रीणीते, pre: [vi], dhatu: "09.0001", lakara: lat, person: 3, num: 1, hint: {en: "sells", hi: "बेचता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-019
+    type: translate
+    sa: "सः फलानि विक्रीणीते।"
+    en: ["He sells fruits.", "He sells fruit.", "He is selling fruits.", "He is selling fruit."]
+    hi: ["वह फल बेचता है।", "वह फल बेच रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+      - {w: विक्रीणीते, pre: [vi], dhatu: "09.0001", lakara: lat, person: 3, num: 1, hint: {en: "sells", hi: "बेचता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-020
+    type: translate
+    sa: "विपण्यां बहवः जनाः सन्ति।"
+    en: ["There are many people in the market."]
+    hi: ["बाज़ार में बहुत लोग हैं।", "बाजार में बहुत लोग हैं।"]
+    word_order: free
+    words:
+      - {w: विपण्याम्, stem: vipaRi, g: f, case: 7, num: 1, hint: {en: "in the market", hi: "बाज़ार में"}}
+      - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-021
+    type: translate
+    sa: "उद्याने विंशतिः बालकाः क्रीडन्ति।"
+    en: ["Twenty boys play in the park.", "Twenty boys play in the garden.", "Twenty boys are playing in the park.", "Twenty boys are playing in the garden."]
+    hi: ["उद्यान में बीस लड़के खेलते हैं।", "उद्यान में बीस लड़के खेल रहे हैं।", "उद्यान में बीस बालक खेलते हैं।", "उद्यान में बीस बालक खेल रहे हैं।", "बगीचे में बीस लड़के खेलते हैं।", "बगीचे में बीस लड़के खेल रहे हैं।", "बगीचे में बीस बालक खेलते हैं।", "बगीचे में बीस बालक खेल रहे हैं।", "पार्क में बीस लड़के खेलते हैं।", "पार्क में बीस लड़के खेल रहे हैं।", "पार्क में बीस बालक खेलते हैं।", "पार्क में बीस बालक खेल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: विंशतिः, stem: viMSati, g: f, case: 1, num: 1, hint: {en: "twenty", hi: "बीस"}}
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-022
+    type: translate
+    sa: "अत्र पञ्चदश छात्राः पठन्ति।"
+    en: ["Fifteen students study here.", "Fifteen students are studying here.", "Fifteen students read here."]
+    hi: ["यहाँ पंद्रह छात्र पढ़ते हैं।", "यहाँ पंद्रह छात्र पढ़ रहे हैं।", "यहाँ पन्द्रह छात्र पढ़ते हैं।", "यहाँ पन्द्रह छात्र पढ़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: पञ्चदश, stem: paYcadaSan, g: m, case: 1, num: 3, hint: {en: "fifteen", hi: "पंद्रह"}}
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: पठन्ति, dhatu: "01.0381", lakara: lat, person: 3, num: 3, hint: {en: "(they) study, read", hi: "पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-023
+    type: translate
+    sa: "मासे त्रिंशत् दिनानि सन्ति।"
+    en: ["There are thirty days in a month.", "A month has thirty days."]
+    hi: ["महीने में तीस दिन होते हैं।", "महीने में तीस दिन हैं।", "मास में तीस दिन होते हैं।", "मास में तीस दिन हैं।"]
+    word_order: free
+    words:
+      - {w: मासे, stem: mAsa, g: m, case: 7, num: 1, hint: {en: "in a month", hi: "महीने में"}}
+      - {w: त्रिंशत्, stem: triMSat, g: f, case: 1, num: 1, hint: {en: "thirty", hi: "तीस"}}
+      - {w: दिनानि, stem: dina, g: n, case: 1, num: 3, hint: {en: "days", hi: "दिन (बहुत)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-024
+    type: translate
+    sa: "विद्यालये शतं छात्राः सन्ति।"
+    en: ["There are a hundred students in the school.", "There are one hundred students in the school."]
+    hi: ["विद्यालय में सौ छात्र हैं।", "स्कूल में सौ छात्र हैं।"]
+    word_order: free
+    words:
+      - {w: विद्यालये, stem: vidyAlaya, g: m, case: 7, num: 1, hint: {en: "at school (place)", hi: "विद्यालय में (स्थान)"}}
+      - {w: शतम्, stem: Sata, g: n, case: 1, num: 1, hint: {en: "a hundred", hi: "सौ"}}
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-025
+    type: translate
+    sa: "आकाशे सहस्रं ताराः सन्ति।"
+    en: ["There are a thousand stars in the sky.", "There are one thousand stars in the sky."]
+    hi: ["आकाश में हज़ार तारे हैं।", "आसमान में हज़ार तारे हैं।", "आकाश में एक हज़ार तारे हैं।"]
+    word_order: free
+    words:
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: सहस्रम्, stem: sahasra, g: n, case: 1, num: 1, hint: {en: "a thousand", hi: "हज़ार"}}
+      - {w: ताराः, stem: tArA, g: f, case: 1, num: 3, hint: {en: "stars", hi: "तारे"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-026
+    type: translate
+    sa: "शुकः शतं शब्दान् जानाति।"
+    en: ["The parrot knows a hundred words.", "The parrot knows one hundred words.", "Shuka knows a hundred words.", "Shuka knows one hundred words."]
+    hi: ["तोता सौ शब्द जानता है।", "शुक सौ शब्द जानता है।"]
+    word_order: free
+    words:
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+      - {w: शतम्, stem: Sata, g: n, case: 2, num: 1, hint: {en: "a hundred (object)", hi: "सौ (कर्म)"}}
+      - {w: शब्दान्, stem: Sabda, g: m, case: 2, num: 3, hint: {en: "words (object)", hi: "शब्द (कर्म)"}}
+      - {w: जानाति, dhatu: "09.0043", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-027
+    type: translate
+    sa: "सः प्रथमः अस्ति।"
+    en: ["He is first.", "He is the first."]
+    hi: ["वह पहला है।", "वह प्रथम है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: प्रथमः, stem: praTama, g: m, case: 1, num: 1, hint: {en: "first", hi: "पहला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-028
+    type: translate
+    sa: "उमा प्रथमा अस्ति।"
+    en: ["Umā is first.", "Umā is the first."]
+    hi: ["उमा पहली है।", "उमा प्रथम है।"]
+    word_order: free
+    words:
+      - {w: उमा, stem: umA, g: f, case: 1, num: 1, hint: {en: "Umā (a name)", hi: "उमा"}}
+      - {w: प्रथमा, stem: praTamA, g: f, case: 1, num: 1, hint: {en: "first (woman)", hi: "पहली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-029
+    type: translate
+    sa: "एषः मम द्वितीयः पुत्रः अस्ति।"
+    en: ["This is my second son."]
+    hi: ["यह मेरा दूसरा बेटा है।", "यह मेरा दूसरा पुत्र है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: द्वितीयः, stem: dvitIya, g: m, case: 1, num: 1, hint: {en: "second", hi: "दूसरा"}}
+      - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-030
+    type: translate
+    sa: "तृतीयः बालकः कः?"
+    en: ["Who is the third boy?"]
+    hi: ["तीसरा लड़का कौन है?", "तीसरा बालक कौन है?"]
+    word_order: free
+    words:
+      - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-031
+    type: translate
+    sa: "तृतीया बालिका गायति।"
+    en: ["The third girl sings.", "The third girl is singing."]
+    hi: ["तीसरी लड़की गाती है।", "तीसरी लड़की गा रही है।", "तीसरी बालिका गाती है।", "तीसरी बालिका गा रही है।"]
+    word_order: free
+    words:
+      - {w: तृतीया, stem: tftIyA, g: f, case: 1, num: 1, hint: {en: "third (woman)", hi: "तीसरी"}}
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-032
+    type: translate
+    sa: "अर्धं खाद।"
+    en: ["Eat half."]
+    hi: ["आधा खाओ।"]
+    word_order: free
+    words:
+      - {w: अर्धम्, stem: arDa, g: n, case: 2, num: 1, hint: {en: "half (object)", hi: "आधा (कर्म)"}}
+      - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u26-033
+    type: translate
+    sa: "मोदकस्य मूल्यं कियत्?"
+    en: ["How much is the laddu?", "How much does the laddu cost?", "What is the price of the laddu?"]
+    hi: ["लड्डू का दाम कितना है?", "लड्डू कितने का है?", "लड्डू का मूल्य कितना है?", "मोदक का दाम कितना है?", "मोदक कितने का है?", "मोदक का मूल्य कितना है?"]
+    word_order: free
+    words:
+      - {w: मोदकस्य, stem: modaka, g: m, case: 6, num: 1, hint: {en: "of the laddu", hi: "लड्डू का"}}
+      - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+      - {w: कियत्, stem: kiyat, g: n, case: 1, num: 1, hint: {en: "how much", hi: "कितना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Half a price, half a sweet", hi: "आधा दाम, आधा लड्डू"}
+  lines:
+    - who: mira
+      sa: "एतत् वस्त्रं सुन्दरम् अस्ति। एतस्य मूल्यं कियत्?"
+      en: "This cloth is beautiful. How much is it?"
+      hi: "यह कपड़ा सुंदर है। इसका दाम कितना है?"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: वस्त्रम्, stem: vastra, g: n, case: 1, num: 1, hint: {en: "cloth, garment", hi: "कपड़ा, वस्त्र"}}
+        - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: एतस्य, stem: etad, g: n, case: 6, num: 1, hint: {en: "of this", hi: "इसका"}}
+        - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+        - {w: कियत्, stem: kiyat, g: n, case: 1, num: 1, hint: {en: "how much", hi: "कितना"}}
+    - who: kabira
+      sa: "मूल्यं शतं रूप्यकाणि।"
+      en: "It is a hundred rupees."
+      hi: "सौ रुपये।"
+      words:
+        - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+        - {w: शतम्, stem: Sata, g: n, case: 1, num: 1, hint: {en: "a hundred", hi: "सौ"}}
+        - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+    - who: mira
+      sa: "मूल्यम् अधिकम् अस्ति। कृपया न्यूनं करोतु।"
+      en: "That is too much. Please make it less."
+      hi: "दाम ज़्यादा है। कृपया कम कीजिए।"
+      words:
+        - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+        - {w: अधिकम्, stem: aDika, g: n, case: 1, num: 1, hint: {en: "great, more", hi: "अधिक, ज़्यादा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+        - {w: न्यूनम्, stem: nyUna, g: n, case: 2, num: 1, hint: {en: "less (object)", hi: "कम (कर्म)"}}
+        - {w: करोतु, dhatu: "08.0010", lakara: lot, person: 3, num: 1, hint: {en: "please do", hi: "कीजिए"}}
+    - who: kabira
+      sa: "पञ्चाशत् रूप्यकाणि ददातु।"
+      en: "Give me fifty rupees."
+      hi: "पचास रुपये दीजिए।"
+      words:
+        - {w: पञ्चाशत्, stem: paYcASat, g: f, case: 1, num: 1, hint: {en: "fifty", hi: "पचास"}}
+        - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+        - {w: ददातु, dhatu: "03.0010", lakara: lot, person: 3, num: 1, hint: {en: "please give", hi: "दीजिए"}}
+    - who: mira
+      sa: "उत्तमम्! अहं पञ्चाशत् रूप्यकाणि ददामि।"
+      en: "Excellent! Here are fifty rupees."
+      hi: "बहुत अच्छा! मैं पचास रुपये देती हूँ।"
+      words:
+        - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: पञ्चाशत्, stem: paYcASat, g: f, case: 1, num: 1, hint: {en: "fifty", hi: "पचास"}}
+        - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+        - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+    - who: shuka
+      sa: "एतस्य मोदकस्य मूल्यं कियत्?"
+      en: "How much is this laddu?"
+      hi: "इस लड्डू का दाम कितना है?"
+      words:
+        - {w: एतस्य, stem: etad, g: n, case: 6, num: 1, hint: {en: "of this", hi: "इसका"}}
+        - {w: मोदकस्य, stem: modaka, g: m, case: 6, num: 1, hint: {en: "of the laddu", hi: "लड्डू का"}}
+        - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+        - {w: कियत्, stem: kiyat, g: n, case: 1, num: 1, hint: {en: "how much", hi: "कितना"}}
+    - who: kabira
+      sa: "विंशतिः रूप्यकाणि।"
+      en: "Twenty rupees."
+      hi: "बीस रुपये।"
+      words:
+        - {w: विंशतिः, stem: viMSati, g: f, case: 1, num: 1, hint: {en: "twenty", hi: "बीस"}}
+        - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+    - who: shuka
+      sa: "मम समीपे धनं न अस्ति। अहम् अर्धं खादामि, अर्धं ददामि!"
+      en: "I have no money. I'll eat half and give half back!"
+      hi: "मेरे पास पैसा नहीं है। आधा खाऊँगा, आधा लौटा दूँगा!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: समीपे, stem: samIpa, g: n, case: 7, num: 1, hint: {en: "near", hi: "पास"}}
+        - {w: धनम्, stem: Dana, g: n, case: 1, num: 1, hint: {en: "money, wealth", hi: "धन, पैसा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अर्धम्, stem: arDa, g: n, case: 2, num: 1, hint: {en: "half (object)", hi: "आधा (कर्म)"}}
+        - {w: खादामि, dhatu: "01.0051", lakara: lat, person: 1, num: 1, hint: {en: "(I) eat", hi: "खाता/खाती हूँ"}}
+        - {w: अर्धम्, stem: arDa, g: n, case: 2, num: 1, hint: {en: "half (object)", hi: "आधा (कर्म)"}}
+        - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+  questions:
+    - q: {en: "What was the first price of the cloth?", hi: "कपड़े का पहला दाम कितना था?"}
+      options: [{en: "Fifty rupees", hi: "पचास रुपये"}, {en: "A hundred rupees", hi: "सौ रुपये"}, {en: "Twenty rupees", hi: "बीस रुपये"}]
+      answer: 1
+    - q: {en: "How much did Mīrā pay?", hi: "मीरा ने कितना दिया?"}
+      options: [{en: "Fifty rupees", hi: "पचास रुपये"}, {en: "A hundred rupees", hi: "सौ रुपये"}, {en: "Nothing", hi: "कुछ नहीं"}]
+      answer: 0
+    - q: {en: "What does Shuka offer to do?", hi: "शुक क्या करने को कहता है?"}
+      options: [{en: "Pay twenty rupees", hi: "बीस रुपये देना"}, {en: "Eat half and give half back", hi: "आधा खाकर आधा लौटाना"}, {en: "Sing a song", hi: "गीत गाना"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "शतहस्त समाहर सहस्रहस्त सङ्किर।"
+  source:
+    en: "Atharvaveda 3.24.5"
+    hi: "अथर्ववेद 3.24.5"
+  en: "Gather with a hundred hands, give with a thousand."
+  hi: "सौ हाथों से इकट्ठा करो, हज़ार हाथों से बाँटो।"
+  words:
+    - {w: शतहस्त, stem: Satahasta, g: m, case: 8, num: 1, hint: {en: "O hundred-handed one", hi: "हे सौ हाथों वाले"}}
+    - {w: समाहर, pre: [sam, AN], dhatu: "01.1046", lakara: lot, person: 2, num: 1, hint: {en: "gather", hi: "इकट्ठा करो"}}
+    - {w: सहस्रहस्त, stem: sahasrahasta, g: m, case: 8, num: 1, hint: {en: "O thousand-handed one", hi: "हे हज़ार हाथों वाले"}}
+    - {w: सङ्किर, pre: [sam], dhatu: "06.0145", lakara: lot, person: 2, num: 1, hint: {en: "scatter, share out", hi: "बाँटो, बिखेरो"}}

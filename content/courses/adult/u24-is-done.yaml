@@ -1,0 +1,567 @@
+unit: adult-u24
+course: adult
+section: 3
+order: 4
+title: {en: "Who was it done by?", hi: "किसके द्वारा?"}
+goal:
+  en: "Put the thing first, not the doer: is read, is seen, was written, was made."
+  hi: "करने वाले को नहीं, चीज़ को आगे रखें: पढ़ा जाता है, दिखता है, लिखा गया, बनाया गया।"
+tip:
+  en: "Sanskrit loves to say 'the book is read by me' for 'I read the book'. The doer takes the 'by' form (मया, रामेण), and the verb gets -यते: पठ्यते 'is read', दृश्यते 'is seen'. For the past, use the short form that ends like the thing: पत्रं लिखितम् 'the letter was written', कथा श्रुता 'the story was heard', सिंहः दृष्टः 'the lion was seen'."
+  hi: "संस्कृत में 'मैं पुस्तक पढ़ता हूँ' को 'मुझसे पुस्तक पढ़ी जाती है' कहना बहुत सामान्य है। करने वाला 'से' वाले रूप में आता है (मया, रामेण) और क्रिया में -यते लगता है: पठ्यते 'पढ़ा जाता है', दृश्यते 'दिखता है'। बीते समय के लिए छोटा रूप आता है, जो चीज़ के अनुसार बदलता है: पत्रं लिखितम् 'पत्र लिखा गया', कथा श्रुता 'कथा सुनी गई', सिंहः दृष्टः 'सिंह देखा गया'।"
+items:
+  - id: adult-u24-001
+    type: picture_choice
+    picture: "🧱"
+    sa: "भित्तिः"
+    en: ["a wall", "the wall", "wall"]
+    hi: ["दीवार", "भित्ति"]
+    words:
+      - {w: भित्तिः, stem: Bitti, g: f, case: 1, num: 1, hint: {en: "wall", hi: "दीवार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-002
+    type: translate
+    sa: "मया पुस्तकं पठ्यते।"
+    en: ["A book is read by me.", "A book is being read by me.", "The book is read by me.", "The book is being read by me.", "I read a book.", "I read the book.", "I am reading a book.", "I am reading the book."]
+    hi: ["मुझसे पुस्तक पढ़ी जाती है।", "मुझसे पुस्तक पढ़ी जा रही है।", "मुझसे किताब पढ़ी जाती है।", "मुझसे किताब पढ़ी जा रही है।", "मेरे द्वारा पुस्तक पढ़ी जाती है।", "मेरे द्वारा पुस्तक पढ़ी जा रही है।", "मेरे द्वारा किताब पढ़ी जाती है।", "मेरे द्वारा किताब पढ़ी जा रही है।", "मैं पुस्तक पढ़ता हूँ।", "मैं पुस्तक पढ़ती हूँ।", "मैं किताब पढ़ता हूँ।", "मैं किताब पढ़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: पठ्यते, dhatu: "01.0381", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is read", hi: "पढ़ा जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-003
+    type: translate
+    sa: "रामेण पत्रं लिख्यते।"
+    en: ["A letter is written by Rāma.", "A letter is being written by Rāma.", "The letter is written by Rāma.", "The letter is being written by Rāma.", "Rāma writes a letter.", "Rāma writes the letter.", "Rāma is writing a letter.", "Rāma is writing the letter."]
+    hi: ["राम से पत्र लिखा जाता है।", "राम से पत्र लिखा जा रहा है।", "राम से चिट्ठी लिखी जाती है।", "राम के द्वारा पत्र लिखा जाता है।", "राम के द्वारा पत्र लिखा जा रहा है।", "राम के द्वारा चिट्ठी लिखी जाती है।", "राम पत्र लिखता है।", "राम पत्र लिख रहा है।"]
+    word_order: free
+    words:
+      - {w: रामेण, stem: rAma, g: m, case: 3, num: 1, hint: {en: "by Rāma", hi: "राम से, राम ने"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 1, num: 1, hint: {en: "letter", hi: "पत्र"}}
+      - {w: लिख्यते, dhatu: "06.0092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is written", hi: "लिखा जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-004
+    type: translate
+    sa: "शिशुना दुग्धं पीयते।"
+    en: ["Milk is drunk by the baby.", "Milk is being drunk by the baby.", "The milk is drunk by the baby.", "The milk is being drunk by the baby.", "The baby drinks milk.", "The baby is drinking milk."]
+    hi: ["शिशु से दूध पिया जाता है।", "शिशु से दूध पिया जा रहा है।", "शिशु के द्वारा दूध पिया जाता है।", "शिशु के द्वारा दूध पिया जा रहा है।", "बच्चे से दूध पिया जाता है।", "बच्चे से दूध पिया जा रहा है।", "बच्चे के द्वारा दूध पिया जाता है।", "बच्चे के द्वारा दूध पिया जा रहा है।", "शिशु दूध पीता है।", "शिशु दूध पी रहा है।", "बच्चा दूध पीता है।", "बच्चा दूध पी रहा है।"]
+    word_order: free
+    words:
+      - {w: शिशुना, stem: SiSu, g: m, case: 3, num: 1, hint: {en: "by the baby", hi: "शिशु से, शिशु ने"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+      - {w: पीयते, dhatu: "01.1074", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is drunk", hi: "पिया जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-005
+    type: translate
+    sa: "लतया गीतं गीयते।"
+    en: ["A song is sung by Latā.", "A song is being sung by Latā.", "The song is sung by Latā.", "The song is being sung by Latā.", "Latā sings a song.", "Latā sings the song.", "Latā is singing a song.", "Latā is singing the song."]
+    hi: ["लता से गीत गाया जाता है।", "लता से गीत गाया जा रहा है।", "लता से गाना गाया जाता है।", "लता से गाना गाया जा रहा है।", "लता के द्वारा गीत गाया जाता है।", "लता के द्वारा गीत गाया जा रहा है।", "लता के द्वारा गाना गाया जाता है।", "लता के द्वारा गाना गाया जा रहा है।", "लता गीत गाती है।", "लता गीत गा रही है।", "लता गाना गाती है।", "लता गाना गा रही है।"]
+    word_order: free
+    words:
+      - {w: लतया, stem: latA, g: f, case: 3, num: 1, hint: {en: "by Latā", hi: "लता से, लता ने"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 1, num: 1, hint: {en: "song", hi: "गीत"}}
+      - {w: गीयते, dhatu: "01.1065", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is sung", hi: "गाया जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-006
+    type: translate
+    sa: "त्वया किं क्रियते?"
+    en: ["What is done by you?", "What is being done by you?", "What are you doing?", "What do you do?"]
+    hi: ["तुमसे क्या किया जाता है?", "तुमसे क्या किया जा रहा है?", "तुम्हारे द्वारा क्या किया जाता है?", "तुम्हारे द्वारा क्या किया जा रहा है?", "तुम क्या कर रहे हो?", "तुम क्या कर रही हो?"]
+    word_order: free
+    words:
+      - {w: त्वया, stem: yuzmad, g: m, case: 3, num: 1, hint: {en: "you (instrumental, with सह)", hi: "तुम्हारे (तृतीया)"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: क्रियते, dhatu: "08.0010", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is done", hi: "किया जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-007
+    type: translate
+    sa: "शब्दः श्रूयते।"
+    en: ["A sound is heard.", "A sound is being heard.", "The sound is heard.", "The sound is being heard.", "A sound can be heard.", "The sound can be heard."]
+    hi: ["आवाज़ सुनाई देती है।", "आवाज़ सुनाई देता है।", "आवाज़ सुनाई दे रही है।", "आवाज सुनाई देती है।", "आवाज सुनाई देता है।", "आवाज सुनाई दे रही है।", "शब्द सुनाई देती है।", "शब्द सुनाई देता है।", "शब्द सुनाई दे रही है।", "आवाज़ सुनी जाती है।", "शब्द सुना जाता है।"]
+    word_order: free
+    words:
+      - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+      - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-008
+    type: translate
+    sa: "दूरात् पर्वतः दृश्यते।"
+    en: ["A mountain is seen from afar.", "A mountain is seen from far away.", "The mountain is seen from afar.", "The mountain is seen from far away.", "From afar, a mountain is seen.", "From afar, the mountain is seen.", "From afar a mountain is seen.", "From afar the mountain is seen.", "The mountain can be seen from afar.", "The mountain can be seen from far away."]
+    hi: ["दूर से पहाड़ दिखता है।", "दूर से पहाड़ दिखाई देता है।", "दूर से पहाड़ देखा जाता है।", "दूर से पर्वत दिखता है।", "दूर से पर्वत दिखाई देता है।", "दूर से पर्वत देखा जाता है।"]
+    word_order: free
+    words:
+      - {w: दूरात्, stem: dUra, g: n, case: 5, num: 1, hint: {en: "from far away", hi: "दूर से"}}
+      - {w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}
+      - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-009
+    type: translate
+    sa: "गुहा विशाला अस्ति।"
+    en: ["The cave is big.", "The cave is large.", "The cave is huge."]
+    hi: ["गुफा बड़ी है।", "गुफा विशाल है।", "गुफ़ा बड़ी है।", "गुफ़ा विशाल है।"]
+    word_order: free
+    words:
+      - {w: गुहा, stem: guhA, g: f, case: 1, num: 1, hint: {en: "cave", hi: "गुफा"}}
+      - {w: विशाला, stem: viSAlA, g: f, case: 1, num: 1, hint: {en: "big, huge", hi: "बड़ी, विशाल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-010
+    type: translate
+    sa: "गुहाः पुरातन्यः सन्ति।"
+    en: ["The caves are ancient.", "The caves are old."]
+    hi: ["गुफाएँ पुरानी हैं।", "गुफाएँ प्राचीन हैं।", "गुफ़ाएँ पुरानी हैं।", "गुफ़ाएँ प्राचीन हैं।"]
+    word_order: free
+    words:
+      - {w: गुहाः, stem: guhA, g: f, case: 1, num: 3, hint: {en: "caves", hi: "गुफाएँ"}}
+      - {w: पुरातन्यः, stem: purAtanI, g: f, case: 1, num: 3, hint: {en: "ancient (many)", hi: "पुरानी (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-011
+    type: translate
+    sa: "गुहायाम् अन्धकारः अस्ति।"
+    en: ["It is dark in the cave.", "There is darkness in the cave."]
+    hi: ["गुफा में अँधेरा है।", "गुफा में अंधेरा है।", "गुफा में अंधकार है।", "गुफ़ा में अँधेरा है।", "गुफ़ा में अंधेरा है।", "गुफ़ा में अंधकार है।"]
+    word_order: free
+    words:
+      - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+      - {w: अन्धकारः, stem: anDakAra, g: m, case: 1, num: 1, hint: {en: "darkness", hi: "अँधेरा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-012
+    type: translate
+    sa: "दीपः प्रकाशं ददाति।"
+    en: ["The lamp gives light.", "A lamp gives light."]
+    hi: ["दीया प्रकाश देता है।", "दीया रोशनी देता है।", "दीपक प्रकाश देता है।", "दीपक रोशनी देता है।", "दीप प्रकाश देता है।", "दीप रोशनी देता है।"]
+    word_order: free
+    words:
+      - {w: दीपः, stem: dIpa, g: m, case: 1, num: 1, hint: {en: "lamp", hi: "दीया, दीपक"}}
+      - {w: प्रकाशम्, stem: prakASa, g: m, case: 2, num: 1, hint: {en: "light (object)", hi: "प्रकाश (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-013
+    type: translate
+    sa: "गुहायां चित्राणि दृश्यन्ते।"
+    en: ["Paintings are seen in the cave.", "Pictures are seen in the cave.", "Paintings can be seen in the cave.", "Pictures can be seen in the cave."]
+    hi: ["गुफा में चित्र दिखते हैं।", "गुफा में चित्र दिखाई देते हैं।", "गुफा में चित्र देखे जाते हैं।", "गुफा में चित्र दिखती हैं।", "गुफा में तस्वीरें दिखते हैं।", "गुफा में तस्वीरें दिखाई देते हैं।", "गुफा में तस्वीरें देखे जाते हैं।", "गुफा में तस्वीरें दिखती हैं।", "गुफ़ा में चित्र दिखते हैं।", "गुफ़ा में चित्र दिखाई देते हैं।", "गुफ़ा में चित्र देखे जाते हैं।", "गुफ़ा में चित्र दिखती हैं।", "गुफ़ा में तस्वीरें दिखते हैं।", "गुफ़ा में तस्वीरें दिखाई देते हैं।", "गुफ़ा में तस्वीरें देखे जाते हैं।", "गुफ़ा में तस्वीरें दिखती हैं।"]
+    word_order: free
+    words:
+      - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+      - {w: चित्राणि, stem: citra, g: n, case: 1, num: 3, hint: {en: "pictures, paintings", hi: "चित्र (अनेक)"}}
+      - {w: दृश्यन्ते, dhatu: "01.1143", lakara: lat, person: 3, num: 3, passive: true, hint: {en: "are seen", hi: "देखे जाते हैं, दिखते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-014
+    type: translate
+    sa: "जनैः गुहाः दृश्यन्ते।"
+    en: ["The caves are seen by people.", "The caves are seen by the people.", "The caves are visited by people.", "The caves are visited by the people.", "People see the caves.", "The people see the caves."]
+    hi: ["लोगों से गुफाएँ देखी जाती हैं।", "लोगों से गुफ़ाएँ देखी जाती हैं।", "लोगों के द्वारा गुफाएँ देखी जाती हैं।", "लोगों के द्वारा गुफ़ाएँ देखी जाती हैं।", "लोग गुफाएँ देखते हैं।", "लोग गुफ़ाएँ देखते हैं।"]
+    word_order: free
+    words:
+      - {w: जनैः, stem: jana, g: m, case: 3, num: 3, hint: {en: "by people", hi: "लोगों से"}}
+      - {w: गुहाः, stem: guhA, g: f, case: 1, num: 3, hint: {en: "caves", hi: "गुफाएँ"}}
+      - {w: दृश्यन्ते, dhatu: "01.1143", lakara: lat, person: 3, num: 3, passive: true, hint: {en: "are seen", hi: "देखे जाते हैं, दिखते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-015
+    type: translate
+    sa: "भित्तौ चित्रम् अस्ति।"
+    en: ["There is a picture on the wall.", "There is a painting on the wall.", "There is the picture on the wall.", "There is the painting on the wall.", "The picture is on the wall.", "The painting is on the wall."]
+    hi: ["दीवार पर चित्र है।", "दीवार पर तस्वीर है।", "दीवार पर एक चित्र है।"]
+    word_order: free
+    words:
+      - {w: भित्तौ, stem: Bitti, g: f, case: 7, num: 1, hint: {en: "on the wall", hi: "दीवार पर"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 1, num: 1, hint: {en: "picture", hi: "चित्र"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-016
+    type: translate
+    sa: "मया पत्रं लिखितम्।"
+    en: ["A letter was written by me.", "A letter has been written by me.", "The letter was written by me.", "The letter has been written by me.", "I wrote a letter.", "I wrote the letter.", "I have written a letter.", "I have written the letter."]
+    hi: ["मैंने पत्र लिखा।", "मैंने पत्र लिखा गया।", "मैंने चिट्ठी लिखी।", "मेरे द्वारा पत्र लिखा।", "मेरे द्वारा पत्र लिखा गया।", "मेरे द्वारा चिट्ठी लिखी।"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 1, num: 1, hint: {en: "letter", hi: "पत्र"}}
+      - {w: लिखितम्, dhatu: "06.0092", krt: kta, g: n, case: 1, num: 1, hint: {en: "was written", hi: "लिखा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-017
+    type: translate
+    sa: "कविना काव्यं लिखितम्।"
+    en: ["A poem was written by the poet.", "A poem has been written by the poet.", "A poetry was written by the poet.", "A poetry has been written by the poet.", "The poem was written by the poet.", "The poem has been written by the poet.", "The poetry was written by the poet.", "The poetry has been written by the poet.", "The poet wrote a poem.", "The poet wrote the poem.", "The poet has written a poem.", "The poet has written the poem."]
+    hi: ["कवि ने काव्य लिखा।", "कवि ने काव्य लिखा गया।", "कवि ने कविता लिखी।", "कवि ने कविता लिखी गई।", "कवि के द्वारा काव्य लिखा।", "कवि के द्वारा काव्य लिखा गया।", "कवि के द्वारा कविता लिखी।", "कवि के द्वारा कविता लिखी गई।"]
+    word_order: free
+    words:
+      - {w: कविना, stem: kavi, g: m, case: 3, num: 1, hint: {en: "by the poet", hi: "कवि से, कवि ने"}}
+      - {w: काव्यम्, stem: kAvya, g: n, case: 1, num: 1, hint: {en: "poem, poetry", hi: "काव्य, कविता"}}
+      - {w: लिखितम्, dhatu: "06.0092", krt: kta, g: n, case: 1, num: 1, hint: {en: "was written", hi: "लिखा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-018
+    type: translate
+    sa: "मया सिंहः दृष्टः।"
+    en: ["A lion was seen by me.", "A lion has been seen by me.", "The lion was seen by me.", "The lion has been seen by me.", "I saw a lion.", "I saw the lion.", "I have seen a lion.", "I have seen the lion."]
+    hi: ["मैंने सिंह देखा।", "मैंने सिंह देखा गया।", "मैंने शेर देखा।", "मैंने शेर देखा गया।", "मेरे द्वारा सिंह देखा।", "मेरे द्वारा सिंह देखा गया।", "मेरे द्वारा शेर देखा।", "मेरे द्वारा शेर देखा गया।"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: दृष्टः, dhatu: "01.1143", krt: kta, g: m, case: 1, num: 1, hint: {en: "was seen", hi: "देखा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-019
+    type: translate
+    sa: "मया नदी दृष्टा।"
+    en: ["A river was seen by me.", "A river has been seen by me.", "The river was seen by me.", "The river has been seen by me.", "I saw a river.", "I saw the river.", "I have seen a river.", "I have seen the river."]
+    hi: ["मैंने नदी देखी।", "मैंने नदी देखी गई।", "मेरे द्वारा नदी देखी।", "मेरे द्वारा नदी देखी गई।"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+      - {w: दृष्टा, dhatu: "01.1143", krt: kta, g: f, case: 1, num: 1, hint: {en: "was seen", hi: "देखी गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-020
+    type: translate
+    sa: "किं त्वया कथा श्रुता?"
+    en: ["Was the story heard by you?", "Was the story been heard by you?", "Has the story heard by you?", "Has the story been heard by you?", "Did you hear the story?", "Did you hear a story?", "Have you heard the story?", "Have you heard a story?"]
+    hi: ["क्या तुमने कहानी सुनी?", "क्या तुमने कहानी सुनी गई?", "क्या तुमने कथा सुनी?", "क्या तुमने कथा सुनी गई?", "क्या तुम्हारे द्वारा कहानी सुनी?", "क्या तुम्हारे द्वारा कहानी सुनी गई?", "क्या तुम्हारे द्वारा कथा सुनी?", "क्या तुम्हारे द्वारा कथा सुनी गई?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+      - {w: त्वया, stem: yuzmad, g: m, case: 3, num: 1, hint: {en: "you (instrumental, with सह)", hi: "तुम्हारे (तृतीया)"}}
+      - {w: कथा, stem: kaTA, g: f, case: 1, num: 1, hint: {en: "story", hi: "कथा, कहानी"}}
+      - {w: श्रुता, dhatu: "01.1092", krt: kta, g: f, case: 1, num: 1, hint: {en: "was heard", hi: "सुनी गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-021
+    type: translate
+    sa: "केन एतत् कृतम्?"
+    en: ["By whom was this done?", "By whom was this done by?", "Who was this done?", "Who was this done by?", "Who did this?", "Who made this?", "By whom was this made?"]
+    hi: ["यह किसने किया?", "यह किसने बनाया?", "किसने यह किया?", "किसने यह बनाया?", "यह किसके द्वारा किया गया?"]
+    word_order: free
+    words:
+      - {w: केन, stem: kim, g: n, case: 3, num: 1, hint: {en: "by what? (means)", hi: "किससे? (करण)"}}
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: कृतम्, dhatu: "08.0010", krt: kta, g: n, case: 1, num: 1, hint: {en: "was done, was made", hi: "किया गया, बनाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-022
+    type: translate
+    sa: "शिल्पिना मूर्तिः कृता।"
+    en: ["The statue was made by the sculptor.", "The statue was made by the craftsman.", "The statue has been made by the sculptor.", "The statue has been made by the craftsman.", "The image was made by the sculptor.", "The image was made by the craftsman.", "The image has been made by the sculptor.", "The image has been made by the craftsman.", "The sculptor made the statue.", "The sculptor made the image.", "The craftsman made the statue.", "The craftsman made the image."]
+    hi: ["शिल्पी ने मूर्ति बनाई।", "शिल्पी के द्वारा मूर्ति बनाई गई।", "मूर्तिकार ने मूर्ति बनाई।", "मूर्तिकार के द्वारा मूर्ति बनाई गई।"]
+    word_order: free
+    words:
+      - {w: शिल्पिना, stem: Silpin, g: m, case: 3, num: 1, hint: {en: "by the sculptor", hi: "शिल्पी से, शिल्पी ने"}}
+      - {w: मूर्तिः, stem: mUrti, g: f, case: 1, num: 1, hint: {en: "statue, image", hi: "मूर्ति"}}
+      - {w: कृता, dhatu: "08.0010", krt: kta, g: f, case: 1, num: 1, hint: {en: "was made", hi: "बनाई गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-023
+    type: translate
+    sa: "एतत् चित्रं केन कृतम्?"
+    en: ["By whom was this picture made?", "By whom was this painting made?", "Who made this picture?", "Who made this painting?", "Who was this picture made by?", "Who was this painting made by?"]
+    hi: ["यह चित्र किसने बनाया?", "यह तस्वीर किसने बनाई?", "यह चित्र किसके द्वारा बनाया गया?"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 1, num: 1, hint: {en: "picture", hi: "चित्र"}}
+      - {w: केन, stem: kim, g: n, case: 3, num: 1, hint: {en: "by what? (means)", hi: "किससे? (करण)"}}
+      - {w: कृतम्, dhatu: "08.0010", krt: kta, g: n, case: 1, num: 1, hint: {en: "was done, was made", hi: "किया गया, बनाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-024
+    type: translate
+    sa: "एतत् चित्रं लतया कृतम्।"
+    en: ["This picture was made by Latā.", "This painting was made by Latā.", "Latā made this picture.", "Latā made this painting."]
+    hi: ["यह चित्र लता ने बनाया।", "यह तस्वीर लता ने बनाई।", "यह चित्र लता के द्वारा बनाया गया।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 1, num: 1, hint: {en: "picture", hi: "चित्र"}}
+      - {w: लतया, stem: latA, g: f, case: 3, num: 1, hint: {en: "by Latā", hi: "लता से, लता ने"}}
+      - {w: कृतम्, dhatu: "08.0010", krt: kta, g: n, case: 1, num: 1, hint: {en: "was done, was made", hi: "किया गया, बनाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-025
+    type: translate
+    sa: "चित्राणि तूलिकया कृतानि।"
+    en: ["The pictures were made with a brush.", "The pictures were done with a brush.", "The paintings were made with a brush.", "The paintings were done with a brush."]
+    hi: ["चित्र कूँची से बनाए गए हैं।", "चित्र कूँची से बने हैं।", "चित्र कूची से बनाए गए हैं।", "चित्र कूची से बने हैं।", "चित्र तूलिका से बनाए गए हैं।", "चित्र तूलिका से बने हैं।", "चित्र कूँची से बनाए गए।", "चित्र कूची से बनाए गए।", "चित्र तूलिका से बनाए गए।"]
+    word_order: free
+    words:
+      - {w: चित्राणि, stem: citra, g: n, case: 1, num: 3, hint: {en: "pictures, paintings", hi: "चित्र (अनेक)"}}
+      - {w: तूलिकया, stem: tUlikA, g: f, case: 3, num: 1, hint: {en: "with a brush", hi: "कूँची से"}}
+      - {w: कृतानि, dhatu: "08.0010", krt: kta, g: n, case: 1, num: 3, hint: {en: "were made", hi: "बनाए गए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-026
+    type: translate
+    sa: "तेन सत्यम् उक्तम्।"
+    en: ["The truth was told by him.", "The truth was spoken by him.", "He told the truth.", "He spoke the truth."]
+    hi: ["उसने सच कहा।", "उसने सच कहा गया।", "उसने सत्य कहा।", "उसने सत्य कहा गया।", "उसके द्वारा सच कहा।", "उसके द्वारा सच कहा गया।", "उसके द्वारा सत्य कहा।", "उसके द्वारा सत्य कहा गया।"]
+    word_order: free
+    words:
+      - {w: तेन, stem: tad, g: m, case: 3, num: 1, hint: {en: "by him", hi: "उससे, उसने (पु.)"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+      - {w: उक्तम्, dhatu: "02.0058", krt: kta, g: n, case: 1, num: 1, hint: {en: "was said", hi: "कहा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-027
+    type: translate
+    sa: "बालकेन दुग्धं पीतम्।"
+    en: ["The milk was drunk by the boy.", "Milk was drunk by the boy.", "The boy drank the milk.", "The boy drank milk."]
+    hi: ["लड़के ने दूध पिया।", "लड़के के द्वारा दूध पिया गया।", "बालक ने दूध पिया।", "बालक के द्वारा दूध पिया गया।"]
+    word_order: free
+    words:
+      - {w: बालकेन, stem: bAlaka, g: m, case: 3, num: 1, hint: {en: "by the boy", hi: "बालक से, बालक ने"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+      - {w: पीतम्, dhatu: "01.1074", krt: kta, g: n, case: 1, num: 1, hint: {en: "was drunk", hi: "पिया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-028
+    type: translate
+    sa: "मया भोजनं कृतम्।"
+    en: ["I have eaten.", "I ate.", "I have had my meal.", "I had my meal.", "The meal was eaten by me.", "The meal was had by me.", "My meal was eaten by me.", "My meal was had by me."]
+    hi: ["मैंने खाना खाया।", "मैंने भोजन किया।", "मैंने खाना खा लिया।", "मैंने भोजन कर लिया।"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "food, meal", hi: "भोजन"}}
+      - {w: कृतम्, dhatu: "08.0010", krt: kta, g: n, case: 1, num: 1, hint: {en: "was done, was made", hi: "किया गया, बनाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-029
+    type: translate
+    sa: "अत्र संस्कृतं पठ्यते।"
+    en: ["Sanskrit is read here.", "Sanskrit is studied here.", "Here Sanskrit is read.", "Here Sanskrit is studied."]
+    hi: ["यहाँ संस्कृत पढ़ी जाती है।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: संस्कृतम्, stem: saMskfta, g: n, case: 1, num: 1, hint: {en: "Sanskrit", hi: "संस्कृत"}}
+      - {w: पठ्यते, dhatu: "01.0381", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is read", hi: "पढ़ा जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-030
+    type: translate
+    sa: "एतानि चित्राणि पुरातनानि सन्ति।"
+    en: ["These pictures are ancient.", "These pictures are old.", "These paintings are ancient.", "These paintings are old."]
+    hi: ["ये चित्र पुराने हैं।", "ये चित्र पुरानी हैं।", "ये चित्र प्राचीन हैं।", "ये तस्वीरें पुराने हैं।", "ये तस्वीरें पुरानी हैं।", "ये तस्वीरें प्राचीन हैं।"]
+    word_order: free
+    words:
+      - {w: एतानि, stem: etad, g: n, case: 1, num: 3, hint: {en: "these", hi: "ये"}}
+      - {w: चित्राणि, stem: citra, g: n, case: 1, num: 3, hint: {en: "pictures, paintings", hi: "चित्र (अनेक)"}}
+      - {w: पुरातनानि, stem: purAtana, g: n, case: 1, num: 3, hint: {en: "ancient (many)", hi: "पुराने (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-031
+    type: translate
+    sa: "गुहायां स्तम्भाः दृश्यन्ते।"
+    en: ["Pillars are seen in the cave.", "Pillars can be seen in the cave.", "The pillars are seen in the cave.", "The pillars can be seen in the cave."]
+    hi: ["गुफा में खंभे दिखते हैं।", "गुफा में खंभे दिखाई देते हैं।", "गुफा में खम्भे दिखते हैं।", "गुफा में खम्भे दिखाई देते हैं।", "गुफा में स्तंभ दिखते हैं।", "गुफा में स्तंभ दिखाई देते हैं।", "गुफ़ा में खंभे दिखते हैं।", "गुफ़ा में खंभे दिखाई देते हैं।", "गुफ़ा में खम्भे दिखते हैं।", "गुफ़ा में खम्भे दिखाई देते हैं।", "गुफ़ा में स्तंभ दिखते हैं।", "गुफ़ा में स्तंभ दिखाई देते हैं।"]
+    word_order: free
+    words:
+      - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+      - {w: स्तम्भाः, stem: stamBa, g: m, case: 1, num: 3, hint: {en: "pillars", hi: "खंभे"}}
+      - {w: दृश्यन्ते, dhatu: "01.1143", lakara: lat, person: 3, num: 3, passive: true, hint: {en: "are seen", hi: "देखे जाते हैं, दिखते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u24-032
+    type: translate
+    sa: "सोपानं दीर्घम् अस्ति।"
+    en: ["The staircase is long.", "The stairway is long.", "The steps are long."]
+    hi: ["सीढ़ी लंबी है।", "सीढ़ी लंबी हैं।", "सीढ़ी लम्बी है।", "सीढ़ी लम्बी हैं।", "सीढ़ियाँ लंबी है।", "सीढ़ियाँ लंबी हैं।", "सीढ़ियाँ लम्बी है।", "सीढ़ियाँ लम्बी हैं।"]
+    word_order: free
+    words:
+      - {w: सोपानम्, stem: sopAna, g: n, case: 1, num: 1, hint: {en: "staircase, steps", hi: "सीढ़ी"}}
+      - {w: दीर्घम्, stem: dIrGa, g: n, case: 1, num: 1, hint: {en: "long", hi: "लंबा, लंबी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "In the painted cave", hi: "चित्रों वाली गुफा में"}
+  lines:
+    - who: ravi
+      sa: "गुहायाम् अन्धकारः अस्ति। किं दृश्यते?"
+      en: "It is dark in the cave. What can be seen?"
+      hi: "गुफा में अँधेरा है। क्या दिखता है?"
+      words:
+        - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+        - {w: अन्धकारः, stem: anDakAra, g: m, case: 1, num: 1, hint: {en: "darkness", hi: "अँधेरा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    - who: mira
+      sa: "दीपः प्रकाशं ददाति। भित्तौ चित्राणि दृश्यन्ते।"
+      en: "The lamp gives light. There are paintings on the wall."
+      hi: "दीया प्रकाश देता है। दीवार पर चित्र दिखते हैं।"
+      words:
+        - {w: दीपः, stem: dIpa, g: m, case: 1, num: 1, hint: {en: "lamp", hi: "दीया, दीपक"}}
+        - {w: प्रकाशम्, stem: prakASa, g: m, case: 2, num: 1, hint: {en: "light (object)", hi: "प्रकाश (कर्म)"}}
+        - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+        - {w: भित्तौ, stem: Bitti, g: f, case: 7, num: 1, hint: {en: "on the wall", hi: "दीवार पर"}}
+        - {w: चित्राणि, stem: citra, g: n, case: 1, num: 3, hint: {en: "pictures, paintings", hi: "चित्र (अनेक)"}}
+        - {w: दृश्यन्ते, dhatu: "01.1143", lakara: lat, person: 3, num: 3, passive: true, hint: {en: "are seen", hi: "देखे जाते हैं, दिखते हैं"}}
+    - who: ravi
+      sa: "एतानि चित्राणि केन कृतानि?"
+      en: "Who made these paintings?"
+      hi: "ये चित्र किसने बनाए?"
+      words:
+        - {w: एतानि, stem: etad, g: n, case: 1, num: 3, hint: {en: "these", hi: "ये"}}
+        - {w: चित्राणि, stem: citra, g: n, case: 1, num: 3, hint: {en: "pictures, paintings", hi: "चित्र (अनेक)"}}
+        - {w: केन, stem: kim, g: n, case: 3, num: 1, hint: {en: "by what? (means)", hi: "किससे? (करण)"}}
+        - {w: कृतानि, dhatu: "08.0010", krt: kta, g: n, case: 1, num: 3, hint: {en: "were made", hi: "बनाए गए"}}
+    - who: mira
+      sa: "शिल्पिना कृतानि। चित्राणि पुरातनानि सन्ति।"
+      en: "A craftsman made them. The paintings are ancient."
+      hi: "शिल्पी ने बनाए। चित्र बहुत पुराने हैं।"
+      words:
+        - {w: शिल्पिना, stem: Silpin, g: m, case: 3, num: 1, hint: {en: "by the sculptor", hi: "शिल्पी से, शिल्पी ने"}}
+        - {w: कृतानि, dhatu: "08.0010", krt: kta, g: n, case: 1, num: 3, hint: {en: "were made", hi: "बनाए गए"}}
+        - {w: चित्राणि, stem: citra, g: n, case: 1, num: 3, hint: {en: "pictures, paintings", hi: "चित्र (अनेक)"}}
+        - {w: पुरातनानि, stem: purAtana, g: n, case: 1, num: 3, hint: {en: "ancient (many)", hi: "पुराने (अनेक)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "तत्र कः दृश्यते?"
+      en: "Who can be seen there?"
+      hi: "वहाँ कौन दिखता है?"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    - who: mira
+      sa: "राजा दृश्यते। राज्ञी अपि दृश्यते।"
+      en: "A king can be seen. A queen too."
+      hi: "राजा दिखता है। रानी भी दिखती है।"
+      words:
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+        - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    - who: shuka
+      sa: "शब्दः श्रूयते! तत्र कः अस्ति?"
+      en: "I hear a sound! Who is there?"
+      hi: "आवाज़ सुनाई देती है! वहाँ कौन है?"
+      words:
+        - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+        - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: ravi
+      sa: "तत् तव शब्दः अस्ति, शुक!"
+      en: "That is your own voice, Shuka!"
+      hi: "वह तुम्हारी ही आवाज़ है, शुक!"
+      words:
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+  questions:
+    - q: {en: "What gives light in the cave?", hi: "गुफा में प्रकाश किससे है?"}
+      options: [{en: "The sun", hi: "सूर्य से"}, {en: "A lamp", hi: "दीये से"}, {en: "A phone", hi: "फ़ोन से"}]
+      answer: 1
+    - q: {en: "Who made the paintings?", hi: "चित्र किसने बनाए?"}
+      options: [{en: "A craftsman", hi: "शिल्पी ने"}, {en: "A poet", hi: "कवि ने"}, {en: "Mīrā", hi: "मीरा ने"}]
+      answer: 0
+    - q: {en: "What sound did Shuka hear?", hi: "शुक ने कौन-सी आवाज़ सुनी?"}
+      options: [{en: "A lion", hi: "सिंह की"}, {en: "A bell", hi: "घंटी की"}, {en: "His own voice", hi: "अपनी ही आवाज़"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "नष्टः मोहः स्मृतिः लब्धा।"
+  source:
+    en: "Bhagavad Gītā 18.73, Arjuna's last words to Kṛṣṇa"
+    hi: "भगवद्गीता 18.73, कृष्ण से अर्जुन के अंतिम वचन"
+  en: "My confusion is gone, and I remember who I am."
+  hi: "मेरा मोह नष्ट हो गया और मुझे स्मृति मिल गई।"
+  words:
+    - {w: नष्टः, dhatu: "04.0091", krt: kta, g: m, case: 1, num: 1, hint: {en: "is gone, destroyed", hi: "नष्ट हुआ"}}
+    - {w: मोहः, stem: moha, g: m, case: 1, num: 1, hint: {en: "confusion, delusion", hi: "मोह"}}
+    - {w: स्मृतिः, stem: smfti, g: f, case: 1, num: 1, hint: {en: "memory", hi: "स्मृति"}}
+    - {w: लब्धा, dhatu: "01.1130", krt: kta, g: f, case: 1, num: 1, hint: {en: "is regained", hi: "मिल गई"}}

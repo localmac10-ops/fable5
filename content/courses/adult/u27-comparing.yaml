@@ -1,0 +1,567 @@
+unit: adult-u27
+course: adult
+section: 3
+order: 7
+title: {en: "Bigger, smaller", hi: "बड़ा, छोटा"}
+goal:
+  en: "Compare people and things: taller than, sweeter, the highest, like a lion."
+  hi: "लोगों और चीज़ों की तुलना करें: से ऊँचा, अधिक मीठा, सबसे ऊँचा, सिंह जैसा।"
+tip:
+  en: "'Than' is the 'from' form: गजः अश्वात् विशालः 'the elephant is bigger than the horse'. You can add -तर for 'more' and -तम for 'most': उन्नततरः 'higher', उन्नततमः 'highest'. Everyday speech also uses अपेक्षया 'compared with', with the 'of' form before it. इव after a word means 'like': सिंहः इव 'like a lion'."
+  hi: "'से' (तुलना) के लिए वही रूप आता है जो 'कहाँ से' में: गजः अश्वात् विशालः 'हाथी घोड़े से बड़ा है'। 'अधिक' के लिए -तर और 'सबसे' के लिए -तम जोड़ सकते हैं: उन्नततरः 'अधिक ऊँचा', उन्नततमः 'सबसे ऊँचा'। बोलचाल में अपेक्षया 'की तुलना में' भी आता है, जिससे पहले 'का' वाला रूप होता है। इव का अर्थ है 'जैसा': सिंहः इव 'सिंह जैसा'।"
+items:
+  - id: adult-u27-001
+    type: picture_choice
+    picture: "🐁"
+    sa: "मूषकः"
+    en: ["a mouse", "a rat", "the mouse", "the rat", "mouse", "rat"]
+    hi: ["चूहा", "मूषक"]
+    words:
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-002
+    type: picture_choice
+    picture: "🐕"
+    sa: "शुनकः"
+    en: ["a dog", "the dog", "dog"]
+    hi: ["कुत्ता", "श्वान"]
+    words:
+      - {w: शुनकः, stem: Sunaka, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-003
+    type: translate
+    sa: "मूषकः लघुः अस्ति।"
+    en: ["The mouse is small.", "The mouse is little.", "The mouse is light."]
+    hi: ["चूहा छोटा है।", "चूहा हल्का है।", "मूषक छोटा है।", "मूषक हल्का है।"]
+    word_order: free
+    words:
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+      - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-004
+    type: translate
+    sa: "गजः अश्वात् विशालः अस्ति।"
+    en: ["The elephant is bigger than the horse.", "The elephant is bigger than a horse.", "The elephant is larger than the horse.", "The elephant is larger than a horse.", "An elephant is bigger than the horse.", "An elephant is bigger than a horse.", "An elephant is larger than the horse.", "An elephant is larger than a horse."]
+    hi: ["हाथी घोड़े से बड़ा है।", "हाथी घोड़े से विशाल है।"]
+    word_order: free
+    words:
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: अश्वात्, stem: aSva, g: m, case: 5, num: 1, hint: {en: "than the horse, from the horse", hi: "घोड़े से"}}
+      - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, vast", hi: "विशाल, बड़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-005
+    type: translate
+    sa: "मूषकः मार्जारात् लघुः अस्ति।"
+    en: ["The mouse is smaller than the cat."]
+    hi: ["चूहा बिल्ली से छोटा है।", "मूषक बिल्ली से छोटा है।"]
+    word_order: free
+    words:
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+      - {w: मार्जारात्, stem: mArjAra, g: m, case: 5, num: 1, hint: {en: "than the cat, from the cat", hi: "बिल्ली से"}}
+      - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-006
+    type: translate
+    sa: "कृष्णः रामात् उन्नतः अस्ति।"
+    en: ["Kṛṣṇa is taller than Rāma."]
+    hi: ["कृष्ण राम से लंबा है।", "कृष्ण राम से लम्बा है।", "कृष्ण राम से ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: कृष्णः, stem: kfzRa, g: m, case: 1, num: 1, hint: {en: "Kṛṣṇa (a name)", hi: "कृष्ण"}}
+      - {w: रामात्, stem: rAma, g: m, case: 5, num: 1, hint: {en: "than Rāma, from Rāma", hi: "राम से"}}
+      - {w: उन्नतः, stem: unnata, g: m, case: 1, num: 1, hint: {en: "tall, high", hi: "ऊँचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-007
+    type: translate
+    sa: "पर्वतः वृक्षात् उन्नततरः अस्ति।"
+    en: ["The mountain is higher than the tree.", "The mountain is taller than the tree."]
+    hi: ["पहाड़ पेड़ से ऊँचा है।", "पहाड़ पेड़ से अधिक ऊँचा है।", "पहाड़ पेड़ से ज़्यादा ऊँचा है।", "पहाड़ वृक्ष से ऊँचा है।", "पहाड़ वृक्ष से अधिक ऊँचा है।", "पहाड़ वृक्ष से ज़्यादा ऊँचा है।", "पर्वत पेड़ से ऊँचा है।", "पर्वत पेड़ से अधिक ऊँचा है।", "पर्वत पेड़ से ज़्यादा ऊँचा है।", "पर्वत वृक्ष से ऊँचा है।", "पर्वत वृक्ष से अधिक ऊँचा है।", "पर्वत वृक्ष से ज़्यादा ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}
+      - {w: वृक्षात्, stem: vfkza, g: m, case: 5, num: 1, hint: {en: "from the tree", hi: "पेड़ से"}}
+      - {w: उन्नततरः, stem: unnatatara, g: m, case: 1, num: 1, hint: {en: "higher, taller", hi: "अधिक ऊँचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-008
+    type: translate
+    sa: "हिमालयः उन्नततमः पर्वतः अस्ति।"
+    en: ["The Himalaya is the highest mountain.", "The Himalaya is the tallest mountain."]
+    hi: ["हिमालय सबसे ऊँचा पहाड़ है।", "हिमालय सबसे ऊँचा पर्वत है।"]
+    word_order: free
+    words:
+      - {w: हिमालयः, stem: himAlaya, g: m, case: 1, num: 1, hint: {en: "the Himalaya", hi: "हिमालय"}}
+      - {w: उन्नततमः, stem: unnatatama, g: m, case: 1, num: 1, hint: {en: "highest, tallest", hi: "सबसे ऊँचा"}}
+      - {w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-009
+    type: translate
+    sa: "एषः मार्गः दीर्घतरः अस्ति।"
+    en: ["This road is longer.", "This way is longer.", "This path is longer."]
+    hi: ["यह रास्ता अधिक लंबा है।", "यह रास्ता अधिक लम्बा है।", "यह रास्ता ज़्यादा लंबा है।", "यह रास्ता ज़्यादा लम्बा है।", "यह रास्ता ज्यादा लंबा है।", "यह रास्ता ज्यादा लम्बा है।", "यह मार्ग अधिक लंबा है।", "यह मार्ग अधिक लम्बा है।", "यह मार्ग ज़्यादा लंबा है।", "यह मार्ग ज़्यादा लम्बा है।", "यह मार्ग ज्यादा लंबा है।", "यह मार्ग ज्यादा लम्बा है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+      - {w: दीर्घतरः, stem: dIrGatara, g: m, case: 1, num: 1, hint: {en: "longer", hi: "अधिक लंबा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-010
+    type: translate
+    sa: "एषः मार्गः ह्रस्वः अस्ति।"
+    en: ["This road is short.", "This way is short.", "This path is short."]
+    hi: ["यह रास्ता छोटा है।", "यह मार्ग छोटा है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+      - {w: ह्रस्वः, stem: hrasva, g: m, case: 1, num: 1, hint: {en: "short", hi: "छोटा (लंबाई में)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-011
+    type: translate
+    sa: "आम्रं कदलीफलात् मधुरतरम् अस्ति।"
+    en: ["The mango is sweeter than the banana.", "The mango is sweeter than a banana.", "The mango is sweeter than banana.", "A mango is sweeter than the banana.", "A mango is sweeter than a banana.", "A mango is sweeter than banana.", "Mango is sweeter than the banana.", "Mango is sweeter than a banana.", "Mango is sweeter than banana."]
+    hi: ["आम केले से मीठा है।", "आम केले से अधिक मीठा है।", "आम केले से ज़्यादा मीठा है।"]
+    word_order: free
+    words:
+      - {w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}
+      - {w: कदलीफलात्, stem: kadalIPala, g: n, case: 5, num: 1, hint: {en: "than a banana", hi: "केले से"}}
+      - {w: मधुरतरम्, stem: maDuratara, g: n, case: 1, num: 1, hint: {en: "sweeter", hi: "अधिक मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-012
+    type: translate
+    sa: "एतत् पुष्पं सुन्दरतरम् अस्ति।"
+    en: ["This flower is more beautiful.", "This flower is prettier."]
+    hi: ["यह फूल अधिक सुंदर है।", "यह फूल अधिक सुन्दर है।", "यह फूल ज़्यादा सुंदर है।", "यह फूल ज़्यादा सुन्दर है।", "यह फूल ज्यादा सुंदर है।", "यह फूल ज्यादा सुन्दर है।", "यह पुष्प अधिक सुंदर है।", "यह पुष्प अधिक सुन्दर है।", "यह पुष्प ज़्यादा सुंदर है।", "यह पुष्प ज़्यादा सुन्दर है।", "यह पुष्प ज्यादा सुंदर है।", "यह पुष्प ज्यादा सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
+      - {w: सुन्दरतरम्, stem: sundaratara, g: n, case: 1, num: 1, hint: {en: "more beautiful", hi: "अधिक सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-013
+    type: translate
+    sa: "रामः मम ज्येष्ठः भ्राता अस्ति।"
+    en: ["Rāma is my elder brother.", "Rāma is my older brother.", "Rāma is my eldest brother."]
+    hi: ["राम मेरा बड़ा भाई है।", "राम मेरे बड़े भाई हैं।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: ज्येष्ठः, stem: jyezWa, g: m, case: 1, num: 1, hint: {en: "elder, eldest", hi: "बड़ा (उम्र में)"}}
+      - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-014
+    type: translate
+    sa: "सीता मम कनिष्ठा भगिनी अस्ति।"
+    en: ["Sītā is my younger sister.", "Sītā is my youngest sister."]
+    hi: ["सीता मेरी छोटी बहन है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: कनिष्ठा, stem: kanizWA, g: f, case: 1, num: 1, hint: {en: "younger, youngest (woman)", hi: "छोटी (उम्र में)"}}
+      - {w: भगिनी, stem: BaginI, g: f, case: 1, num: 1, hint: {en: "sister", hi: "बहन"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-015
+    type: translate
+    sa: "गजः बलवान् अस्ति।"
+    en: ["The elephant is strong."]
+    hi: ["हाथी बलवान है।", "हाथी ताक़तवर है।", "हाथी ताकतवर है।"]
+    word_order: free
+    words:
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: बलवान्, exception: balavan, hint: {en: "strong", hi: "बलवान, ताक़तवर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-016
+    type: translate
+    sa: "सिंहः शशकात् बलवान् अस्ति।"
+    en: ["The lion is stronger than the hare.", "The lion is stronger than the rabbit."]
+    hi: ["सिंह खरगोश से बलवान है।", "सिंह खरगोश से अधिक बलवान है।", "सिंह खरगोश से ताक़तवर है।", "सिंह खरगोश से ताकतवर है।", "शेर खरगोश से बलवान है।", "शेर खरगोश से अधिक बलवान है।", "शेर खरगोश से ताक़तवर है।", "शेर खरगोश से ताकतवर है।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: शशकात्, stem: SaSaka, g: m, case: 5, num: 1, hint: {en: "than the hare, from the hare", hi: "खरगोश से"}}
+      - {w: बलवान्, exception: balavan, hint: {en: "strong", hi: "बलवान, ताक़तवर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-017
+    type: translate
+    sa: "सः कृशः किन्तु बलवान् अस्ति।"
+    en: ["He is thin but strong."]
+    hi: ["वह दुबला लेकिन बलवान है।", "वह दुबला लेकिन ताक़तवर है।", "वह दुबला लेकिन ताकतवर है।", "वह दुबला किंतु बलवान है।", "वह दुबला किंतु ताक़तवर है।", "वह दुबला किंतु ताकतवर है।", "वह दुबला पर बलवान है।", "वह दुबला पर ताक़तवर है।", "वह दुबला पर ताकतवर है।", "वह पतला लेकिन बलवान है।", "वह पतला लेकिन ताक़तवर है।", "वह पतला लेकिन ताकतवर है।", "वह पतला किंतु बलवान है।", "वह पतला किंतु ताक़तवर है।", "वह पतला किंतु ताकतवर है।", "वह पतला पर बलवान है।", "वह पतला पर ताक़तवर है।", "वह पतला पर ताकतवर है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कृशः, stem: kfSa, g: m, case: 1, num: 1, hint: {en: "thin", hi: "दुबला, पतला"}}
+      - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+      - {w: बलवान्, exception: balavan, hint: {en: "strong", hi: "बलवान, ताक़तवर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-018
+    type: translate
+    sa: "चन्द्रः सूर्यात् लघुः अस्ति।"
+    en: ["The moon is smaller than the sun."]
+    hi: ["चाँद सूरज से छोटा है।", "चाँद सूर्य से छोटा है।", "चंद्रमा सूरज से छोटा है।", "चंद्रमा सूर्य से छोटा है।", "चन्द्रमा सूरज से छोटा है।", "चन्द्रमा सूर्य से छोटा है।"]
+    word_order: free
+    words:
+      - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+      - {w: सूर्यात्, stem: sUrya, g: m, case: 5, num: 1, hint: {en: "than the sun, from the sun", hi: "सूर्य से"}}
+      - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-019
+    type: translate
+    sa: "विमानं रेलयानात् शीघ्रतरं गच्छति।"
+    en: ["The plane goes faster than the train.", "The plane goes faster than a train.", "The aeroplane goes faster than the train.", "The aeroplane goes faster than a train.", "The airplane goes faster than the train.", "The airplane goes faster than a train.", "A plane goes faster than the train.", "A plane goes faster than a train.", "A aeroplane goes faster than the train.", "A aeroplane goes faster than a train.", "A airplane goes faster than the train.", "A airplane goes faster than a train."]
+    hi: ["हवाई जहाज़ रेलगाड़ी से तेज़ जाता है।", "हवाई जहाज़ रेलगाड़ी से तेज़ चलता है।", "हवाई जहाज़ रेलगाड़ी से ज़्यादा तेज़ जाता है।", "हवाई जहाज़ रेलगाड़ी से ज़्यादा तेज़ चलता है।", "हवाई जहाज़ ट्रेन से तेज़ जाता है।", "हवाई जहाज़ ट्रेन से तेज़ चलता है।", "हवाई जहाज़ ट्रेन से ज़्यादा तेज़ जाता है।", "हवाई जहाज़ ट्रेन से ज़्यादा तेज़ चलता है।", "हवाई जहाज रेलगाड़ी से तेज़ जाता है।", "हवाई जहाज रेलगाड़ी से तेज़ चलता है।", "हवाई जहाज रेलगाड़ी से ज़्यादा तेज़ जाता है।", "हवाई जहाज रेलगाड़ी से ज़्यादा तेज़ चलता है।", "हवाई जहाज ट्रेन से तेज़ जाता है।", "हवाई जहाज ट्रेन से तेज़ चलता है।", "हवाई जहाज ट्रेन से ज़्यादा तेज़ जाता है।", "हवाई जहाज ट्रेन से ज़्यादा तेज़ चलता है।", "विमान रेलगाड़ी से तेज़ जाता है।", "विमान रेलगाड़ी से तेज़ चलता है।", "विमान रेलगाड़ी से ज़्यादा तेज़ जाता है।", "विमान रेलगाड़ी से ज़्यादा तेज़ चलता है।", "विमान ट्रेन से तेज़ जाता है।", "विमान ट्रेन से तेज़ चलता है।", "विमान ट्रेन से ज़्यादा तेज़ जाता है।", "विमान ट्रेन से ज़्यादा तेज़ चलता है।"]
+    word_order: free
+    words:
+      - {w: विमानम्, stem: vimAna, g: n, case: 1, num: 1, hint: {en: "aeroplane", hi: "हवाई जहाज़"}}
+      - {w: रेलयानात्, stem: relayAna, g: n, case: 5, num: 1, hint: {en: "than the train, from the train", hi: "रेलगाड़ी से"}}
+      - {w: शीघ्रतरम्, stem: SIGratara, g: n, case: 2, num: 1, hint: {en: "faster", hi: "अधिक तेज़"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-020
+    type: translate
+    sa: "उमायाः अपेक्षया लता उन्नता अस्ति।"
+    en: ["Compared with Umā, Latā is tall.", "Compared with Umā, Latā is taller.", "Compared with Umā Latā is tall.", "Compared with Umā Latā is taller.", "Compared to Umā, Latā is tall.", "Compared to Umā, Latā is taller.", "Compared to Umā Latā is tall.", "Compared to Umā Latā is taller.", "Latā is taller than Umā."]
+    hi: ["उमा की तुलना में लता लंबी है।", "उमा की तुलना में लता लम्बी है।", "उमा की अपेक्षा में लता लंबी है।", "उमा की अपेक्षा में लता लम्बी है।", "उमा की अपेक्षा लता लंबी है।"]
+    word_order: free
+    words:
+      - {w: उमायाः, stem: umA, g: f, case: 6, num: 1, hint: {en: "Umā's", hi: "उमा का"}}
+      - {w: अपेक्षया, stem: apekzA, g: f, case: 3, num: 1, hint: {en: "compared with", hi: "की तुलना में"}}
+      - {w: लता, stem: latA, g: f, case: 1, num: 1, hint: {en: "Latā (a name)", hi: "लता"}}
+      - {w: उन्नता, stem: unnatA, g: f, case: 1, num: 1, hint: {en: "tall, high", hi: "लंबी, ऊँची"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-021
+    type: translate
+    sa: "नगरस्य अपेक्षया ग्रामः शान्तः अस्ति।"
+    en: ["Compared with the city, the village is quiet.", "Compared with the city, the village is quieter.", "Compared with the city, the village is peaceful.", "Compared with the city the village is quiet.", "Compared with the city the village is quieter.", "Compared with the city the village is peaceful.", "Compared to the city, the village is quiet.", "Compared to the city, the village is quieter.", "Compared to the city, the village is peaceful.", "Compared to the city the village is quiet.", "Compared to the city the village is quieter.", "Compared to the city the village is peaceful.", "The village is quieter than the city."]
+    hi: ["नगर की तुलना में गाँव शांत है।", "नगर की तुलना में गाँव शान्त है।", "नगर की अपेक्षा गाँव शांत है।", "नगर की अपेक्षा गाँव शान्त है।", "शहर की तुलना में गाँव शांत है।", "शहर की तुलना में गाँव शान्त है।", "शहर की अपेक्षा गाँव शांत है।", "शहर की अपेक्षा गाँव शान्त है।"]
+    word_order: free
+    words:
+      - {w: नगरस्य, stem: nagara, g: n, case: 6, num: 1, hint: {en: "of the city", hi: "शहर का"}}
+      - {w: अपेक्षया, stem: apekzA, g: f, case: 3, num: 1, hint: {en: "compared with", hi: "की तुलना में"}}
+      - {w: ग्रामः, stem: grAma, g: m, case: 1, num: 1, hint: {en: "village", hi: "गाँव"}}
+      - {w: शान्तः, stem: SAnta, g: m, case: 1, num: 1, hint: {en: "peaceful, quiet", hi: "शांत"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-022
+    type: translate
+    sa: "सर्वेषु छात्रेषु अर्जुनः उत्तमः अस्ति।"
+    en: ["Among all the students, Arjuna is the best.", "Among all the students, Arjuna is best.", "Among all the students Arjuna is the best.", "Among all the students Arjuna is best.", "Of all the students, Arjuna is the best.", "Of all the students, Arjuna is best.", "Of all the students Arjuna is the best.", "Of all the students Arjuna is best.", "Arjuna is the best of all the students."]
+    hi: ["सब छात्रों में अर्जुन सबसे अच्छा है।", "सब छात्रों में अर्जुन उत्तम है।", "सब छात्रों में अर्जुन सर्वोत्तम है।", "सभी छात्रों में अर्जुन सबसे अच्छा है।", "सभी छात्रों में अर्जुन उत्तम है।", "सभी छात्रों में अर्जुन सर्वोत्तम है।"]
+    word_order: free
+    words:
+      - {w: सर्वेषु, stem: sarva, g: m, case: 7, num: 3, hint: {en: "among all", hi: "सब में"}}
+      - {w: छात्रेषु, stem: CAtra, g: m, case: 7, num: 3, hint: {en: "among the students", hi: "छात्रों में"}}
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-023
+    type: translate
+    sa: "संस्कृतं मम प्रियतमा भाषा अस्ति।"
+    en: ["Sanskrit is my favourite language.", "Sanskrit is my favorite language.", "Sanskrit is my dearest language."]
+    hi: ["संस्कृत मेरी सबसे प्रिय भाषा है।", "संस्कृत मेरी प्रियतम भाषा है।"]
+    word_order: free
+    words:
+      - {w: संस्कृतम्, stem: saMskfta, g: n, case: 1, num: 1, hint: {en: "Sanskrit", hi: "संस्कृत"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: प्रियतमा, stem: priyatamA, g: f, case: 1, num: 1, hint: {en: "dearest, favourite", hi: "सबसे प्रिय"}}
+      - {w: भाषा, stem: BAzA, g: f, case: 1, num: 1, hint: {en: "language", hi: "भाषा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-024
+    type: translate
+    sa: "सः सिंहः इव गर्जति।"
+    en: ["He roars like a lion.", "He is roaring like a lion."]
+    hi: ["वह सिंह की तरह गरजता है।", "वह सिंह की तरह दहाड़ता है।", "वह सिंह की तरह गरज रहा है।", "वह शेर की तरह गरजता है।", "वह शेर की तरह दहाड़ता है।", "वह शेर की तरह गरज रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+      - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars", hi: "गरजता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-025
+    type: translate
+    sa: "बालकः वायुः इव धावति।"
+    en: ["The boy runs like the wind.", "The boy is running like the wind."]
+    hi: ["लड़का हवा की तरह दौड़ता है।", "लड़का हवा की तरह दौड़ रहा है।", "लड़का वायु की तरह दौड़ता है।", "लड़का वायु की तरह दौड़ रहा है।", "बालक हवा की तरह दौड़ता है।", "बालक हवा की तरह दौड़ रहा है।", "बालक वायु की तरह दौड़ता है।", "बालक वायु की तरह दौड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+      - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs", hi: "दौड़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-026
+    type: translate
+    sa: "तस्याः मुखं चन्द्रः इव सुन्दरम् अस्ति।"
+    en: ["Her face is beautiful like the moon.", "Her face is as beautiful as the moon."]
+    hi: ["उसका मुख चाँद जैसा सुंदर है।", "उसका मुख चाँद जैसा सुन्दर है।", "उसका मुख चाँद की तरह सुंदर है।", "उसका मुख चाँद की तरह सुन्दर है।", "उसका मुख चंद्रमा जैसा सुंदर है।", "उसका मुख चंद्रमा जैसा सुन्दर है।", "उसका मुख चंद्रमा की तरह सुंदर है।", "उसका मुख चंद्रमा की तरह सुन्दर है।", "उसका चेहरा चाँद जैसा सुंदर है।", "उसका चेहरा चाँद जैसा सुन्दर है।", "उसका चेहरा चाँद की तरह सुंदर है।", "उसका चेहरा चाँद की तरह सुन्दर है।", "उसका चेहरा चंद्रमा जैसा सुंदर है।", "उसका चेहरा चंद्रमा जैसा सुन्दर है।", "उसका चेहरा चंद्रमा की तरह सुंदर है।", "उसका चेहरा चंद्रमा की तरह सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+      - {w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "face", hi: "मुख, चेहरा"}}
+      - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+      - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-027
+    type: translate
+    sa: "स्थूलः मार्जारः स्वपिति।"
+    en: ["The fat cat sleeps.", "The fat cat is sleeping."]
+    hi: ["मोटी बिल्ली सोती है।", "मोटी बिल्ली सो रही है।", "मोटा बिल्ला सो रहा है।"]
+    word_order: free
+    words:
+      - {w: स्थूलः, stem: sTUla, g: m, case: 1, num: 1, hint: {en: "fat, big", hi: "मोटा"}}
+      - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-028
+    type: translate
+    sa: "शुनकः मार्जारात् स्थूलः अस्ति।"
+    en: ["The dog is fatter than the cat.", "The dog is bigger than the cat."]
+    hi: ["कुत्ता बिल्ली से मोटा है।"]
+    word_order: free
+    words:
+      - {w: शुनकः, stem: Sunaka, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}
+      - {w: मार्जारात्, stem: mArjAra, g: m, case: 5, num: 1, hint: {en: "than the cat, from the cat", hi: "बिल्ली से"}}
+      - {w: स्थूलः, stem: sTUla, g: m, case: 1, num: 1, hint: {en: "fat, big", hi: "मोटा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-029
+    type: translate
+    sa: "सिंहः गजात् लघुः अस्ति।"
+    en: ["The lion is smaller than the elephant.", "The lion is smaller than an elephant.", "A lion is smaller than the elephant.", "A lion is smaller than an elephant."]
+    hi: ["सिंह हाथी से छोटा है।", "शेर हाथी से छोटा है।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: गजात्, stem: gaja, g: m, case: 5, num: 1, hint: {en: "than the elephant, from the elephant", hi: "हाथी से"}}
+      - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u27-030
+    type: translate
+    sa: "अहं सिंहः इव गर्जामि।"
+    en: ["I roar like a lion.", "I am roaring like a lion."]
+    hi: ["मैं सिंह की तरह गरजता हूँ।", "मैं सिंह की तरह गरजती हूँ।", "मैं सिंह की तरह दहाड़ता हूँ।", "मैं सिंह की तरह दहाड़ती हूँ।", "मैं शेर की तरह गरजता हूँ।", "मैं शेर की तरह गरजती हूँ।", "मैं शेर की तरह दहाड़ता हूँ।", "मैं शेर की तरह दहाड़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+      - {w: गर्जामि, dhatu: "01.0258", lakara: lat, person: 1, num: 1, hint: {en: "I roar", hi: "गरजता हूँ, गरजती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Who is the strongest?", hi: "सबसे बलवान कौन?"}
+  lines:
+    - who: ravi
+      sa: "हिमालयः उन्नततमः पर्वतः अस्ति।"
+      en: "The Himalaya is the highest mountain."
+      hi: "हिमालय सबसे ऊँचा पर्वत है।"
+      words:
+        - {w: हिमालयः, stem: himAlaya, g: m, case: 1, num: 1, hint: {en: "the Himalaya", hi: "हिमालय"}}
+        - {w: उन्नततमः, stem: unnatatama, g: m, case: 1, num: 1, hint: {en: "highest, tallest", hi: "सबसे ऊँचा"}}
+        - {w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "आम्। अत्र वायुः शीतलः अस्ति। ग्रामः शान्तः अस्ति।"
+      en: "Yes. The wind is cold here. The village is quiet."
+      hi: "हाँ। यहाँ हवा ठंडी है। गाँव शांत है।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+        - {w: शीतलः, stem: SItala, g: m, case: 1, num: 1, hint: {en: "cool, cold", hi: "ठंडा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: ग्रामः, stem: grAma, g: m, case: 1, num: 1, hint: {en: "village", hi: "गाँव"}}
+        - {w: शान्तः, stem: SAnta, g: m, case: 1, num: 1, hint: {en: "peaceful, quiet", hi: "शांत"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: ravi
+      sa: "पश्यतु! तत्र अश्वः अस्ति। सः बलवान् अस्ति।"
+      en: "Look! There is a horse there. He is strong."
+      hi: "देखिए! वहाँ घोड़ा है। वह ताक़तवर है।"
+      words:
+        - {w: पश्यतु, dhatu: "01.1143", lakara: lot, person: 3, num: 1, hint: {en: "please look", hi: "देखिए"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: बलवान्, exception: balavan, hint: {en: "strong", hi: "बलवान, ताक़तवर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "गजः अश्वात् बलवान् अस्ति।"
+      en: "An elephant is stronger than a horse."
+      hi: "हाथी घोड़े से ताक़तवर है।"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: अश्वात्, stem: aSva, g: m, case: 5, num: 1, hint: {en: "than the horse, from the horse", hi: "घोड़े से"}}
+        - {w: बलवान्, exception: balavan, hint: {en: "strong", hi: "बलवान, ताक़तवर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "अहं गजात् बलवान् अस्मि! अहं सिंहः इव गर्जामि!"
+      en: "I am stronger than an elephant! I roar like a lion!"
+      hi: "मैं हाथी से ताक़तवर हूँ! मैं सिंह की तरह गरजता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गजात्, stem: gaja, g: m, case: 5, num: 1, hint: {en: "than the elephant, from the elephant", hi: "हाथी से"}}
+        - {w: बलवान्, exception: balavan, hint: {en: "strong", hi: "बलवान, ताक़तवर"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+        - {w: गर्जामि, dhatu: "01.0258", lakara: lat, person: 1, num: 1, hint: {en: "I roar", hi: "गरजता हूँ, गरजती हूँ"}}
+    - who: ravi
+      sa: "पृष्ठतः मार्जारः आगच्छति, शुक!"
+      en: "A cat is coming behind you, Shuka!"
+      hi: "पीछे से बिल्ली आ रही है, शुक!"
+      words:
+        - {w: पृष्ठतः, ind: true, hint: {en: "behind", hi: "पीछे"}}
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+    - who: shuka
+      sa: "मार्जारः? अहं वायुः इव गच्छामि!"
+      en: "A cat? I'm off like the wind!"
+      hi: "बिल्ली? मैं हवा की तरह चला!"
+      words:
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+        - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+  questions:
+    - q: {en: "How is the village?", hi: "गाँव कैसा है?"}
+      options: [{en: "Hot", hi: "गरम"}, {en: "Quiet", hi: "शांत"}, {en: "Full of people", hi: "लोगों से भरा"}]
+      answer: 1
+    - q: {en: "What does Latā say about the elephant?", hi: "लता हाथी के बारे में क्या कहती है?"}
+      options: [{en: "It is stronger than a horse", hi: "वह घोड़े से ताक़तवर है"}, {en: "It is smaller than a horse", hi: "वह घोड़े से छोटा है"}, {en: "It is asleep", hi: "वह सो रहा है"}]
+      answer: 0
+    - q: {en: "What scares Shuka?", hi: "शुक किससे डरता है?"}
+      options: [{en: "An elephant", hi: "हाथी से"}, {en: "A lion", hi: "सिंह से"}, {en: "A cat", hi: "बिल्ली से"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "जननी जन्मभूमिः च स्वर्गात् अपि गरीयसी।"
+  source:
+    en: "An old saying, printed in some editions of the Rāmāyaṇa but not found in its oldest manuscripts; on Nepal's coat of arms"
+    hi: "पुरानी सूक्ति, जो रामायण के कुछ छपे संस्करणों में है पर सबसे पुरानी पांडुलिपियों में नहीं; नेपाल के राजचिह्न पर अंकित"
+  en: "Mother and motherland are greater even than heaven."
+  hi: "माता और जन्मभूमि स्वर्ग से भी बढ़कर हैं।"
+  words:
+    - {w: जननी, stem: jananI, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माता"}}
+    - {w: जन्मभूमिः, stem: janmaBUmi, g: f, case: 1, num: 1, hint: {en: "motherland, birthplace", hi: "जन्मभूमि"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: स्वर्गात्, stem: svarga, g: m, case: 5, num: 1, hint: {en: "than heaven", hi: "स्वर्ग से"}}
+    - {w: अपि, ind: true, hint: {en: "even", hi: "भी"}}
+    - {w: गरीयसी, stem: garIyasI, g: f, case: 1, num: 1, hint: {en: "greater", hi: "बढ़कर, अधिक महान"}}

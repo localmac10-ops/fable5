@@ -14,8 +14,18 @@ const L = {
     num: ['', 'singular', 'dual', 'plural'],
     person: ['', '1st person (I/we)', '2nd person (you)', '3rd person (he/she/it/they)'],
     lakara: { lat: 'present', lrt: 'future', lot: 'imperative', lan: 'past', vidhilin: 'optative (should)' } as Record<string, string>,
-    krt: { tumun: 'infinitive (to do)', ktvA: 'absolutive (having done)' },
-    krtRole: { tumun: 'what is wanted, possible, or the purpose', ktvA: 'the action that comes first' },
+    krt: {
+      tumun: 'infinitive (to do)', ktvA: 'absolutive (having done)', kta: 'past passive participle (done)',
+      ktavatu: 'past active participle (has done)', Satf: 'present participle (doing)', tavya: 'gerundive (to be done)',
+      anIyar: 'gerundive (to be done)',
+    },
+    krtRole: {
+      tumun: 'what is wanted, possible, or the purpose', ktvA: 'the action that comes first', kta: 'agrees with what was done',
+      ktavatu: 'agrees with the one who did it', Satf: 'agrees with the one doing it at that time', tavya: 'agrees with what must be done',
+      anIyar: 'agrees with what must be done',
+    },
+    passive: 'passive',
+    passiveRole: 'the verb agrees with what is done, not with the doer',
     ind: 'indeclinable (never changes)',
     fixed: 'fixed form',
     verbRole: 'the verb agrees with its doer',
@@ -30,8 +40,17 @@ const L = {
     num: ['', 'एकवचन', 'द्विवचन', 'बहुवचन'],
     person: ['', 'उत्तम पुरुष (मैं/हम)', 'मध्यम पुरुष (तुम)', 'प्रथम पुरुष (वह/वे)'],
     lakara: { lat: 'लट् (वर्तमान)', lrt: 'लृट् (भविष्य)', lot: 'लोट् (आज्ञा)', lan: 'लङ् (भूत)', vidhilin: 'विधिलिङ् (चाहिए)' } as Record<string, string>,
-    krt: { tumun: 'तुमुन् (करने के लिए)', ktvA: 'क्त्वा/ल्यप् (करके)' },
-    krtRole: { tumun: 'जो करना चाहें या कर सकें, या जिसके लिए', ktvA: 'पहले होने वाला काम' },
+    krt: {
+      tumun: 'तुमुन् (करने के लिए)', ktvA: 'क्त्वा/ल्यप् (करके)', kta: 'क्त (किया हुआ)', ktavatu: 'क्तवतु (किया)',
+      Satf: 'शतृ (करता हुआ)', tavya: 'तव्यत् (करना है)', anIyar: 'अनीयर् (करने योग्य)',
+    },
+    krtRole: {
+      tumun: 'जो करना चाहें या कर सकें, या जिसके लिए', ktvA: 'पहले होने वाला काम', kta: 'जो किया गया, उसके अनुसार बदलता है',
+      ktavatu: 'जिसने किया, उसके अनुसार बदलता है', Satf: 'जो उस समय कर रहा है, उसके अनुसार बदलता है',
+      tavya: 'जो करना है, उसके अनुसार बदलता है', anIyar: 'जो करना है, उसके अनुसार बदलता है',
+    },
+    passive: 'कर्मवाच्य',
+    passiveRole: 'क्रिया कर्ता के नहीं, कर्म के अनुसार बदलती है',
     ind: 'अव्यय (अपरिवर्तनीय)',
     fixed: 'नियत रूप',
     verbRole: 'क्रिया अपने कर्ता के अनुसार बदलती है',
@@ -47,9 +66,12 @@ export function grammar(word: Word, lang: Lang): string {
   const t = L[lang];
   if (word.ind) return t.ind;
   if (word.exception) return t.fixed;
-  if (word.krt) return t.krt[word.krt];
+  if (word.krt) {
+    const parts = word.g && word.case && word.num ? [t.g[word.g], t.case[word.case], t.num[word.num]] : [];
+    return [t.krt[word.krt], ...parts].join(', ');
+  }
   if (word.dhatu && word.lakara && word.person && word.num) {
-    return [t.lakara[word.lakara] ?? word.lakara, t.person[word.person], t.num[word.num]].join(', ');
+    return [t.lakara[word.lakara] ?? word.lakara, ...(word.passive ? [t.passive] : []), t.person[word.person], t.num[word.num]].join(', ');
   }
   if (word.g && word.case && word.num) {
     // अस्मद् / युष्मद् (I, you) have no grammatical gender: मम is "my" for anyone.
@@ -67,7 +89,7 @@ export function role(word: Word, lang: Lang): string {
   const t = L[lang];
   if (word.ind) return t.indRole;
   if (word.krt) return t.krtRole[word.krt];
-  if (word.dhatu && word.lakara) return t.verbRole;
+  if (word.dhatu && word.lakara) return word.passive ? t.passiveRole : t.verbRole;
   if (word.case) return t.role[word.case] ?? '';
   return '';
 }

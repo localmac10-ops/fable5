@@ -24,7 +24,7 @@
 **Title:** I made a free, nonprofit Sanskrit course (adults + kids, English/Hindi). Looking for reviewers.
 
 > Namaste r/sanskrit! I've been building **Shuka**, a free app with no ads and no accounts for learning Sanskrit in small daily steps:
-> - a Devanagari script course, *Sanskrit for Everyone* (20 units, through most of the cases, the past and future, and a first Pañcatantra tale), and a picture course for kids
+> - a Devanagari script course, *Sanskrit for Everyone* (30 units, through most of the cases, the past, the future and the passive, and two Pañcatantra tales), and a picture course for kids
 > - answer checking that accepts free word order and every correct alternative, plus a "Why?" button that explains each word's case/number or tense/person
 > - every form checked against Pāṇinian grammar with vidyut-prakriya; vocabulary ranked by DCS frequency
 >

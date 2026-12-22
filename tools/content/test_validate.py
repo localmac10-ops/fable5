@@ -89,6 +89,19 @@ class ValidatorTest(unittest.TestCase):
         self.assertEqual(len(self.word(w="गमितुम्", dhatu="01.1137", krt="tumun")), 1)
         self.assertIn("पठित्वा", self.v.distractors({"w": "पठितुम्", "dhatu": "01.0381", "krt": "tumun"}))
 
+    def test_participles_and_passive(self):
+        have_gone = {"dhatu": "01.1137", "krt": "ktavatu", "case": 1, "num": 1}
+        self.assertEqual(self.word(w="गतवान्", g="m", **have_gone), [])
+        self.assertEqual(self.word(w="गतवती", g="f", **have_gone), [])
+        self.assertEqual(self.word(w="गच्छन्", dhatu="01.1137", krt="Satf", g="m", case=1, num=1), [])
+        self.assertEqual(self.word(w="कर्तव्यम्", dhatu="08.0010", krt="tavya", g="n", case=1, num=1), [])
+        self.assertEqual(self.word(w="पठ्यते", dhatu="01.0381", lakara="lat", person=3, num=1, passive=True), [])
+        self.assertEqual(len(self.word(w="गतवती", g="m", **have_gone)), 1)
+        self.assertIn("गतवती", self.v.distractors({"w": "गतवान्", "g": "m", **have_gone}))
+
+    def test_passive_needs_the_passive_flag(self):
+        self.assertEqual(len(self.word(w="पठ्यते", dhatu="01.0381", lakara="lat", person=3, num=1)), 1)
+
     def test_feminine_adjective(self):
         self.assertEqual(self.word(w="नूतना", stem="nUtanA", g="f", case=1, num=1), [])
 
