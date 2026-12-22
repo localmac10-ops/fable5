@@ -67,7 +67,6 @@ export default function Onboarding() {
   const last = at === steps.length - 1 && who !== null;
   return (
     <Page
-      edges={['top', 'left', 'right', 'bottom']}
       header={
         <View style={st.top}>
           {at > 0 || canExit ? <IconButton icon="arrow-left" label={t.back} onPress={back} /> : <View style={st.side} />}

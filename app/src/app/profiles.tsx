@@ -69,6 +69,7 @@ function ProfileList() {
                   accessibilityRole="button"
                   accessibilityLabel={`${p.name}, ${kindLabel}${active ? `, ${t.active}` : ''}`}
                   accessibilityState={{ selected: active }}
+                  aria-selected={active}
                   onPress={() => choose(p)}
                   style={({ pressed }) => [s.card, active && s.cardActive, pressed && { opacity: 0.7 }]}>
                   <Avatar emoji={p.avatar} size={56} bg={p.kind === 'kid' ? colors.marigoldLight : colors.primaryLight} />

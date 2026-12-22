@@ -224,6 +224,7 @@ function UnitCard({
         accessibilityRole="button"
         accessibilityLabel={`${place}. ${title}. ${up?.testedOut ? t.testedOut : t.unitDone}`}
         accessibilityState={{ expanded: false }}
+        aria-expanded={false}
         onPress={() => setOpen(true)}
         onLayout={onLayout}
         style={({ pressed }) => [st.card, st.folded, pressed && { backgroundColor: colors.primaryLight }]}>
@@ -279,7 +280,7 @@ function UnitCard({
                   onPress={() => (state === 'locked' ? onLockedLevel() : openSession({ kind: 'level', unit: unit.unit, level: k }))}
                   style={({ pressed }) => [st.step, pressed && { opacity: 0.6 }]}>
                   <View style={[st.link, { left: 0, right: '50%' }, state !== 'locked' && st.linkDone, k === 0 && st.noLink]} />
-                  <View style={[st.link, { left: '50%', right: 0 }, state === 'done' && st.linkDone, k === count - 1 && st.noLink]} />
+                  <View style={[st.link, { left: '50%', right: -1 }, state === 'done' && st.linkDone, k === count - 1 && st.noLink]} />
                   <View style={[st.dot, state === 'done' && st.dotDone, state === 'current' && st.dotCurrent]}>
                     {state === 'done' ? (
                       <Icon name="check" size={18} color={colors.bg} stroke={3} />

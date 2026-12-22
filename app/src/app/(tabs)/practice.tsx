@@ -25,7 +25,7 @@ export default function Practice() {
   const canReview = started.length > 0;
 
   return (
-    <Page header={<StatsBar />}>
+    <Page tab header={<StatsBar />}>
       <View style={{ gap: 4 }}>
         <H>{t.practiceTitle}</H>
         <Muted>{t.practiceSub}</Muted>

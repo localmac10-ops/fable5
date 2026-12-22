@@ -14,7 +14,7 @@ import {
   type TextStyle,
   type ViewStyle,
 } from 'react-native';
-import { SafeAreaView, type Edge } from 'react-native-safe-area-context';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Shuka } from '@/components/art';
 import { colors, font, Icon, type IconName, leading, Mark, radius, size, T, width } from '@/components/ui';
@@ -28,7 +28,7 @@ export function Page({
   footer,
   scrollRef,
   onScroll,
-  edges = ['top', 'left', 'right'],
+  tab,
   contentStyle,
 }: {
   children: ReactNode;
@@ -38,11 +38,12 @@ export function Page({
   scrollRef?: Ref<ScrollViewInstance>;
   /** The scroll offset, at most ten times a second. */
   onScroll?(y: number): void;
-  edges?: Edge[];
+  /** A page inside the tabs: the tab bar already keeps clear of the phone's own bar. */
+  tab?: boolean;
   contentStyle?: StyleProp<ViewStyle>;
 }) {
   return (
-    <SafeAreaView edges={edges} style={s.fill}>
+    <SafeAreaView edges={tab ? ['top', 'left', 'right'] : undefined} style={s.fill}>
       {header}
       <ScrollView
         ref={scrollRef}
@@ -149,6 +150,7 @@ export function OptionCard({
       accessibilityRole="button"
       accessibilityLabel={a11y ?? (sub ? `${title}. ${sub}` : title)}
       accessibilityState={{ selected: !!selected }}
+      aria-selected={!!selected}
       aria-pressed={selected === undefined ? undefined : selected}
       onPress={onPress}
       style={({ pressed }) => [s.option, (selected || pressed) && s.optionSelected, style]}>

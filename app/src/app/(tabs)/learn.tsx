@@ -29,7 +29,7 @@ export default function Learn() {
   };
 
   return (
-    <Page header={<StatsBar onCourse={() => setPicker(true)} maxWidth={width.path} />} scrollRef={scrollRef} onScroll={(y) => setScrollY(Math.round(y / 300) * 300)} contentStyle={{ maxWidth: width.path }}>
+    <Page tab header={<StatsBar onCourse={() => setPicker(true)} maxWidth={width.path} />} scrollRef={scrollRef} onScroll={(y) => setScrollY(Math.round(y / 300) * 300)} contentStyle={{ maxWidth: width.path }}>
       <CoursePath key={course} course={course} progress={progress} lang={profile.lang} t={t} scrollRef={scrollRef} scrollY={scrollY} />
 
       <Sheet visible={picker} onClose={() => setPicker(false)} closeLabel={t.close}>

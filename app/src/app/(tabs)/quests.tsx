@@ -24,7 +24,7 @@ export default function Quests() {
   const earned = badges.filter((b) => progress.badges[b.id] !== undefined).length;
 
   return (
-    <Page header={<StatsBar />}>
+    <Page tab header={<StatsBar />}>
       <View style={{ gap: 2 }}>
         <H>{t.questsTitle}</H>
         <Muted>{t.questsSub}</Muted>

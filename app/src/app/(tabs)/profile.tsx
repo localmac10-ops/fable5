@@ -27,7 +27,7 @@ export default function ProfileTab() {
   const buy = () => setNote(buyFreeze() ? t.freezeBought : full ? t.freezeMax : fmt(t.freezeNeed, { c: FREEZE_COST }));
 
   return (
-    <Page>
+    <Page tab>
       <View style={s.head}>
         <View style={s.avatar}>
           <Pic of={profile.avatar} size={52} />

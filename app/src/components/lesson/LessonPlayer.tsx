@@ -264,7 +264,9 @@ function Sheet({ children, onDismiss, label, dismissLabel }: { children: ReactNo
   return (
     <View style={s.overlay} aria-modal accessibilityViewIsModal accessibilityLabel={label}>
       <Pressable style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={dismissLabel} onPress={onDismiss} />
-      <View style={s.sheet}>{children}</View>
+      <SafeAreaView edges={['bottom']} style={s.sheet}>
+        {children}
+      </SafeAreaView>
     </View>
   );
 }
@@ -286,7 +288,6 @@ const s = StyleSheet.create({
     borderTopLeftRadius: radius.lg,
     borderTopRightRadius: radius.lg,
     padding: 20,
-    paddingBottom: 32,
     gap: 12,
     maxWidth: 560,
     width: '100%',
