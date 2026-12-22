@@ -1,0 +1,601 @@
+unit: adult-u22
+course: adult
+section: 3
+order: 2
+title: {en: "Who does what?", hi: "कौन क्या करता है?"}
+goal:
+  en: "Talk about people's work: farmers, potters, sculptors, singers, drivers."
+  hi: "लोगों के काम के बारे में बात करें: किसान, कुम्हार, मूर्तिकार, गायक, चालक।"
+tip:
+  en: "Many names of jobs come straight from the verb: गायति 'sings' gives गायकः 'singer', लिखति 'writes' gives लेखकः 'writer', पचति 'cooks' gives पाचकः 'cook'. A woman singer is गायिका. To say what someone makes, use रचयति 'creates' or करोति 'makes'."
+  hi: "काम के बहुत से नाम सीधे क्रिया से बनते हैं: गायति 'गाता है' से गायकः 'गायक', लिखति से लेखकः 'लेखक', पचति से पाचकः 'रसोइया'। स्त्री हो तो गायिका। कोई क्या बनाता है, यह कहने के लिए रचयति 'रचता है' या करोति 'करता है, बनाता है'।"
+items:
+  - id: adult-u22-001
+    type: picture_choice
+    picture: "👨‍🌾"
+    sa: "कृषकः"
+    en: ["a farmer", "the farmer", "farmer"]
+    hi: ["किसान", "कृषक"]
+    words:
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-002
+    type: picture_choice
+    picture: "🏺"
+    sa: "घटः"
+    en: ["a pot", "the pot", "pot", "a water pot", "the water pot", "water pot"]
+    hi: ["घड़ा", "घट", "मटका"]
+    words:
+      - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot", hi: "घड़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-003
+    type: picture_choice
+    picture: "🪨"
+    sa: "शिला"
+    en: ["a stone", "a rock", "the stone", "the rock", "stone", "rock"]
+    hi: ["पत्थर", "शिला", "चट्टान"]
+    words:
+      - {w: शिला, stem: SilA, g: f, case: 1, num: 1, hint: {en: "stone, rock", hi: "पत्थर, शिला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-004
+    type: translate
+    sa: "कृषकः क्षेत्रे अस्ति।"
+    en: ["The farmer is in the field."]
+    hi: ["किसान खेत में है।", "कृषक खेत में है।"]
+    word_order: free
+    words:
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+      - {w: क्षेत्रे, stem: kzetra, g: n, case: 7, num: 1, hint: {en: "in the field", hi: "खेत में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-005
+    type: translate
+    sa: "कृषकः क्षेत्रं कर्षति।"
+    en: ["The farmer ploughs the field.", "The farmer plows the field.", "The farmer is ploughing the field.", "The farmer is plowing the field."]
+    hi: ["किसान खेत जोतता है।", "किसान खेत जोत रहा है।", "कृषक खेत जोतता है।", "कृषक खेत जोत रहा है।"]
+    word_order: free
+    words:
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+      - {w: क्षेत्रम्, stem: kzetra, g: n, case: 2, num: 1, hint: {en: "field (object)", hi: "खेत (कर्म)"}}
+      - {w: कर्षति, dhatu: "01.1145", lakara: lat, person: 3, num: 1, hint: {en: "ploughs", hi: "जोतता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-006
+    type: translate
+    sa: "कृषकः बीजानि वपति।"
+    en: ["The farmer sows seeds.", "The farmer sows the seeds.", "The farmer is sowing seeds.", "The farmer is sowing the seeds.", "The farmer plants seeds.", "The farmer plants the seeds."]
+    hi: ["किसान बीज बोता है।", "किसान बीज बो रहा है।", "कृषक बीज बोता है।", "कृषक बीज बो रहा है।"]
+    word_order: free
+    words:
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+      - {w: बीजानि, stem: bIja, g: n, case: 2, num: 3, hint: {en: "seeds (object)", hi: "बीज (कर्म)"}}
+      - {w: वपति, dhatu: "01.1158", lakara: lat, person: 3, num: 1, hint: {en: "sows", hi: "बोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-007
+    type: translate
+    sa: "शिल्पी शिलां पश्यति।"
+    en: ["The sculptor looks at the stone.", "The sculptor looks at the rock.", "The sculptor is looking at the stone.", "The sculptor is looking at the rock.", "The sculptor sees the stone.", "The sculptor sees the rock.", "The craftsman looks at the stone.", "The craftsman looks at the rock.", "The craftsman is looking at the stone.", "The craftsman is looking at the rock.", "The craftsman sees the stone.", "The craftsman sees the rock."]
+    hi: ["शिल्पी पत्थर देखता है।", "शिल्पी पत्थर को देखता है।", "शिल्पी पत्थर देख रहा है।", "शिल्पी शिला देखता है।", "शिल्पी शिला को देखता है।", "शिल्पी शिला देख रहा है।", "मूर्तिकार पत्थर देखता है।", "मूर्तिकार पत्थर को देखता है।", "मूर्तिकार पत्थर देख रहा है।", "मूर्तिकार शिला देखता है।", "मूर्तिकार शिला को देखता है।", "मूर्तिकार शिला देख रहा है।"]
+    word_order: free
+    words:
+      - {w: शिल्पी, stem: Silpin, g: m, case: 1, num: 1, hint: {en: "sculptor, craftsman", hi: "शिल्पी, मूर्तिकार"}}
+      - {w: शिलाम्, stem: SilA, g: f, case: 2, num: 1, hint: {en: "stone (object)", hi: "पत्थर (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-008
+    type: translate
+    sa: "शिल्पी मूर्तिं रचयति।"
+    en: ["The sculptor makes a statue.", "The sculptor makes a image.", "The sculptor makes the statue.", "The sculptor makes the image.", "The sculptor is making a statue.", "The sculptor is making a image.", "The sculptor is making the statue.", "The sculptor is making the image.", "The sculptor creates a statue.", "The sculptor creates a image.", "The sculptor creates the statue.", "The sculptor creates the image.", "The craftsman makes a statue.", "The craftsman makes a image.", "The craftsman makes the statue.", "The craftsman makes the image.", "The craftsman is making a statue.", "The craftsman is making a image.", "The craftsman is making the statue.", "The craftsman is making the image.", "The craftsman creates a statue.", "The craftsman creates a image.", "The craftsman creates the statue.", "The craftsman creates the image."]
+    hi: ["शिल्पी मूर्ति बनाता है।", "शिल्पी मूर्ति रचता है।", "शिल्पी मूर्ति बना रहा है।", "मूर्तिकार मूर्ति बनाता है।", "मूर्तिकार मूर्ति रचता है।", "मूर्तिकार मूर्ति बना रहा है।"]
+    word_order: free
+    words:
+      - {w: शिल्पी, stem: Silpin, g: m, case: 1, num: 1, hint: {en: "sculptor, craftsman", hi: "शिल्पी, मूर्तिकार"}}
+      - {w: मूर्तिम्, stem: mUrti, g: f, case: 2, num: 1, hint: {en: "statue, image (object)", hi: "मूर्ति (कर्म)"}}
+      - {w: रचयति, dhatu: "10.0403", lakara: lat, person: 3, num: 1, hint: {en: "makes, creates", hi: "रचता है, बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-009
+    type: translate
+    sa: "कुम्भकारः घटं करोति।"
+    en: ["The potter makes a pot.", "The potter makes the pot.", "The potter is making a pot.", "The potter is making the pot."]
+    hi: ["कुम्हार घड़ा बनाता है।", "कुम्हार घड़ा बना रहा है।", "कुम्हार मटका बनाता है।", "कुम्हार मटका बना रहा है।"]
+    word_order: free
+    words:
+      - {w: कुम्भकारः, stem: kumBakAra, g: m, case: 1, num: 1, hint: {en: "potter", hi: "कुम्हार"}}
+      - {w: घटम्, stem: Gawa, g: m, case: 2, num: 1, hint: {en: "pot (object)", hi: "घड़ा (कर्म)"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-010
+    type: translate
+    sa: "सौचिकः वस्त्राणि सीव्यति।"
+    en: ["The tailor sews clothes.", "The tailor sews the clothes.", "The tailor is sewing clothes.", "The tailor is sewing the clothes."]
+    hi: ["दर्ज़ी कपड़े सिलता है।", "दर्ज़ी कपड़े सिल रहा है।", "दर्ज़ी कपड़े सीता है।", "दर्ज़ी वस्त्र सिलता है।", "दर्ज़ी वस्त्र सिल रहा है।", "दर्ज़ी वस्त्र सीता है।", "दर्जी कपड़े सिलता है।", "दर्जी कपड़े सिल रहा है।", "दर्जी कपड़े सीता है।", "दर्जी वस्त्र सिलता है।", "दर्जी वस्त्र सिल रहा है।", "दर्जी वस्त्र सीता है।"]
+    word_order: free
+    words:
+      - {w: सौचिकः, stem: sOcika, g: m, case: 1, num: 1, hint: {en: "tailor", hi: "दर्ज़ी"}}
+      - {w: वस्त्राणि, stem: vastra, g: n, case: 2, num: 3, hint: {en: "clothes (object)", hi: "कपड़े (कर्म)"}}
+      - {w: सीव्यति, dhatu: "04.0002", lakara: lat, person: 3, num: 1, hint: {en: "sews", hi: "सिलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-011
+    type: translate
+    sa: "गायकः गीतं गायति।"
+    en: ["The singer sings a song.", "The singer sings the song.", "The singer is singing a song.", "The singer is singing the song."]
+    hi: ["गायक गीत गाता है।", "गायक गीत गा रहा है।", "गायक गाना गाता है।", "गायक गाना गा रहा है।"]
+    word_order: free
+    words:
+      - {w: गायकः, stem: gAyaka, g: m, case: 1, num: 1, hint: {en: "singer (man)", hi: "गायक"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-012
+    type: translate
+    sa: "गायिका मधुरं गायति।"
+    en: ["The singer sings sweetly.", "The singer is singing sweetly."]
+    hi: ["गायिका मधुर गाती है।", "गायिका मधुर गा रही है।", "गायिका मीठा गाती है।", "गायिका मीठा गा रही है।"]
+    word_order: free
+    words:
+      - {w: गायिका, stem: gAyikA, g: f, case: 1, num: 1, hint: {en: "singer (woman)", hi: "गायिका"}}
+      - {w: मधुरम्, stem: maDura, g: n, case: 2, num: 1, hint: {en: "sweet (with the object)", hi: "मीठा (कर्म के साथ)"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-013
+    type: translate
+    sa: "लेखकः ग्रन्थं लिखति।"
+    en: ["The writer writes a book.", "The writer writes the book.", "The writer is writing a book.", "The writer is writing the book."]
+    hi: ["लेखक ग्रंथ लिखता है।", "लेखक ग्रंथ लिख रहा है।", "लेखक पुस्तक लिखता है।", "लेखक पुस्तक लिख रहा है।", "लेखक किताब लिखता है।", "लेखक किताब लिख रहा है।"]
+    word_order: free
+    words:
+      - {w: लेखकः, stem: leKaka, g: m, case: 1, num: 1, hint: {en: "writer", hi: "लेखक"}}
+      - {w: ग्रन्थम्, stem: granTa, g: m, case: 2, num: 1, hint: {en: "book (object)", hi: "ग्रंथ (कर्म)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-014
+    type: translate
+    sa: "चित्रकारः चित्रं रचयति।"
+    en: ["The painter makes a picture.", "The painter makes a painting.", "The painter makes the picture.", "The painter makes the painting.", "The painter is making a picture.", "The painter is making a painting.", "The painter is making the picture.", "The painter is making the painting.", "The painter paints a picture.", "The painter paints a painting.", "The painter paints the picture.", "The painter paints the painting.", "The painter is painting a picture.", "The painter is painting a painting.", "The painter is painting the picture.", "The painter is painting the painting.", "The painter creates a picture.", "The painter creates a painting.", "The painter creates the picture.", "The painter creates the painting."]
+    hi: ["चित्रकार चित्र बनाता है।", "चित्रकार चित्र बना रहा है।", "चित्रकार चित्र रचता है।", "चित्रकार तस्वीर बनाता है।", "चित्रकार तस्वीर बना रहा है।", "चित्रकार तस्वीर रचता है।"]
+    word_order: free
+    words:
+      - {w: चित्रकारः, stem: citrakAra, g: m, case: 1, num: 1, hint: {en: "painter", hi: "चित्रकार"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 2, num: 1, hint: {en: "picture (object)", hi: "चित्र, तस्वीर (कर्म)"}}
+      - {w: रचयति, dhatu: "10.0403", lakara: lat, person: 3, num: 1, hint: {en: "makes, creates", hi: "रचता है, बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-015
+    type: translate
+    sa: "पाचकः भोजनं पचति।"
+    en: ["The cook cooks the food.", "The cook cooks food.", "The cook cooks a meal.", "The cook cooks the meal.", "The cook is cooking the food.", "The cook is cooking food.", "The cook is cooking a meal.", "The cook is cooking the meal."]
+    hi: ["रसोइया खाना पकाता है।", "रसोइया खाना पका रहा है।", "रसोइया खाना बनाता है।", "रसोइया भोजन पकाता है।", "रसोइया भोजन पका रहा है।", "रसोइया भोजन बनाता है।", "पाचक खाना पकाता है।", "पाचक खाना पका रहा है।", "पाचक खाना बनाता है।", "पाचक भोजन पकाता है।", "पाचक भोजन पका रहा है।", "पाचक भोजन बनाता है।"]
+    word_order: free
+    words:
+      - {w: पाचकः, stem: pAcaka, g: m, case: 1, num: 1, hint: {en: "cook", hi: "रसोइया"}}
+      - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-016
+    type: translate
+    sa: "सैनिकः देशं रक्षति।"
+    en: ["The soldier protects the country.", "The soldier is protecting the country.", "The soldier guards the country."]
+    hi: ["सैनिक देश की रक्षा करता है।", "सैनिक देश की रक्षा कर रहा है।"]
+    word_order: free
+    words:
+      - {w: सैनिकः, stem: sEnika, g: m, case: 1, num: 1, hint: {en: "soldier", hi: "सैनिक"}}
+      - {w: देशम्, stem: deSa, g: m, case: 2, num: 1, hint: {en: "country (object)", hi: "देश (कर्म)"}}
+      - {w: रक्षति, dhatu: "01.0746", lakara: lat, person: 3, num: 1, hint: {en: "protects", hi: "रक्षा करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-017
+    type: translate
+    sa: "चालकः जनान् नगरं नयति।"
+    en: ["The driver takes people to the city.", "The driver takes people to the town.", "The driver takes the people to the city.", "The driver takes the people to the town.", "The driver is taking people to the city.", "The driver is taking people to the town.", "The driver is taking the people to the city.", "The driver is taking the people to the town."]
+    hi: ["चालक लोगों को नगर ले जाता है।", "चालक लोगों को नगर ले जा रहा है।", "चालक लोगों को शहर ले जाता है।", "चालक लोगों को शहर ले जा रहा है।", "ड्राइवर लोगों को नगर ले जाता है।", "ड्राइवर लोगों को नगर ले जा रहा है।", "ड्राइवर लोगों को शहर ले जाता है।", "ड्राइवर लोगों को शहर ले जा रहा है।"]
+    word_order: free
+    words:
+      - {w: चालकः, stem: cAlaka, g: m, case: 1, num: 1, hint: {en: "driver", hi: "चालक, ड्राइवर"}}
+      - {w: जनान्, stem: jana, g: m, case: 2, num: 3, hint: {en: "people (object)", hi: "लोगों को"}}
+      - {w: नगरम्, stem: nagara, g: n, case: 2, num: 1, hint: {en: "(to) the city (goal)", hi: "शहर (की ओर)"}}
+      - {w: नयति, dhatu: "01.1049", lakara: lat, person: 3, num: 1, hint: {en: "takes, leads", hi: "ले जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-018
+    type: translate
+    sa: "वैद्यः औषधं ददाति।"
+    en: ["The doctor gives medicine.", "The doctor gives the medicine.", "The doctor is giving medicine.", "The doctor is giving the medicine."]
+    hi: ["वैद्य दवा देता है।", "वैद्य दवा दे रहा है।", "वैद्य दवा देते हैं।", "वैद्य औषधि देता है।", "वैद्य औषधि दे रहा है।", "वैद्य औषधि देते हैं।", "डॉक्टर दवा देता है।", "डॉक्टर दवा दे रहा है।", "डॉक्टर दवा देते हैं।", "डॉक्टर औषधि देता है।", "डॉक्टर औषधि दे रहा है।", "डॉक्टर औषधि देते हैं।"]
+    word_order: free
+    words:
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+      - {w: औषधम्, stem: OzaDa, g: n, case: 2, num: 1, hint: {en: "medicine (object)", hi: "दवा (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-019
+    type: translate
+    sa: "धीवरः मत्स्यान् आनयति।"
+    en: ["The fisherman brings fish.", "The fisherman brings the fish.", "The fisherman is bringing fish.", "The fisherman is bringing the fish."]
+    hi: ["मछुआरा मछली लाता है।", "मछुआरा मछली ला रहा है।", "मछुआरा मछलियाँ लाता है।", "मछुआरा मछलियाँ ला रहा है।", "धीवर मछली लाता है।", "धीवर मछली ला रहा है।", "धीवर मछलियाँ लाता है।", "धीवर मछलियाँ ला रहा है।"]
+    word_order: free
+    words:
+      - {w: धीवरः, stem: DIvara, g: m, case: 1, num: 1, hint: {en: "fisherman", hi: "मछुआरा"}}
+      - {w: मत्स्यान्, stem: matsya, g: m, case: 2, num: 3, hint: {en: "fish (many, object)", hi: "मछलियाँ (कर्म)"}}
+      - {w: आनयति, pre: [AN], dhatu: "01.1049", lakara: lat, person: 3, num: 1, hint: {en: "brings", hi: "लाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-020
+    type: translate
+    sa: "अश्वः भारं वहति।"
+    en: ["The horse carries a load.", "The horse carries the load.", "The horse is carrying a load.", "The horse is carrying the load."]
+    hi: ["घोड़ा बोझ ढोता है।", "घोड़ा बोझ ढो रहा है।", "घोड़ा बोझ उठाता है।", "घोड़ा भार ढोता है।", "घोड़ा भार ढो रहा है।", "घोड़ा भार उठाता है।", "अश्व बोझ ढोता है।", "अश्व बोझ ढो रहा है।", "अश्व बोझ उठाता है।", "अश्व भार ढोता है।", "अश्व भार ढो रहा है।", "अश्व भार उठाता है।"]
+    word_order: free
+    words:
+      - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+      - {w: भारम्, stem: BAra, g: m, case: 2, num: 1, hint: {en: "load (object)", hi: "बोझ (कर्म)"}}
+      - {w: वहति, dhatu: "01.1159", lakara: lat, person: 3, num: 1, hint: {en: "carries", hi: "ढोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-021
+    type: translate
+    sa: "भवान् किं कार्यं करोति?"
+    en: ["What work do you do?"]
+    hi: ["आप क्या काम करते हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-022
+    type: translate
+    sa: "मम पिता चालकः अस्ति।"
+    en: ["My father is a driver."]
+    hi: ["मेरे पिता चालक हैं।", "मेरे पिता ड्राइवर हैं।", "मेरे पिता जी चालक हैं।", "मेरे पिता जी ड्राइवर हैं।", "मेरा पिता चालक है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: चालकः, stem: cAlaka, g: m, case: 1, num: 1, hint: {en: "driver", hi: "चालक, ड्राइवर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-023
+    type: translate
+    sa: "तस्य भ्राता अभियन्ता अस्ति।"
+    en: ["His brother is an engineer."]
+    hi: ["उसका भाई इंजीनियर है।", "उसका भाई अभियंता है।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+      - {w: अभियन्ता, stem: aBiyantf, g: m, case: 1, num: 1, hint: {en: "engineer", hi: "इंजीनियर, अभियंता"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-024
+    type: translate
+    sa: "कृषकस्य पुत्रः अपि कृषकः अस्ति।"
+    en: ["The farmer's son is also a farmer.", "The farmer's son is a farmer too."]
+    hi: ["किसान का बेटा भी किसान है।", "किसान का पुत्र भी किसान है।"]
+    word_order: free
+    words:
+      - {w: कृषकस्य, stem: kfzaka, g: m, case: 6, num: 1, hint: {en: "the farmer's", hi: "किसान का"}}
+      - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-025
+    type: translate
+    sa: "सः लेखकः भवितुम् इच्छति।"
+    en: ["He wants to be a writer.", "He wants to become a writer."]
+    hi: ["वह लेखक बनना चाहता है।", "वह लेखक होना चाहता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: लेखकः, stem: leKaka, g: m, case: 1, num: 1, hint: {en: "writer", hi: "लेखक"}}
+      - {w: भवितुम्, dhatu: "01.0001", krt: tumun, hint: {en: "to be, become", hi: "बनना, होना"}}
+      - {w: इच्छति, dhatu: "06.0078", lakara: lat, person: 3, num: 1, hint: {en: "wants", hi: "चाहता है, चाहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-026
+    type: translate
+    sa: "सा गायिका भवितुम् इच्छति।"
+    en: ["She wants to be a singer.", "She wants to become a singer."]
+    hi: ["वह गायिका बनना चाहती है।", "वह गायिका होना चाहती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: गायिका, stem: gAyikA, g: f, case: 1, num: 1, hint: {en: "singer (woman)", hi: "गायिका"}}
+      - {w: भवितुम्, dhatu: "01.0001", krt: tumun, hint: {en: "to be, become", hi: "बनना, होना"}}
+      - {w: इच्छति, dhatu: "06.0078", lakara: lat, person: 3, num: 1, hint: {en: "wants", hi: "चाहता है, चाहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-027
+    type: translate
+    sa: "शिला कठिना अस्ति।"
+    en: ["The stone is hard.", "The rock is hard."]
+    hi: ["पत्थर कठोर है।", "पत्थर कड़ा है।", "पत्थर कड़ी है।", "पत्थर सख्त है।", "शिला कठोर है।", "शिला कड़ा है।", "शिला कड़ी है।", "शिला सख्त है।"]
+    word_order: free
+    words:
+      - {w: शिला, stem: SilA, g: f, case: 1, num: 1, hint: {en: "stone, rock", hi: "पत्थर, शिला"}}
+      - {w: कठिना, stem: kaWinA, g: f, case: 1, num: 1, hint: {en: "hard", hi: "कठोर, कड़ी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-028
+    type: translate
+    sa: "कार्यं कठिनम् अस्ति।"
+    en: ["The work is difficult.", "The work is hard."]
+    hi: ["काम कठिन है।", "काम मुश्किल है।"]
+    word_order: free
+    words:
+      - {w: कार्यम्, stem: kArya, g: n, case: 1, num: 1, hint: {en: "work", hi: "काम"}}
+      - {w: कठिनम्, stem: kaWina, g: n, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-029
+    type: translate
+    sa: "शिल्पिनः मन्दिरं कृतवन्तः।"
+    en: ["The sculptors have made the temple.", "The sculptors have made a temple.", "The sculptors made the temple.", "The sculptors made a temple.", "The sculptors have built the temple.", "The sculptors have built a temple.", "The sculptors built the temple.", "The sculptors built a temple.", "The craftsmen have made the temple.", "The craftsmen have made a temple.", "The craftsmen made the temple.", "The craftsmen made a temple.", "The craftsmen have built the temple.", "The craftsmen have built a temple.", "The craftsmen built the temple.", "The craftsmen built a temple."]
+    hi: ["शिल्पियों ने मंदिर बनाया।", "शिल्पियों ने मंदिर बनाया है।", "शिल्पियों ने मन्दिर बनाया।", "शिल्पियों ने मन्दिर बनाया है।", "मूर्तिकारों ने मंदिर बनाया।", "मूर्तिकारों ने मंदिर बनाया है।", "मूर्तिकारों ने मन्दिर बनाया।", "मूर्तिकारों ने मन्दिर बनाया है।"]
+    word_order: free
+    words:
+      - {w: शिल्पिनः, stem: Silpin, g: m, case: 1, num: 3, hint: {en: "sculptors, craftsmen", hi: "शिल्पी (अनेक)"}}
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 2, num: 1, hint: {en: "temple (object)", hi: "मंदिर (कर्म)"}}
+      - {w: कृतवन्तः, dhatu: "08.0010", krt: ktavatu, g: m, case: 1, num: 3, hint: {en: "have made, have done (they)", hi: "बनाया, किया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-030
+    type: translate
+    sa: "घटे जलम् अस्ति।"
+    en: ["There is water in the pot.", "The water is in the pot."]
+    hi: ["घड़े में पानी है।", "घड़े में जल है।", "मटके में पानी है।", "मटके में जल है।"]
+    word_order: free
+    words:
+      - {w: घटे, stem: Gawa, g: m, case: 7, num: 1, hint: {en: "in the pot", hi: "घड़े में"}}
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-031
+    type: translate
+    sa: "घटः पूर्णः अस्ति।"
+    en: ["The pot is full."]
+    hi: ["घड़ा भरा हुआ है।", "घड़ा भरा है।", "घड़ा पूरा भरा है।", "मटका भरा हुआ है।", "मटका भरा है।", "मटका पूरा भरा है।"]
+    word_order: free
+    words:
+      - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot", hi: "घड़ा"}}
+      - {w: पूर्णः, stem: pUrRa, g: m, case: 1, num: 1, hint: {en: "full", hi: "भरा हुआ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-032
+    type: translate
+    sa: "घटः रिक्तः अस्ति।"
+    en: ["The pot is empty."]
+    hi: ["घड़ा खाली है।", "घड़ा रिक्त है।", "मटका खाली है।", "मटका रिक्त है।"]
+    word_order: free
+    words:
+      - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot", hi: "घड़ा"}}
+      - {w: रिक्तः, stem: rikta, g: m, case: 1, num: 1, hint: {en: "empty", hi: "खाली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-033
+    type: translate
+    sa: "सर्वे कार्यं कुर्वन्ति।"
+    en: ["Everyone works.", "Everyone is working.", "All work.", "They all work."]
+    hi: ["सब काम करते हैं।", "सब काम कर रहे हैं।", "सभी काम करते हैं।", "सभी काम कर रहे हैं।"]
+    word_order: free
+    words:
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+      - {w: कुर्वन्ति, dhatu: "08.0010", lakara: lat, person: 3, num: 3, hint: {en: "(they) do", hi: "करते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u22-034
+    type: translate
+    sa: "सा कार्यं कृतवती।"
+    en: ["She has done the work.", "She did the work."]
+    hi: ["उसने काम किया।", "उसने काम किया है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+      - {w: कृतवती, dhatu: "08.0010", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has done (she)", hi: "किया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "What can Shuka do?", hi: "शुक क्या कर सकता है?"}
+  lines:
+    - who: arjuna
+      sa: "तत्र शिल्पी अस्ति। सः मूर्तिं रचयति।"
+      en: "There is a sculptor there. He is making a statue."
+      hi: "वहाँ एक शिल्पी है। वह मूर्ति बना रहा है।"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: शिल्पी, stem: Silpin, g: m, case: 1, num: 1, hint: {en: "sculptor, craftsman", hi: "शिल्पी, मूर्तिकार"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: मूर्तिम्, stem: mUrti, g: f, case: 2, num: 1, hint: {en: "statue, image (object)", hi: "मूर्ति (कर्म)"}}
+        - {w: रचयति, dhatu: "10.0403", lakara: lat, person: 3, num: 1, hint: {en: "makes, creates", hi: "रचता है, बनाता है"}}
+    - who: mira
+      sa: "शिला कठिना अस्ति। कार्यम् अपि कठिनम् अस्ति।"
+      en: "The stone is hard. The work is hard too."
+      hi: "पत्थर कठोर है। काम भी कठिन है।"
+      words:
+        - {w: शिला, stem: SilA, g: f, case: 1, num: 1, hint: {en: "stone, rock", hi: "पत्थर, शिला"}}
+        - {w: कठिना, stem: kaWinA, g: f, case: 1, num: 1, hint: {en: "hard", hi: "कठोर, कड़ी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: कार्यम्, stem: kArya, g: n, case: 1, num: 1, hint: {en: "work", hi: "काम"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: कठिनम्, stem: kaWina, g: n, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "भवती किं कार्यं करोति?"
+      en: "What work do you do?"
+      hi: "आप क्या काम करती हैं?"
+      words:
+        - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+        - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+    - who: mira
+      sa: "अहं गायिका अस्मि। भवान् किं करोति?"
+      en: "I am a singer. What do you do?"
+      hi: "मैं गायिका हूँ। आप क्या करते हैं?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गायिका, stem: gAyikA, g: f, case: 1, num: 1, hint: {en: "singer (woman)", hi: "गायिका"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+    - who: arjuna
+      sa: "अहं कृषकः अस्मि। अहं क्षेत्रे कार्यं करोमि।"
+      en: "I am a farmer. I work in the field."
+      hi: "मैं किसान हूँ। मैं खेत में काम करता हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: क्षेत्रे, stem: kzetra, g: n, case: 7, num: 1, hint: {en: "in the field", hi: "खेत में"}}
+        - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+        - {w: करोमि, dhatu: "08.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) do, have (a meal)", hi: "करता/करती हूँ"}}
+    - who: shuka
+      sa: "अहम् अपि कार्यं करोमि!"
+      en: "I work too!"
+      hi: "मैं भी काम करता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+        - {w: करोमि, dhatu: "08.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) do, have (a meal)", hi: "करता/करती हूँ"}}
+    - who: mira
+      sa: "त्वं किं कार्यं करोषि?"
+      en: "What work do you do?"
+      hi: "तुम क्या काम करते हो?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+        - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    - who: shuka
+      sa: "पाचकः भोजनं पचति। अहं भोजनं खादामि!"
+      en: "The cook cooks the food. I eat the food!"
+      hi: "रसोइया खाना पकाता है। मैं खाना खाता हूँ!"
+      words:
+        - {w: पाचकः, stem: pAcaka, g: m, case: 1, num: 1, hint: {en: "cook", hi: "रसोइया"}}
+        - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+        - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+        - {w: खादामि, dhatu: "01.0051", lakara: lat, person: 1, num: 1, hint: {en: "(I) eat", hi: "खाता/खाती हूँ"}}
+  questions:
+    - q: {en: "What is Mīrā's work?", hi: "मीरा क्या काम करती है?"}
+      options: [{en: "She is a doctor", hi: "वह वैद्य है"}, {en: "She is a singer", hi: "वह गायिका है"}, {en: "She is a teacher", hi: "वह शिक्षिका है"}]
+      answer: 1
+    - q: {en: "Where does Arjuna work?", hi: "अर्जुन कहाँ काम करता है?"}
+      options: [{en: "In the field", hi: "खेत में"}, {en: "In an office", hi: "कार्यालय में"}, {en: "In a shop", hi: "दुकान में"}]
+      answer: 0
+    - q: {en: "What does Shuka call his 'work'?", hi: "शुक किसे अपना 'काम' कहता है?"}
+      options: [{en: "Singing", hi: "गाना"}, {en: "Cooking", hi: "खाना पकाना"}, {en: "Eating", hi: "खाना खाना"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "योगः कर्मसु कौशलम्।"
+  source:
+    en: "Bhagavad Gītā 2.50"
+    hi: "भगवद्गीता 2.50"
+  en: "Yoga is skill in action."
+  hi: "कर्मों में कुशलता ही योग है।"
+  words:
+    - {w: योगः, stem: yoga, g: m, case: 1, num: 1, hint: {en: "yoga", hi: "योग"}}
+    - {w: कर्मसु, stem: karman, g: n, case: 7, num: 3, hint: {en: "in actions", hi: "कर्मों में"}}
+    - {w: कौशलम्, stem: kOSala, g: n, case: 1, num: 1, hint: {en: "skill", hi: "कुशलता"}}

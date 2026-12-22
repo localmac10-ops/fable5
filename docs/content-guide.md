@@ -1,0 +1,106 @@
+# Content authoring guide (v1 course)
+
+Read with [content/README.md](../content/README.md) (file format) and [pronunciation.md](pronunciation.md). Everything here is enforced by review; the format rules are also enforced by `tools/content/validate.py`.
+
+## Principles
+
+1. **Correct first.** Every word must pass the grammar engine. If a correct form fails, don't bend the analysis: add a reviewed entry to your exceptions file with the Pāṇinian derivation.
+2. **Comprehensible.** A unit uses only words and grammar taught in it or earlier units of the same course (plus a few function words). New words per unit: about 10–20.
+3. **Frequency-guided.** Prefer words with a low `rank` in `data/lexicon/lexicon.tsv`, unless the theme needs a concrete everyday word.
+4. **Conversation-first, Samskrita Bharati style.** Short, natural spoken sentences. Sections 1 and 2 write words separately (pada style): the only sandhi is म् → ं before a consonant. No visarga sandhi in Sections 1 and 2 (रामः गच्छति, not रामो गच्छति).
+5. **For everyone.** Everyday life, school, family, food, nature, travel. Use varied names: Rāma, Sītā, Gītā, Arjuna, Kṛṣṇa, Anu, Ravi, Meera, and so on, balanced by gender. Keep devotional/religious statements out of the core path.
+6. **Translations people actually type.** List every common correct English and Hindi rendering in `en`/`hi` ("The boy reads." / "The boy is reading." / "A boy reads."). The first entry is the one shown and used for tiles: keep it simple.
+7. **Hints in both languages** on every word: short meaning plus role, e.g. `{en: "fruit (object)", hi: "फल (कर्म)"}`.
+8. **`word_order: free`** for ordinary sentences; `fixed` for greetings and set phrases.
+
+## Course outline
+
+### Akṣara (script path): course `akshara`, section 1
+
+Item mix per unit: `letter` items (each letter with an IAST and a pronunciation hint), `sound_contrast` items (minimal pairs from pronunciation.md §5), `syllable` items (parts → syllable), and 2–4 `picture_choice` words that use only letters taught so far. 12–25 items per unit.
+
+| Unit | File | Content |
+|---|---|---|
+| 1 | u01-vowels | (exists) अ–औ |
+| 2 | u02-velars | क ख ग घ ङ; contrasts क/ख, ग/घ |
+| 3 | u03-palatals | च छ ज झ ञ |
+| 4 | u04-retroflex | ट ठ ड ढ ण; contrast with dentals is in unit 5 |
+| 5 | u05-dentals | त थ द ध न; contrasts त/ट, द/ड, न/ण |
+| 6 | u06-labials | प फ ब भ म; फ is not "f" |
+| 7 | u07-semivowels-sibilants | य र ल व; श ष स; ह |
+| 8 | u08-matras | vowel signs ा ि ी ु ू ृ े ै ो ौ on consonants (syllable items) |
+| 9 | u09-signs | anusvāra ं, visarga ः, candrabindu ँ, virāma ्, avagraha ऽ |
+| 10 | u10-conjuncts-numerals | क्ष त्र ज्ञ श्र द्य स्व etc. (syllable items), Devanagari digits ०–९ (letter items) |
+
+### Sanskrit for Everyone: course `adult`, section 1 (≈ Pre-A1 → A1)
+
+30–45 items per unit (mostly `translate`, a few `picture_choice` for concrete nouns).
+
+| Unit | File | Theme | Grammar |
+|---|---|---|---|
+| 1 | u01-greetings | (exists, 12) Greetings, names | expand to ~30: नमः, भवतः/भवत्याः नाम किम्, मम नाम, अहम्, अस्मि |
+| 2 | u02-this-that | Things around me | एषः/एषा/एतत्, सः/सा/तत्, किम्; gender of nouns |
+| 3 | u03-what-people-do | (exists, 8) What people do | expand to ~30: लट् 3rd sg, common verbs |
+| 4 | u04-me-and-you | Me and you | लट् 1st/2nd sg: अहं पठामि, त्वं पठसि; भवान्/भवती + 3rd-person verb |
+| 5 | u05-food-objects | Food and objects | accusative (द्वितीया) sg: फलं खादति, जलं पिबति, पुस्तकं पठति |
+| 6 | u06-places | Places | locative (सप्तमी) sg, कुत्र, अत्र/तत्र: गृहे, विद्यालये, उद्याने |
+| 7 | u07-numbers-time | Numbers and time | 1–10 (counting forms), कदा, समयः; simple time phrases |
+| 8 | u08-two-and-many | Two and many | dual and plural nominative + verb agreement: बालकौ पठतः, बालकाः पठन्ति |
+| 9 | u09-with-for | With, for | instrumental (तृतीया) with सह; dative (चतुर्थी) of purpose/recipient |
+| 10 | u10-plans | Plans | future (लृट्): श्वः गमिष्यामि; अद्य/श्वः/परश्वः |
+
+### Sanskrit for Everyone: course `adult`, section 2 (≈ A1)
+
+Follows Section 1 on the path. Its checkpoint and Section 1's are both optional. 36–41 items, a story and a verse per unit.
+
+| Unit | File | Place | Grammar and theme |
+|---|---|---|---|
+| 11 | u11-what-is-it-like | Madurai | adjectives that agree; कीदृशः; colours |
+| 12 | u12-whose-is-it | Mysuru | genitive (रामस्य, सीतायाः, मातुः); family, belongings |
+| 13 | u13-from-where | Hyderabad | ablative (गृहात्); directions; before and after; आगच्छति |
+| 14 | u14-please | Mumbai | imperative, polite (-तु) and familiar; मा |
+| 15 | u15-days-and-seasons | Ujjain | locative of time; weekdays, six seasons, sky |
+| 16 | u16-health | Rishikesh | optative "should"; body and health |
+| 17 | u17-what-happened | Nalanda | past tense (लङ्) |
+| 18 | u18-want-and-can | Darjeeling | -तुम् with इच्छामि and शक्नोमि; किमर्थम् |
+| 19 | u19-after-doing | Kolkata | -त्वा and -य; प्रथमम्, ततः |
+| 20 | u20-lion-and-hare | Sundarbans | reported speech with इति; a whole Pañcatantra tale |
+
+### Kids World: course `kids`, section 1
+
+Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app shows the same picture from one set on every device, so a new emoji must also be added with `app/scripts/build-art.mjs`), plus 3–5 short `translate` sentences (एषः/एषा …) per unit. 10–16 items per unit. Words in nominative singular unless the unit is about numbers.
+
+| Unit | File | Theme |
+|---|---|---|
+| 1 | u01-animals | (exists) animals |
+| 2 | u02-fruits-food | फलानि, food: आम्रम्, कदलीफलम्, जलम्, दुग्धम् … |
+| 3 | u03-numbers | 1–10 counting forms with 1️⃣…🔟 |
+| 4 | u04-family | माता, पिता, भ्राता, भगिनी, पितामहः … |
+| 5 | u05-body | हस्तः, पादः, नेत्रम्, कर्णः, नासिका, मुखम् … |
+| 6 | u06-colors | colors as nouns (e.g. रक्तवर्णः) with 🔴🟢🔵 … |
+| 7 | u07-nature | सूर्यः, चन्द्रः, वृक्षः, पुष्पम्, नदी, पर्वतः … |
+| 8 | u08-my-day | नमः, सुप्रभातम्, अहं बालकः/बालिका, एषः मम … |
+| 9 | u09-birds-and-small-friends | मयूरः, हंसः, उलूकः, मण्डूकः, पिपीलिका … |
+| 10 | u10-in-the-kitchen | आलुकम्, पलाण्डुः, लवणम्, चमसः … |
+| 11 | u11-my-things | युतकम्, घटी, स्यूतः, उपनेत्रम् … with मम |
+| 12 | u12-going-places | कारयानम्, रेलयानम्, विमानम्, नौका … |
+
+## Story and verse (once per unit)
+
+After its levels, a unit can have a conversation and one line from an old text. See `content/courses/adult/u01-greetings.yaml`.
+
+- `story`: a title, 8–12 `lines` and 2–4 `questions`. Each line has a `speaker` (one of the cast listed in `SPEAKERS` in `tools/content/validate.py`), the Sanskrit, translations and word analysis like any sentence. Use only words and forms taught up to this unit.
+- `verse`: one short line from an out-of-copyright text, with translations, word analysis and its exact source.
+
+The validator checks both like normal items.
+
+## Files you own (parallel authors)
+
+Each author works only in their own files so parallel work never conflicts:
+
+- the unit files assigned to you in `content/courses/<course>/`;
+- `data/lexicon/supplement/<your-name>.tsv`: modern words missing from the lexicon (same columns as `core.tsv`; SLP1 must match the Devanagari);
+- `content/exceptions/<your-name>.yaml`: forms the engine can't derive (with the derivation);
+- item ids `<unit>-NNN` in your units only. Keep existing ids stable when expanding a unit; append new ones.
+
+Run `python tools/content/validate.py` until it reports 0 errors. Don't run `--export` (the integrator does).

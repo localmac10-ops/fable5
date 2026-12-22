@@ -1,0 +1,691 @@
+unit: adult-u21
+course: adult
+section: 3
+order: 1
+title: {en: "What have you done?", hi: "क्या किया?"}
+goal:
+  en: "Say what someone has done, the easy way: one form for a man, one for a woman."
+  hi: "आसान तरीके से बताएँ कि किसने क्या किया: पुरुष के लिए एक रूप, स्त्री के लिए एक।"
+tip:
+  en: "There is an easy way to talk about the past. For a man say गतवान् 'has gone', for a woman गतवती, for several people गतवन्तः. The form does not change for 'I', 'you' or 'he': it only follows who did it. A man says अहं गतवान्, a woman says अहं गतवती. In the answers here, 'has gone' is गतवान्, and 'went' is accepted too."
+  hi: "बीते समय की बात कहने का एक आसान तरीका है। पुरुष के लिए गतवान् 'गया', स्त्री के लिए गतवती 'गई', और कई लोगों के लिए गतवन्तः 'गए'। 'मैं', 'तुम', 'वह' से रूप नहीं बदलता, केवल करने वाले के लिंग और संख्या से बदलता है। पुरुष कहेगा अहं गतवान्, स्त्री कहेगी अहं गतवती।"
+items:
+  - id: adult-u21-001
+    type: picture_choice
+    picture: "🐚"
+    sa: "शङ्खः"
+    en: ["a conch shell", "the conch shell", "conch shell", "a conch", "the conch", "conch", "a shell", "the shell", "shell"]
+    hi: ["शंख", "शङ्ख"]
+    words:
+      - {w: शङ्खः, stem: SaNKa, g: m, case: 1, num: 1, hint: {en: "conch shell", hi: "शंख"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-002
+    type: picture_choice
+    picture: "🏖️"
+    sa: "तीरम्"
+    en: ["a shore", "a beach", "a bank", "a seashore", "the shore", "the beach", "the bank", "the seashore", "shore", "beach", "bank", "seashore"]
+    hi: ["तट", "किनारा", "तीर"]
+    words:
+      - {w: तीरम्, stem: tIra, g: n, case: 1, num: 1, hint: {en: "shore, bank", hi: "तट, किनारा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-003
+    type: translate
+    sa: "सः गतवान्।"
+    en: ["He has gone.", "He went.", "He has left."]
+    hi: ["वह गया।", "वह गया है।", "वह चला गया।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गतवान्, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has gone (he)", hi: "गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-004
+    type: translate
+    sa: "सा गतवती।"
+    en: ["She has gone.", "She went.", "She has left."]
+    hi: ["वह गई।", "वह गई है।", "वह चली गई।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: गतवती, dhatu: "01.1137", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has gone (she)", hi: "गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-005
+    type: translate
+    sa: "रामः गृहं गतवान्।"
+    en: ["Rāma has gone home.", "Rāma went home."]
+    hi: ["राम घर गया।", "राम घर गया है।", "राम घर गए।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: गतवान्, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has gone (he)", hi: "गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-006
+    type: translate
+    sa: "सीता विद्यालयं गतवती।"
+    en: ["Sītā has gone to school.", "Sītā has gone to the school.", "Sītā went to school.", "Sītā went to the school."]
+    hi: ["सीता विद्यालय गई।", "सीता विद्यालय गई है।", "सीता स्कूल गई।", "सीता स्कूल गई है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "(to) school", hi: "विद्यालय (को)"}}
+      - {w: गतवती, dhatu: "01.1137", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has gone (she)", hi: "गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-007
+    type: translate
+    sa: "पिता आगतवान्।"
+    en: ["Father has come.", "Father came.", "The father has come.", "The father came."]
+    hi: ["पिता आए।", "पिता आए हैं।", "पिता आ गए।", "पिता आया।", "पिता जी आए।", "पिता जी आए हैं।", "पिता जी आ गए।", "पिता जी आया।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: आगतवान्, pre: [AN], dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has come (he)", hi: "आया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-008
+    type: translate
+    sa: "माता आगतवती।"
+    en: ["Mother has come.", "Mother came.", "The mother has come.", "The mother came."]
+    hi: ["माँ आई।", "माँ आई हैं।", "माँ आ गई।", "माँ आ गईं।", "माता आई।", "माता आई हैं।", "माता आ गई।", "माता आ गईं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: आगतवती, pre: [AN], dhatu: "01.1137", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has come (she)", hi: "आई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-009
+    type: translate
+    sa: "भवान् किं कृतवान्?"
+    en: ["What have you done?", "What did you do?"]
+    hi: ["आपने क्या किया?", "आपने क्या किया है?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: कृतवान्, dhatu: "08.0010", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has done (he)", hi: "किया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-010
+    type: translate
+    sa: "सा किं कृतवती?"
+    en: ["What has she done?", "What did she do?"]
+    hi: ["उसने क्या किया?", "उसने क्या किया है?"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: कृतवती, dhatu: "08.0010", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has done (she)", hi: "किया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-011
+    type: translate
+    sa: "अर्जुनः पुस्तकं पठितवान्।"
+    en: ["Arjuna has read a book.", "Arjuna has read the book.", "Arjuna read a book.", "Arjuna read the book."]
+    hi: ["अर्जुन ने पुस्तक पढ़ी।", "अर्जुन ने पुस्तक पढ़ी है।", "अर्जुन ने किताब पढ़ी।", "अर्जुन ने किताब पढ़ी है।"]
+    word_order: free
+    words:
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: पठितवान्, dhatu: "01.0381", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has read (he)", hi: "पढ़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-012
+    type: translate
+    sa: "मीरा पत्रं पठितवती।"
+    en: ["Mīrā has read a letter.", "Mīrā has read the letter.", "Mīrā read a letter.", "Mīrā read the letter."]
+    hi: ["मीरा ने पत्र पढ़ा।", "मीरा ने पत्र पढ़ी।", "मीरा ने पत्र पढ़ा है।", "मीरा ने चिट्ठी पढ़ा।", "मीरा ने चिट्ठी पढ़ी।", "मीरा ने चिट्ठी पढ़ा है।"]
+    word_order: free
+    words:
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 2, num: 1, hint: {en: "letter (object)", hi: "पत्र, चिट्ठी (कर्म)"}}
+      - {w: पठितवती, dhatu: "01.0381", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has read (she)", hi: "पढ़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-013
+    type: translate
+    sa: "लता पत्रं लिखितवती।"
+    en: ["Latā has written a letter.", "Latā has written the letter.", "Latā wrote a letter.", "Latā wrote the letter."]
+    hi: ["लता ने पत्र लिखा।", "लता ने पत्र लिखी।", "लता ने पत्र लिखा है।", "लता ने चिट्ठी लिखा।", "लता ने चिट्ठी लिखी।", "लता ने चिट्ठी लिखा है।"]
+    word_order: free
+    words:
+      - {w: लता, stem: latA, g: f, case: 1, num: 1, hint: {en: "Latā (a name)", hi: "लता"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 2, num: 1, hint: {en: "letter (object)", hi: "पत्र, चिट्ठी (कर्म)"}}
+      - {w: लिखितवती, dhatu: "06.0092", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has written (she)", hi: "लिखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-014
+    type: translate
+    sa: "बालकः रथं दृष्टवान्।"
+    en: ["The boy has seen the chariot.", "The boy has seen a chariot.", "The boy saw the chariot.", "The boy saw a chariot."]
+    hi: ["लड़के ने रथ देखा।", "लड़के ने रथ देखा है।", "बालक ने रथ देखा।", "बालक ने रथ देखा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: रथम्, stem: raTa, g: m, case: 2, num: 1, hint: {en: "chariot (object)", hi: "रथ (कर्म)"}}
+      - {w: दृष्टवान्, dhatu: "01.1143", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has seen (he)", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-015
+    type: translate
+    sa: "बालिका समुद्रं दृष्टवती।"
+    en: ["The girl has seen the sea.", "The girl saw the sea."]
+    hi: ["लड़की ने समुद्र देखा।", "लड़की ने समुद्र देखा है।", "बालिका ने समुद्र देखा।", "बालिका ने समुद्र देखा है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: समुद्रम्, stem: samudra, g: m, case: 2, num: 1, hint: {en: "sea (object)", hi: "समुद्र (कर्म)"}}
+      - {w: दृष्टवती, dhatu: "01.1143", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has seen (she)", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-016
+    type: translate
+    sa: "जनाः रथं दृष्टवन्तः।"
+    en: ["People have seen the chariot.", "People saw the chariot.", "The people have seen the chariot.", "The people saw the chariot."]
+    hi: ["लोगों ने रथ देखा।", "लोगों ने रथ देखा है।"]
+    word_order: free
+    words:
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: रथम्, stem: raTa, g: m, case: 2, num: 1, hint: {en: "chariot (object)", hi: "रथ (कर्म)"}}
+      - {w: दृष्टवन्तः, dhatu: "01.1143", krt: ktavatu, g: m, case: 1, num: 3, hint: {en: "have seen (they)", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-017
+    type: translate
+    sa: "सर्वे गतवन्तः।"
+    en: ["Everyone has gone.", "Everyone went.", "All have gone.", "They have all gone."]
+    hi: ["सब गए।", "सब गए हैं।", "सब चले गए।", "सभी गए।", "सभी गए हैं।", "सभी चले गए।"]
+    word_order: free
+    words:
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: गतवन्तः, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 3, hint: {en: "have gone (they)", hi: "गए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-018
+    type: translate
+    sa: "बालिकाः गतवत्यः।"
+    en: ["The girls have gone.", "The girls went.", "The girls have left."]
+    hi: ["लड़कियाँ गईं।", "लड़कियाँ गई हैं।", "लड़कियाँ चली गईं।", "बालिकाएँ गईं।", "बालिकाएँ गई हैं।", "बालिकाएँ चली गईं।"]
+    word_order: free
+    words:
+      - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls (three or more)", hi: "लड़कियाँ (बहुवचन)"}}
+      - {w: गतवत्यः, dhatu: "01.1137", krt: ktavatu, g: f, case: 1, num: 3, hint: {en: "have gone (they, women)", hi: "गईं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-019
+    type: translate
+    sa: "बालकाः तीरे क्रीडितवन्तः।"
+    en: ["The boys have played on the shore.", "The boys have played on the beach.", "The boys played on the shore.", "The boys played on the beach."]
+    hi: ["लड़के तट पर खेले।", "लड़के तट पर खेले हैं।", "लड़के किनारे पर खेले।", "लड़के किनारे पर खेले हैं।", "लड़के किनारे खेले।", "लड़के किनारे खेले हैं।", "बालक तट पर खेले।", "बालक तट पर खेले हैं।", "बालक किनारे पर खेले।", "बालक किनारे पर खेले हैं।", "बालक किनारे खेले।", "बालक किनारे खेले हैं।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+      - {w: क्रीडितवन्तः, dhatu: "01.0405", krt: ktavatu, g: m, case: 1, num: 3, hint: {en: "have played (they)", hi: "खेले"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-020
+    type: translate
+    sa: "सः मोदकं खादितवान्।"
+    en: ["He has eaten a laddu.", "He has eaten a modaka.", "He has eaten a sweet.", "He has eaten the laddu.", "He has eaten the modaka.", "He has eaten the sweet.", "He ate a laddu.", "He ate a modaka.", "He ate a sweet.", "He ate the laddu.", "He ate the modaka.", "He ate the sweet."]
+    hi: ["उसने लड्डू खाया।", "उसने लड्डू खाया है।", "उसने मोदक खाया।", "उसने मोदक खाया है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "laddu, a round sweet (object)", hi: "लड्डू, मोदक (कर्म)"}}
+      - {w: खादितवान्, dhatu: "01.0051", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has eaten (he)", hi: "खाया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-021
+    type: translate
+    sa: "सा जलं पीतवती।"
+    en: ["She has drunk water.", "She has drunk the water.", "She drank water.", "She drank the water."]
+    hi: ["उसने पानी पिया।", "उसने पानी पिया है।", "उसने जल पिया।", "उसने जल पिया है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पीतवती, dhatu: "01.1074", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has drunk (she)", hi: "पिया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-022
+    type: translate
+    sa: "सः गीतं श्रुतवान्।"
+    en: ["He has heard the song.", "He has heard a song.", "He heard the song.", "He heard a song."]
+    hi: ["उसने गीत सुना।", "उसने गीत सुना है।", "उसने गाना सुना।", "उसने गाना सुना है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: श्रुतवान्, dhatu: "01.1092", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has heard (he)", hi: "सुना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-023
+    type: translate
+    sa: "माता कथाम् उक्तवती।"
+    en: ["Mother has told a story.", "Mother has told the story.", "Mother told a story.", "Mother told the story.", "The mother has told a story.", "The mother has told the story.", "The mother told a story.", "The mother told the story."]
+    hi: ["माँ ने कहानी सुनाई।", "माँ ने कहानी कही।", "माँ ने कहानी सुनाई है।", "माँ ने कथा सुनाई।", "माँ ने कथा कही।", "माँ ने कथा सुनाई है।", "माता ने कहानी सुनाई।", "माता ने कहानी कही।", "माता ने कहानी सुनाई है।", "माता ने कथा सुनाई।", "माता ने कथा कही।", "माता ने कथा सुनाई है।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: कथाम्, stem: kaTA, g: f, case: 2, num: 1, hint: {en: "story (object)", hi: "कहानी (कर्म)"}}
+      - {w: उक्तवती, dhatu: "02.0058", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has said, told (she)", hi: "कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-024
+    type: translate
+    sa: "सः सत्यम् उक्तवान्।"
+    en: ["He has told the truth.", "He told the truth.", "He has spoken the truth.", "He spoke the truth."]
+    hi: ["उसने सच कहा।", "उसने सच कहा है।", "उसने सच बोला।", "उसने सत्य कहा।", "उसने सत्य कहा है।", "उसने सत्य बोला।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "the truth (object)", hi: "सच (कर्म)"}}
+      - {w: उक्तवान्, dhatu: "02.0058", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has said, told (he)", hi: "कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-025
+    type: translate
+    sa: "पिता शङ्खं क्रीतवान्।"
+    en: ["Father has bought a conch shell.", "Father bought a conch shell.", "The father has bought a conch shell.", "The father bought a conch shell.", "Father has bought a conch.", "Father bought a conch."]
+    hi: ["पिता ने शंख खरीदा।", "पिता ने शंख खरीदा है।", "पिता ने शंख ख़रीदा।", "पिता जी ने शंख खरीदा।", "पिता जी ने शंख खरीदा है।", "पिता जी ने शंख ख़रीदा।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: शङ्खम्, stem: SaNKa, g: m, case: 2, num: 1, hint: {en: "conch shell (object)", hi: "शंख (कर्म)"}}
+      - {w: क्रीतवान्, dhatu: "09.0001", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has bought (he)", hi: "खरीदा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-026
+    type: translate
+    sa: "सा मित्राय मालां दत्तवती।"
+    en: ["She has given a garland to a friend.", "She has given a garland to the friend.", "She has given a garland to her friend.", "She has given the garland to a friend.", "She has given the garland to the friend.", "She has given the garland to her friend.", "She gave a garland to a friend.", "She gave a garland to the friend.", "She gave a garland to her friend.", "She gave the garland to a friend.", "She gave the garland to the friend.", "She gave the garland to her friend.", "She has given a friend a garland.", "She has given the friend a garland.", "She has given her friend a garland.", "She gave a friend a garland.", "She gave the friend a garland.", "She gave her friend a garland."]
+    hi: ["उसने मित्र को माला दी।", "उसने मित्र को माला दी है।", "उसने दोस्त को माला दी।", "उसने दोस्त को माला दी है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: मित्राय, stem: mitra, g: n, case: 4, num: 1, hint: {en: "to a friend (recipient)", hi: "मित्र को (सम्प्रदान)"}}
+      - {w: मालाम्, stem: mAlA, g: f, case: 2, num: 1, hint: {en: "garland (object)", hi: "माला (कर्म)"}}
+      - {w: दत्तवती, dhatu: "03.0010", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has given (she)", hi: "दिया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-027
+    type: translate
+    sa: "ह्यः भवान् कुत्र गतवान्?"
+    en: ["Where did you go yesterday?", "Yesterday where did you go?"]
+    hi: ["कल आप कहाँ गए?", "कल आप कहाँ गए थे?"]
+    word_order: free
+    words:
+      - {w: ह्यः, ind: true, hint: {en: "yesterday", hi: "कल (बीता हुआ)"}}
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: गतवान्, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has gone (he)", hi: "गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-028
+    type: translate
+    sa: "कः आगतवान्?"
+    en: ["Who has come?", "Who came?"]
+    hi: ["कौन आया?", "कौन आया है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: आगतवान्, pre: [AN], dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has come (he)", hi: "आया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-029
+    type: translate
+    sa: "अतिथिः आगतवान्।"
+    en: ["The guest has come.", "The guest came.", "The guest has arrived.", "A guest has come.", "A guest came.", "A guest has arrived."]
+    hi: ["अतिथि आया।", "अतिथि आया है।", "अतिथि आए।", "अतिथि आए हैं।", "अतिथि आ गए।", "मेहमान आया।", "मेहमान आया है।", "मेहमान आए।", "मेहमान आए हैं।", "मेहमान आ गए।"]
+    word_order: free
+    words:
+      - {w: अतिथिः, stem: atiTi, g: m, case: 1, num: 1, hint: {en: "guest", hi: "अतिथि, मेहमान"}}
+      - {w: आगतवान्, pre: [AN], dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has come (he)", hi: "आया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-030
+    type: translate
+    sa: "सा न आगतवती।"
+    en: ["She has not come.", "She hasn't come.", "She did not come.", "She didn't come."]
+    hi: ["वह नहीं आई।", "वह नहीं आई है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: आगतवती, pre: [AN], dhatu: "01.1137", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has come (she)", hi: "आई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-031
+    type: translate
+    sa: "सः छायाचित्रं दृष्टवान्।"
+    en: ["He has seen the photo.", "He has seen the photograph.", "He has seen a photo.", "He has seen a photograph.", "He saw the photo.", "He saw the photograph.", "He saw a photo.", "He saw a photograph."]
+    hi: ["उसने फ़ोटो देखी।", "उसने फ़ोटो देखा।", "उसने फ़ोटो देखी है।", "उसने फोटो देखी।", "उसने फोटो देखा।", "उसने फोटो देखी है।", "उसने तस्वीर देखी।", "उसने तस्वीर देखा।", "उसने तस्वीर देखी है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: छायाचित्रम्, stem: CAyAcitra, g: n, case: 2, num: 1, hint: {en: "photograph (object)", hi: "फ़ोटो, तस्वीर (कर्म)"}}
+      - {w: दृष्टवान्, dhatu: "01.1143", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has seen (he)", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-032
+    type: translate
+    sa: "रथः अतीव विशालः अस्ति।"
+    en: ["The chariot is very big.", "The chariot is very large.", "The chariot is very huge."]
+    hi: ["रथ बहुत बड़ा है।", "रथ बहुत विशाल है।"]
+    word_order: free
+    words:
+      - {w: रथः, stem: raTa, g: m, case: 1, num: 1, hint: {en: "chariot", hi: "रथ"}}
+      - {w: अतीव, ind: true, hint: {en: "very", hi: "बहुत"}}
+      - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, vast", hi: "विशाल, बड़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-033
+    type: translate
+    sa: "माला अतीव सुन्दरी अस्ति।"
+    en: ["The garland is very beautiful."]
+    hi: ["माला बहुत सुंदर है।", "माला बहुत सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: माला, stem: mAlA, g: f, case: 1, num: 1, hint: {en: "garland", hi: "माला"}}
+      - {w: अतीव, ind: true, hint: {en: "very", hi: "बहुत"}}
+      - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-034
+    type: translate
+    sa: "तरङ्गाः उन्नताः सन्ति।"
+    en: ["The waves are high."]
+    hi: ["लहरें ऊँची हैं।"]
+    word_order: free
+    words:
+      - {w: तरङ्गाः, stem: taraMga, g: m, case: 1, num: 3, hint: {en: "waves", hi: "लहरें"}}
+      - {w: उन्नताः, stem: unnata, g: m, case: 1, num: 3, hint: {en: "high, tall (many)", hi: "ऊँचे, ऊँची (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-035
+    type: translate
+    sa: "तीरे बहवः जनाः सन्ति।"
+    en: ["There are many people on the shore.", "There are many people on the beach.", "Many people are on the shore.", "Many people are on the beach."]
+    hi: ["तट पर बहुत लोग हैं।", "किनारे पर बहुत लोग हैं।"]
+    word_order: free
+    words:
+      - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+      - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-036
+    type: translate
+    sa: "सः समुद्रस्य तीरे तिष्ठति।"
+    en: ["He stands on the seashore.", "He stands on the shore of the sea.", "He is standing on the seashore.", "He is standing on the shore of the sea.", "He is standing by the seashore.", "He is standing at the seashore."]
+    hi: ["वह समुद्र के किनारे खड़ा है।", "वह समुद्र के किनारे खड़ा रहता है।", "वह समुद्र के तट पर खड़ा है।", "वह समुद्र के तट पर खड़ा रहता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: समुद्रस्य, stem: samudra, g: m, case: 6, num: 1, hint: {en: "of the sea", hi: "समुद्र का"}}
+      - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+      - {w: तिष्ठति, dhatu: "01.1077", lakara: lat, person: 3, num: 1, hint: {en: "stands", hi: "खड़ा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-037
+    type: translate
+    sa: "अद्य रथयात्रा अस्ति।"
+    en: ["The chariot festival is today.", "Today is the chariot festival.", "Rathayātrā is today.", "Today is Rathayātrā."]
+    hi: ["आज रथयात्रा है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: रथयात्रा, stem: raTayAtrA, g: f, case: 1, num: 1, hint: {en: "the chariot festival", hi: "रथयात्रा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-038
+    type: translate
+    sa: "मोदकाः कुत्र सन्ति?"
+    en: ["Where are the laddus?", "Where are the modakas?", "Where are the sweets?"]
+    hi: ["लड्डू कहाँ हैं?", "मोदक कहाँ हैं?"]
+    word_order: free
+    words:
+      - {w: मोदकाः, stem: modaka, g: m, case: 1, num: 3, hint: {en: "laddus, sweets", hi: "लड्डू (अनेक)"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-039
+    type: translate
+    sa: "सः केवलं जलं पीतवान्।"
+    en: ["He has only drunk water.", "He only drank water.", "He has drunk only water.", "He drank only water."]
+    hi: ["उसने केवल पानी पिया।", "उसने केवल पानी पिया है।", "उसने केवल जल पिया।", "उसने केवल जल पिया है।", "उसने सिर्फ़ पानी पिया।", "उसने सिर्फ़ पानी पिया है।", "उसने सिर्फ़ जल पिया।", "उसने सिर्फ़ जल पिया है।", "उसने सिर्फ पानी पिया।", "उसने सिर्फ पानी पिया है।", "उसने सिर्फ जल पिया।", "उसने सिर्फ जल पिया है।", "उसने बस पानी पिया।", "उसने बस पानी पिया है।", "उसने बस जल पिया।", "उसने बस जल पिया है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पीतवान्, dhatu: "01.1074", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has drunk (he)", hi: "पिया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u21-040
+    type: translate
+    sa: "द्वीपः दूरे अस्ति।"
+    en: ["The island is far.", "The island is far away."]
+    hi: ["द्वीप दूर है।", "टापू दूर है।"]
+    word_order: free
+    words:
+      - {w: द्वीपः, stem: dvIpa, g: m, case: 1, num: 1, hint: {en: "island", hi: "द्वीप, टापू"}}
+      - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Who ate the laddus?", hi: "लड्डू किसने खाए?"}
+  lines:
+    - who: lata
+      sa: "अद्य रथयात्रा अस्ति। तीरे बहवः जनाः सन्ति।"
+      en: "Today is the chariot festival. There are many people on the shore."
+      hi: "आज रथयात्रा है। किनारे पर बहुत लोग हैं।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: रथयात्रा, stem: raTayAtrA, g: f, case: 1, num: 1, hint: {en: "the chariot festival", hi: "रथयात्रा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+        - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+        - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "किं भवती रथं दृष्टवती?"
+      en: "Have you seen the chariot?"
+      hi: "क्या आपने रथ देखा?"
+      words:
+        - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+        - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+        - {w: रथम्, stem: raTa, g: m, case: 2, num: 1, hint: {en: "chariot (object)", hi: "रथ (कर्म)"}}
+        - {w: दृष्टवती, dhatu: "01.1143", krt: ktavatu, g: f, case: 1, num: 1, hint: {en: "has seen (she)", hi: "देखा"}}
+    - who: lata
+      sa: "आम्। रथः अतीव विशालः अस्ति। भवान् किं कृतवान्?"
+      en: "Yes. The chariot is very big. What have you done?"
+      hi: "हाँ। रथ बहुत बड़ा है। आपने क्या किया?"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: रथः, stem: raTa, g: m, case: 1, num: 1, hint: {en: "chariot", hi: "रथ"}}
+        - {w: अतीव, ind: true, hint: {en: "very", hi: "बहुत"}}
+        - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, vast", hi: "विशाल, बड़ा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: कृतवान्, dhatu: "08.0010", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has done (he)", hi: "किया"}}
+    - who: ravi
+      sa: "अहं समुद्रस्य तीरे शङ्खं क्रीतवान्।"
+      en: "I bought a conch shell on the seashore."
+      hi: "मैंने समुद्र के किनारे शंख खरीदा।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: समुद्रस्य, stem: samudra, g: m, case: 6, num: 1, hint: {en: "of the sea", hi: "समुद्र का"}}
+        - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+        - {w: शङ्खम्, stem: SaNKa, g: m, case: 2, num: 1, hint: {en: "conch shell (object)", hi: "शंख (कर्म)"}}
+        - {w: क्रीतवान्, dhatu: "09.0001", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has bought (he)", hi: "खरीदा"}}
+    - who: lata
+      sa: "सुन्दरः शङ्खः! मम मोदकाः कुत्र सन्ति?"
+      en: "A lovely conch! Where are my laddus?"
+      hi: "सुंदर शंख! मेरे लड्डू कहाँ हैं?"
+      words:
+        - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+        - {w: शङ्खः, stem: SaNKa, g: m, case: 1, num: 1, hint: {en: "conch shell", hi: "शंख"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: मोदकाः, stem: modaka, g: m, case: 1, num: 3, hint: {en: "laddus, sweets", hi: "लड्डू (अनेक)"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "अहं न खादितवान्!"
+      en: "I have not eaten them!"
+      hi: "मैंने नहीं खाए!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: खादितवान्, dhatu: "01.0051", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has eaten (he)", hi: "खाया"}}
+    - who: shuka
+      sa: "अहम् अपि न! अहं केवलं दृष्टवान्!"
+      en: "Me neither! I only looked!"
+      hi: "मैंने भी नहीं! मैंने तो बस देखे!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+        - {w: दृष्टवान्, dhatu: "01.1143", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has seen (he)", hi: "देखा"}}
+    - who: lata
+      sa: "शुक, सत्यं वद!"
+      en: "Shuka, tell the truth!"
+      hi: "शुक, सच बोलो!"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+        - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "the truth (object)", hi: "सच (कर्म)"}}
+        - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+    - who: shuka
+      sa: "अहम् एकं मोदकं खादितवान्। ततः अन्यम् अपि!"
+      en: "I ate one laddu. Then another one too!"
+      hi: "मैंने एक लड्डू खाया। फिर दूसरा भी!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "laddu, a round sweet (object)", hi: "लड्डू, मोदक (कर्म)"}}
+        - {w: खादितवान्, dhatu: "01.0051", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has eaten (he)", hi: "खाया"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: अन्यम्, stem: anya, g: m, case: 2, num: 1, hint: {en: "another (with the object)", hi: "दूसरा (कर्म के साथ)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+  questions:
+    - q: {en: "What did Ravi buy?", hi: "रवि ने क्या खरीदा?"}
+      options: [{en: "A garland", hi: "माला"}, {en: "A conch shell", hi: "शंख"}, {en: "A photograph", hi: "फ़ोटो"}]
+      answer: 1
+    - q: {en: "Where are they?", hi: "वे कहाँ हैं?"}
+      options: [{en: "On the seashore", hi: "समुद्र के किनारे"}, {en: "In the forest", hi: "वन में"}, {en: "At school", hi: "विद्यालय में"}]
+      answer: 0
+    - q: {en: "Who ate the laddus?", hi: "लड्डू किसने खाए?"}
+      options: [{en: "Ravi", hi: "रवि ने"}, {en: "Latā", hi: "लता ने"}, {en: "Shuka", hi: "शुक ने"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "इमं विवस्वते योगं प्रोक्तवान् अहम् अव्ययम्।"
+  source:
+    en: "Bhagavad Gītā 4.1"
+    hi: "भगवद्गीता 4.1"
+  en: "I taught this undying yoga to Vivasvat, the Sun."
+  hi: "मैंने यह अविनाशी योग विवस्वान् (सूर्य) को बताया था।"
+  words:
+    - {w: इमम्, stem: idam, g: m, case: 2, num: 1, hint: {en: "this", hi: "इस"}}
+    - {w: विवस्वते, stem: vivasvat, g: m, case: 4, num: 1, hint: {en: "to Vivasvat, the Sun", hi: "विवस्वान् (सूर्य) को"}}
+    - {w: योगम्, stem: yoga, g: m, case: 2, num: 1, hint: {en: "yoga", hi: "योग"}}
+    - {w: प्रोक्तवान्, pre: [pra], dhatu: "02.0058", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "taught, declared", hi: "कहा, बताया"}}
+    - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैंने"}}
+    - {w: अव्ययम्, stem: avyaya, g: m, case: 2, num: 1, hint: {en: "undying, unchanging", hi: "अविनाशी"}}

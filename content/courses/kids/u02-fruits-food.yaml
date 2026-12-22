@@ -1,0 +1,71 @@
+unit: kids-u02
+course: kids
+section: 1
+order: 2
+title: {en: "Fruits and food", hi: "फल और खाना"}
+goal:
+  en: "Name fruits and foods and say 'This is a …'."
+  hi: "फलों और खाने की चीज़ों के नाम, और 'यह … है' कहना।"
+tip:
+  en: "Many food words end in -म् (फलम्, जलम्). For them, 'this' is एतत्: एतत् फलम् — 'This is a fruit.' For द्राक्षा say एषा."
+  hi: "खाने के कई शब्द -म् पर ख़त्म होते हैं (फलम्, जलम्)। उनके लिए 'यह' = एतत्: एतत् फलम् — 'यह फल है।' द्राक्षा के लिए एषा कहते हैं।"
+items:
+  - {id: kids-u02-001, type: picture_choice, picture: "🥭", sa: "आम्रम्", en: ["mango"], hi: ["आम"], words: [{w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-002, type: picture_choice, picture: "🍌", sa: "कदलीफलम्", en: ["banana"], hi: ["केला"], words: [{w: कदलीफलम्, stem: kadalIPala, g: n, case: 1, num: 1, hint: {en: "banana", hi: "केला"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-003, type: picture_choice, picture: "🍎", sa: "सेवफलम्", en: ["apple"], hi: ["सेब"], words: [{w: सेवफलम्, stem: sevaPala, g: n, case: 1, num: 1, hint: {en: "apple", hi: "सेब"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-004, type: picture_choice, picture: "🍇", sa: "द्राक्षा", en: ["grapes", "grape"], hi: ["अंगूर"], words: [{w: द्राक्षा, stem: drAkzA, g: f, case: 1, num: 1, hint: {en: "grapes", hi: "अंगूर"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-005, type: picture_choice, picture: "🍊", sa: "नारङ्गम्", en: ["orange"], hi: ["संतरा", "नारंगी"], words: [{w: नारङ्गम्, stem: nAraNga, g: n, case: 1, num: 1, hint: {en: "orange (fruit)", hi: "संतरा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-006, type: picture_choice, picture: "🥥", sa: "नारिकेलम्", en: ["coconut"], hi: ["नारियल"], words: [{w: नारिकेलम्, stem: nArikela, g: n, case: 1, num: 1, hint: {en: "coconut", hi: "नारियल"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-007, type: picture_choice, picture: "💧", sa: "जलम्", en: ["water"], hi: ["पानी", "जल"], words: [{w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-008, type: picture_choice, picture: "🥛", sa: "दुग्धम्", en: ["milk"], hi: ["दूध"], words: [{w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-009, type: picture_choice, picture: "🍚", sa: "ओदनः", en: ["rice", "cooked rice"], hi: ["चावल", "भात"], words: [{w: ओदनः, stem: odana, g: m, case: 1, num: 1, hint: {en: "rice (cooked)", hi: "चावल, भात"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-010, type: picture_choice, picture: "🫓", sa: "रोटिका", en: ["roti", "flatbread", "chapati"], hi: ["रोटी"], words: [{w: रोटिका, stem: rowikA, g: f, case: 1, num: 1, hint: {en: "roti, flatbread", hi: "रोटी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u02-011, type: picture_choice, picture: "🍯", sa: "मधु", en: ["honey"], hi: ["शहद", "मधु"], words: [{w: मधु, stem: maDu, g: n, case: 1, num: 1, hint: {en: "honey", hi: "शहद"}}], source: drafted, status: draft, reviewers: []}
+  - id: kids-u02-012
+    type: translate
+    sa: "एतत् फलम्।"
+    en: ["This is a fruit."]
+    hi: ["यह फल है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u02-013
+    type: translate
+    sa: "एतत् आम्रम्।"
+    en: ["This is a mango."]
+    hi: ["यह आम है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u02-014
+    type: translate
+    sa: "एषा द्राक्षा।"
+    en: ["This is a grape."]
+    hi: ["यह अंगूर है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: द्राक्षा, stem: drAkzA, g: f, case: 1, num: 1, hint: {en: "grape", hi: "अंगूर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u02-015
+    type: translate
+    sa: "एतत् दुग्धम्।"
+    en: ["This is milk."]
+    hi: ["यह दूध है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+    source: drafted
+    status: draft
+    reviewers: []

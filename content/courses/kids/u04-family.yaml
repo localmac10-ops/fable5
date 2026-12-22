@@ -1,0 +1,84 @@
+unit: kids-u04
+course: kids
+section: 1
+order: 4
+title: {en: "My family", hi: "मेरा परिवार"}
+goal:
+  en: "Name family members and say 'This is my …'."
+  hi: "परिवार के लोगों के नाम, और 'यह मेरा/मेरी … है' कहना।"
+tip:
+  en: "Say एषः for a man or boy (एषः पिता) and एषा for a woman or girl (एषा माता). मम means 'my': एषा मम भगिनी — 'This is my sister.' Grandparents: पितामहः, पितामही (father's side), मातामहः, मातामही (mother's side)."
+  hi: "पुरुष या लड़के के लिए एषः (एषः पिता), स्त्री या लड़की के लिए एषा (एषा माता)। मम = 'मेरा/मेरी': एषा मम भगिनी — 'यह मेरी बहन है।' दादा-दादी = पितामहः, पितामही; नाना-नानी = मातामहः, मातामही।"
+items:
+  - {id: kids-u04-001, type: picture_choice, picture: "👩", sa: "माता", en: ["mother", "mom", "mum"], hi: ["माँ", "माता"], words: [{w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u04-002, type: picture_choice, picture: "👨", sa: "पिता", en: ["father", "dad"], hi: ["पिता", "पिताजी", "पापा"], words: [{w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u04-003, type: picture_choice, picture: "👦", sa: "भ्राता", en: ["brother"], hi: ["भाई"], words: [{w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u04-004, type: picture_choice, picture: "👧", sa: "भगिनी", en: ["sister"], hi: ["बहन"], words: [{w: भगिनी, stem: BaginI, g: f, case: 1, num: 1, hint: {en: "sister", hi: "बहन"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u04-005, type: picture_choice, picture: "👴", sa: "पितामहः", en: ["grandfather", "grandpa"], hi: ["दादा", "दादाजी"], words: [{w: पितामहः, stem: pitAmaha, g: m, case: 1, num: 1, hint: {en: "grandfather (father's father)", hi: "दादा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u04-006, type: picture_choice, picture: "👵", sa: "पितामही", en: ["grandmother", "grandma"], hi: ["दादी", "दादीजी"], words: [{w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u04-007, type: picture_choice, picture: "👶", sa: "शिशुः", en: ["baby"], hi: ["शिशु", "छोटा बच्चा"], words: [{w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u04-008, type: picture_choice, picture: "👪", sa: "कुटुम्बम्", en: ["family"], hi: ["परिवार", "कुटुंब"], words: [{w: कुटुम्बम्, stem: kuwumba, g: n, case: 1, num: 1, hint: {en: "family", hi: "परिवार"}}], source: drafted, status: draft, reviewers: []}
+  - id: kids-u04-009
+    type: translate
+    sa: "एषा माता।"
+    en: ["This is Mother.", "This is mother.", "This is the mother.", "This is a mother."]
+    hi: ["यह माँ है।", "यह माता है।", "ये माँ हैं।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u04-010
+    type: translate
+    sa: "एषः मम पिता।"
+    en: ["This is my father.", "This is my dad."]
+    hi: ["ये मेरे पिता हैं।", "यह मेरे पिता हैं।", "ये मेरे पिताजी हैं।", "यह मेरे पापा हैं।", "यह मेरा पिता है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u04-011
+    type: translate
+    sa: "एषा मम भगिनी।"
+    en: ["This is my sister."]
+    hi: ["यह मेरी बहन है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: भगिनी, stem: BaginI, g: f, case: 1, num: 1, hint: {en: "sister", hi: "बहन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u04-012
+    type: translate
+    sa: "एषः मम मातामहः।"
+    en: ["This is my grandfather.", "This is my grandpa."]
+    hi: ["यह मेरे नाना हैं।", "ये मेरे नानाजी हैं।", "यह मेरा नाना है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: मातामहः, stem: mAtAmaha, g: m, case: 1, num: 1, hint: {en: "grandfather (mother's father)", hi: "नाना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u04-013
+    type: translate
+    sa: "एषा मम मातामही।"
+    en: ["This is my grandmother.", "This is my grandma."]
+    hi: ["यह मेरी नानी हैं।", "ये मेरी नानीजी हैं।", "यह मेरी नानी है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: मातामही, stem: mAtAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (mother's mother)", hi: "नानी"}}
+    source: drafted
+    status: draft
+    reviewers: []

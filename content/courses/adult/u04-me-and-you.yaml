@@ -1,0 +1,679 @@
+unit: adult-u04
+course: adult
+section: 1
+order: 4
+title: {en: "Me and you", hi: "मैं और तुम"}
+goal:
+  en: "Say what you are doing and ask others: 'I read', 'you read', 'what are you doing?'"
+  hi: "बताएँ कि आप क्या कर रहे हैं और दूसरों से पूछें: 'मैं पढ़ता हूँ', 'तुम पढ़ते हो', 'तुम क्या कर रहे हो?'"
+tip:
+  en: "The verb ending shows who does it: अहं पठामि 'I read' (-आमि), त्वं पठसि 'you read' (-सि), सः पठति 'he reads' (-ति). त्वम् is the friendly 'you' (friends, children, family). The polite भवान् (to a man) and भवती (to a woman) take the -ति form: भवान् पठति 'you read'. The same form is used for both men and women: अहं पठामि = 'मैं पढ़ता/पढ़ती हूँ'."
+  hi: "क्रिया का अंत बताता है कि काम कौन कर रहा है: अहं पठामि 'मैं पढ़ता/पढ़ती हूँ' (-आमि), त्वं पठसि 'तुम पढ़ते हो' (-सि), सः पठति 'वह पढ़ता है' (-ति)। त्वम् = 'तुम/तू' (मित्र, बच्चे, परिवार)। आदरसूचक भवान् (पुरुष) और भवती (स्त्री) के साथ -ति रूप आता है: भवान् पठति 'आप पढ़ते हैं'। संस्कृत क्रिया पुरुष और स्त्री दोनों के लिए एक ही रहती है।"
+items:
+  - id: adult-u04-001
+    type: translate
+    sa: "अहं पठामि।"
+    en: ["I read.", "I am reading.", "I'm reading."]
+    hi: ["मैं पढ़ता हूँ।", "मैं पढ़ती हूँ।", "मैं पढ़ रहा हूँ।", "मैं पढ़ रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-002
+    type: translate
+    sa: "त्वं पठसि।"
+    en: ["You read.", "You are reading.", "You're reading."]
+    hi: ["तुम पढ़ते हो।", "तुम पढ़ती हो।", "तुम पढ़ रहे हो।", "तुम पढ़ रही हो।", "तू पढ़ता है।", "तू पढ़ती है।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: पठसि, dhatu: "01.0381", lakara: lat, person: 2, num: 1, hint: {en: "(you) read", hi: "पढ़ते/पढ़ती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-003
+    type: translate
+    sa: "अहं गच्छामि।"
+    en: ["I go.", "I am going.", "I'm going."]
+    hi: ["मैं जाता हूँ।", "मैं जाती हूँ।", "मैं जा रहा हूँ।", "मैं जा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-004
+    type: translate
+    sa: "त्वं गच्छसि।"
+    en: ["You go.", "You are going.", "You're going."]
+    hi: ["तुम जाते हो।", "तुम जाती हो।", "तुम जा रहे हो।", "तुम जा रही हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते/जाती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-005
+    type: translate
+    sa: "अहं लिखामि।"
+    en: ["I write.", "I am writing.", "I'm writing."]
+    hi: ["मैं लिखता हूँ।", "मैं लिखती हूँ।", "मैं लिख रहा हूँ।", "मैं लिख रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: लिखामि, dhatu: "06.0092", lakara: lat, person: 1, num: 1, hint: {en: "(I) write", hi: "लिखता/लिखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-006
+    type: translate
+    sa: "त्वं खादसि।"
+    en: ["You eat.", "You are eating.", "You're eating."]
+    hi: ["तुम खाते हो।", "तुम खाती हो।", "तुम खा रहे हो।", "तुम खा रही हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: खादसि, dhatu: "01.0051", lakara: lat, person: 2, num: 1, hint: {en: "(you) eat", hi: "खाते/खाती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-007
+    type: translate
+    sa: "अहं वदामि।"
+    en: ["I speak.", "I am speaking.", "I'm speaking."]
+    hi: ["मैं बोलता हूँ।", "मैं बोलती हूँ।", "मैं बोल रहा हूँ।", "मैं बोल रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: वदामि, dhatu: "01.1164", lakara: lat, person: 1, num: 1, hint: {en: "(I) speak, say", hi: "बोलता/बोलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-008
+    type: translate
+    sa: "त्वं धावसि।"
+    en: ["You run.", "You are running.", "You're running."]
+    hi: ["तुम दौड़ते हो।", "तुम दौड़ती हो।", "तुम दौड़ रहे हो।", "तुम दौड़ रही हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: धावसि, dhatu: "01.0685", lakara: lat, person: 2, num: 1, hint: {en: "(you) run", hi: "दौड़ते/दौड़ती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-009
+    type: translate
+    sa: "अहं क्रीडामि।"
+    en: ["I play.", "I am playing.", "I'm playing."]
+    hi: ["मैं खेलता हूँ।", "मैं खेलती हूँ।", "मैं खेल रहा हूँ।", "मैं खेल रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: क्रीडामि, dhatu: "01.0405", lakara: lat, person: 1, num: 1, hint: {en: "(I) play", hi: "खेलता/खेलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-010
+    type: translate
+    sa: "त्वं हससि।"
+    en: ["You laugh.", "You are laughing.", "You're laughing."]
+    hi: ["तुम हँसते हो।", "तुम हँसती हो।", "तुम हँस रहे हो।", "तुम हँस रही हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: हससि, dhatu: "01.0822", lakara: lat, person: 2, num: 1, hint: {en: "(you) laugh", hi: "हँसते/हँसती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-011
+    type: translate
+    sa: "अहं नृत्यामि।"
+    en: ["I dance.", "I am dancing.", "I'm dancing."]
+    hi: ["मैं नाचता हूँ।", "मैं नाचती हूँ।", "मैं नाच रहा हूँ।", "मैं नाच रही हूँ।", "मैं नृत्य करता हूँ।", "मैं नृत्य करती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: नृत्यामि, dhatu: "04.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) dance", hi: "नाचता/नाचती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-012
+    type: translate
+    sa: "त्वं पश्यसि।"
+    en: ["You see.", "You are looking.", "You look."]
+    hi: ["तुम देखते हो।", "तुम देखती हो।", "तुम देख रहे हो।", "तुम देख रही हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: पश्यसि, dhatu: "01.1143", lakara: lat, person: 2, num: 1, hint: {en: "(you) see, look", hi: "देखते/देखती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-013
+    type: translate
+    sa: "त्वं किं करोषि?"
+    en: ["What are you doing?", "What do you do?"]
+    hi: ["तुम क्या कर रहे हो?", "तुम क्या कर रही हो?", "तुम क्या करते हो?", "तुम क्या करती हो?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-014
+    type: translate
+    sa: "भवान् किं करोति?"
+    en: ["What are you doing?", "What do you do?"]
+    hi: ["आप क्या कर रहे हैं?", "आप क्या करते हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (-ति form, used with भवान्)", hi: "करते हैं (भवान् के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-015
+    type: translate
+    sa: "भवती किं करोति?"
+    en: ["What are you doing?", "What do you do?"]
+    hi: ["आप क्या कर रही हैं?", "आप क्या करती हैं?"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (-ति form, used with भवती)", hi: "करती हैं (भवती के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-016
+    type: translate
+    sa: "भवान् पठति।"
+    en: ["You read.", "You are reading.", "You're reading."]
+    hi: ["आप पढ़ते हैं।", "आप पढ़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "read (-ति form, used with भवान्)", hi: "पढ़ते हैं (भवान् के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-017
+    type: translate
+    sa: "भवती लिखति।"
+    en: ["You write.", "You are writing.", "You're writing."]
+    hi: ["आप लिखती हैं।", "आप लिख रही हैं।"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "write (-ति form, used with भवती)", hi: "लिखती हैं (भवती के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-018
+    type: translate
+    sa: "भवान् किं वदति?"
+    en: ["What are you saying?", "What do you say?"]
+    hi: ["आप क्या कह रहे हैं?", "आप क्या बोल रहे हैं?", "आप क्या कहते हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "say (-ति form, used with भवान्)", hi: "कहते हैं (भवान् के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-019
+    type: translate
+    sa: "किं त्वं क्रीडसि?"
+    en: ["Are you playing?", "Do you play?"]
+    hi: ["क्या तुम खेल रहे हो?", "क्या तुम खेल रही हो?", "क्या तुम खेलते हो?", "क्या तुम खेलती हो?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(question word: do…?, are…?)", hi: "क्या (प्रश्न)"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: क्रीडसि, dhatu: "01.0405", lakara: lat, person: 2, num: 1, hint: {en: "(you) play", hi: "खेलते/खेलती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-020
+    type: translate
+    sa: "आम्, अहं क्रीडामि।"
+    en: ["Yes, I am playing.", "Yes, I play.", "Yes, I'm playing."]
+    hi: ["हाँ, मैं खेल रहा हूँ।", "हाँ, मैं खेल रही हूँ।", "हाँ, मैं खेलता हूँ।", "हाँ, मैं खेलती हूँ।"]
+    word_order: fixed
+    words:
+      - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: क्रीडामि, dhatu: "01.0405", lakara: lat, person: 1, num: 1, hint: {en: "(I) play", hi: "खेलता/खेलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-021
+    type: translate
+    sa: "न, अहं पठामि।"
+    en: ["No, I am reading.", "No, I'm reading.", "No, I read."]
+    hi: ["नहीं, मैं पढ़ रहा हूँ।", "नहीं, मैं पढ़ रही हूँ।", "नहीं, मैं पढ़ता हूँ।", "नहीं, मैं पढ़ती हूँ।"]
+    word_order: fixed
+    words:
+      - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-022
+    type: translate
+    sa: "अहं न धावामि।"
+    en: ["I do not run.", "I don't run.", "I am not running.", "I'm not running."]
+    hi: ["मैं नहीं दौड़ता।", "मैं नहीं दौड़ती।", "मैं नहीं दौड़ता हूँ।", "मैं नहीं दौड़ती हूँ।", "मैं नहीं दौड़ रहा हूँ।", "मैं नहीं दौड़ रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: धावामि, dhatu: "01.0685", lakara: lat, person: 1, num: 1, hint: {en: "(I) run", hi: "दौड़ता/दौड़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-023
+    type: translate
+    sa: "अहम् अपि पठामि।"
+    en: ["I also read.", "I read too.", "I am also reading.", "I am reading too.", "I'm reading too."]
+    hi: ["मैं भी पढ़ता हूँ।", "मैं भी पढ़ती हूँ।", "मैं भी पढ़ रहा हूँ।", "मैं भी पढ़ रही हूँ।"]
+    word_order: fixed
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-024
+    type: translate
+    sa: "त्वम् अपि गच्छसि।"
+    en: ["You also go.", "You go too.", "You are also going.", "You are going too.", "You're going too."]
+    hi: ["तुम भी जाते हो।", "तुम भी जाती हो।", "तुम भी जा रहे हो।", "तुम भी जा रही हो।"]
+    word_order: fixed
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते/जाती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-025
+    type: translate
+    sa: "अहं जानामि।"
+    en: ["I know."]
+    hi: ["मैं जानता हूँ।", "मैं जानती हूँ।", "मुझे पता है।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: जानामि, dhatu: "09.0043", lakara: lat, person: 1, num: 1, hint: {en: "(I) know", hi: "जानता/जानती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-026
+    type: translate
+    sa: "अहं न जानामि।"
+    en: ["I do not know.", "I don't know."]
+    hi: ["मैं नहीं जानता।", "मैं नहीं जानती।", "मुझे नहीं पता।", "मुझे पता नहीं।", "मैं नहीं जानता हूँ।", "मैं नहीं जानती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: जानामि, dhatu: "09.0043", lakara: lat, person: 1, num: 1, hint: {en: "(I) know", hi: "जानता/जानती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-027
+    type: translate
+    sa: "किं त्वं जानासि?"
+    en: ["Do you know?"]
+    hi: ["क्या तुम जानते हो?", "क्या तुम जानती हो?", "क्या तुम्हें पता है?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(question word: do…?)", hi: "क्या (प्रश्न)"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: जानासि, dhatu: "09.0043", lakara: lat, person: 2, num: 1, hint: {en: "(you) know", hi: "जानते/जानती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-028
+    type: translate
+    sa: "त्वं कः असि?"
+    en: ["Who are you?"]
+    hi: ["तुम कौन हो?", "तू कौन है?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+      - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-029
+    type: translate
+    sa: "त्वं का असि?"
+    en: ["Who are you?"]
+    hi: ["तुम कौन हो?", "तू कौन है?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: f, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+      - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-030
+    type: translate
+    sa: "त्वं छात्रः असि।"
+    en: ["You are a student.", "You're a student."]
+    hi: ["तुम छात्र हो।", "तू छात्र है।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-031
+    type: translate
+    sa: "भवती शिक्षिका अस्ति।"
+    en: ["You are a teacher.", "You're a teacher."]
+    hi: ["आप शिक्षिका हैं।", "आप अध्यापिका हैं।"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: शिक्षिका, stem: SikzikA, g: f, case: 1, num: 1, hint: {en: "teacher (woman)", hi: "शिक्षिका"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "are (-ति form, used with भवती)", hi: "हैं (भवती के साथ -ति रूप)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-032
+    type: translate
+    sa: "अहं शृणोमि।"
+    en: ["I listen.", "I hear.", "I am listening.", "I'm listening."]
+    hi: ["मैं सुनता हूँ।", "मैं सुनती हूँ।", "मैं सुन रहा हूँ।", "मैं सुन रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: शृणोमि, dhatu: "01.1092", lakara: lat, person: 1, num: 1, hint: {en: "(I) listen, hear", hi: "सुनता/सुनती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-033
+    type: translate
+    sa: "अहं तिष्ठामि।"
+    en: ["I stand.", "I am standing.", "I'm standing."]
+    hi: ["मैं खड़ा हूँ।", "मैं खड़ी हूँ।", "मैं खड़ा होता हूँ।", "मैं खड़ी होती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: तिष्ठामि, dhatu: "01.1077", lakara: lat, person: 1, num: 1, hint: {en: "(I) stand", hi: "खड़ा/खड़ी हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-034
+    type: translate
+    sa: "त्वं किं पृच्छसि?"
+    en: ["What are you asking?", "What do you ask?"]
+    hi: ["तुम क्या पूछ रहे हो?", "तुम क्या पूछ रही हो?", "तुम क्या पूछते हो?", "तुम क्या पूछती हो?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: पृच्छसि, dhatu: "06.0149", lakara: lat, person: 2, num: 1, hint: {en: "(you) ask", hi: "पूछते/पूछती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-035
+    type: translate
+    sa: "इदानीं त्वं किं करोषि?"
+    en: ["What are you doing now?"]
+    hi: ["अब तुम क्या कर रहे हो?", "अब तुम क्या कर रही हो?", "तुम अभी क्या कर रहे हो?", "तुम अभी क्या कर रही हो?"]
+    word_order: free
+    words:
+      - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-036
+    type: translate
+    sa: "इदानीम् अहं लिखामि।"
+    en: ["Now I am writing.", "I am writing now.", "I'm writing now.", "Now I write."]
+    hi: ["अब मैं लिख रहा हूँ।", "अब मैं लिख रही हूँ।", "मैं अभी लिख रहा हूँ।", "मैं अभी लिख रही हूँ।"]
+    word_order: free
+    words:
+      - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: लिखामि, dhatu: "06.0092", lakara: lat, person: 1, num: 1, hint: {en: "(I) write", hi: "लिखता/लिखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-037
+    type: translate
+    sa: "त्वं सम्यक् वदसि।"
+    en: ["You speak well.", "You speak correctly.", "You are right.", "You're right."]
+    hi: ["तुम ठीक कहते हो।", "तुम ठीक कहती हो।", "तुम सही कहते हो।", "तुम सही कहती हो।", "तुम अच्छा बोलते हो।", "तुम अच्छा बोलती हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+      - {w: वदसि, dhatu: "01.1164", lakara: lat, person: 2, num: 1, hint: {en: "(you) speak, say", hi: "बोलते/कहते हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-038
+    type: translate
+    sa: "अहं शीघ्रं धावामि।"
+    en: ["I run fast.", "I run quickly.", "I am running fast.", "I'm running fast."]
+    hi: ["मैं तेज़ दौड़ता हूँ।", "मैं तेज़ दौड़ती हूँ।", "मैं तेज दौड़ता हूँ।", "मैं तेज दौड़ती हूँ।", "मैं जल्दी दौड़ता हूँ।", "मैं जल्दी दौड़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: शीघ्रम्, ind: true, hint: {en: "fast, quickly", hi: "तेज़, जल्दी"}}
+      - {w: धावामि, dhatu: "01.0685", lakara: lat, person: 1, num: 1, hint: {en: "(I) run", hi: "दौड़ता/दौड़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u04-039
+    type: translate
+    sa: "सः हसति, त्वम् अपि हससि।"
+    en: ["He laughs, you laugh too.", "He is laughing, you are laughing too.", "He laughs and you laugh too.", "He is laughing and you are laughing too."]
+    hi: ["वह हँसता है, तुम भी हँसते हो।", "वह हँस रहा है, तुम भी हँस रहे हो।", "वह हँस रहा है, तुम भी हँस रही हो।", "वह हँसता है, तुम भी हँसती हो।"]
+    word_order: fixed
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसता है"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: हससि, dhatu: "01.0822", lakara: lat, person: 2, num: 1, hint: {en: "(you) laugh", hi: "हँसते/हँसती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A visitor on the lake", hi: "झील पर एक मेहमान"}
+  lines:
+    - who: lata
+      sa: "त्वं किं करोषि?"
+      en: "What are you doing?"
+      hi: "तुम क्या कर रहे हो?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    - who: ravi
+      sa: "अहं लिखामि। त्वं किं करोषि?"
+      en: "I am writing. What are you doing?"
+      hi: "मैं लिख रहा हूँ। तुम क्या कर रही हो?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: लिखामि, dhatu: "06.0092", lakara: lat, person: 1, num: 1, hint: {en: "(I) write", hi: "लिखता/लिखती हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: करोषि, dhatu: "08.0010", lakara: lat, person: 2, num: 1, hint: {en: "(you) do", hi: "करते/करती हो"}}
+    - who: lata
+      sa: "अहं शृणोमि। मीरा गायति।"
+      en: "I am listening. Mīrā is singing."
+      hi: "मैं सुन रही हूँ। मीरा गा रही है।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शृणोमि, dhatu: "01.1092", lakara: lat, person: 1, num: 1, hint: {en: "(I) listen, hear", hi: "सुनता/सुनती हूँ"}}
+        - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    - who: ravi
+      sa: "सा सम्यक् गायति।"
+      en: "She sings well."
+      hi: "वह अच्छा गाती है।"
+      words:
+        - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+        - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    - who: shuka
+      sa: "नमस्ते। त्वं कः असि?"
+      en: "Hello. Who are you?"
+      hi: "नमस्ते। तुम कौन हो?"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+        - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    - who: ravi
+      sa: "अहं रविः अस्मि। त्वं कः असि?"
+      en: "I am Ravi. Who are you?"
+      hi: "मैं रवि हूँ। तुम कौन हो?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+        - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    - who: shuka
+      sa: "अहं शुकः अस्मि। अहं वदामि!"
+      en: "I am Shuka. I can talk!"
+      hi: "मैं शुक हूँ। मैं बोलता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: वदामि, dhatu: "01.1164", lakara: lat, person: 1, num: 1, hint: {en: "(I) speak, say", hi: "बोलता/बोलती हूँ"}}
+    - who: lata
+      sa: "आम्, त्वं सम्यक् वदसि। किं त्वं पठसि?"
+      en: "Yes, you speak well. Do you read?"
+      hi: "हाँ, तुम अच्छा बोलते हो। क्या तुम पढ़ते हो?"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+        - {w: वदसि, dhatu: "01.1164", lakara: lat, person: 2, num: 1, hint: {en: "(you) speak, say", hi: "बोलते/कहते हो"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: पठसि, dhatu: "01.0381", lakara: lat, person: 2, num: 1, hint: {en: "(you) read", hi: "पढ़ते/पढ़ती हो"}}
+    - who: shuka
+      sa: "न, अहं न पठामि। त्वं पठसि, अहं शृणोमि।"
+      en: "No, I do not read. You read, I listen."
+      hi: "नहीं, मैं नहीं पढ़ता। तुम पढ़ती हो, मैं सुनता हूँ।"
+      words:
+        - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+        - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता/पढ़ती हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: पठसि, dhatu: "01.0381", lakara: lat, person: 2, num: 1, hint: {en: "(you) read", hi: "पढ़ते/पढ़ती हो"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शृणोमि, dhatu: "01.1092", lakara: lat, person: 1, num: 1, hint: {en: "(I) listen, hear", hi: "सुनता/सुनती हूँ"}}
+    - who: ravi
+      sa: "त्वं हससि!"
+      en: "You are laughing!"
+      hi: "तुम हँस रहे हो!"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you (friendly)", hi: "तुम, तू"}}
+        - {w: हससि, dhatu: "01.0822", lakara: lat, person: 2, num: 1, hint: {en: "(you) laugh", hi: "हँसते/हँसती हो"}}
+    - who: shuka
+      sa: "इदानीम् अहं गच्छामि। पुनः मिलामः।"
+      en: "Now I am going. See you again."
+      hi: "अब मैं जाता हूँ। फिर मिलेंगे।"
+      words:
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+        - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+        - {w: मिलामः, dhatu: "06.0091", lakara: lat, person: 1, num: 3, hint: {en: "(we) meet", hi: "(हम) मिलते हैं"}}
+  questions:
+    - q: {en: "Who is singing?", hi: "कौन गा रही है?"}
+      options: [{en: "Latā", hi: "लता"}, {en: "Mīrā", hi: "मीरा"}, {en: "Gītā", hi: "गीता"}]
+      answer: 1
+    - q: {en: "What was Ravi doing?", hi: "रवि क्या कर रहा था?"}
+      options: [{en: "Writing", hi: "लिख रहा था"}, {en: "Playing", hi: "खेल रहा था"}, {en: "Eating", hi: "खा रहा था"}]
+      answer: 0
+    - q: {en: "What does Shuka not do?", hi: "शुक क्या नहीं करता?"}
+      options: [{en: "Speak", hi: "बोलता नहीं"}, {en: "Listen", hi: "सुनता नहीं"}, {en: "Read", hi: "पढ़ता नहीं"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सत्यं वद। धर्मं चर।"
+  source:
+    en: "Taittirīya Upaniṣad 1.11.1: a teacher's advice to students leaving school"
+    hi: "तैत्तिरीय उपनिषद् 1.11.1: विदा होते छात्रों को गुरु की सीख"
+  en: "Speak the truth. Do what is right."
+  hi: "सत्य बोलो। धर्म का पालन करो।"
+  words:
+    - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "truth (object)", hi: "सत्य (कर्म)"}}
+    - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak!", hi: "बोलो"}}
+    - {w: धर्मम्, stem: Darma, g: m, case: 2, num: 1, hint: {en: "what is right, duty (object)", hi: "धर्म, कर्तव्य (कर्म)"}}
+    - {w: चर, dhatu: "01.0640", lakara: lot, person: 2, num: 1, hint: {en: "do, practise!", hi: "आचरण करो"}}

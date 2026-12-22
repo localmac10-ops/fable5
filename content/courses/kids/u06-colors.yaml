@@ -1,0 +1,69 @@
+unit: kids-u06
+course: kids
+section: 1
+order: 6
+title: {en: "Colours", hi: "रंग"}
+goal:
+  en: "Name eight colours and say what colour things are."
+  hi: "आठ रंगों के नाम, और चीज़ों का रंग बताना।"
+tip:
+  en: "वर्णः means 'colour'. Put a colour in front: रक्त (red) + वर्णः = रक्तवर्णः, 'red'. To say 'The apple is red': सेवफलं रक्तवर्णम् — the colour word ends like the thing it describes."
+  hi: "वर्णः = 'रंग'। आगे रंग जोड़ें: रक्त (लाल) + वर्णः = रक्तवर्णः, 'लाल'। 'सेब लाल है' = सेवफलं रक्तवर्णम् — रंग-शब्द का अंत चीज़ के शब्द जैसा होता है।"
+items:
+  - {id: kids-u06-001, type: picture_choice, picture: "🎨", sa: "वर्णः", en: ["colour", "color"], hi: ["रंग"], words: [{w: वर्णः, stem: varRa, g: m, case: 1, num: 1, hint: {en: "colour", hi: "रंग"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-002, type: picture_choice, picture: "🔴", sa: "रक्तवर्णः", en: ["red", "red colour", "red color"], hi: ["लाल", "लाल रंग"], words: [{w: रक्तवर्णः, stem: raktavarRa, g: m, case: 1, num: 1, hint: {en: "red", hi: "लाल"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-003, type: picture_choice, picture: "🟢", sa: "हरितवर्णः", en: ["green", "green colour", "green color"], hi: ["हरा", "हरा रंग"], words: [{w: हरितवर्णः, stem: haritavarRa, g: m, case: 1, num: 1, hint: {en: "green", hi: "हरा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-004, type: picture_choice, picture: "🔵", sa: "नीलवर्णः", en: ["blue", "blue colour", "blue color"], hi: ["नीला", "नीला रंग"], words: [{w: नीलवर्णः, stem: nIlavarRa, g: m, case: 1, num: 1, hint: {en: "blue", hi: "नीला"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-005, type: picture_choice, picture: "🟡", sa: "पीतवर्णः", en: ["yellow", "yellow colour", "yellow color"], hi: ["पीला", "पीला रंग"], words: [{w: पीतवर्णः, stem: pItavarRa, g: m, case: 1, num: 1, hint: {en: "yellow", hi: "पीला"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-006, type: picture_choice, picture: "⚫", sa: "कृष्णवर्णः", en: ["black", "black colour", "black color"], hi: ["काला", "काला रंग"], words: [{w: कृष्णवर्णः, stem: kfzRavarRa, g: m, case: 1, num: 1, hint: {en: "black", hi: "काला"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-007, type: picture_choice, picture: "⚪", sa: "श्वेतवर्णः", en: ["white", "white colour", "white color"], hi: ["सफ़ेद", "सफेद", "सफ़ेद रंग"], words: [{w: श्वेतवर्णः, stem: SvetavarRa, g: m, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-008, type: picture_choice, picture: "🟠", sa: "नारङ्गवर्णः", en: ["orange", "orange colour", "orange color"], hi: ["नारंगी", "नारंगी रंग"], words: [{w: नारङ्गवर्णः, stem: nAraNgavarRa, g: m, case: 1, num: 1, hint: {en: "orange (colour of the orange fruit)", hi: "नारंगी (संतरे का रंग)"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u06-009, type: picture_choice, picture: "🟣", sa: "नीललोहितवर्णः", en: ["purple", "purple colour", "purple color"], hi: ["बैंगनी", "जामुनी", "बैंगनी रंग"], words: [{w: नीललोहितवर्णः, stem: nIlalohitavarRa, g: m, case: 1, num: 1, hint: {en: "purple (blue + red)", hi: "बैंगनी (नीला + लाल)"}}], source: drafted, status: draft, reviewers: []}
+  - id: kids-u06-010
+    type: translate
+    sa: "सेवफलं रक्तवर्णम्।"
+    en: ["The apple is red.", "An apple is red.", "The apple is red in colour."]
+    hi: ["सेब लाल है।", "सेब लाल रंग का है।"]
+    word_order: free
+    words:
+      - {w: सेवफलम्, stem: sevaPala, g: n, case: 1, num: 1, hint: {en: "apple", hi: "सेब"}}
+      - {w: रक्तवर्णम्, stem: raktavarRa, g: n, case: 1, num: 1, hint: {en: "red (in colour)", hi: "लाल (रंग का)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u06-011
+    type: translate
+    sa: "शुकः हरितवर्णः।"
+    en: ["The parrot is green.", "A parrot is green.", "The parrot is green in colour."]
+    hi: ["तोता हरा है।", "तोता हरे रंग का है।"]
+    word_order: free
+    words:
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+      - {w: हरितवर्णः, stem: haritavarRa, g: m, case: 1, num: 1, hint: {en: "green (in colour)", hi: "हरा (रंग का)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u06-012
+    type: translate
+    sa: "कदलीफलं पीतवर्णम्।"
+    en: ["The banana is yellow.", "A banana is yellow.", "The banana is yellow in colour."]
+    hi: ["केला पीला है।", "केला पीले रंग का है।"]
+    word_order: free
+    words:
+      - {w: कदलीफलम्, stem: kadalIPala, g: n, case: 1, num: 1, hint: {en: "banana", hi: "केला"}}
+      - {w: पीतवर्णम्, stem: pItavarRa, g: n, case: 1, num: 1, hint: {en: "yellow (in colour)", hi: "पीला (रंग का)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u06-013
+    type: translate
+    sa: "दुग्धं श्वेतवर्णम्।"
+    en: ["Milk is white.", "The milk is white."]
+    hi: ["दूध सफ़ेद है।", "दूध सफेद है।", "दूध सफ़ेद रंग का है।"]
+    word_order: free
+    words:
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+      - {w: श्वेतवर्णम्, stem: SvetavarRa, g: n, case: 1, num: 1, hint: {en: "white (in colour)", hi: "सफ़ेद (रंग का)"}}
+    source: drafted
+    status: draft
+    reviewers: []

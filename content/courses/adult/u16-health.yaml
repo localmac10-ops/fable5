@@ -1,0 +1,667 @@
+unit: adult-u16
+course: adult
+section: 2
+order: 6
+title: {en: "Health", hi: "सेहत"}
+goal:
+  en: "Name parts of the body, tell a doctor what hurts, and say what someone should do."
+  hi: "शरीर के अंगों के नाम बताएँ, डॉक्टर को तकलीफ़ बताएँ, और कहें कि क्या करना चाहिए।"
+tip:
+  en: "For 'should', use the forms in -एत् and -यात्: भवान् पिबेत् 'you should drink', सः कुर्यात् 'he should do'. With 'I' it becomes पिबेयम् and कुर्याम्. 'I have a fever' is said as 'my fever is': मम ज्वरः अस्ति. A headache is 'pain in my head': मम शिरसि वेदना अस्ति."
+  hi: "'चाहिए' के लिए -एत् और -यात् वाले रूप आते हैं: भवान् पिबेत् 'आपको पीना चाहिए', सः कुर्यात् 'उसे करना चाहिए'। 'मैं' के साथ पिबेयम् और कुर्याम्। 'मुझे बुखार है' के लिए कहते हैं मम ज्वरः अस्ति 'मेरा बुखार है'। सिरदर्द के लिए 'मेरे सिर में दर्द है': मम शिरसि वेदना अस्ति।"
+items:
+  - id: adult-u16-001
+    type: picture_choice
+    picture: "✋"
+    sa: "हस्तः"
+    en: ["a hand", "the hand", "hand"]
+    hi: ["हाथ", "हस्त"]
+    words:
+      - {w: हस्तः, stem: hasta, g: m, case: 1, num: 1, hint: {en: "hand", hi: "हाथ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-002
+    type: picture_choice
+    picture: "🦶"
+    sa: "पादः"
+    en: ["a foot", "the foot", "foot"]
+    hi: ["पैर", "पाँव"]
+    words:
+      - {w: पादः, stem: pAda, g: m, case: 1, num: 1, hint: {en: "foot", hi: "पैर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-003
+    type: picture_choice
+    picture: "👂"
+    sa: "कर्णः"
+    en: ["an ear", "the ear", "ear"]
+    hi: ["कान"]
+    words:
+      - {w: कर्णः, stem: karRa, g: m, case: 1, num: 1, hint: {en: "ear", hi: "कान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-004
+    type: picture_choice
+    picture: "🦷"
+    sa: "दन्तः"
+    en: ["a tooth", "the tooth", "tooth"]
+    hi: ["दाँत", "दांत"]
+    words:
+      - {w: दन्तः, stem: danta, g: m, case: 1, num: 1, hint: {en: "tooth", hi: "दाँत"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-005
+    type: picture_choice
+    picture: "👃"
+    sa: "नासिका"
+    en: ["a nose", "the nose", "nose"]
+    hi: ["नाक", "नासिका"]
+    words:
+      - {w: नासिका, stem: nAsikA, g: f, case: 1, num: 1, hint: {en: "nose", hi: "नाक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-006
+    type: picture_choice
+    picture: "👁️"
+    sa: "नेत्रम्"
+    en: ["an eye", "the eye", "eye"]
+    hi: ["आँख", "नेत्र"]
+    words:
+      - {w: नेत्रम्, stem: netra, g: n, case: 1, num: 1, hint: {en: "eye", hi: "आँख"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-007
+    type: translate
+    sa: "मम शिरसि वेदना अस्ति।"
+    en: ["I have a headache.", "My head hurts.", "There is pain in my head."]
+    hi: ["मेरे सिर में दर्द है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: शिरसि, stem: Siras, g: n, case: 7, num: 1, hint: {en: "in the head (place)", hi: "सिर में"}}
+      - {w: वेदना, stem: vedanA, g: f, case: 1, num: 1, hint: {en: "pain", hi: "दर्द"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-008
+    type: translate
+    sa: "किं तव उदरे वेदना अस्ति?"
+    en: ["Do you have a stomach ache?", "Do you have a stomachache?", "Does your stomach hurt?", "Is there pain in your stomach?"]
+    hi: ["क्या तुम्हारे पेट में दर्द है?", "क्या तेरे पेट में दर्द है?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: उदरे, stem: udara, g: n, case: 7, num: 1, hint: {en: "in the stomach (place)", hi: "पेट में"}}
+      - {w: वेदना, stem: vedanA, g: f, case: 1, num: 1, hint: {en: "pain", hi: "दर्द"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-009
+    type: translate
+    sa: "मम दन्ते वेदना अस्ति।"
+    en: ["I have a toothache.", "My tooth hurts.", "There is pain in my tooth."]
+    hi: ["मेरे दाँत में दर्द है।", "मेरे दांत में दर्द है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: दन्ते, stem: danta, g: m, case: 7, num: 1, hint: {en: "in the tooth (place)", hi: "दाँत में"}}
+      - {w: वेदना, stem: vedanA, g: f, case: 1, num: 1, hint: {en: "pain", hi: "दर्द"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-010
+    type: translate
+    sa: "तस्य ज्वरः अस्ति।"
+    en: ["He has a fever.", "He has fever."]
+    hi: ["उसे बुखार है।", "उसे बुख़ार है।", "उसे ज्वर है।", "उसको बुखार है।", "उसको बुख़ार है।", "उसको ज्वर है।", "उन्हें बुखार है।", "उन्हें बुख़ार है।", "उन्हें ज्वर है।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: ज्वरः, stem: jvara, g: m, case: 1, num: 1, hint: {en: "fever", hi: "बुखार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-011
+    type: translate
+    sa: "तस्याः ज्वरः न अस्ति।"
+    en: ["She does not have a fever.", "She does not have fever.", "She doesn't have a fever.", "She doesn't have fever.", "She has no fever."]
+    hi: ["उसे बुखार नहीं है।", "उसे बुख़ार नहीं है।", "उसे ज्वर नहीं है।", "उसको बुखार नहीं है।", "उसको बुख़ार नहीं है।", "उसको ज्वर नहीं है।", "उन्हें बुखार नहीं है।", "उन्हें बुख़ार नहीं है।", "उन्हें ज्वर नहीं है।"]
+    word_order: free
+    words:
+      - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+      - {w: ज्वरः, stem: jvara, g: m, case: 1, num: 1, hint: {en: "fever", hi: "बुखार"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-012
+    type: translate
+    sa: "अहं श्रान्तः अस्मि।"
+    en: ["I am tired.", "I'm tired."]
+    hi: ["मैं थका हुआ हूँ।", "मैं थका हूँ।", "मैं थक गया हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: श्रान्तः, stem: SrAnta, g: m, case: 1, num: 1, hint: {en: "tired", hi: "थका हुआ"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-013
+    type: translate
+    sa: "अहं स्वस्थः अस्मि।"
+    en: ["I am healthy.", "I am well.", "I am fine.", "I'm healthy.", "I'm well.", "I'm fine."]
+    hi: ["मैं स्वस्थ हूँ।", "मैं ठीक हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: स्वस्थः, stem: svasTa, g: m, case: 1, num: 1, hint: {en: "healthy, well", hi: "स्वस्थ"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-014
+    type: translate
+    sa: "सीता स्वस्था अस्ति।"
+    en: ["Sītā is healthy.", "Sītā is well.", "Sītā is fine."]
+    hi: ["सीता स्वस्थ है।", "सीता ठीक है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: स्वस्था, stem: svasTA, g: f, case: 1, num: 1, hint: {en: "healthy, well", hi: "स्वस्थ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-015
+    type: translate
+    sa: "मम शरीरं स्वस्थम् अस्ति।"
+    en: ["My body is healthy."]
+    hi: ["मेरा शरीर स्वस्थ है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: शरीरम्, stem: SarIra, g: n, case: 1, num: 1, hint: {en: "body", hi: "शरीर"}}
+      - {w: स्वस्थम्, stem: svasTa, g: n, case: 1, num: 1, hint: {en: "healthy", hi: "स्वस्थ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-016
+    type: translate
+    sa: "वैद्यः औषधं ददाति।"
+    en: ["The doctor gives medicine.", "The doctor gives the medicine.", "The doctor is giving medicine.", "The doctor is giving the medicine."]
+    hi: ["वैद्य दवा देता है।", "वैद्य दवा दे रहा है।", "वैद्य दवा देते हैं।", "वैद्य दवा दे रहे हैं।", "वैद्य औषधि देता है।", "वैद्य औषधि दे रहा है।", "वैद्य औषधि देते हैं।", "वैद्य औषधि दे रहे हैं।", "डॉक्टर दवा देता है।", "डॉक्टर दवा दे रहा है।", "डॉक्टर दवा देते हैं।", "डॉक्टर दवा दे रहे हैं।", "डॉक्टर औषधि देता है।", "डॉक्टर औषधि दे रहा है।", "डॉक्टर औषधि देते हैं।", "डॉक्टर औषधि दे रहे हैं।"]
+    word_order: free
+    words:
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+      - {w: औषधम्, stem: OzaDa, g: n, case: 2, num: 1, hint: {en: "medicine (object)", hi: "दवा (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-017
+    type: translate
+    sa: "भवान् औषधं पिबेत्।"
+    en: ["You should take the medicine.", "You should take medicine.", "You should take your medicine.", "You should drink the medicine.", "You should drink medicine.", "You should drink your medicine."]
+    hi: ["आपको दवा पीनी चाहिए।", "आपको दवा लेनी चाहिए।", "आपको औषधि पीनी चाहिए।", "आपको औषधि लेनी चाहिए।"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: औषधम्, stem: OzaDa, g: n, case: 2, num: 1, hint: {en: "medicine (object)", hi: "दवा (कर्म)"}}
+      - {w: पिबेत्, dhatu: "01.1074", lakara: vidhilin, person: 3, num: 1, hint: {en: "should drink", hi: "पीना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-018
+    type: translate
+    sa: "भवती अधिकं जलं पिबेत्।"
+    en: ["You should drink more water.", "You should drink a lot of water."]
+    hi: ["आपको ज़्यादा पानी पीना चाहिए।", "आपको ज़्यादा जल पीना चाहिए।", "आपको ज्यादा पानी पीना चाहिए।", "आपको ज्यादा जल पीना चाहिए।", "आपको अधिक पानी पीना चाहिए।", "आपको अधिक जल पीना चाहिए।"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: अधिकम्, stem: aDika, g: n, case: 2, num: 1, hint: {en: "more, a lot, too much", hi: "ज़्यादा, अधिक"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबेत्, dhatu: "01.1074", lakara: vidhilin, person: 3, num: 1, hint: {en: "should drink", hi: "पीना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-019
+    type: translate
+    sa: "किम् अहम् औषधं पिबेयम्?"
+    en: ["Should I take the medicine?", "Should I take medicine?", "Should I drink the medicine?", "Should I drink medicine?"]
+    hi: ["क्या मुझे दवा पीनी चाहिए?", "क्या मुझे दवा लेनी चाहिए?", "क्या मुझे औषधि पीनी चाहिए?", "क्या मुझे औषधि लेनी चाहिए?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: औषधम्, stem: OzaDa, g: n, case: 2, num: 1, hint: {en: "medicine (object)", hi: "दवा (कर्म)"}}
+      - {w: पिबेयम्, dhatu: "01.1074", lakara: vidhilin, person: 1, num: 1, hint: {en: "(I) should drink", hi: "(मुझे) पीना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-020
+    type: translate
+    sa: "सः विश्रामं कुर्यात्।"
+    en: ["He should rest.", "He should take rest.", "He should take a rest."]
+    hi: ["उसे आराम करना चाहिए।", "उसे विश्राम करना चाहिए।", "उसको आराम करना चाहिए।", "उसको विश्राम करना चाहिए।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: विश्रामम्, stem: viSrAma, g: m, case: 2, num: 1, hint: {en: "rest (object)", hi: "आराम (कर्म)"}}
+      - {w: कुर्यात्, dhatu: "08.0010", lakara: vidhilin, person: 3, num: 1, hint: {en: "should do", hi: "करना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-021
+    type: translate
+    sa: "त्वं विश्रामं कुर्याः।"
+    en: ["You should rest.", "You should take rest.", "You should take a rest."]
+    hi: ["तुम्हें आराम करना चाहिए।", "तुम्हें विश्राम करना चाहिए।", "तुमको आराम करना चाहिए।", "तुमको विश्राम करना चाहिए।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: विश्रामम्, stem: viSrAma, g: m, case: 2, num: 1, hint: {en: "rest (object)", hi: "आराम (कर्म)"}}
+      - {w: कुर्याः, dhatu: "08.0010", lakara: vidhilin, person: 2, num: 1, hint: {en: "(you) should do", hi: "(तुम्हें) करना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-022
+    type: translate
+    sa: "अहं व्यायामं कुर्याम्।"
+    en: ["I should exercise.", "I should do exercise."]
+    hi: ["मुझे व्यायाम करना चाहिए।", "मुझे व्यायाम करनी चाहिए।", "मुझे कसरत करना चाहिए।", "मुझे कसरत करनी चाहिए।", "मुझको व्यायाम करना चाहिए।", "मुझको व्यायाम करनी चाहिए।", "मुझको कसरत करना चाहिए।", "मुझको कसरत करनी चाहिए।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: व्यायामम्, stem: vyAyAma, g: m, case: 2, num: 1, hint: {en: "exercise (object)", hi: "व्यायाम (कर्म)"}}
+      - {w: कुर्याम्, dhatu: "08.0010", lakara: vidhilin, person: 1, num: 1, hint: {en: "(I) should do", hi: "(मुझे) करना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-023
+    type: translate
+    sa: "बालकः फलानि खादेत्।"
+    en: ["The boy should eat fruits.", "The boy should eat fruit."]
+    hi: ["लड़के को फल खाने चाहिए।", "लड़के को फल खाने चाहिएँ।", "लड़के को फल खाना चाहिए।", "लड़के को फल खाना चाहिएँ।", "बालक को फल खाने चाहिए।", "बालक को फल खाने चाहिएँ।", "बालक को फल खाना चाहिए।", "बालक को फल खाना चाहिएँ।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+      - {w: खादेत्, dhatu: "01.0051", lakara: vidhilin, person: 3, num: 1, hint: {en: "should eat", hi: "खाना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-024
+    type: translate
+    sa: "वयं फलानि खादेम।"
+    en: ["We should eat fruits.", "We should eat fruit."]
+    hi: ["हमें फल खाने चाहिए।", "हमें फल खाने चाहिएँ।", "हमें फल खाना चाहिए।", "हमें फल खाना चाहिएँ।", "हमको फल खाने चाहिए।", "हमको फल खाने चाहिएँ।", "हमको फल खाना चाहिए।", "हमको फल खाना चाहिएँ।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+      - {w: खादेम, dhatu: "01.0051", lakara: vidhilin, person: 1, num: 3, hint: {en: "(we) should eat", hi: "(हमें) खाना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-025
+    type: translate
+    sa: "भवान् चिकित्सालयं गच्छेत्।"
+    en: ["You should go to the hospital.", "You should go to hospital."]
+    hi: ["आपको अस्पताल जाना चाहिए।", "आपको चिकित्सालय जाना चाहिए।"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: चिकित्सालयम्, stem: cikitsAlaya, g: m, case: 2, num: 1, hint: {en: "(to) the hospital (goal)", hi: "अस्पताल (की ओर)"}}
+      - {w: गच्छेत्, dhatu: "01.1137", lakara: vidhilin, person: 3, num: 1, hint: {en: "should go", hi: "जाना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-026
+    type: translate
+    sa: "रात्रौ सः अधिकं न खादेत्।"
+    en: ["At night he should not eat too much.", "At night he should not eat a lot.", "At night he should not eat much.", "He should not eat too much at night.", "He should not eat a lot at night.", "He should not eat much at night.", "He shouldn't eat too much at night.", "He shouldn't eat a lot at night.", "He shouldn't eat much at night."]
+    hi: ["रात को उसे ज़्यादा नहीं खाना चाहिए।", "रात को उसे ज्यादा नहीं खाना चाहिए।", "रात को उसे अधिक नहीं खाना चाहिए।", "रात में उसे ज़्यादा नहीं खाना चाहिए।", "रात में उसे ज्यादा नहीं खाना चाहिए।", "रात में उसे अधिक नहीं खाना चाहिए।"]
+    word_order: free
+    words:
+      - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अधिकम्, stem: aDika, g: n, case: 2, num: 1, hint: {en: "more, a lot, too much", hi: "ज़्यादा, अधिक"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: खादेत्, dhatu: "01.0051", lakara: vidhilin, person: 3, num: 1, hint: {en: "should eat", hi: "खाना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-027
+    type: translate
+    sa: "अहं प्रतिदिनं योगासनं करोमि।"
+    en: ["I do yoga every day.", "I do yoga postures every day.", "I do a yoga posture every day.", "Every day I do yoga."]
+    hi: ["मैं रोज़ योगासन करता हूँ।", "मैं रोज़ योगासन करती हूँ।", "मैं रोज़ योग करता हूँ।", "मैं रोज़ योग करती हूँ।", "मैं रोज योगासन करता हूँ।", "मैं रोज योगासन करती हूँ।", "मैं रोज योग करता हूँ।", "मैं रोज योग करती हूँ।", "मैं हर दिन योगासन करता हूँ।", "मैं हर दिन योगासन करती हूँ।", "मैं हर दिन योग करता हूँ।", "मैं हर दिन योग करती हूँ।", "मैं प्रतिदिन योगासन करता हूँ।", "मैं प्रतिदिन योगासन करती हूँ।", "मैं प्रतिदिन योग करता हूँ।", "मैं प्रतिदिन योग करती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+      - {w: योगासनम्, stem: yogAsana, g: n, case: 2, num: 1, hint: {en: "yoga posture (object)", hi: "योगासन (कर्म)"}}
+      - {w: करोमि, dhatu: "08.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) do, have (a meal)", hi: "करता/करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-028
+    type: translate
+    sa: "योगासनं शरीराय उत्तमम् अस्ति।"
+    en: ["Yoga is excellent for the body.", "Yoga is very good for the body.", "A yoga posture is excellent for the body.", "A yoga posture is very good for the body.", "The yoga posture is excellent for the body.", "The yoga posture is very good for the body."]
+    hi: ["योगासन शरीर के लिए उत्तम है।", "योगासन शरीर के लिए बहुत अच्छा है।", "योग शरीर के लिए उत्तम है।", "योग शरीर के लिए बहुत अच्छा है।"]
+    word_order: free
+    words:
+      - {w: योगासनम्, stem: yogAsana, g: n, case: 1, num: 1, hint: {en: "yoga posture", hi: "योगासन"}}
+      - {w: शरीराय, stem: SarIra, g: n, case: 4, num: 1, hint: {en: "for the body (purpose)", hi: "शरीर के लिए"}}
+      - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-029
+    type: translate
+    sa: "सः प्रातः स्नानं करोति।"
+    en: ["He bathes in the morning.", "He takes a bath in the morning.", "He has a bath in the morning.", "In the morning he bathes.", "In the morning he takes a bath."]
+    hi: ["वह सुबह स्नान करता है।", "वह सुबह नहाता है।", "वह प्रातः स्नान करता है।", "वह प्रातः नहाता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह"}}
+      - {w: स्नानम्, stem: snAna, g: n, case: 2, num: 1, hint: {en: "a bath (object)", hi: "स्नान (कर्म)"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-030
+    type: translate
+    sa: "भोजनात् पूर्वं हस्तौ प्रक्षालयतु।"
+    en: ["Wash your hands before the meal.", "Wash your hands before eating.", "Wash your hands before meals.", "Wash both hands before the meal.", "Wash both hands before eating.", "Wash both hands before meals.", "Wash the hands before the meal.", "Wash the hands before eating.", "Wash the hands before meals.", "Please wash your hands before the meal.", "Please wash your hands before eating.", "Please wash your hands before meals.", "Please wash both hands before the meal.", "Please wash both hands before eating.", "Please wash both hands before meals.", "Please wash the hands before the meal.", "Please wash the hands before eating.", "Please wash the hands before meals.", "Before the meal wash your hands.", "Before eating wash your hands."]
+    hi: ["भोजन से पहले हाथ धोइए।", "भोजन से पहले हाथ धोएँ।", "खाने से पहले हाथ धोइए।", "खाने से पहले हाथ धोएँ।"]
+    word_order: free
+    words:
+      - {w: भोजनात्, stem: Bojana, g: n, case: 5, num: 1, hint: {en: "(before/after) the meal", hi: "भोजन से, भोजन के"}}
+      - {w: पूर्वम्, ind: true, hint: {en: "before (with a 'from' word)", hi: "पहले"}}
+      - {w: हस्तौ, stem: hasta, g: m, case: 2, num: 2, hint: {en: "both hands (object)", hi: "दोनों हाथ (कर्म)"}}
+      - {w: प्रक्षालयतु, pre: [pra], dhatu: "10.0086", lakara: lot, person: 3, num: 1, hint: {en: "please wash", hi: "धोइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-031
+    type: translate
+    sa: "मुखं प्रक्षालय।"
+    en: ["Wash your face.", "Wash the face.", "Wash your mouth."]
+    hi: ["मुँह धोओ।", "मुँह धो लो।", "मुंह धोओ।", "मुंह धो लो।", "चेहरा धोओ।", "चेहरा धो लो।"]
+    word_order: free
+    words:
+      - {w: मुखम्, stem: muKa, g: n, case: 2, num: 1, hint: {en: "face, mouth (object)", hi: "मुँह (कर्म)"}}
+      - {w: प्रक्षालय, pre: [pra], dhatu: "10.0086", lakara: lot, person: 2, num: 1, hint: {en: "wash (to a friend)", hi: "धोओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-032
+    type: translate
+    sa: "दन्तान् प्रक्षालय।"
+    en: ["Wash your teeth.", "Clean your teeth.", "Brush your teeth."]
+    hi: ["दाँत साफ़ करो।", "दाँत साफ करो।", "दाँत धोओ।", "दांत साफ़ करो।", "दांत साफ करो।", "दांत धोओ।"]
+    word_order: free
+    words:
+      - {w: दन्तान्, stem: danta, g: m, case: 2, num: 3, hint: {en: "teeth (object)", hi: "दाँत (कर्म)"}}
+      - {w: प्रक्षालय, pre: [pra], dhatu: "10.0086", lakara: lot, person: 2, num: 1, hint: {en: "wash (to a friend)", hi: "धोओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-033
+    type: translate
+    sa: "दश मोदकान् मा खाद।"
+    en: ["Don't eat ten laddus.", "Don't eat ten modakas.", "Don't eat ten sweets.", "Do not eat ten laddus.", "Do not eat ten modakas.", "Do not eat ten sweets."]
+    hi: ["दस लड्डू मत खाओ।", "दस मोदक मत खाओ।"]
+    word_order: free
+    words:
+      - {w: दश, stem: daSan, g: m, case: 2, num: 3, hint: {en: "ten (object)", hi: "दस (कर्म)"}}
+      - {w: मोदकान्, stem: modaka, g: m, case: 2, num: 3, hint: {en: "laddus (object)", hi: "लड्डू (बहुत, कर्म)"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-034
+    type: translate
+    sa: "तस्य नेत्रे नीले स्तः।"
+    en: ["His eyes are blue.", "His two eyes are blue."]
+    hi: ["उसकी आँखें नीली हैं।", "उनकी आँखें नीली हैं।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: नेत्रे, stem: netra, g: n, case: 1, num: 2, hint: {en: "two eyes", hi: "दोनों आँखें"}}
+      - {w: नीले, stem: nIla, g: n, case: 1, num: 2, hint: {en: "blue (two things)", hi: "नीली (दो)"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-035
+    type: translate
+    sa: "औषधं कुत्र अस्ति?"
+    en: ["Where is the medicine?"]
+    hi: ["दवा कहाँ है?", "औषधि कहाँ है?"]
+    word_order: free
+    words:
+      - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-036
+    type: translate
+    sa: "वैद्यः कदा आगमिष्यति?"
+    en: ["When will the doctor come?"]
+    hi: ["वैद्य कब आएगा?", "वैद्य कब आएँगे?", "डॉक्टर कब आएगा?", "डॉक्टर कब आएँगे?"]
+    word_order: free
+    words:
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+      - {w: कदा, ind: true, hint: {en: "when?", hi: "कब?"}}
+      - {w: आगमिष्यति, exception: agamishyati-u10, hint: {en: "will come (आ + गम्)", hi: "आएगा (आ + गम्)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u16-037
+    type: translate
+    sa: "शीघ्रं स्वस्थः भवतु।"
+    en: ["Get well soon.", "Get well quickly.", "May you be well soon."]
+    hi: ["जल्दी स्वस्थ हो जाइए।", "जल्दी स्वस्थ हो जाएँ।", "जल्दी स्वस्थ हों।", "जल्दी ठीक हो जाइए।", "जल्दी ठीक हो जाएँ।", "जल्दी ठीक हों।"]
+    word_order: free
+    words:
+      - {w: शीघ्रम्, ind: true, hint: {en: "fast, quickly", hi: "तेज़, जल्दी"}}
+      - {w: स्वस्थः, stem: svasTa, g: m, case: 1, num: 1, hint: {en: "healthy, well", hi: "स्वस्थ"}}
+      - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Ten laddus", hi: "दस लड्डू"}
+  lines:
+    - who: shuka
+      sa: "मम उदरे वेदना अस्ति!"
+      en: "My stomach hurts!"
+      hi: "मेरे पेट में दर्द है!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: उदरे, stem: udara, g: n, case: 7, num: 1, hint: {en: "in the stomach (place)", hi: "पेट में"}}
+        - {w: वेदना, stem: vedanA, g: f, case: 1, num: 1, hint: {en: "pain", hi: "दर्द"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "किं तव ज्वरः अस्ति?"
+      en: "Do you have a fever?"
+      hi: "क्या तुम्हें बुखार है?"
+      words:
+        - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: ज्वरः, stem: jvara, g: m, case: 1, num: 1, hint: {en: "fever", hi: "बुखार"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "न। ज्वरः न अस्ति।"
+      en: "No. There is no fever."
+      hi: "नहीं। बुखार नहीं है।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: ज्वरः, stem: jvara, g: m, case: 1, num: 1, hint: {en: "fever", hi: "बुखार"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "त्वं प्रतिदिनं किं खादसि?"
+      en: "What do you eat every day?"
+      hi: "तुम रोज़ क्या खाते हो?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: खादसि, dhatu: "01.0051", lakara: lat, person: 2, num: 1, hint: {en: "(you) eat", hi: "खाते/खाती हो"}}
+    - who: shuka
+      sa: "अहं प्रतिदिनं दश मोदकान् खादामि।"
+      en: "I eat ten laddus every day."
+      hi: "मैं रोज़ दस लड्डू खाता हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+        - {w: दश, stem: daSan, g: m, case: 2, num: 3, hint: {en: "ten (object)", hi: "दस (कर्म)"}}
+        - {w: मोदकान्, stem: modaka, g: m, case: 2, num: 3, hint: {en: "laddus (object)", hi: "लड्डू (बहुत, कर्म)"}}
+        - {w: खादामि, dhatu: "01.0051", lakara: lat, person: 1, num: 1, hint: {en: "(I) eat", hi: "खाता/खाती हूँ"}}
+    - who: mira
+      sa: "दश मोदकान् मा खाद!"
+      en: "Don't eat ten laddus!"
+      hi: "दस लड्डू मत खाओ!"
+      words:
+        - {w: दश, stem: daSan, g: m, case: 2, num: 3, hint: {en: "ten (object)", hi: "दस (कर्म)"}}
+        - {w: मोदकान्, stem: modaka, g: m, case: 2, num: 3, hint: {en: "laddus (object)", hi: "लड्डू (बहुत, कर्म)"}}
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+    - who: shuka
+      sa: "किम् अहम् औषधं पिबेयम्?"
+      en: "Should I take medicine?"
+      hi: "क्या मुझे दवा लेनी चाहिए?"
+      words:
+        - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: औषधम्, stem: OzaDa, g: n, case: 2, num: 1, hint: {en: "medicine (object)", hi: "दवा (कर्म)"}}
+        - {w: पिबेयम्, dhatu: "01.1074", lakara: vidhilin, person: 1, num: 1, hint: {en: "(I) should drink", hi: "(मुझे) पीना चाहिए"}}
+    - who: mira
+      sa: "न। त्वं विश्रामं कुर्याः। व्यायामं कुरु।"
+      en: "No. You should rest. Do exercise."
+      hi: "नहीं। तुम्हें आराम करना चाहिए। व्यायाम करो।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: विश्रामम्, stem: viSrAma, g: m, case: 2, num: 1, hint: {en: "rest (object)", hi: "आराम (कर्म)"}}
+        - {w: कुर्याः, dhatu: "08.0010", lakara: vidhilin, person: 2, num: 1, hint: {en: "(you) should do", hi: "(तुम्हें) करना चाहिए"}}
+        - {w: व्यायामम्, stem: vyAyAma, g: m, case: 2, num: 1, hint: {en: "exercise (object)", hi: "व्यायाम (कर्म)"}}
+        - {w: कुरु, dhatu: "08.0010", lakara: lot, person: 2, num: 1, hint: {en: "do, make (to a friend)", hi: "करो"}}
+    - who: shuka
+      sa: "अहं श्रान्तः अस्मि। अहं श्वः व्यायामं कुर्याम्!"
+      en: "I am tired. I should exercise tomorrow!"
+      hi: "मैं थका हूँ। मुझे कल व्यायाम करना चाहिए!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: श्रान्तः, stem: SrAnta, g: m, case: 1, num: 1, hint: {en: "tired", hi: "थका हुआ"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: व्यायामम्, stem: vyAyAma, g: m, case: 2, num: 1, hint: {en: "exercise (object)", hi: "व्यायाम (कर्म)"}}
+        - {w: कुर्याम्, dhatu: "08.0010", lakara: vidhilin, person: 1, num: 1, hint: {en: "(I) should do", hi: "(मुझे) करना चाहिए"}}
+    - who: mira
+      sa: "प्रतिदिनं फलानि खाद।"
+      en: "Eat fruit every day."
+      hi: "रोज़ फल खाओ।"
+      words:
+        - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+        - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+        - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+    - who: shuka
+      sa: "इदानीम् अहं स्वस्थः अस्मि। मोदकः कुत्र अस्ति?"
+      en: "I am well now. Where is the laddu?"
+      hi: "अब मैं ठीक हूँ। लड्डू कहाँ है?"
+      words:
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: स्वस्थः, stem: svasTa, g: m, case: 1, num: 1, hint: {en: "healthy, well", hi: "स्वस्थ"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+  questions:
+    - q: {en: "What is wrong with Shuka?", hi: "शुक को क्या हुआ है?"}
+      options: [{en: "He has a fever", hi: "बुखार है"}, {en: "His stomach hurts", hi: "पेट में दर्द है"}, {en: "His tooth hurts", hi: "दाँत में दर्द है"}]
+      answer: 1
+    - q: {en: "Why?", hi: "क्यों?"}
+      options: [{en: "He eats ten laddus a day", hi: "वह रोज़ दस लड्डू खाता है"}, {en: "He drinks cold water", hi: "वह ठंडा पानी पीता है"}, {en: "He runs too much", hi: "वह बहुत दौड़ता है"}]
+      answer: 0
+    - q: {en: "What should he do first?", hi: "पहले उसे क्या करना चाहिए?"}
+      options: [{en: "Take medicine", hi: "दवा लेनी चाहिए"}, {en: "Go to hospital", hi: "अस्पताल जाना चाहिए"}, {en: "Rest", hi: "आराम करना चाहिए"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "शरीरम् आद्यं खलु धर्मसाधनम्।"
+  source:
+    en: "Kumārasambhava 5.33, a poem by Kālidāsa"
+    hi: "कुमारसम्भव 5.33, कालिदास का काव्य"
+  en: "The body is truly the first means of doing what is right."
+  hi: "शरीर ही धर्म निभाने का पहला साधन है।"
+  words:
+    - {w: शरीरम्, stem: SarIra, g: n, case: 1, num: 1, hint: {en: "the body", hi: "शरीर"}}
+    - {w: आद्यम्, stem: Adya, g: n, case: 1, num: 1, hint: {en: "first", hi: "पहला"}}
+    - {w: खलु, ind: true, hint: {en: "indeed, truly", hi: "सचमुच, ही"}}
+    - {w: धर्मसाधनम्, stem: DarmasADana, g: n, case: 1, num: 1, hint: {en: "means of doing what is right", hi: "धर्म का साधन"}}

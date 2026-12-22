@@ -1,0 +1,70 @@
+unit: kids-u03
+course: kids
+section: 1
+order: 3
+title: {en: "Numbers 1–10", hi: "गिनती १–१०"}
+goal:
+  en: "Count from one to ten."
+  hi: "एक से दस तक गिनना।"
+tip:
+  en: "Count: एकम्, द्वे, त्रीणि, चत्वारि, पञ्च, षट्, सप्त, अष्ट, नव, दश. One to four change to match the thing: एकः गजः (one elephant), एका धेनुः (one cow). From पञ्च (5) on, the number stays the same."
+  hi: "गिनती: एकम्, द्वे, त्रीणि, चत्वारि, पञ्च, षट्, सप्त, अष्ट, नव, दश। एक से चार तक की संख्या चीज़ के अनुसार बदलती है: एकः गजः (एक हाथी), एका धेनुः (एक गाय)। पञ्च (५) से आगे संख्या एक जैसी रहती है।"
+items:
+  - {id: kids-u03-001, type: picture_choice, picture: "1️⃣", sa: "एकम्", en: ["one", "1"], hi: ["एक", "१"], words: [{w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-002, type: picture_choice, picture: "2️⃣", sa: "द्वे", en: ["two", "2"], hi: ["दो", "२"], words: [{w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-003, type: picture_choice, picture: "3️⃣", sa: "त्रीणि", en: ["three", "3"], hi: ["तीन", "३"], words: [{w: त्रीणि, stem: tri, g: n, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-004, type: picture_choice, picture: "4️⃣", sa: "चत्वारि", en: ["four", "4"], hi: ["चार", "४"], words: [{w: चत्वारि, stem: catur, g: n, case: 1, num: 3, hint: {en: "four", hi: "चार"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-005, type: picture_choice, picture: "5️⃣", sa: "पञ्च", en: ["five", "5"], hi: ["पाँच", "५"], words: [{w: पञ्च, stem: paYcan, g: n, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-006, type: picture_choice, picture: "6️⃣", sa: "षट्", en: ["six", "6"], hi: ["छह", "छः", "६"], words: [{w: षट्, stem: zaz, g: n, case: 1, num: 3, hint: {en: "six", hi: "छह"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-007, type: picture_choice, picture: "7️⃣", sa: "सप्त", en: ["seven", "7"], hi: ["सात", "७"], words: [{w: सप्त, stem: saptan, g: n, case: 1, num: 3, hint: {en: "seven", hi: "सात"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-008, type: picture_choice, picture: "8️⃣", sa: "अष्ट", en: ["eight", "8"], hi: ["आठ", "८"], words: [{w: अष्ट, stem: azwan, g: n, case: 1, num: 3, hint: {en: "eight", hi: "आठ"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-009, type: picture_choice, picture: "9️⃣", sa: "नव", en: ["nine", "9"], hi: ["नौ", "९"], words: [{w: नव, stem: navan, g: n, case: 1, num: 3, hint: {en: "nine", hi: "नौ"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u03-010, type: picture_choice, picture: "🔟", sa: "दश", en: ["ten", "10"], hi: ["दस", "१०"], words: [{w: दश, stem: daSan, g: n, case: 1, num: 3, hint: {en: "ten", hi: "दस"}}], source: drafted, status: draft, reviewers: []}
+  - id: kids-u03-011
+    type: translate
+    sa: "एकः गजः।"
+    en: ["One elephant."]
+    hi: ["एक हाथी।"]
+    word_order: free
+    words:
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u03-012
+    type: translate
+    sa: "एका धेनुः।"
+    en: ["One cow."]
+    hi: ["एक गाय।"]
+    word_order: free
+    words:
+      - {w: एका, stem: eka, g: f, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+      - {w: धेनुः, stem: Denu, g: f, case: 1, num: 1, hint: {en: "cow", hi: "गाय"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u03-013
+    type: translate
+    sa: "द्वे आम्रे।"
+    en: ["Two mangoes."]
+    hi: ["दो आम।"]
+    word_order: free
+    words:
+      - {w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}
+      - {w: आम्रे, stem: Amra, g: n, case: 1, num: 2, hint: {en: "mangoes (two)", hi: "आम (दो)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u03-014
+    type: translate
+    sa: "पञ्च फलानि।"
+    en: ["Five fruits."]
+    hi: ["पाँच फल।"]
+    word_order: free
+    words:
+      - {w: पञ्च, stem: paYcan, g: n, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+      - {w: फलानि, stem: Pala, g: n, case: 1, num: 3, hint: {en: "fruits (many)", hi: "फल (कई)"}}
+    source: drafted
+    status: draft
+    reviewers: []

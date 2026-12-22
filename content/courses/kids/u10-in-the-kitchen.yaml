@@ -1,0 +1,196 @@
+unit: kids-u10
+course: kids
+section: 1
+order: 10
+title: {en: "In the kitchen", hi: "रसोई में"}
+goal:
+  en: "Name vegetables and things from the kitchen."
+  hi: "सब्ज़ियों और रसोई की चीज़ों के नाम।"
+tip:
+  en: "Most kitchen words here end in -अम्, so say एतत्: एतत् लवणम् 'this is salt'. To ask what something is, say एतत् किम्?"
+  hi: "रसोई के ज़्यादातर शब्द यहाँ -अम् वाले हैं, इसलिए एतत् कहें: एतत् लवणम् 'यह नमक है'। पूछना हो कि यह क्या है, तो कहें एतत् किम्?"
+items:
+  - id: kids-u10-001
+    type: picture_choice
+    picture: "🥔"
+    sa: "आलुकम्"
+    en: ["potato"]
+    hi: ["आलू"]
+    words:
+      - {w: आलुकम्, stem: Aluka, g: n, case: 1, num: 1, hint: {en: "potato", hi: "आलू"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-002
+    type: picture_choice
+    picture: "🥕"
+    sa: "गृञ्जनम्"
+    en: ["carrot"]
+    hi: ["गाजर"]
+    words:
+      - {w: गृञ्जनम्, stem: gfYjana, g: n, case: 1, num: 1, hint: {en: "carrot", hi: "गाजर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-003
+    type: picture_choice
+    picture: "🧅"
+    sa: "पलाण्डुः"
+    en: ["onion"]
+    hi: ["प्याज", "प्याज़"]
+    words:
+      - {w: पलाण्डुः, stem: palARqu, g: m, case: 1, num: 1, hint: {en: "onion", hi: "प्याज"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-004
+    type: picture_choice
+    picture: "🍆"
+    sa: "वृन्ताकम्"
+    en: ["brinjal", "aubergine", "eggplant"]
+    hi: ["बैंगन"]
+    words:
+      - {w: वृन्ताकम्, stem: vfntAka, g: n, case: 1, num: 1, hint: {en: "aubergine, brinjal", hi: "बैंगन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-005
+    type: picture_choice
+    picture: "🧄"
+    sa: "लशुनम्"
+    en: ["garlic"]
+    hi: ["लहसुन"]
+    words:
+      - {w: लशुनम्, stem: laSuna, g: n, case: 1, num: 1, hint: {en: "garlic", hi: "लहसुन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-006
+    type: picture_choice
+    picture: "🍋"
+    sa: "निम्बूकम्"
+    en: ["lemon", "lime"]
+    hi: ["नींबू", "नीबू"]
+    words:
+      - {w: निम्बूकम्, stem: nimbUka, g: n, case: 1, num: 1, hint: {en: "lemon", hi: "नींबू"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-007
+    type: picture_choice
+    picture: "🥒"
+    sa: "कर्कटी"
+    en: ["cucumber"]
+    hi: ["खीरा", "ककड़ी"]
+    words:
+      - {w: कर्कटी, stem: karkawI, g: f, case: 1, num: 1, hint: {en: "cucumber", hi: "खीरा, ककड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-008
+    type: picture_choice
+    picture: "🥬"
+    sa: "शाकम्"
+    en: ["vegetable", "vegetables"]
+    hi: ["सब्ज़ी", "सब्जी"]
+    words:
+      - {w: शाकम्, stem: SAka, g: n, case: 1, num: 1, hint: {en: "vegetable", hi: "सब्ज़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-009
+    type: picture_choice
+    picture: "🧂"
+    sa: "लवणम्"
+    en: ["salt"]
+    hi: ["नमक"]
+    words:
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-010
+    type: picture_choice
+    picture: "🥄"
+    sa: "चमसः"
+    en: ["spoon"]
+    hi: ["चम्मच", "चमचा"]
+    words:
+      - {w: चमसः, stem: camasa, g: m, case: 1, num: 1, hint: {en: "spoon", hi: "चम्मच"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-011
+    type: translate
+    sa: "एतत् किम्?"
+    en: ["What is this?"]
+    hi: ["यह क्या है?"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-012
+    type: translate
+    sa: "एतत् लवणम्।"
+    en: ["This is salt."]
+    hi: ["यह नमक है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-013
+    type: translate
+    sa: "एषः चमसः।"
+    en: ["This is a spoon."]
+    hi: ["यह चम्मच है।", "यह चमचा है।", "यह एक चम्मच है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: चमसः, stem: camasa, g: m, case: 1, num: 1, hint: {en: "spoon", hi: "चम्मच"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-014
+    type: translate
+    sa: "निम्बूकं पीतवर्णम्।"
+    en: ["The lemon is yellow."]
+    hi: ["नींबू पीला है।", "नींबू पीले रंग का है।", "नीबू पीला है।", "नीबू पीले रंग का है।"]
+    word_order: free
+    words:
+      - {w: निम्बूकम्, stem: nimbUka, g: n, case: 1, num: 1, hint: {en: "lemon", hi: "नींबू"}}
+      - {w: पीतवर्णम्, stem: pItavarRa, g: n, case: 1, num: 1, hint: {en: "yellow", hi: "पीला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u10-015
+    type: translate
+    sa: "लवणं श्वेतवर्णम्।"
+    en: ["Salt is white.", "The salt is white."]
+    hi: ["नमक सफ़ेद है।", "नमक सफेद है।"]
+    word_order: free
+    words:
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+      - {w: श्वेतवर्णम्, stem: SvetavarRa, g: n, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+    source: drafted
+    status: draft
+    reviewers: []

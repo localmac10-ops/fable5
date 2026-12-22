@@ -1,0 +1,42 @@
+# Exceptions for adult section 2 (units 11-20). All are in the old verses, not in the items.
+# Correct forms the validator cannot check from a simple analysis. Each needs the derivation
+# and a reviewer before it can be approved.
+
+ma-enclitic-u13:
+  form: मा
+  analysis: asmad ("I"), accusative singular, short unaccented form of माम् — "me"
+  rule: 8.1.23 tvāmau dvitīyāyāḥ — after another word, tvām and mām may become tvā and mā.
+  reason: The validator derives only the full form माम्.
+  status: draft
+  reviewers: []
+
+gamaya-u13:
+  form: गमय
+  analysis: gam (01.1137 "go") + ṇic (causative), loṭ, 2nd person singular — "make (me) go, lead"
+  rule: >-
+    3.1.26 hetumati ca adds ṇic: gam + i; vṛddhi by 7.2.116 gives gāmi, shortened to gami by
+    6.4.92 mitāṃ hrasvaḥ (gam is mit, dhātupāṭha janījṝṣknasurañjo'mantāśca). loṭ sip → hi, dropped
+    after a (6.4.105 ato heḥ): gam-ay-a → गमय.
+  reason: The validator's verb analysis has no slot for the causative.
+  status: draft
+  reviewers: []
+
+jagrata-u14:
+  form: जाग्रत
+  analysis: jāgṛ (02.0067 "be awake"), loṭ, 2nd person plural — "awake, all of you"
+  rule: >-
+    The classical form is jāgṛta (जागृत). The Upaniṣad has the older जाग्रत, allowed as Vedic
+    usage (3.1.85 vyatyayo bahulam).
+  reason: The engine derives only the classical form.
+  status: draft
+  reviewers: []
+
+uttarasyam-u18:
+  form: उत्तरस्याम्
+  analysis: uttara ("northern"), feminine, locative singular, declined as a pronoun
+  rule: >-
+    1.1.34 lists uttara among the words that count as pronouns (sarvanāman) when they mean a
+    direction; 7.3.114 sarvanāmnaḥ syāḍ ḍhrasvaśca then adds syā: uttara + syā + ām → उत्तरस्याम्.
+  reason: The engine declines uttara as a plain noun (उत्तरायाम्).
+  status: draft
+  reviewers: []

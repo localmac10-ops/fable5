@@ -1,0 +1,605 @@
+unit: adult-u23
+course: adult
+section: 3
+order: 3
+title: {en: "In the kitchen", hi: "रसोई में"}
+goal:
+  en: "Cook and eat together: what is in the dish, what is missing, and how it tastes."
+  hi: "साथ पकाएँ और खाएँ: व्यंजन में क्या है, क्या कम है, और स्वाद कैसा है।"
+tip:
+  en: "For 'without', use विना with the same ending as 'with': शर्करया विना 'without sugar', लवणेन विना 'without salt'. 'I am hungry' is said as 'I have hunger': मम बुभुक्षा अस्ति. To pass or add something, say ददातु 'please give' or योजयतु 'please add'. अलम् means 'enough'."
+  hi: "'के बिना' के लिए विना, और शब्द का वही रूप जो 'से' में आता है: शर्करया विना 'चीनी के बिना', लवणेन विना 'नमक के बिना'। 'मुझे भूख लगी है' के लिए मम बुभुक्षा अस्ति। कुछ माँगना हो तो ददातु 'दीजिए', मिलाना हो तो योजयतु 'मिलाइए'। अलम् का अर्थ है 'बस, काफ़ी है'।"
+items:
+  - id: adult-u23-001
+    type: picture_choice
+    picture: "🧂"
+    sa: "लवणम्"
+    en: ["the salt", "salt"]
+    hi: ["नमक", "लवण"]
+    words:
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-002
+    type: picture_choice
+    picture: "🥥"
+    sa: "नारिकेलम्"
+    en: ["a coconut", "the coconut", "coconut"]
+    hi: ["नारियल", "नारिकेल"]
+    words:
+      - {w: नारिकेलम्, stem: nArikela, g: n, case: 1, num: 1, hint: {en: "coconut", hi: "नारियल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-003
+    type: picture_choice
+    picture: "🔥"
+    sa: "अग्निः"
+    en: ["a fire", "the fire", "fire"]
+    hi: ["आग", "अग्नि"]
+    words:
+      - {w: अग्निः, stem: agni, g: m, case: 1, num: 1, hint: {en: "fire", hi: "आग, अग्नि"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-004
+    type: translate
+    sa: "भोजनं सिद्धम् अस्ति।"
+    en: ["The food is ready.", "Food is ready.", "The meal is ready."]
+    hi: ["खाना तैयार है।", "भोजन तैयार है।"]
+    word_order: free
+    words:
+      - {w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "food, meal", hi: "भोजन"}}
+      - {w: सिद्धम्, stem: sidDa, g: n, case: 1, num: 1, hint: {en: "ready", hi: "तैयार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-005
+    type: translate
+    sa: "मम बुभुक्षा अस्ति।"
+    en: ["I am hungry.", "I'm hungry."]
+    hi: ["मुझे भूख लगी है।", "मुझे भूख है।", "मुझे भूख लग रही है।", "मुझको भूख लगी है।", "मुझको भूख है।", "मुझको भूख लग रही है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: बुभुक्षा, stem: buBukzA, g: f, case: 1, num: 1, hint: {en: "hunger", hi: "भूख"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-006
+    type: translate
+    sa: "तस्य पिपासा अस्ति।"
+    en: ["He is thirsty.", "He's thirsty."]
+    hi: ["उसे प्यास लगी है।", "उसे प्यास है।", "उसे प्यास लग रही है।", "उसको प्यास लगी है।", "उसको प्यास है।", "उसको प्यास लग रही है।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: पिपासा, stem: pipAsA, g: f, case: 1, num: 1, hint: {en: "thirst", hi: "प्यास"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-007
+    type: translate
+    sa: "भोजनं स्वादु अस्ति।"
+    en: ["The food is tasty.", "The food is delicious.", "The meal is tasty.", "The meal is delicious."]
+    hi: ["खाना स्वादिष्ट है।", "खाना स्वादिष्ठ है।", "भोजन स्वादिष्ट है।", "भोजन स्वादिष्ठ है।"]
+    word_order: free
+    words:
+      - {w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "food, meal", hi: "भोजन"}}
+      - {w: स्वादु, stem: svAdu, g: n, case: 1, num: 1, hint: {en: "tasty", hi: "स्वादिष्ट"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-008
+    type: translate
+    sa: "सूपः स्वादुः अस्ति।"
+    en: ["The dal is tasty.", "The dal is delicious.", "The soup is tasty.", "The soup is delicious."]
+    hi: ["दाल स्वादिष्ट है।", "दाल स्वादिष्ठ है।", "सूप स्वादिष्ट है।", "सूप स्वादिष्ठ है।"]
+    word_order: free
+    words:
+      - {w: सूपः, stem: sUpa, g: m, case: 1, num: 1, hint: {en: "dal, soup", hi: "दाल, सूप"}}
+      - {w: स्वादुः, stem: svAdu, g: m, case: 1, num: 1, hint: {en: "tasty", hi: "स्वादिष्ट"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-009
+    type: translate
+    sa: "सूपः कटुः अस्ति।"
+    en: ["The dal is spicy.", "The dal is hot.", "The dal is pungent.", "The soup is spicy.", "The soup is hot.", "The soup is pungent."]
+    hi: ["दाल तीखी है।", "दाल तीखा है।", "सूप तीखी है।", "सूप तीखा है।"]
+    word_order: free
+    words:
+      - {w: सूपः, stem: sUpa, g: m, case: 1, num: 1, hint: {en: "dal, soup", hi: "दाल, सूप"}}
+      - {w: कटुः, stem: kawu, g: m, case: 1, num: 1, hint: {en: "spicy, pungent", hi: "तीखा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-010
+    type: translate
+    sa: "दधि अम्लम् अस्ति।"
+    en: ["The curd is sour.", "The yoghurt is sour.", "The yogurt is sour.", "Curd is sour.", "Yoghurt is sour.", "Yogurt is sour."]
+    hi: ["दही खट्टा है।", "दही खट्टी है।"]
+    word_order: free
+    words:
+      - {w: दधि, stem: daDi, g: n, case: 1, num: 1, hint: {en: "curd, yoghurt", hi: "दही"}}
+      - {w: अम्लम्, stem: amla, g: n, case: 1, num: 1, hint: {en: "sour", hi: "खट्टा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-011
+    type: translate
+    sa: "औषधं तिक्तम् अस्ति।"
+    en: ["The medicine is bitter.", "Medicine is bitter."]
+    hi: ["दवा कड़वी है।", "दवा कड़वा है।", "औषधि कड़वी है।", "औषधि कड़वा है।"]
+    word_order: free
+    words:
+      - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+      - {w: तिक्तम्, stem: tikta, g: n, case: 1, num: 1, hint: {en: "bitter", hi: "कड़वा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-012
+    type: translate
+    sa: "सूपे लवणं न अस्ति।"
+    en: ["There is no salt in the dal.", "There is no salt in the soup."]
+    hi: ["दाल में नमक नहीं है।", "सूप में नमक नहीं है।"]
+    word_order: free
+    words:
+      - {w: सूपे, stem: sUpa, g: m, case: 7, num: 1, hint: {en: "in the dal", hi: "दाल में"}}
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-013
+    type: translate
+    sa: "सूपे लवणम् अधिकम् अस्ति।"
+    en: ["There is too much salt in the dal.", "There is too much salt in the soup.", "There is a lot of salt in the dal.", "There is a lot of salt in the soup.", "The dal has too much salt.", "The soup has too much salt."]
+    hi: ["दाल में नमक ज़्यादा है।", "दाल में नमक ज्यादा है।", "दाल में नमक अधिक है।", "सूप में नमक ज़्यादा है।", "सूप में नमक ज्यादा है।", "सूप में नमक अधिक है।"]
+    word_order: free
+    words:
+      - {w: सूपे, stem: sUpa, g: m, case: 7, num: 1, hint: {en: "in the dal", hi: "दाल में"}}
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+      - {w: अधिकम्, stem: aDika, g: n, case: 1, num: 1, hint: {en: "great, more", hi: "अधिक, ज़्यादा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-014
+    type: translate
+    sa: "सूपे लवणं योजयतु।"
+    en: ["Please add salt to the dal.", "Please add salt to the soup.", "Add salt to the dal.", "Add salt to the soup.", "Add salt in the dal.", "Add salt in the soup.", "Add salt into the dal.", "Add salt into the soup."]
+    hi: ["दाल में नमक डालिए।", "दाल में नमक मिलाइए।", "दाल में नमक डालें।", "दाल में नमक मिलाएँ।", "सूप में नमक डालिए।", "सूप में नमक मिलाइए।", "सूप में नमक डालें।", "सूप में नमक मिलाएँ।"]
+    word_order: free
+    words:
+      - {w: सूपे, stem: sUpa, g: m, case: 7, num: 1, hint: {en: "in the dal", hi: "दाल में"}}
+      - {w: लवणम्, stem: lavaRa, g: n, case: 2, num: 1, hint: {en: "salt (object)", hi: "नमक (कर्म)"}}
+      - {w: योजयतु, dhatu: "10.0338", lakara: lot, person: 3, num: 1, hint: {en: "please add", hi: "मिलाइए, डालिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-015
+    type: translate
+    sa: "चाये शर्करां योजयतु।"
+    en: ["Please add sugar to the tea.", "Add sugar to the tea.", "Put sugar in the tea."]
+    hi: ["चाय में चीनी डालिए।", "चाय में चीनी मिलाइए।", "चाय में चीनी डालें।", "चाय में चीनी मिलाएँ।", "चाय में शक्कर डालिए।", "चाय में शक्कर मिलाइए।", "चाय में शक्कर डालें।", "चाय में शक्कर मिलाएँ।"]
+    word_order: free
+    words:
+      - {w: चाये, stem: cAya, g: n, case: 7, num: 1, hint: {en: "in the tea", hi: "चाय में"}}
+      - {w: शर्कराम्, stem: SarkarA, g: f, case: 2, num: 1, hint: {en: "sugar (object)", hi: "चीनी (कर्म)"}}
+      - {w: योजयतु, dhatu: "10.0338", lakara: lot, person: 3, num: 1, hint: {en: "please add", hi: "मिलाइए, डालिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-016
+    type: translate
+    sa: "अहं शर्करया विना चायं पिबामि।"
+    en: ["I drink tea without sugar."]
+    hi: ["मैं बिना चीनी के चाय पीता हूँ।", "मैं बिना चीनी के चाय पीती हूँ।", "मैं चीनी के बिना चाय पीता हूँ।", "मैं चीनी के बिना चाय पीती हूँ।", "मैं बिना चीनी की चाय पीता हूँ।", "मैं बिना चीनी की चाय पीती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: शर्करया, stem: SarkarA, g: f, case: 3, num: 1, hint: {en: "with sugar", hi: "चीनी से"}}
+      - {w: विना, ind: true, hint: {en: "without", hi: "के बिना"}}
+      - {w: चायम्, stem: cAya, g: n, case: 2, num: 1, hint: {en: "tea (object)", hi: "चाय (कर्म)"}}
+      - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता/पीती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-017
+    type: translate
+    sa: "लवणेन विना सूपः स्वादुः न अस्ति।"
+    en: ["Without salt, the dal is not tasty.", "Without salt, the dal is not delicious.", "Without salt, the soup is not tasty.", "Without salt, the soup is not delicious.", "Without salt the dal is not tasty.", "Without salt the dal is not delicious.", "Without salt the soup is not tasty.", "Without salt the soup is not delicious.", "The dal is not tasty without salt.", "The soup is not tasty without salt."]
+    hi: ["नमक के बिना दाल स्वादिष्ट नहीं है।", "नमक के बिना दाल स्वादिष्ठ नहीं है।", "नमक के बिना सूप स्वादिष्ट नहीं है।", "नमक के बिना सूप स्वादिष्ठ नहीं है।", "बिना नमक के दाल स्वादिष्ट नहीं है।"]
+    word_order: free
+    words:
+      - {w: लवणेन, stem: lavaRa, g: n, case: 3, num: 1, hint: {en: "with salt", hi: "नमक से"}}
+      - {w: विना, ind: true, hint: {en: "without", hi: "के बिना"}}
+      - {w: सूपः, stem: sUpa, g: m, case: 1, num: 1, hint: {en: "dal, soup", hi: "दाल, सूप"}}
+      - {w: स्वादुः, stem: svAdu, g: m, case: 1, num: 1, hint: {en: "tasty", hi: "स्वादिष्ट"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-018
+    type: translate
+    sa: "कृपया लवणं ददातु।"
+    en: ["Please give the salt.", "Please give salt.", "Please give me the salt.", "Please give me salt.", "Please pass the salt."]
+    hi: ["कृपया नमक दीजिए।", "कृपया नमक दें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: लवणम्, stem: lavaRa, g: n, case: 2, num: 1, hint: {en: "salt (object)", hi: "नमक (कर्म)"}}
+      - {w: ददातु, dhatu: "03.0010", lakara: lot, person: 3, num: 1, hint: {en: "please give", hi: "दीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-019
+    type: translate
+    sa: "किञ्चित् जलं ददातु।"
+    en: ["Please give a little water.", "Give a little water.", "Please give me a little water.", "Please give me some water."]
+    hi: ["थोड़ा पानी दीजिए।", "थोड़ा पानी दें।", "थोड़ा जल दीजिए।", "थोड़ा जल दें।", "थोड़ा-सा पानी दीजिए।", "थोड़ा-सा पानी दें।", "थोड़ा-सा जल दीजिए।", "थोड़ा-सा जल दें।", "थोड़ा सा पानी दीजिए।", "थोड़ा सा पानी दें।", "थोड़ा सा जल दीजिए।", "थोड़ा सा जल दें।"]
+    word_order: free
+    words:
+      - {w: किञ्चित्, ind: true, hint: {en: "a little", hi: "थोड़ा"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: ददातु, dhatu: "03.0010", lakara: lot, person: 3, num: 1, hint: {en: "please give", hi: "दीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-020
+    type: translate
+    sa: "अलम्, धन्यवादः।"
+    en: ["Enough, thank you.", "Enough, thanks.", "Enough thank you.", "Enough thanks."]
+    hi: ["बस, धन्यवाद।", "काफ़ी है, धन्यवाद।", "काफी है, धन्यवाद।"]
+    word_order: fixed
+    words:
+      - {w: अलम्, ind: true, hint: {en: "enough", hi: "बस, काफ़ी"}}
+      - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-021
+    type: translate
+    sa: "माता अग्नौ ओदनं पचति।"
+    en: ["Mother cooks rice on the fire.", "Mother is cooking rice on the fire.", "The mother cooks rice on the fire.", "The mother is cooking rice on the fire."]
+    hi: ["माँ आग पर चावल पकाती है।", "माँ आग पर चावल पका रही है।", "माँ आग पर चावल पकाती हैं।", "माँ आग पर भात पकाती है।", "माँ आग पर भात पका रही है।", "माँ आग पर भात पकाती हैं।", "माता आग पर चावल पकाती है।", "माता आग पर चावल पका रही है।", "माता आग पर चावल पकाती हैं।", "माता आग पर भात पकाती है।", "माता आग पर भात पका रही है।", "माता आग पर भात पकाती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: अग्नौ, stem: agni, g: m, case: 7, num: 1, hint: {en: "on the fire", hi: "आग पर"}}
+      - {w: ओदनम्, stem: odana, g: m, case: 2, num: 1, hint: {en: "rice, cooked rice (object)", hi: "भात, चावल (कर्म)"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-022
+    type: translate
+    sa: "पाचकः ओदनं सूपं च पचति।"
+    en: ["The cook cooks rice and dal.", "The cook cooks rice and soup.", "The cook is cooking rice and dal.", "The cook is cooking rice and soup."]
+    hi: ["रसोइया चावल और दाल पकाता है।", "रसोइया चावल और दाल पका रहा है।", "रसोइया चावल और दाल बनाता है।", "रसोइया भात और दाल पकाता है।", "रसोइया भात और दाल पका रहा है।", "रसोइया भात और दाल बनाता है।", "पाचक चावल और दाल पकाता है।", "पाचक चावल और दाल पका रहा है।", "पाचक चावल और दाल बनाता है।", "पाचक भात और दाल पकाता है।", "पाचक भात और दाल पका रहा है।", "पाचक भात और दाल बनाता है।"]
+    word_order: free
+    words:
+      - {w: पाचकः, stem: pAcaka, g: m, case: 1, num: 1, hint: {en: "cook", hi: "रसोइया"}}
+      - {w: ओदनम्, stem: odana, g: m, case: 2, num: 1, hint: {en: "rice, cooked rice (object)", hi: "भात, चावल (कर्म)"}}
+      - {w: सूपम्, stem: sUpa, g: m, case: 2, num: 1, hint: {en: "dal, soup (object)", hi: "दाल (कर्म)"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-023
+    type: translate
+    sa: "सा घृतेन पचति।"
+    en: ["She cooks with ghee.", "She is cooking with ghee."]
+    hi: ["वह घी से पकाती है।", "वह घी से पका रही है।", "वह घी से खाना पकाती है।", "वह घी में पकाती है।", "वह घी में पका रही है।", "वह घी में खाना पकाती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: घृतेन, stem: Gfta, g: n, case: 3, num: 1, hint: {en: "with ghee", hi: "घी से"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-024
+    type: translate
+    sa: "तैलं क्रीत्वा आगच्छ।"
+    en: ["Buy oil and come.", "Go and buy oil and come.", "Come after buying oil."]
+    hi: ["तेल खरीदकर आओ।", "तेल खरीदकर आना।", "तेल ख़रीदकर आओ।", "तेल ख़रीदकर आना।", "तेल लेकर आओ।", "तेल लेकर आना।"]
+    word_order: free
+    words:
+      - {w: तैलम्, stem: tEla, g: n, case: 2, num: 1, hint: {en: "oil (object)", hi: "तेल (कर्म)"}}
+      - {w: क्रीत्वा, dhatu: "09.0001", krt: ktvA, hint: {en: "having bought", hi: "खरीदकर"}}
+      - {w: आगच्छ, pre: [AN], dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "come (to a friend)", hi: "आओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-025
+    type: translate
+    sa: "तण्डुलाः कुत्र सन्ति?"
+    en: ["Where is the rice?", "Where are the rice grains?"]
+    hi: ["चावल कहाँ हैं?", "चावल कहाँ है?"]
+    word_order: free
+    words:
+      - {w: तण्डुलाः, stem: taRqula, g: m, case: 1, num: 3, hint: {en: "rice (grains)", hi: "चावल"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-026
+    type: translate
+    sa: "अहं तण्डुलान् क्रेतुम् इच्छामि।"
+    en: ["I want to buy rice."]
+    hi: ["मैं चावल खरीदना चाहता हूँ।", "मैं चावल खरीदना चाहती हूँ।", "मैं चावल ख़रीदना चाहता हूँ।", "मैं चावल ख़रीदना चाहती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: तण्डुलान्, stem: taRqula, g: m, case: 2, num: 3, hint: {en: "rice (grains, object)", hi: "चावल (कर्म)"}}
+      - {w: क्रेतुम्, dhatu: "09.0001", krt: tumun, hint: {en: "to buy", hi: "खरीदना"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-027
+    type: translate
+    sa: "स्थाल्यां रोटिका अस्ति।"
+    en: ["There is a roti on the plate.", "There is roti on the plate.", "There is bread on the plate.", "The roti is on the plate.", "The bread is on the plate."]
+    hi: ["थाली में रोटी है।", "थाली में एक रोटी है।"]
+    word_order: free
+    words:
+      - {w: स्थाल्याम्, stem: sTAlI, g: f, case: 7, num: 1, hint: {en: "on the plate", hi: "थाली में"}}
+      - {w: रोटिका, stem: rowikA, g: f, case: 1, num: 1, hint: {en: "roti, flatbread", hi: "रोटी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-028
+    type: translate
+    sa: "स्थाली पूर्णा अस्ति।"
+    en: ["The plate is full."]
+    hi: ["थाली भरी हुई है।", "थाली भरी है।", "थाली पूरी भरी है।"]
+    word_order: free
+    words:
+      - {w: स्थाली, stem: sTAlI, g: f, case: 1, num: 1, hint: {en: "plate", hi: "थाली"}}
+      - {w: पूर्णा, stem: pUrRA, g: f, case: 1, num: 1, hint: {en: "full", hi: "भरी हुई"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-029
+    type: translate
+    sa: "पात्रे दुग्धम् अस्ति।"
+    en: ["There is milk in the vessel.", "There is milk in the pot.", "The milk is in the vessel.", "The milk is in the pot."]
+    hi: ["बरतन में दूध है।", "बर्तन में दूध है।"]
+    word_order: free
+    words:
+      - {w: पात्रे, stem: pAtra, g: n, case: 7, num: 1, hint: {en: "in the vessel", hi: "बरतन में"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-030
+    type: translate
+    sa: "पात्रं रिक्तम् अस्ति।"
+    en: ["The vessel is empty.", "The pot is empty."]
+    hi: ["बरतन खाली है।", "बरतन रिक्त है।", "बर्तन खाली है।", "बर्तन रिक्त है।"]
+    word_order: free
+    words:
+      - {w: पात्रम्, stem: pAtra, g: n, case: 1, num: 1, hint: {en: "vessel, pot", hi: "बरतन"}}
+      - {w: रिक्तम्, stem: rikta, g: n, case: 1, num: 1, hint: {en: "empty", hi: "खाली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-031
+    type: translate
+    sa: "नारिकेले जलम् अस्ति।"
+    en: ["There is water in the coconut."]
+    hi: ["नारियल में पानी है।", "नारियल में जल है।"]
+    word_order: free
+    words:
+      - {w: नारिकेले, stem: nArikela, g: n, case: 7, num: 1, hint: {en: "in the coconut", hi: "नारियल में"}}
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-032
+    type: translate
+    sa: "वयं मिलित्वा खादामः।"
+    en: ["We eat together.", "We are eating together."]
+    hi: ["हम मिलकर खाते हैं।", "हम मिलकर खा रहे हैं।", "हम मिलकर खाती हैं।", "हम साथ खाते हैं।", "हम साथ खा रहे हैं।", "हम साथ खाती हैं।", "हम एक साथ खाते हैं।", "हम एक साथ खा रहे हैं।", "हम एक साथ खाती हैं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: मिलित्वा, dhatu: "06.0091", krt: ktvA, hint: {en: "together, having met", hi: "मिलकर"}}
+      - {w: खादामः, dhatu: "01.0051", lakara: lat, person: 1, num: 3, hint: {en: "(we) eat", hi: "खाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-033
+    type: translate
+    sa: "सूपः उष्णः अस्ति। शनैः पिबतु।"
+    en: ["The soup is hot. Drink slowly.", "The soup is hot. Please drink slowly.", "The dal is hot. Drink slowly.", "The dal is hot. Please drink slowly."]
+    hi: ["दाल गरम है। धीरे पीजिए।", "दाल गरम है। धीरे पिएँ।", "दाल गरम है। धीरे-धीरे पीजिए।", "दाल गरम है। धीरे-धीरे पिएँ।", "दाल गर्म है। धीरे पीजिए।", "दाल गर्म है। धीरे पिएँ।", "दाल गर्म है। धीरे-धीरे पीजिए।", "दाल गर्म है। धीरे-धीरे पिएँ।", "सूप गरम है। धीरे पीजिए।", "सूप गरम है। धीरे पिएँ।", "सूप गरम है। धीरे-धीरे पीजिए।", "सूप गरम है। धीरे-धीरे पिएँ।", "सूप गर्म है। धीरे पीजिए।", "सूप गर्म है। धीरे पिएँ।", "सूप गर्म है। धीरे-धीरे पीजिए।", "सूप गर्म है। धीरे-धीरे पिएँ।"]
+    word_order: fixed
+    words:
+      - {w: सूपः, stem: sUpa, g: m, case: 1, num: 1, hint: {en: "dal, soup", hi: "दाल, सूप"}}
+      - {w: उष्णः, stem: uzRa, g: m, case: 1, num: 1, hint: {en: "hot", hi: "गरम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: पिबतु, dhatu: "01.1074", lakara: lot, person: 3, num: 1, hint: {en: "please drink", hi: "पीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u23-034
+    type: translate
+    sa: "चाये शर्करा अस्ति।"
+    en: ["There is sugar in the tea.", "The tea has sugar."]
+    hi: ["चाय में चीनी है।", "चाय में शक्कर है।"]
+    word_order: free
+    words:
+      - {w: चाये, stem: cAya, g: n, case: 7, num: 1, hint: {en: "in the tea", hi: "चाय में"}}
+      - {w: शर्करा, stem: SarkarA, g: f, case: 1, num: 1, hint: {en: "sugar", hi: "चीनी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The special tea", hi: "खास चाय"}
+  lines:
+    - who: kabira
+      sa: "मम पिपासा अस्ति। चायम् अस्ति किम्?"
+      en: "I am thirsty. Is there tea?"
+      hi: "मुझे प्यास लगी है। चाय है क्या?"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: पिपासा, stem: pipAsA, g: f, case: 1, num: 1, hint: {en: "thirst", hi: "प्यास"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: चायम्, stem: cAya, g: n, case: 1, num: 1, hint: {en: "tea", hi: "चाय"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+    - who: lata
+      sa: "आम्। चायं सिद्धम् अस्ति।"
+      en: "Yes. The tea is ready."
+      hi: "हाँ। चाय तैयार है।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: चायम्, stem: cAya, g: n, case: 1, num: 1, hint: {en: "tea", hi: "चाय"}}
+        - {w: सिद्धम्, stem: sidDa, g: n, case: 1, num: 1, hint: {en: "ready", hi: "तैयार"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "कृपया चाये किञ्चित् शर्करां योजयतु।"
+      en: "Please add a little sugar to the tea."
+      hi: "कृपया चाय में थोड़ी चीनी डालिए।"
+      words:
+        - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+        - {w: चाये, stem: cAya, g: n, case: 7, num: 1, hint: {en: "in the tea", hi: "चाय में"}}
+        - {w: किञ्चित्, ind: true, hint: {en: "a little", hi: "थोड़ा"}}
+        - {w: शर्कराम्, stem: SarkarA, g: f, case: 2, num: 1, hint: {en: "sugar (object)", hi: "चीनी (कर्म)"}}
+        - {w: योजयतु, dhatu: "10.0338", lakara: lot, person: 3, num: 1, hint: {en: "please add", hi: "मिलाइए, डालिए"}}
+    - who: shuka
+      sa: "अहम् आनयामि! अत्र शर्करा अस्ति।"
+      en: "I'll bring it! Here is the sugar."
+      hi: "मैं लाता हूँ! यह रही चीनी।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: आनयामि, pre: [AN], dhatu: "01.1049", lakara: lat, person: 1, num: 1, hint: {en: "(I) bring", hi: "लाता/लाती हूँ"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: शर्करा, stem: SarkarA, g: f, case: 1, num: 1, hint: {en: "sugar", hi: "चीनी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "धन्यवादः, शुक। भवान् चायं पिबतु।"
+      en: "Thank you, Shuka. Please drink the tea."
+      hi: "धन्यवाद, शुक। आप चाय पीजिए।"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: चायम्, stem: cAya, g: n, case: 2, num: 1, hint: {en: "tea (object)", hi: "चाय (कर्म)"}}
+        - {w: पिबतु, dhatu: "01.1074", lakara: lot, person: 3, num: 1, hint: {en: "please drink", hi: "पीजिए"}}
+    - who: kabira
+      sa: "न! एषा शर्करा न अस्ति। एतत् लवणम् अस्ति!"
+      en: "No! This is not sugar. This is salt!"
+      hi: "नहीं! यह चीनी नहीं है। यह नमक है!"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+        - {w: शर्करा, stem: SarkarA, g: f, case: 1, num: 1, hint: {en: "sugar", hi: "चीनी"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "क्षम्यताम्! लवणम् अपि श्वेतम् अस्ति!"
+      en: "Sorry! Salt is white too!"
+      hi: "माफ़ कीजिए! नमक भी सफ़ेद होता है!"
+      words:
+        - {w: क्षम्यताम्, exception: kshamyatam, hint: {en: "sorry, excuse me (lit. 'may it be forgiven')", hi: "क्षमा कीजिए"}}
+        - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: श्वेतम्, stem: Sveta, g: n, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "अलम्! अहं शर्करया विना चायं पिबामि।"
+      en: "Enough! I drink tea without sugar."
+      hi: "बस! मैं बिना चीनी की चाय पीता हूँ।"
+      words:
+        - {w: अलम्, ind: true, hint: {en: "enough", hi: "बस, काफ़ी"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शर्करया, stem: SarkarA, g: f, case: 3, num: 1, hint: {en: "with sugar", hi: "चीनी से"}}
+        - {w: विना, ind: true, hint: {en: "without", hi: "के बिना"}}
+        - {w: चायम्, stem: cAya, g: n, case: 2, num: 1, hint: {en: "tea (object)", hi: "चाय (कर्म)"}}
+        - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता/पीती हूँ"}}
+  questions:
+    - q: {en: "What did Kabīra ask for?", hi: "कबीर ने क्या माँगा?"}
+      options: [{en: "Salt", hi: "नमक"}, {en: "A little sugar", hi: "थोड़ी चीनी"}, {en: "Milk", hi: "दूध"}]
+      answer: 1
+    - q: {en: "What did Shuka bring?", hi: "शुक क्या लाया?"}
+      options: [{en: "Salt", hi: "नमक"}, {en: "Sugar", hi: "चीनी"}, {en: "Rice", hi: "चावल"}]
+      answer: 0
+    - q: {en: "How does Kabīra drink his tea in the end?", hi: "आख़िर में कबीर कैसी चाय पीता है?"}
+      options: [{en: "With milk", hi: "दूध वाली"}, {en: "Without sugar", hi: "बिना चीनी की"}, {en: "With salt", hi: "नमक वाली"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अन्नात् भवन्ति भूतानि।"
+  source:
+    en: "Bhagavad Gītā 3.14"
+    hi: "भगवद्गीता 3.14"
+  en: "All living beings come from food."
+  hi: "सब प्राणी अन्न से उत्पन्न होते हैं।"
+  words:
+    - {w: अन्नात्, stem: anna, g: n, case: 5, num: 1, hint: {en: "from food", hi: "अन्न से"}}
+    - {w: भवन्ति, dhatu: "01.0001", lakara: lat, person: 3, num: 3, hint: {en: "come to be", hi: "होते हैं"}}
+    - {w: भूतानि, stem: BUta, g: n, case: 1, num: 3, hint: {en: "living beings", hi: "प्राणी"}}

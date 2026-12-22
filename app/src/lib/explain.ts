@@ -1,0 +1,137 @@
+// "Explain my answer" (PRD §6.6.6): plain-language grammar for each word, from its analysis.
+
+import { alignWords, sameSanskrit, tokens } from './answer.ts';
+import type { Lang, SentenceItem, Word } from './types.ts';
+
+const L = {
+  en: {
+    g: { m: 'masculine', f: 'feminine', n: 'neuter' },
+    case: ['', 'nominative (doer)', 'accusative (object)', 'instrumental (by/with)', 'dative (to/for)',
+      'ablative (from)', 'genitive (of)', 'locative (in/at)', 'vocative (calling)'],
+    role: ['', 'the doer of the action', 'the object of the verb', 'the means or companion (by/with)',
+      'the one it is for (to/for)', 'where it comes from (from)', 'whose it is (of)', 'where or when (in/at)',
+      'the one being called'],
+    num: ['', 'singular', 'dual', 'plural'],
+    person: ['', '1st person (I/we)', '2nd person (you)', '3rd person (he/she/it/they)'],
+    lakara: { lat: 'present', lrt: 'future', lot: 'imperative', lan: 'past', vidhilin: 'optative (should)' } as Record<string, string>,
+    krt: {
+      tumun: 'infinitive (to do)', ktvA: 'absolutive (having done)', kta: 'past passive participle (done)',
+      ktavatu: 'past active participle (has done)', Satf: 'present participle (doing)', tavya: 'gerundive (to be done)',
+      anIyar: 'gerundive (to be done)',
+    },
+    krtRole: {
+      tumun: 'what is wanted, possible, or the purpose', ktvA: 'the action that comes first', kta: 'agrees with what was done',
+      ktavatu: 'agrees with the one who did it', Satf: 'agrees with the one doing it at that time', tavya: 'agrees with what must be done',
+      anIyar: 'agrees with what must be done',
+    },
+    passive: 'passive',
+    passiveRole: 'the verb agrees with what is done, not with the doer',
+    ind: 'indeclinable (never changes)',
+    fixed: 'fixed form',
+    verbRole: 'the verb agrees with its doer',
+    indRole: 'this word never changes',
+  },
+  hi: {
+    g: { m: 'पुंलिंग', f: 'स्त्रीलिंग', n: 'नपुंसकलिंग' },
+    case: ['', 'प्रथमा (कर्ता)', 'द्वितीया (कर्म)', 'तृतीया (करण)', 'चतुर्थी (सम्प्रदान)', 'पञ्चमी (अपादान)',
+      'षष्ठी (सम्बन्ध)', 'सप्तमी (अधिकरण)', 'सम्बोधन'],
+    role: ['', 'काम करने वाला (कर्ता)', 'क्रिया का कर्म', 'जिससे या जिसके साथ (करण)', 'जिसके लिए (सम्प्रदान)',
+      'जहाँ से (अपादान)', 'किसका (सम्बन्ध)', 'जहाँ या जब (अधिकरण)', 'जिसे पुकारा जाए (सम्बोधन)'],
+    num: ['', 'एकवचन', 'द्विवचन', 'बहुवचन'],
+    person: ['', 'उत्तम पुरुष (मैं/हम)', 'मध्यम पुरुष (तुम)', 'प्रथम पुरुष (वह/वे)'],
+    lakara: { lat: 'लट् (वर्तमान)', lrt: 'लृट् (भविष्य)', lot: 'लोट् (आज्ञा)', lan: 'लङ् (भूत)', vidhilin: 'विधिलिङ् (चाहिए)' } as Record<string, string>,
+    krt: {
+      tumun: 'तुमुन् (करने के लिए)', ktvA: 'क्त्वा/ल्यप् (करके)', kta: 'क्त (किया हुआ)', ktavatu: 'क्तवतु (किया)',
+      Satf: 'शतृ (करता हुआ)', tavya: 'तव्यत् (करना है)', anIyar: 'अनीयर् (करने योग्य)',
+    },
+    krtRole: {
+      tumun: 'जो करना चाहें या कर सकें, या जिसके लिए', ktvA: 'पहले होने वाला काम', kta: 'जो किया गया, उसके अनुसार बदलता है',
+      ktavatu: 'जिसने किया, उसके अनुसार बदलता है', Satf: 'जो उस समय कर रहा है, उसके अनुसार बदलता है',
+      tavya: 'जो करना है, उसके अनुसार बदलता है', anIyar: 'जो करना है, उसके अनुसार बदलता है',
+    },
+    passive: 'कर्मवाच्य',
+    passiveRole: 'क्रिया कर्ता के नहीं, कर्म के अनुसार बदलती है',
+    ind: 'अव्यय (अपरिवर्तनीय)',
+    fixed: 'नियत रूप',
+    verbRole: 'क्रिया अपने कर्ता के अनुसार बदलती है',
+    indRole: 'यह शब्द कभी नहीं बदलता',
+  },
+};
+
+export function meaning(word: Word, lang: Lang): string {
+  return word.hint?.[lang] ?? word.gloss ?? '';
+}
+
+export function grammar(word: Word, lang: Lang): string {
+  const t = L[lang];
+  if (word.ind) return t.ind;
+  if (word.exception) return t.fixed;
+  if (word.krt) {
+    const parts = word.g && word.case && word.num ? [t.g[word.g], t.case[word.case], t.num[word.num]] : [];
+    return [t.krt[word.krt], ...parts].join(', ');
+  }
+  if (word.dhatu && word.lakara && word.person && word.num) {
+    return [t.lakara[word.lakara] ?? word.lakara, ...(word.passive ? [t.passive] : []), t.person[word.person], t.num[word.num]].join(', ');
+  }
+  if (word.g && word.case && word.num) {
+    // अस्मद् / युष्मद् (I, you) have no grammatical gender: मम is "my" for anyone.
+    const parts = GENDERLESS.has(word.stem ?? '') ? [t.case[word.case], t.num[word.num]] : [t.g[word.g], t.case[word.case], t.num[word.num]];
+    return parts.join(', ');
+  }
+  return '';
+}
+
+/** Stems (SLP1) whose forms are the same for every gender. */
+const GENDERLESS = new Set(['asmad', 'yuzmad']);
+
+/** What the word does in the sentence ("the object of the verb"), or '' if unknown. */
+export function role(word: Word, lang: Lang): string {
+  const t = L[lang];
+  if (word.ind) return t.indRole;
+  if (word.krt) return t.krtRole[word.krt];
+  if (word.dhatu && word.lakara) return word.passive ? t.passiveRole : t.verbRole;
+  if (word.case) return t.role[word.case] ?? '';
+  return '';
+}
+
+/**
+ * Why this form is right: "the object of the verb → neuter, accusative (object), singular → फलम्".
+ * Empty when the word has no analysis.
+ */
+export function whyForm(word: Word, lang: Lang): string {
+  const g = grammar(word, lang);
+  if (!g) return '';
+  const r = role(word, lang);
+  return [r, g, word.w].filter(Boolean).join(' → ');
+}
+
+export type WordNote = { w: string; iast: string; meaning: string; grammar: string; why: string };
+
+export function wordNote(word: Word, lang: Lang): WordNote {
+  return { w: word.w, iast: word.iast, meaning: meaning(word, lang), grammar: grammar(word, lang), why: whyForm(word, lang) };
+}
+
+/** One note per word of the sentence, in sentence order (for the "Why?" panel). */
+export function explainSentence(item: SentenceItem, lang: Lang): WordNote[] {
+  return item.words.map((w) => wordNote(w, lang));
+}
+
+/** The sentence split into displayable words, each with its analysis when known (tap a word) and the punctuation after it. */
+export function sentenceWords(item: Pick<SentenceItem, 'sa' | 'words'>): { text: string; word?: Word; after: string }[] {
+  const words = alignWords(item);
+  const sa = item.sa.normalize('NFC');
+  let at = 0;
+  return tokens(sa).map((text, i) => {
+    at = sa.indexOf(text, at) + text.length;
+    return { text, word: words[i], after: /^\s*([।॥?!,]*)/.exec(sa.slice(at))![1] };
+  });
+}
+
+/** Finds the analysis of a Sanskrit word form anywhere in the given items (म्/ं-insensitive). */
+export function findWord(form: string, items: SentenceItem[]): Word | undefined {
+  for (const it of items) {
+    const w = it.words.find((x) => sameSanskrit(x.w, form));
+    if (w) return w;
+  }
+  return undefined;
+}

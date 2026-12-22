@@ -1,0 +1,74 @@
+unit: kids-u05
+course: kids
+section: 1
+order: 5
+title: {en: "My body", hi: "मेरा शरीर"}
+goal:
+  en: "Name parts of the body and say 'This is my …'."
+  hi: "शरीर के अंगों के नाम, और 'यह मेरा/मेरी … है' कहना।"
+tip:
+  en: "Point and say it! एषः मम हस्तः — 'This is my hand.' Words ending in -म् take एतत्: एतत् मम मुखम्. नासिका, जिह्वा and अङ्गुलिः take एषा."
+  hi: "अंग को छूकर बोलें! एषः मम हस्तः — 'यह मेरा हाथ है।' -म् वाले शब्दों के साथ एतत्: एतत् मम मुखम्। नासिका, जिह्वा और अङ्गुलिः के साथ एषा।"
+items:
+  - {id: kids-u05-001, type: picture_choice, picture: "✋", sa: "हस्तः", en: ["hand"], hi: ["हाथ"], words: [{w: हस्तः, stem: hasta, g: m, case: 1, num: 1, hint: {en: "hand", hi: "हाथ"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-002, type: picture_choice, picture: "🦶", sa: "पादः", en: ["foot"], hi: ["पैर", "पाँव"], words: [{w: पादः, stem: pAda, g: m, case: 1, num: 1, hint: {en: "foot", hi: "पैर"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-003, type: picture_choice, picture: "👁️", sa: "नेत्रम्", en: ["eye"], hi: ["आँख"], words: [{w: नेत्रम्, stem: netra, g: n, case: 1, num: 1, hint: {en: "eye", hi: "आँख"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-004, type: picture_choice, picture: "👂", sa: "कर्णः", en: ["ear"], hi: ["कान"], words: [{w: कर्णः, stem: karRa, g: m, case: 1, num: 1, hint: {en: "ear", hi: "कान"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-005, type: picture_choice, picture: "👃", sa: "नासिका", en: ["nose"], hi: ["नाक"], words: [{w: नासिका, stem: nAsikA, g: f, case: 1, num: 1, hint: {en: "nose", hi: "नाक"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-006, type: picture_choice, picture: "👄", sa: "मुखम्", en: ["mouth"], hi: ["मुँह", "मुख"], words: [{w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "mouth", hi: "मुँह"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-007, type: picture_choice, picture: "🦷", sa: "दन्तः", en: ["tooth"], hi: ["दाँत"], words: [{w: दन्तः, stem: danta, g: m, case: 1, num: 1, hint: {en: "tooth", hi: "दाँत"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-008, type: picture_choice, picture: "👅", sa: "जिह्वा", en: ["tongue"], hi: ["जीभ"], words: [{w: जिह्वा, stem: jihvA, g: f, case: 1, num: 1, hint: {en: "tongue", hi: "जीभ"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-009, type: picture_choice, picture: "💪", sa: "बाहुः", en: ["arm"], hi: ["बाँह", "भुजा"], words: [{w: बाहुः, stem: bAhu, g: m, case: 1, num: 1, hint: {en: "arm", hi: "बाँह"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u05-010, type: picture_choice, picture: "☝️", sa: "अङ्गुलिः", en: ["finger"], hi: ["उँगली", "अंगुली"], words: [{w: अङ्गुलिः, stem: aNguli, g: f, case: 1, num: 1, hint: {en: "finger", hi: "उँगली"}}], source: drafted, status: draft, reviewers: []}
+  - id: kids-u05-011
+    type: translate
+    sa: "एषः मम हस्तः।"
+    en: ["This is my hand."]
+    hi: ["यह मेरा हाथ है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: हस्तः, stem: hasta, g: m, case: 1, num: 1, hint: {en: "hand", hi: "हाथ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u05-012
+    type: translate
+    sa: "एषा मम नासिका।"
+    en: ["This is my nose."]
+    hi: ["यह मेरी नाक है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: नासिका, stem: nAsikA, g: f, case: 1, num: 1, hint: {en: "nose", hi: "नाक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u05-013
+    type: translate
+    sa: "एतत् मम मुखम्।"
+    en: ["This is my mouth."]
+    hi: ["यह मेरा मुँह है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "mouth", hi: "मुँह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u05-014
+    type: translate
+    sa: "एषः मम पादः।"
+    en: ["This is my foot."]
+    hi: ["यह मेरा पैर है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा/मेरी"}}
+      - {w: पादः, stem: pAda, g: m, case: 1, num: 1, hint: {en: "foot", hi: "पैर"}}
+    source: drafted
+    status: draft
+    reviewers: []

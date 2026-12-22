@@ -1,0 +1,73 @@
+# Course content
+
+One YAML file per unit: `courses/<course>/uNN-<slug>.yaml`, where course is `akshara` (script path), `adult` or `kids`. CI runs `tools/content/validate.py` on every change. An item that fails a check cannot be merged.
+
+```bash
+pip install -r tools/requirements.txt
+python tools/content/validate.py                                  # check everything
+python tools/content/validate.py --export app/src/content/pack.json  # + rebuild the app's content pack
+```
+
+## Unit
+
+```yaml
+unit: adult-u03            # every item id starts with this
+course: adult              # akshara | adult | kids
+section: 1                 # Section 1 ≈ Pre-A1 → A1; a checkpoint closes each section
+order: 3
+title: {en: "What people do", hi: "कौन क्या करता है"}
+goal:  {en: "...", hi: "..."}
+tip:   {en: "...", hi: "..."}    # shown before the first lesson
+items: [...]
+```
+
+## Item types
+
+| type | required fields |
+|---|---|
+| `translate` | `sa`, `en` (list of accepted answers), `hi` (list), `words`, `word_order` (`free`/`fixed`) |
+| `picture_choice` | `sa`, `en`, `hi`, `words`, `picture` |
+| `letter` | `letter`, `iast` (checked against the letter), `en`, `hi` (pronunciation hints) |
+| `sound_contrast` | `pair` (two letters), `en`, `hi` |
+| `syllable` | `parts` (letters/signs that join into it, e.g. `[क, ा]`), `sa` (the result, `का`), `iast` (checked), optional `en`/`hi` |
+
+Every item also needs:
+
+- `source` — `drafted` (LLM), `book:<id>`, or `dcs:<id>`;
+- `status` — `draft`, `reviewed` or `approved`;
+- `reviewers` — `approved` needs at least 1 reviewer (2 for kids).
+
+## Words: the grammar check
+
+Every word in `sa` needs an analysis in `words`, in order. The validator re-derives the word with the Pāṇinian grammar engine (vidyut-prakriya) and fails if the form doesn't match. It also prints what the engine expected.
+
+```yaml
+# noun / pronoun / adjective: stem in SLP1, gender m|f|n, case 1–8 (8 = vocative), number 1|2|3
+- {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+# verb: dhātupāṭha code (data/grammar/dhatupatha.tsv), lakara lat|lrt|lot|lan|vidhilin, person 1=I 2=you 3=he/she
+- {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+# verb with a prefix (AN = आ, upa, pra, ud, nis): आ + गच्छति
+- {w: आगच्छति, dhatu: "01.1137", pre: [AN], lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है"}}
+# "to do" (krt: tumun) and "having done" (krt: ktvA; becomes -य after a prefix)
+- {w: गन्तुम्, dhatu: "01.1137", krt: tumun, hint: {en: "to go", hi: "जाना"}}
+# participles agree like adjectives, so they need g, case and num. krt: ktavatu "has done",
+# kta "was done", Satf "while doing", tavya and anIyar "must be done"
+- {w: गतवान्, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has gone (he)", hi: "गया"}}
+# passive verb
+- {w: पठ्यते, dhatu: "01.0381", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is read", hi: "पढ़ा जाता है"}}
+# indeclinable: must be an `ind` in the lexicon
+- {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+# correct form the engine can't derive yet: reviewed entry in content/exceptions/*.yaml
+- {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+```
+
+More rules:
+
+- Each stem or root must be in the base lexicon (`data/lexicon/lexicon.tsv`) or a reviewed supplement (`data/lexicon/supplement/*.tsv`). Add modern words to a supplement file.
+- **Spacing and sandhi (Sections 1 to 3):** words are written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
+- Every word needs `hint.en` and `hint.hi`: the word-tap meaning in the app, in both instruction languages.
+- The export adds `distractors` to each word: other forms of the same stem/root from the grammar engine, used for "pick the right ending" exercises.
+
+## License
+
+Course content is CC BY-NC-SA 4.0 (see PRD §14).

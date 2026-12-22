@@ -1,0 +1,83 @@
+unit: kids-u07
+course: kids
+section: 1
+order: 7
+title: {en: "Nature", hi: "प्रकृति"}
+goal:
+  en: "Name the sun, the moon, trees, rivers and more."
+  hi: "सूरज, चाँद, पेड़, नदी और बहुत कुछ के नाम।"
+tip:
+  en: "Look outside and name what you see! एषः सूर्यः — 'This is the sun.' Add a colour from the last unit: मेघः श्वेतवर्णः — 'The cloud is white.'"
+  hi: "बाहर देखें और नाम बोलें! एषः सूर्यः — 'यह सूरज है।' पिछले पाठ का रंग जोड़ें: मेघः श्वेतवर्णः — 'बादल सफ़ेद है।'"
+items:
+  - {id: kids-u07-001, type: picture_choice, picture: "☀️", sa: "सूर्यः", en: ["sun"], hi: ["सूरज", "सूर्य"], words: [{w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-002, type: picture_choice, picture: "🌙", sa: "चन्द्रः", en: ["moon"], hi: ["चाँद", "चंद्रमा"], words: [{w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-003, type: picture_choice, picture: "⭐", sa: "तारा", en: ["star"], hi: ["तारा"], words: [{w: तारा, stem: tArA, g: f, case: 1, num: 1, hint: {en: "star", hi: "तारा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-004, type: picture_choice, picture: "☁️", sa: "मेघः", en: ["cloud"], hi: ["बादल", "मेघ"], words: [{w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-005, type: picture_choice, picture: "🌧️", sa: "वृष्टिः", en: ["rain"], hi: ["बारिश", "वर्षा"], words: [{w: वृष्टिः, stem: vfzwi, g: f, case: 1, num: 1, hint: {en: "rain", hi: "बारिश"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-006, type: picture_choice, picture: "🌳", sa: "वृक्षः", en: ["tree"], hi: ["पेड़", "वृक्ष"], words: [{w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-007, type: picture_choice, picture: "🌺", sa: "पुष्पम्", en: ["flower"], hi: ["फूल", "पुष्प"], words: [{w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-008, type: picture_choice, picture: "🍃", sa: "पर्णम्", en: ["leaf"], hi: ["पत्ता", "पत्ती"], words: [{w: पर्णम्, stem: parRa, g: n, case: 1, num: 1, hint: {en: "leaf", hi: "पत्ता"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-009, type: picture_choice, picture: "🏞️", sa: "नदी", en: ["river"], hi: ["नदी"], words: [{w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-010, type: picture_choice, picture: "⛰️", sa: "पर्वतः", en: ["mountain", "hill"], hi: ["पहाड़", "पर्वत"], words: [{w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}], source: drafted, status: draft, reviewers: []}
+  - {id: kids-u07-011, type: picture_choice, picture: "🌊", sa: "समुद्रः", en: ["sea", "ocean"], hi: ["समुद्र", "सागर"], words: [{w: समुद्रः, stem: samudra, g: m, case: 1, num: 1, hint: {en: "sea", hi: "समुद्र"}}], source: drafted, status: draft, reviewers: []}
+  - id: kids-u07-012
+    type: translate
+    sa: "एषः सूर्यः।"
+    en: ["This is the sun."]
+    hi: ["यह सूरज है।", "यह सूर्य है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u07-013
+    type: translate
+    sa: "एषा नदी।"
+    en: ["This is a river.", "This is the river."]
+    hi: ["यह नदी है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u07-014
+    type: translate
+    sa: "एतत् पुष्पम्।"
+    en: ["This is a flower."]
+    hi: ["यह फूल है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u07-015
+    type: translate
+    sa: "मेघः श्वेतवर्णः।"
+    en: ["The cloud is white.", "A cloud is white."]
+    hi: ["बादल सफ़ेद है।", "बादल सफेद है।", "बादल सफ़ेद रंग का है।"]
+    word_order: free
+    words:
+      - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+      - {w: श्वेतवर्णः, stem: SvetavarRa, g: m, case: 1, num: 1, hint: {en: "white (in colour)", hi: "सफ़ेद (रंग का)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+  - id: kids-u07-016
+    type: translate
+    sa: "समुद्रः नीलवर्णः।"
+    en: ["The sea is blue.", "The ocean is blue."]
+    hi: ["समुद्र नीला है।", "सागर नीला है।", "समुद्र नीले रंग का है।"]
+    word_order: free
+    words:
+      - {w: समुद्रः, stem: samudra, g: m, case: 1, num: 1, hint: {en: "sea", hi: "समुद्र"}}
+      - {w: नीलवर्णः, stem: nIlavarRa, g: m, case: 1, num: 1, hint: {en: "blue (in colour)", hi: "नीला (रंग का)"}}
+    source: drafted
+    status: draft
+    reviewers: []

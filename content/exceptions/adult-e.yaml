@@ -1,0 +1,13 @@
+# Correct forms used in adult units 21 to 30 that the validator cannot derive. Each needs the
+# derivation and a reviewer before any item using it can be approved.
+
+balavan:
+  form: बलवान्
+  analysis: balavat "strong" (bala + matup), masculine, nominative, singular
+  rule: >-
+    5.2.94 adds matup, and 8.2.9 mād upadhāyāś ca turns its m into v: balavat. In the nominative
+    singular 7.1.70 ugidacāṃ adds num, 6.4.14 atvasantasya cādhātoḥ makes the vowel long, and
+    8.2.23 saṃyogāntasya lopaḥ drops the final t: बलवान्, like भगवान् and गतवान्.
+  reason: The validator takes the stem as a plain word, without its matup ending, and gives बलवत्.
+  status: draft
+  reviewers: []

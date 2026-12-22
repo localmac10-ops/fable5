@@ -1,0 +1,25 @@
+unit: akshara-u06
+course: akshara
+section: 1
+order: 6
+title: {en: "Labials (the p-row)", hi: "पवर्ग (ओष्ठ्य)"}
+goal:
+  en: "Read and say प फ ब भ म, made with the lips."
+  hi: "होंठों से बोले जाने वाले प फ ब भ म पढ़ना-बोलना।"
+tip:
+  en: "This row is made with both lips. फ is ph, a p with a puff of air as in 'uphill', never English 'f'. Some picture words end in म्, an m with no a after it: धनम् is dhanam. The small stroke ् comes in unit 9."
+  hi: "यह वर्ग दोनों होंठों से बोला जाता है। फ = प + साँस का झोंका; अंग्रेज़ी 'f' (फ़) नहीं। कुछ चित्र-शब्दों के अंत में म् है, यानी बिना अ का म: धनम्। ् चिह्न इकाई 9 में आएगा।"
+items:
+  - {id: akshara-u06-001, type: letter, letter: प, iast: pa, en: "p as in 'spin': lips together, no puff", hi: "प — दोनों होंठ मिलाकर; अल्पप्राण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-002, type: letter, letter: फ, iast: pha, en: "ph: p with a puff of air, as in 'uphill'; never 'f'", hi: "फ — प के साथ साँस का झोंका; अंग्रेज़ी 'f' (फ़) नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-003, type: sound_contrast, pair: [प, फ], en: "plain p vs aspirated ph; फ is never 'f'", hi: "प (अल्पप्राण) और फ (महाप्राण) — फ को 'फ़' न बोलें", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-004, type: letter, letter: ब, iast: ba, en: "b: lips together, voiced, no puff", hi: "ब — होंठ मिलाकर; घोष, अल्पप्राण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-005, type: letter, letter: भ, iast: bha, en: "bh: b with a breathy puff, as in 'clubhouse'", hi: "भ — ब के साथ साँस का झोंका (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-006, type: sound_contrast, pair: [ब, भ], en: "plain b vs breathy bh", hi: "ब (अल्पप्राण) और भ (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-007, type: sound_contrast, pair: [प, ब], en: "p vs b: ब is voiced", hi: "प (अघोष) और ब (घोष)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-008, type: letter, letter: म, iast: ma, en: "m: lips together, through the nose", hi: "म — होंठ मिलाकर, नाक से", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-009, type: syllable, parts: ["ग", "म", "न"], sa: गमन, iast: gamana, en: "ga + ma + na = gamana ('going'): say every a", hi: "ग + म + न = गमन — हर अक्षर पूरा; 'गमन्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-010, type: syllable, parts: ["ज", "न", "प", "द"], sa: जनपद, iast: janapada, en: "ja + na + pa + da = janapada ('district'): four syllables, not 'janpad'", hi: "ज + न + प + द = जनपद — चार अक्षर; 'जन्पद्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-011, type: picture_choice, picture: "💰", sa: "धनम्", en: ["money", "wealth"], hi: ["धन", "पैसा"], words: [{w: धनम्, stem: Dana, g: n, case: 1, num: 1, hint: {en: "money, wealth", hi: "धन"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-012, type: picture_choice, picture: "👣", sa: "पदम्", en: ["footstep", "step", "footprint"], hi: ["कदम", "पग", "पदचिह्न"], words: [{w: पदम्, stem: pada, g: n, case: 1, num: 1, hint: {en: "footstep, step", hi: "कदम, पग"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u06-013, type: picture_choice, picture: "🏪", sa: "आपणः", en: ["shop", "market"], hi: ["दुकान", "बाज़ार"], words: [{w: आपणः, stem: ApaRa, g: m, case: 1, num: 1, hint: {en: "shop, market", hi: "दुकान"}}], source: drafted, status: draft, reviewers: []}

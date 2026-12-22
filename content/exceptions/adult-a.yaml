@@ -1,0 +1,76 @@
+# Correct forms used in adult units 1, 2, 4, 5 that the validator cannot derive from a simple
+# (active-voice) analysis. Each needs the derivation and a reviewer before any item using it
+# can be approved.
+
+kshamyatam:
+  form: क्षम्यताम्
+  analysis: >-
+    kṣam (kṣamūṣ sahane, 01.0510; also 04.0103) "forgive", passive (karmaṇi), loṭ, 3rd person
+    singular: "let it be forgiven" = "sorry / excuse me"
+  rule: >-
+    1.3.13 bhāvakarmaṇoḥ gives ātmanepada endings in the passive; 3.1.67 sārvadhātuke yak adds
+    yak (-ya-); loṭ 3sg ta → te (3.4.79 ṭita ātmanepadānāṃ ṭere) → tām (3.4.90 āmetaḥ):
+    kṣam + ya + tām → क्षम्यताम्.
+  reason: >-
+    The validator derives only active (kartari) verbs. vidyut-prakriya does derive this form
+    with Prayoga.Karmani (checked: Dhatu.mula("kzamU~\z", Bhvadi), Karmani, Lot, 3sg →
+    kzamyatAm).
+  status: draft
+  reviewers: []
+
+atithidevo:
+  form: अतिथिदेवो
+  analysis: >-
+    atithideva, bahuvrīhi compound (atithir devo yasya saḥ, "one whose god is the guest"),
+    masculine, nominative, singular, before a voiced consonant
+  rule: >-
+    2.2.24 anekam anyapadārthe (bahuvrīhi); su → visarga; before the voiced bh of bhava,
+    6.1.114 haśi ca turns ru after short a into u, and a + u → o (6.1.87): अतिथिदेवः + भव →
+    अतिथिदेवो भव.
+  reason: Quoted from Taittirīya Upaniṣad 1.11.2 as it is recited; the validator checks words before sandhi.
+  status: draft
+  reviewers: []
+
+jayate-mundaka:
+  form: जयते
+  analysis: ji (01.0642 ji jaye) "win", laṭ, kartari, 3rd person singular, with an ātmanepada ending
+  rule: >-
+    By 1.3.78 śeṣāt kartari parasmaipadam the classical form is जयति; ātmanepada is taught only after
+    the prefixes vi and parā (1.3.19 viparābhyāṃ jeḥ). The Upaniṣad has जयते, a Vedic use of the
+    other set of endings (3.1.85 vyatyayo bahulam).
+  reason: Quoted from Muṇḍaka Upaniṣad 3.1.6; the validator derives only the classical form.
+  status: draft
+  reviewers: []
+
+pujyate:
+  form: पूज्यते
+  analysis: pūj (10.0144 pūja pūjāyām) "honour", passive (karmaṇi), laṭ, 3rd person singular
+  rule: >-
+    3.1.25 adds ṇic (class 10); 1.3.13 bhāvakarmaṇoḥ gives ātmanepada in the passive; 3.1.67
+    sārvadhātuke yak adds yak; 6.4.51 ṇer aniṭi drops ṇi before it; 3.4.79 ta → te: पूज्यते.
+  reason: The validator derives only active (kartari) verbs.
+  status: draft
+  reviewers: []
+
+nindyat:
+  form: निन्द्यात्
+  analysis: nind (01.0069 ṇidi kutsāyām) "speak ill of", liṅ, kartari, parasmaipada, 3rd person singular
+  rule: >-
+    The classical form of the rule-giving liṅ is निन्देत्, with śap (3.1.68). In the Veda 3.4.117
+    chandasy ubhayathā lets liṅ count as ārdhadhātuka, so śap is not added: nind + yās (3.4.103)
+    + t → निन्द्यात्, the same shape as the classical blessing form (āśīrliṅ, 3.4.116).
+  reason: >-
+    Quoted from Taittirīya Upaniṣad 3.7, where it states a rule to follow; the validator derives
+    only the classical vidhiliṅ.
+  status: draft
+  reviewers: []
+
+vidvan:
+  form: विद्वान्
+  analysis: vidvas ("one who knows, learned person"), masculine, nominative, singular
+  rule: >-
+    vid + śatṛ, replaced by vasu (7.1.36 videḥ śatur vasuḥ). 7.1.70 adds n (num); 6.4.10 sāntamahataḥ
+    saṃyogasya lengthens the a; 6.1.68 drops su and 8.2.23 the final s: विद्वान्.
+  reason: The engine treats a plain stem in -as as a neuter-type word and gives *vidvAH.
+  status: draft
+  reviewers: []

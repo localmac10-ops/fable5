@@ -1,0 +1,666 @@
+unit: adult-u19
+course: adult
+section: 2
+order: 9
+title: {en: "First this, then that", hi: "पहले यह, फिर वह"}
+goal:
+  en: "Join two actions in one sentence, and say what comes first and what comes next."
+  hi: "दो कामों को एक वाक्य में जोड़ें, और बताएँ कि पहले क्या और फिर क्या।"
+tip:
+  en: "When one person does two things, the first takes -त्वा: पठित्वा क्रीडामि 'having studied, I play'. If the verb has a prefix, it ends in -य instead: आगत्य 'having come'. This word never changes. For clear steps, use प्रथमम् 'first' and ततः 'then'."
+  hi: "एक ही व्यक्ति दो काम करे तो पहले काम में -त्वा लगता है, जैसे हिंदी में 'कर': पठित्वा क्रीडामि 'पढ़कर खेलता/खेलती हूँ'। आगे उपसर्ग हो तो -य आता है: आगत्य 'आकर'। यह रूप कभी नहीं बदलता। क्रम बताने के लिए प्रथमम् 'पहले' और ततः 'फिर'।"
+items:
+  - id: adult-u19-001
+    type: picture_choice
+    picture: "⛵"
+    sa: "नौका"
+    en: ["a boat", "the boat", "boat"]
+    hi: ["नाव", "नौका"]
+    words:
+      - {w: नौका, stem: nOkA, g: f, case: 1, num: 1, hint: {en: "boat", hi: "नाव"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-002
+    type: picture_choice
+    picture: "🪔"
+    sa: "दीपः"
+    en: ["a lamp", "the lamp", "lamp"]
+    hi: ["दीया", "दीपक", "दीप"]
+    words:
+      - {w: दीपः, stem: dIpa, g: m, case: 1, num: 1, hint: {en: "lamp", hi: "दीया, दीपक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-003
+    type: translate
+    sa: "अहं पठित्वा क्रीडामि।"
+    en: ["After studying, I play.", "After studying I play.", "After reading, I play.", "After reading I play.", "Having studied, I play.", "Having studied I play.", "Having read, I play.", "Having read I play.", "I study and then play.", "I read and then play.", "I play after studying.", "I play after reading."]
+    hi: ["मैं पढ़कर खेलता हूँ।", "मैं पढ़कर खेलती हूँ।", "मैं पढ़ कर खेलता हूँ।", "मैं पढ़ कर खेलती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पठित्वा, dhatu: "01.0381", krt: ktvA, hint: {en: "having read, after studying", hi: "पढ़कर"}}
+      - {w: क्रीडामि, dhatu: "01.0405", lakara: lat, person: 1, num: 1, hint: {en: "(I) play", hi: "खेलता/खेलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-004
+    type: translate
+    sa: "सः गृहं गत्वा खादति।"
+    en: ["After going home, he eats.", "After going home he eats.", "Having gone home, he eats.", "Having gone home he eats.", "He goes home and eats.", "He eats after going home."]
+    hi: ["वह घर जाकर खाता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: गत्वा, dhatu: "01.1137", krt: ktvA, hint: {en: "having gone", hi: "जाकर"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-005
+    type: translate
+    sa: "सा खादित्वा स्वपिति।"
+    en: ["After eating, she sleeps.", "After eating she sleeps.", "Having eaten, she sleeps.", "Having eaten she sleeps.", "She eats and then sleeps.", "She sleeps after eating."]
+    hi: ["वह खाकर सोती है।", "वह खाकर सो जाती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: खादित्वा, dhatu: "01.0051", krt: ktvA, hint: {en: "having eaten", hi: "खाकर"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-006
+    type: translate
+    sa: "अहं जलं पीत्वा धावामि।"
+    en: ["After drinking water, I run.", "After drinking water I run.", "Having drunk water, I run.", "Having drunk water I run.", "I drink water and then run.", "I run after drinking water."]
+    hi: ["मैं पानी पीकर दौड़ता हूँ।", "मैं पानी पीकर दौड़ती हूँ।", "मैं जल पीकर दौड़ता हूँ।", "मैं जल पीकर दौड़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पीत्वा, dhatu: "01.1074", krt: ktvA, hint: {en: "having drunk", hi: "पीकर"}}
+      - {w: धावामि, dhatu: "01.0685", lakara: lat, person: 1, num: 1, hint: {en: "(I) run", hi: "दौड़ता/दौड़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-007
+    type: translate
+    sa: "सा पत्रं लिखित्वा गच्छति।"
+    en: ["After writing a letter, she goes.", "After writing a letter she goes.", "After writing the letter, she goes.", "After writing the letter she goes.", "Having written a letter, she goes.", "Having written a letter she goes.", "Having written the letter, she goes.", "Having written the letter she goes.", "She writes a letter and then goes.", "She writes the letter and then goes."]
+    hi: ["वह पत्र लिखकर जाती है।", "वह पत्र लिखकर जा रही है।", "वह चिट्ठी लिखकर जाती है।", "वह चिट्ठी लिखकर जा रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 2, num: 1, hint: {en: "letter (object)", hi: "पत्र, चिट्ठी (कर्म)"}}
+      - {w: लिखित्वा, dhatu: "06.0092", krt: ktvA, hint: {en: "having written", hi: "लिखकर"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-008
+    type: translate
+    sa: "बालकः चित्रं दृष्ट्वा हसति।"
+    en: ["After seeing the picture, the boy laughs.", "After seeing the picture the boy laughs.", "Having seen the picture, the boy laughs.", "Having seen the picture the boy laughs.", "Seeing the picture, the boy laughs.", "Seeing the picture the boy laughs.", "The boy sees the picture and laughs."]
+    hi: ["लड़का चित्र देखकर हँसता है।", "लड़का चित्र देखकर हँस रहा है।", "लड़का तस्वीर देखकर हँसता है।", "लड़का तस्वीर देखकर हँस रहा है।", "बालक चित्र देखकर हँसता है।", "बालक चित्र देखकर हँस रहा है।", "बालक तस्वीर देखकर हँसता है।", "बालक तस्वीर देखकर हँस रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 2, num: 1, hint: {en: "picture (object)", hi: "चित्र, तस्वीर (कर्म)"}}
+      - {w: दृष्ट्वा, dhatu: "01.1143", krt: ktvA, hint: {en: "having seen", hi: "देखकर"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-009
+    type: translate
+    sa: "सा गीतं श्रुत्वा नृत्यति।"
+    en: ["After hearing the song, she dances.", "After hearing the song she dances.", "Having heard the song, she dances.", "Having heard the song she dances.", "Hearing the song, she dances.", "Hearing the song she dances.", "She hears the song and dances."]
+    hi: ["वह गीत सुनकर नाचती है।", "वह गीत सुनकर नाच रही है।", "वह गीत सुनकर नृत्य करती है।", "वह गाना सुनकर नाचती है।", "वह गाना सुनकर नाच रही है।", "वह गाना सुनकर नृत्य करती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: श्रुत्वा, dhatu: "01.1092", krt: ktvA, hint: {en: "having heard", hi: "सुनकर"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-010
+    type: translate
+    sa: "अहं भोजनं कृत्वा गच्छामि।"
+    en: ["After eating the meal, I go.", "After eating the meal I go.", "After eating my meal, I go.", "After eating my meal I go.", "After eating , I go.", "After eating I go.", "Having eaten the meal, I go.", "Having eaten the meal I go.", "Having eaten my meal, I go.", "Having eaten my meal I go.", "Having eaten , I go.", "Having eaten I go.", "I go after eating.", "I go after the meal.", "I eat and then go."]
+    hi: ["मैं भोजन करके जाता हूँ।", "मैं भोजन करके जाती हूँ।", "मैं भोजन खाकर जाता हूँ।", "मैं भोजन खाकर जाती हूँ।", "मैं खाना करके जाता हूँ।", "मैं खाना करके जाती हूँ।", "मैं खाना खाकर जाता हूँ।", "मैं खाना खाकर जाती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+      - {w: कृत्वा, dhatu: "08.0010", krt: ktvA, hint: {en: "having done", hi: "करके"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-011
+    type: translate
+    sa: "पिता गृहम् आगत्य चायं पिबति।"
+    en: ["After coming home, father drinks tea.", "After coming home father drinks tea.", "Having come home, father drinks tea.", "Having come home father drinks tea.", "Father comes home and drinks tea.", "Father drinks tea after coming home."]
+    hi: ["पिता घर आकर चाय पीते हैं।", "पिता घर आकर चाय पीता है।", "पिता जी घर आकर चाय पीते हैं।", "पिता जी घर आकर चाय पीता है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: आगत्य, pre: [AN], dhatu: "01.1137", krt: ktvA, hint: {en: "having come", hi: "आकर"}}
+      - {w: चायम्, stem: cAya, g: n, case: 2, num: 1, hint: {en: "tea (object)", hi: "चाय (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-012
+    type: translate
+    sa: "बालकाः क्रीडित्वा गृहम् आगच्छन्ति।"
+    en: ["After playing, the boys come home.", "After playing the boys come home.", "Having played, the boys come home.", "Having played the boys come home.", "The boys play and then come home.", "The boys come home after playing."]
+    hi: ["लड़के खेलकर घर आते हैं।", "बालक खेलकर घर आते हैं।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: क्रीडित्वा, dhatu: "01.0405", krt: ktvA, hint: {en: "having played", hi: "खेलकर"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: आगच्छन्ति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) come", hi: "आते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-013
+    type: translate
+    sa: "माता फलानि क्रीत्वा आगच्छति।"
+    en: ["After buying fruits, mother comes.", "After buying fruits mother comes.", "After buying fruit, mother comes.", "After buying fruit mother comes.", "Having bought fruits, mother comes.", "Having bought fruits mother comes.", "Having bought fruit, mother comes.", "Having bought fruit mother comes.", "Mother buys fruits and comes.", "Mother buys fruit and comes."]
+    hi: ["माँ फल खरीदकर आती है।", "माँ फल खरीदकर आ रही है।", "माँ फल खरीदकर आती हैं।", "माता फल खरीदकर आती है।", "माता फल खरीदकर आ रही है।", "माता फल खरीदकर आती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+      - {w: क्रीत्वा, dhatu: "09.0001", krt: ktvA, hint: {en: "having bought", hi: "खरीदकर"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-014
+    type: translate
+    sa: "अहं पुस्तकं क्रीत्वा पठामि।"
+    en: ["After buying a book, I read.", "After buying a book I read.", "After buying the book, I read.", "After buying the book I read.", "Having bought a book, I read.", "Having bought a book I read.", "Having bought the book, I read.", "Having bought the book I read.", "I buy a book and read.", "I buy the book and read.", "I buy a book and read it.", "I buy the book and read it."]
+    hi: ["मैं पुस्तक खरीदकर पढ़ता हूँ।", "मैं पुस्तक खरीदकर पढ़ती हूँ।", "मैं किताब खरीदकर पढ़ता हूँ।", "मैं किताब खरीदकर पढ़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: क्रीत्वा, dhatu: "09.0001", krt: ktvA, hint: {en: "having bought", hi: "खरीदकर"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-015
+    type: translate
+    sa: "स्नानं कृत्वा सः मन्दिरं गच्छति।"
+    en: ["After bathing, he goes to the temple.", "After bathing he goes to the temple.", "Having bathed, he goes to the temple.", "Having bathed he goes to the temple.", "He bathes and then goes to the temple.", "He goes to the temple after bathing."]
+    hi: ["स्नान करके वह मंदिर जाता है।", "नहाकर वह मंदिर जाता है।", "वह स्नान करके मंदिर जाता है।", "वह नहाकर मंदिर जाता है।"]
+    word_order: free
+    words:
+      - {w: स्नानम्, stem: snAna, g: n, case: 2, num: 1, hint: {en: "a bath (object)", hi: "स्नान (कर्म)"}}
+      - {w: कृत्वा, dhatu: "08.0010", krt: ktvA, hint: {en: "having done", hi: "करके"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 2, num: 1, hint: {en: "temple (object)", hi: "मंदिर (कर्म)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-016
+    type: translate
+    sa: "उपविश्य पठतु।"
+    en: ["Sit down and read.", "Please sit down and read."]
+    hi: ["बैठकर पढ़िए।", "बैठकर पढ़ें।"]
+    word_order: free
+    words:
+      - {w: उपविश्य, pre: [upa], dhatu: "06.0160", krt: ktvA, hint: {en: "having sat down", hi: "बैठकर"}}
+      - {w: पठतु, dhatu: "01.0381", lakara: lot, person: 3, num: 1, hint: {en: "please read", hi: "पढ़िए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-017
+    type: translate
+    sa: "हस्तौ प्रक्षाल्य खादतु।"
+    en: ["Wash your hands and then eat.", "Wash your hands and eat.", "After washing your hands, eat.", "After washing your hands eat.", "Having washed your hands, eat.", "Having washed your hands eat."]
+    hi: ["हाथ धोकर खाइए।", "हाथ धोकर खाएँ।"]
+    word_order: free
+    words:
+      - {w: हस्तौ, stem: hasta, g: m, case: 2, num: 2, hint: {en: "both hands (object)", hi: "दोनों हाथ (कर्म)"}}
+      - {w: प्रक्षाल्य, pre: [pra], dhatu: "10.0086", krt: ktvA, hint: {en: "having washed", hi: "धोकर"}}
+      - {w: खादतु, dhatu: "01.0051", lakara: lot, person: 3, num: 1, hint: {en: "please eat", hi: "खाइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-018
+    type: translate
+    sa: "विपणिं गत्वा शाकम् आनय।"
+    en: ["Go to the market and bring vegetables.", "Go to the market and bring the vegetables."]
+    hi: ["बाज़ार जाकर सब्ज़ी लाओ।", "बाज़ार जाकर सब्जी लाओ।", "बाज़ार जाकर सब्ज़ियाँ लाओ।", "बाजार जाकर सब्ज़ी लाओ।", "बाजार जाकर सब्जी लाओ।", "बाजार जाकर सब्ज़ियाँ लाओ।"]
+    word_order: free
+    words:
+      - {w: विपणिम्, stem: vipaRi, g: f, case: 2, num: 1, hint: {en: "(to) the market", hi: "बाज़ार (को)"}}
+      - {w: गत्वा, dhatu: "01.1137", krt: ktvA, hint: {en: "having gone", hi: "जाकर"}}
+      - {w: शाकम्, stem: SAka, g: n, case: 2, num: 1, hint: {en: "vegetable(s) (object)", hi: "सब्ज़ी (कर्म)"}}
+      - {w: आनय, pre: [AN], dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "bring (to a friend)", hi: "लाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-019
+    type: translate
+    sa: "त्वं तत्र गत्वा किं करिष्यसि?"
+    en: ["What will you do after going there?", "What will you do there?", "What will you do when you go there?", "After going there what will you do?", "Having gone there what will you do?"]
+    hi: ["तुम वहाँ जाकर क्या करोगे?", "तुम वहाँ जाकर क्या करोगी?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: गत्वा, dhatu: "01.1137", krt: ktvA, hint: {en: "having gone", hi: "जाकर"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: करिष्यसि, dhatu: "08.0010", lakara: lrt, person: 2, num: 1, hint: {en: "(you) will do", hi: "करोगे/करोगी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-020
+    type: translate
+    sa: "प्रथमं पठ ततः क्रीड।"
+    en: ["First study, then play.", "First study then play.", "First read, then play.", "First read then play."]
+    hi: ["पहले पढ़ो, फिर खेलो।", "पहले पढ़ो फिर खेलो।"]
+    word_order: free
+    words:
+      - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+      - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+      - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+      - {w: क्रीड, dhatu: "01.0405", lakara: lot, person: 2, num: 1, hint: {en: "play (to a friend)", hi: "खेलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-021
+    type: translate
+    sa: "प्रथमं जलं पिबतु।"
+    en: ["First drink water.", "Drink water first.", "Please drink water first."]
+    hi: ["पहले पानी पीजिए।", "पहले पानी पिएँ।", "पहले जल पीजिए।", "पहले जल पिएँ।"]
+    word_order: free
+    words:
+      - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबतु, dhatu: "01.1074", lakara: lot, person: 3, num: 1, hint: {en: "please drink", hi: "पीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-022
+    type: translate
+    sa: "ततः सः गृहम् अगच्छत्।"
+    en: ["Then he went home."]
+    hi: ["फिर वह घर गया।", "उसके बाद वह घर गया।"]
+    word_order: free
+    words:
+      - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-023
+    type: translate
+    sa: "सः एकं नाटकम् अपश्यत्।"
+    en: ["He saw a play.", "He saw one play.", "He watched a play.", "He watched one play."]
+    hi: ["उसने एक नाटक देखा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: एकम्, stem: eka, g: n, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+      - {w: नाटकम्, stem: nAwaka, g: n, case: 2, num: 1, hint: {en: "play, drama (object)", hi: "नाटक (कर्म)"}}
+      - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-024
+    type: translate
+    sa: "नाटकं दृष्ट्वा सः अहसत्।"
+    en: ["After seeing the play, he laughed.", "After seeing the play he laughed.", "Having seen the play, he laughed.", "Having seen the play he laughed.", "Seeing the play, he laughed.", "Seeing the play he laughed.", "He saw the play and laughed."]
+    hi: ["नाटक देखकर वह हँसा।", "वह नाटक देखकर हँसा।"]
+    word_order: free
+    words:
+      - {w: नाटकम्, stem: nAwaka, g: n, case: 2, num: 1, hint: {en: "play, drama (object)", hi: "नाटक (कर्म)"}}
+      - {w: दृष्ट्वा, dhatu: "01.1143", krt: ktvA, hint: {en: "having seen", hi: "देखकर"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अहसत्, dhatu: "01.0822", lakara: lan, person: 3, num: 1, hint: {en: "laughed", hi: "हँसा, हँसी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-025
+    type: translate
+    sa: "सः हसित्वा अवदत्।"
+    en: ["He laughed and said.", "He laughed and spoke.", "Having laughed, he said.", "Having laughed, he spoke.", "Having laughed he said.", "Having laughed he spoke.", "Laughing, he said.", "Laughing, he spoke.", "Laughing he said.", "Laughing he spoke."]
+    hi: ["वह हँसकर बोला।", "उसने हँसकर कहा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: हसित्वा, dhatu: "01.0822", krt: ktvA, hint: {en: "having laughed", hi: "हँसकर"}}
+      - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-026
+    type: translate
+    sa: "कविः नदीं दृष्ट्वा काव्यम् अलिखत्।"
+    en: ["After seeing the river, the poet wrote a poem.", "After seeing the river the poet wrote a poem.", "Having seen the river, the poet wrote a poem.", "Having seen the river the poet wrote a poem.", "Seeing the river, the poet wrote a poem.", "Seeing the river the poet wrote a poem.", "The poet saw the river and wrote a poem.", "The poet saw the river and wrote poetry."]
+    hi: ["कवि ने नदी देखकर काव्य लिखा।", "कवि ने नदी देखकर कविता लिखी।"]
+    word_order: free
+    words:
+      - {w: कविः, stem: kavi, g: m, case: 1, num: 1, hint: {en: "poet", hi: "कवि"}}
+      - {w: नदीम्, stem: nadI, g: f, case: 2, num: 1, hint: {en: "river (object)", hi: "नदी (कर्म)"}}
+      - {w: दृष्ट्वा, dhatu: "01.1143", krt: ktvA, hint: {en: "having seen", hi: "देखकर"}}
+      - {w: काव्यम्, stem: kAvya, g: n, case: 2, num: 1, hint: {en: "poem, poetry (object)", hi: "काव्य, कविता (कर्म)"}}
+      - {w: अलिखत्, dhatu: "06.0092", lakara: lan, person: 3, num: 1, hint: {en: "wrote", hi: "लिखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-027
+    type: translate
+    sa: "कथाम् उक्त्वा माता स्वपिति।"
+    en: ["After telling the story, mother sleeps.", "After telling the story mother sleeps.", "Having told the story, mother sleeps.", "Having told the story mother sleeps.", "Mother tells the story and then sleeps."]
+    hi: ["कहानी सुनाकर माँ सोती है।", "कहानी सुनाकर माँ सो जाती है।", "कहानी सुनाकर माँ सो जाती हैं।", "कहानी सुनाकर माता सोती है।", "कहानी सुनाकर माता सो जाती है।", "कहानी सुनाकर माता सो जाती हैं।", "कहानी कहकर माँ सोती है।", "कहानी कहकर माँ सो जाती है।", "कहानी कहकर माँ सो जाती हैं।", "कहानी कहकर माता सोती है।", "कहानी कहकर माता सो जाती है।", "कहानी कहकर माता सो जाती हैं।", "कथा सुनाकर माँ सोती है।", "कथा सुनाकर माँ सो जाती है।", "कथा सुनाकर माँ सो जाती हैं।", "कथा सुनाकर माता सोती है।", "कथा सुनाकर माता सो जाती है।", "कथा सुनाकर माता सो जाती हैं।", "कथा कहकर माँ सोती है।", "कथा कहकर माँ सो जाती है।", "कथा कहकर माँ सो जाती हैं।", "कथा कहकर माता सोती है।", "कथा कहकर माता सो जाती है।", "कथा कहकर माता सो जाती हैं।"]
+    word_order: free
+    words:
+      - {w: कथाम्, stem: kaTA, g: f, case: 2, num: 1, hint: {en: "story (object)", hi: "कहानी (कर्म)"}}
+      - {w: उक्त्वा, dhatu: "02.0058", krt: ktvA, hint: {en: "having said, told", hi: "कहकर"}}
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-028
+    type: translate
+    sa: "उपहारं दत्त्वा सः गच्छति।"
+    en: ["After giving the gift, he goes.", "After giving the gift he goes.", "After giving the present, he goes.", "After giving the present he goes.", "Having given the gift, he goes.", "Having given the gift he goes.", "Having given the present, he goes.", "Having given the present he goes.", "He gives the gift and goes.", "He gives the present and goes."]
+    hi: ["उपहार देकर वह जाता है।", "उपहार देकर वह चला जाता है।", "तोहफ़ा देकर वह जाता है।", "तोहफ़ा देकर वह चला जाता है।", "वह उपहार देकर जाता है।"]
+    word_order: free
+    words:
+      - {w: उपहारम्, stem: upahAra, g: m, case: 2, num: 1, hint: {en: "gift (object)", hi: "उपहार (कर्म)"}}
+      - {w: दत्त्वा, dhatu: "03.0010", krt: ktvA, hint: {en: "having given", hi: "देकर"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-029
+    type: translate
+    sa: "अहं सङ्गीतं श्रोतुम् इच्छामि।"
+    en: ["I want to listen to music.", "I want to listen to the music.", "I want to hear music.", "I want to hear the music."]
+    hi: ["मैं संगीत सुनना चाहता हूँ।", "मैं संगीत सुनना चाहती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: सङ्गीतम्, stem: saNgIta, g: n, case: 2, num: 1, hint: {en: "music (object)", hi: "संगीत (कर्म)"}}
+      - {w: श्रोतुम्, dhatu: "01.1092", krt: tumun, hint: {en: "to hear, listen", hi: "सुनना"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-030
+    type: translate
+    sa: "सङ्गीतं मधुरम् अस्ति।"
+    en: ["The music is sweet.", "Music is sweet."]
+    hi: ["संगीत मधुर है।", "संगीत मीठा है।"]
+    word_order: free
+    words:
+      - {w: सङ्गीतम्, stem: saNgIta, g: n, case: 1, num: 1, hint: {en: "music", hi: "संगीत"}}
+      - {w: मधुरम्, stem: maDura, g: n, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-031
+    type: translate
+    sa: "उत्सवे दीपाः सन्ति।"
+    en: ["There are lamps at the festival.", "At the festival there are lamps."]
+    hi: ["उत्सव में दीये हैं।", "उत्सव में दीये होते हैं।", "उत्सव में दीपक हैं।", "उत्सव में दीपक होते हैं।", "उत्सव में दीप हैं।", "उत्सव में दीप होते हैं।", "त्योहार में दीये हैं।", "त्योहार में दीये होते हैं।", "त्योहार में दीपक हैं।", "त्योहार में दीपक होते हैं।", "त्योहार में दीप हैं।", "त्योहार में दीप होते हैं।"]
+    word_order: free
+    words:
+      - {w: उत्सवे, stem: utsava, g: m, case: 7, num: 1, hint: {en: "at the festival (place)", hi: "उत्सव में"}}
+      - {w: दीपाः, stem: dIpa, g: m, case: 1, num: 3, hint: {en: "lamps", hi: "दीये"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-032
+    type: translate
+    sa: "दीपं दृष्ट्वा शिशुः हसति।"
+    en: ["After seeing the lamp, the baby laughs.", "After seeing the lamp the baby laughs.", "Having seen the lamp, the baby laughs.", "Having seen the lamp the baby laughs.", "Seeing the lamp, the baby laughs.", "Seeing the lamp the baby laughs.", "The baby sees the lamp and laughs."]
+    hi: ["दीया देखकर शिशु हँसता है।", "दीया देखकर शिशु हँस रहा है।", "दीया देखकर बच्चा हँसता है।", "दीया देखकर बच्चा हँस रहा है।", "दीपक देखकर शिशु हँसता है।", "दीपक देखकर शिशु हँस रहा है।", "दीपक देखकर बच्चा हँसता है।", "दीपक देखकर बच्चा हँस रहा है।"]
+    word_order: free
+    words:
+      - {w: दीपम्, stem: dIpa, g: m, case: 2, num: 1, hint: {en: "lamp (object)", hi: "दीया (कर्म)"}}
+      - {w: दृष्ट्वा, dhatu: "01.1143", krt: ktvA, hint: {en: "having seen", hi: "देखकर"}}
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, बच्चा"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-033
+    type: translate
+    sa: "नौका नद्यां चलति।"
+    en: ["The boat moves on the river.", "The boat moves in the river.", "The boat is moving on the river.", "The boat is moving in the river.", "The boat goes on the river.", "The boat goes in the river."]
+    hi: ["नाव नदी में चलती है।", "नाव नदी में चल रही है।", "नाव नदी पर चलती है।", "नाव नदी पर चल रही है।", "नौका नदी में चलती है।", "नौका नदी में चल रही है।", "नौका नदी पर चलती है।", "नौका नदी पर चल रही है।"]
+    word_order: free
+    words:
+      - {w: नौका, stem: nOkA, g: f, case: 1, num: 1, hint: {en: "boat", hi: "नाव"}}
+      - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-034
+    type: translate
+    sa: "वयं नौकया गच्छामः।"
+    en: ["We go by boat.", "We are going by boat."]
+    hi: ["हम नाव से जाते हैं।", "हम नाव से जा रहे हैं।", "हम नाव से जाती हैं।", "हम नौका से जाते हैं।", "हम नौका से जा रहे हैं।", "हम नौका से जाती हैं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: नौकया, stem: nOkA, g: f, case: 3, num: 1, hint: {en: "by boat (means)", hi: "नाव से"}}
+      - {w: गच्छामः, dhatu: "01.1137", lakara: lat, person: 1, num: 3, hint: {en: "(we) go", hi: "जाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-035
+    type: translate
+    sa: "मूर्तिः सुन्दरी अस्ति।"
+    en: ["The statue is beautiful.", "The image is beautiful.", "The idol is beautiful."]
+    hi: ["मूर्ति सुंदर है।", "मूर्ति सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: मूर्तिः, stem: mUrti, g: f, case: 1, num: 1, hint: {en: "statue, image", hi: "मूर्ति"}}
+      - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u19-036
+    type: translate
+    sa: "सा मूर्तिं दृष्ट्वा नमति।"
+    en: ["After seeing the statue, she bows.", "After seeing the statue she bows.", "After seeing the image, she bows.", "After seeing the image she bows.", "After seeing the idol, she bows.", "After seeing the idol she bows.", "Having seen the statue, she bows.", "Having seen the statue she bows.", "Having seen the image, she bows.", "Having seen the image she bows.", "Having seen the idol, she bows.", "Having seen the idol she bows.", "Seeing the statue, she bows.", "Seeing the statue she bows.", "Seeing the image, she bows.", "Seeing the image she bows.", "Seeing the idol, she bows.", "Seeing the idol she bows.", "She sees the statue and bows.", "She sees the image and bows.", "She sees the idol and bows."]
+    hi: ["वह मूर्ति देखकर नमन करती है।", "वह मूर्ति देखकर झुकती है।", "वह मूर्ति देखकर प्रणाम करती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: मूर्तिम्, stem: mUrti, g: f, case: 2, num: 1, hint: {en: "statue, image (object)", hi: "मूर्ति (कर्म)"}}
+      - {w: दृष्ट्वा, dhatu: "01.1143", krt: ktvA, hint: {en: "having seen", hi: "देखकर"}}
+      - {w: नमति, dhatu: "01.1136", lakara: lat, person: 3, num: 1, hint: {en: "bows", hi: "झुकता है, नमन करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "First, food", hi: "पहले भोजन"}
+  lines:
+    - who: kabira
+      sa: "अद्य उत्सवः अस्ति। उत्सवे दीपाः सन्ति।"
+      en: "Today is the festival. There are lamps at the festival."
+      hi: "आज उत्सव है। उत्सव में दीये हैं।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival", hi: "उत्सव, त्योहार"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: उत्सवे, stem: utsava, g: m, case: 7, num: 1, hint: {en: "at the festival (place)", hi: "उत्सव में"}}
+        - {w: दीपाः, stem: dIpa, g: m, case: 1, num: 3, hint: {en: "lamps", hi: "दीये"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: mira
+      sa: "अहं सङ्गीतं श्रोतुम् इच्छामि।"
+      en: "I want to listen to music."
+      hi: "मैं संगीत सुनना चाहती हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: सङ्गीतम्, stem: saNgIta, g: n, case: 2, num: 1, hint: {en: "music (object)", hi: "संगीत (कर्म)"}}
+        - {w: श्रोतुम्, dhatu: "01.1092", krt: tumun, hint: {en: "to hear, listen", hi: "सुनना"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    - who: kabira
+      sa: "प्रथमं मूर्तिं पश्यतु। ततः सङ्गीतं शृणोतु।"
+      en: "First look at the image. Then listen to the music."
+      hi: "पहले मूर्ति देखिए। फिर संगीत सुनिए।"
+      words:
+        - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+        - {w: मूर्तिम्, stem: mUrti, g: f, case: 2, num: 1, hint: {en: "statue, image (object)", hi: "मूर्ति (कर्म)"}}
+        - {w: पश्यतु, dhatu: "01.1143", lakara: lot, person: 3, num: 1, hint: {en: "please look", hi: "देखिए"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: सङ्गीतम्, stem: saNgIta, g: n, case: 2, num: 1, hint: {en: "music (object)", hi: "संगीत (कर्म)"}}
+        - {w: शृणोतु, dhatu: "01.1092", lakara: lot, person: 3, num: 1, hint: {en: "please listen", hi: "सुनिए"}}
+    - who: shuka
+      sa: "न! प्रथमम् अहं खादिष्यामि!"
+      en: "No! First I will eat!"
+      hi: "नहीं! पहले मैं खाऊँगा!"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: खादिष्यामि, dhatu: "01.0051", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will eat", hi: "खाऊँगा/खाऊँगी"}}
+    - who: mira
+      sa: "त्वं खादित्वा किं करिष्यसि?"
+      en: "What will you do after eating?"
+      hi: "तुम खाकर क्या करोगे?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: खादित्वा, dhatu: "01.0051", krt: ktvA, hint: {en: "having eaten", hi: "खाकर"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: करिष्यसि, dhatu: "08.0010", lakara: lrt, person: 2, num: 1, hint: {en: "(you) will do", hi: "करोगे/करोगी"}}
+    - who: shuka
+      sa: "खादित्वा पुनः खादिष्यामि!"
+      en: "After eating I will eat again!"
+      hi: "खाकर फिर खाऊँगा!"
+      words:
+        - {w: खादित्वा, dhatu: "01.0051", krt: ktvA, hint: {en: "having eaten", hi: "खाकर"}}
+        - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+        - {w: खादिष्यामि, dhatu: "01.0051", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will eat", hi: "खाऊँगा/खाऊँगी"}}
+    - who: mira
+      sa: "हस्तौ प्रक्षाल्य खाद।"
+      en: "Wash your hands and then eat."
+      hi: "हाथ धोकर खाओ।"
+      words:
+        - {w: हस्तौ, stem: hasta, g: m, case: 2, num: 2, hint: {en: "both hands (object)", hi: "दोनों हाथ (कर्म)"}}
+        - {w: प्रक्षाल्य, pre: [pra], dhatu: "10.0086", krt: ktvA, hint: {en: "having washed", hi: "धोकर"}}
+        - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+    - who: shuka
+      sa: "मम हस्तः न अस्ति!"
+      en: "I don't have a hand!"
+      hi: "मेरा तो हाथ ही नहीं है!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: हस्तः, stem: hasta, g: m, case: 1, num: 1, hint: {en: "hand", hi: "हाथ"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "आम्! त्वं जलं पीत्वा खाद।"
+      en: "True! Drink water, then eat."
+      hi: "हाँ! तुम पानी पीकर खाओ।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+        - {w: पीत्वा, dhatu: "01.1074", krt: ktvA, hint: {en: "having drunk", hi: "पीकर"}}
+        - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+    - who: mira
+      sa: "सङ्गीतं मधुरम् अस्ति।"
+      en: "The music is sweet."
+      hi: "संगीत मधुर है।"
+      words:
+        - {w: सङ्गीतम्, stem: saNgIta, g: n, case: 1, num: 1, hint: {en: "music", hi: "संगीत"}}
+        - {w: मधुरम्, stem: maDura, g: n, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "मोदकः अपि मधुरः अस्ति!"
+      en: "The laddu is sweet too!"
+      hi: "लड्डू भी मीठा है!"
+      words:
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: मधुरः, stem: maDura, g: m, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+  questions:
+    - q: {en: "What does Kabīra say to do first?", hi: "कबीर पहले क्या करने को कहता है?"}
+      options: [{en: "Look at the image", hi: "मूर्ति देखना"}, {en: "Listen to music", hi: "संगीत सुनना"}, {en: "Go home", hi: "घर जाना"}]
+      answer: 0
+    - q: {en: "What will Shuka do after eating?", hi: "शुक खाकर क्या करेगा?"}
+      options: [{en: "Sleep", hi: "सोएगा"}, {en: "Sing", hi: "गाएगा"}, {en: "Eat again", hi: "फिर खाएगा"}]
+      answer: 2
+    - q: {en: "Why can't Shuka wash his hands?", hi: "शुक हाथ क्यों नहीं धो सकता?"}
+      options: [{en: "There is no water", hi: "पानी नहीं है"}, {en: "He has no hands", hi: "उसके हाथ नहीं हैं"}, {en: "He is asleep", hi: "वह सो रहा है"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सुखदुःखे समे कृत्वा।"
+  source:
+    en: "Bhagavad Gītā 2.38"
+    hi: "भगवद्गीता 2.38"
+  en: "Treating joy and sorrow alike."
+  hi: "सुख और दुख को एक समान मानकर।"
+  words:
+    - {w: सुखदुःखे, stem: suKaduHKa, g: n, case: 2, num: 2, hint: {en: "joy and sorrow", hi: "सुख और दुख"}}
+    - {w: समे, stem: sama, g: n, case: 2, num: 2, hint: {en: "equal, alike", hi: "समान"}}
+    - {w: कृत्वा, dhatu: "08.0010", krt: ktvA, hint: {en: "having made, treating as", hi: "करके, मानकर"}}

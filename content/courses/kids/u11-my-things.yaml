@@ -1,0 +1,235 @@
+unit: kids-u11
+course: kids
+section: 1
+order: 11
+title: {en: "My things", hi: "मेरी चीज़ें"}
+goal:
+  en: "Name your clothes and the things in your room."
+  hi: "अपने कपड़ों और कमरे की चीज़ों के नाम।"
+tip:
+  en: "Put मम in front to say it is yours: मम स्यूतः 'my bag', मम युतकम् 'my shirt'. मम never changes."
+  hi: "अपनी चीज़ बताने के लिए आगे मम लगाएँ: मम स्यूतः 'मेरा बस्ता', मम युतकम् 'मेरी कमीज़'। मम कभी नहीं बदलता।"
+items:
+  - id: kids-u11-001
+    type: picture_choice
+    picture: "👕"
+    sa: "युतकम्"
+    en: ["shirt"]
+    hi: ["कमीज़", "कमीज", "शर्ट"]
+    words:
+      - {w: युतकम्, stem: yutaka, g: n, case: 1, num: 1, hint: {en: "shirt", hi: "कमीज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-002
+    type: picture_choice
+    picture: "👖"
+    sa: "ऊरुकम्"
+    en: ["trousers", "pants"]
+    hi: ["पतलून", "पैंट"]
+    words:
+      - {w: ऊरुकम्, stem: Uruka, g: n, case: 1, num: 1, hint: {en: "trousers", hi: "पतलून, पैंट"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-003
+    type: picture_choice
+    picture: "👟"
+    sa: "पादरक्षा"
+    en: ["shoe", "shoes"]
+    hi: ["जूता", "जूते"]
+    words:
+      - {w: पादरक्षा, stem: pAdarakzA, g: f, case: 1, num: 1, hint: {en: "shoe", hi: "जूता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-004
+    type: picture_choice
+    picture: "🧢"
+    sa: "शिरस्त्रम्"
+    en: ["cap", "hat"]
+    hi: ["टोपी"]
+    words:
+      - {w: शिरस्त्रम्, stem: Sirastra, g: n, case: 1, num: 1, hint: {en: "cap", hi: "टोपी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-005
+    type: picture_choice
+    picture: "⌚"
+    sa: "घटी"
+    en: ["watch", "clock"]
+    hi: ["घड़ी"]
+    words:
+      - {w: घटी, stem: GawI, g: f, case: 1, num: 1, hint: {en: "watch, clock", hi: "घड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-006
+    type: picture_choice
+    picture: "☂️"
+    sa: "छत्रम्"
+    en: ["umbrella"]
+    hi: ["छाता", "छतरी"]
+    words:
+      - {w: छत्रम्, stem: Catra, g: n, case: 1, num: 1, hint: {en: "umbrella", hi: "छाता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-007
+    type: picture_choice
+    picture: "🎒"
+    sa: "स्यूतः"
+    en: ["bag", "school bag"]
+    hi: ["बस्ता", "थैला", "बैग"]
+    words:
+      - {w: स्यूतः, stem: syUta, g: m, case: 1, num: 1, hint: {en: "bag", hi: "बस्ता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-008
+    type: picture_choice
+    picture: "👓"
+    sa: "उपनेत्रम्"
+    en: ["glasses", "spectacles"]
+    hi: ["चश्मा", "ऐनक"]
+    words:
+      - {w: उपनेत्रम्, stem: upanetra, g: n, case: 1, num: 1, hint: {en: "glasses", hi: "चश्मा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-009
+    type: picture_choice
+    picture: "🔑"
+    sa: "कुञ्चिका"
+    en: ["key"]
+    hi: ["चाबी"]
+    words:
+      - {w: कुञ्चिका, stem: kuYcikA, g: f, case: 1, num: 1, hint: {en: "key", hi: "चाबी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-010
+    type: picture_choice
+    picture: "🪔"
+    sa: "दीपः"
+    en: ["lamp"]
+    hi: ["दीया", "दीपक"]
+    words:
+      - {w: दीपः, stem: dIpa, g: m, case: 1, num: 1, hint: {en: "lamp", hi: "दीया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-011
+    type: picture_choice
+    picture: "🪑"
+    sa: "आसन्दः"
+    en: ["chair"]
+    hi: ["कुर्सी"]
+    words:
+      - {w: आसन्दः, stem: Asanda, g: m, case: 1, num: 1, hint: {en: "chair", hi: "कुर्सी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-012
+    type: picture_choice
+    picture: "🛏️"
+    sa: "शय्या"
+    en: ["bed"]
+    hi: ["बिस्तर", "पलंग"]
+    words:
+      - {w: शय्या, stem: SayyA, g: f, case: 1, num: 1, hint: {en: "bed", hi: "बिस्तर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-013
+    type: picture_choice
+    picture: "🚪"
+    sa: "द्वारम्"
+    en: ["door"]
+    hi: ["दरवाज़ा", "दरवाजा"]
+    words:
+      - {w: द्वारम्, stem: dvAra, g: n, case: 1, num: 1, hint: {en: "door", hi: "दरवाज़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-014
+    type: picture_choice
+    picture: "🪟"
+    sa: "वातायनम्"
+    en: ["window"]
+    hi: ["खिड़की"]
+    words:
+      - {w: वातायनम्, stem: vAtAyana, g: n, case: 1, num: 1, hint: {en: "window", hi: "खिड़की"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-015
+    type: translate
+    sa: "एषः मम स्यूतः।"
+    en: ["This is my bag.", "This is my school bag."]
+    hi: ["यह मेरा बस्ता है।", "यह मेरा थैला है।", "यह मेरा बैग है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+      - {w: स्यूतः, stem: syUta, g: m, case: 1, num: 1, hint: {en: "bag", hi: "बस्ता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-016
+    type: translate
+    sa: "एतत् मम युतकम्।"
+    en: ["This is my shirt."]
+    hi: ["यह मेरी कमीज़ है।", "यह मेरी कमीज है।", "यह मेरी शर्ट है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+      - {w: युतकम्, stem: yutaka, g: n, case: 1, num: 1, hint: {en: "shirt", hi: "कमीज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-017
+    type: translate
+    sa: "एषा मम घटी।"
+    en: ["This is my watch.", "This is my clock."]
+    hi: ["यह मेरी घड़ी है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+      - {w: घटी, stem: GawI, g: f, case: 1, num: 1, hint: {en: "watch, clock", hi: "घड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u11-018
+    type: translate
+    sa: "एतत् मम छत्रम्।"
+    en: ["This is my umbrella."]
+    hi: ["यह मेरा छाता है।", "यह मेरी छतरी है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+      - {w: छत्रम्, stem: Catra, g: n, case: 1, num: 1, hint: {en: "umbrella", hi: "छाता"}}
+    source: drafted
+    status: draft
+    reviewers: []

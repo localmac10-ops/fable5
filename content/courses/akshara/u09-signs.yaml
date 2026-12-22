@@ -1,0 +1,32 @@
+unit: akshara-u09
+course: akshara
+section: 1
+order: 9
+title: {en: "Special signs", hi: "विशेष चिह्न"}
+goal:
+  en: "Read anusvāra ं, visarga ः, candrabindu ँ, virāma ् and avagraha ऽ."
+  hi: "अनुस्वार ं, विसर्ग ः, चन्द्रबिन्दु ँ, हलन्त ् और अवग्रह ऽ पढ़ना।"
+tip:
+  en: "Anusvāra ं is a nasal; before a stop it takes that stop's own nasal (संगीत = saṅgīta). Visarga ः is a breath of h with an echo of the vowel before it (रामः = 'rāmaha'). Virāma ् removes the built-in a (क् = k). Avagraha ऽ marks a dropped a."
+  hi: "अनुस्वार ं नासिक्य है; स्पर्श-वर्ण से पहले वह उसी वर्ग का नासिक्य बन जाता है (संगीत = सङ्गीत)। विसर्ग ः 'ह' की साँस है, पिछले स्वर की गूँज के साथ (रामः = 'रामह')। हलन्त ् व्यंजन का अ हटा देता है (क्)। अवग्रह ऽ लुप्त अ को दिखाता है।"
+items:
+  - {id: akshara-u09-001, type: syllable, parts: ["क", "ं"], sa: कं, iast: kaṃ, en: "anusvāra ं: a nasal after the vowel; at the end of a word, a soft m: kaṃ", hi: "अनुस्वार ं — स्वर के बाद नासिक्य; शब्द के अंत में हल्का म्: कं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-002, type: syllable, parts: ["स", "ं", "ग", "ी", "त"], sa: संगीत, iast: saṃgīta, en: "before ग, ं sounds ṅ: saṅgīta ('music')", hi: "ग से पहले ं = ङ्: संगीत (सङ्गीत)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-003, type: syllable, parts: ["स", "ं", "च", "य"], sa: संचय, iast: saṃcaya, en: "before च, ं sounds ñ: sañcaya ('collection')", hi: "च से पहले ं = ञ्: संचय (सञ्चय)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-004, type: syllable, parts: ["स", "ं", "त", "ो", "ष"], sa: संतोष, iast: saṃtoṣa, en: "before त, ं sounds n: santoṣa ('contentment')", hi: "त से पहले ं = न्: संतोष (सन्तोष)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-005, type: syllable, parts: ["स", "ं", "भ", "व"], sa: संभव, iast: saṃbhava, en: "before भ, ं sounds m: sambhava ('possible')", hi: "भ से पहले ं = म्: संभव (सम्भव)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-006, type: syllable, parts: ["क", "ः"], sa: कः, iast: kaḥ, en: "visarga ः: a breath of h with an echo of the vowel: kaḥ = 'kaha'", hi: "विसर्ग ः — 'ह' की साँस, स्वर की गूँज के साथ: कः = 'कह'", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-007, type: syllable, parts: ["र", "ा", "म", "ः"], sa: रामः, iast: rāmaḥ, en: "after a, the echo is a: rāmaḥ = 'rāmaha'", hi: "अ के बाद अ की गूँज: रामः = 'रामह'", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-008, type: syllable, parts: ["क", "व", "ि", "ः"], sa: कविः, iast: kaviḥ, en: "after i, the echo is i: kaviḥ = 'kavihi' ('poet')", hi: "इ के बाद इ की गूँज: कविः = 'कविहि'", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-009, type: syllable, parts: ["ग", "ु", "र", "ु", "ः"], sa: गुरुः, iast: guruḥ, en: "after u, the echo is u: guruḥ = 'guruhu' ('teacher')", hi: "उ के बाद उ की गूँज: गुरुः = 'गुरुहु'", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-010, type: sound_contrast, pair: [क, कः], en: "ka vs kaḥ: don't drop the final visarga", hi: "क और कः — अंत का विसर्ग न छोड़ें", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-011, type: sound_contrast, pair: [कं, कः], en: "kaṃ (a nasal) vs kaḥ (a breath)", hi: "कं (अनुस्वार, नासिक्य) और कः (विसर्ग, साँस)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-012, type: syllable, parts: ["क", "्"], sa: क्, iast: k, en: "virāma ्: removes the built-in a, leaving just k", hi: "हलन्त ् — व्यंजन का अ हटा देता है: क्", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-013, type: sound_contrast, pair: [क, क्], en: "ka vs k: without ्, always say the a", hi: "क और क् — ् न हो तो अ सदा बोलें", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-014, type: syllable, parts: ["व", "ा", "क", "्"], sa: वाक्, iast: vāk, en: "vāk ('speech'): ends in a plain k", hi: "वाक् (वाणी) — अंत में केवल क्", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-015, type: syllable, parts: ["क", "ँ"], sa: कँ, iast: kam̐, en: "candrabindu ँ: the vowel itself is nasal, said through the nose. In Sanskrit it appears mostly in sandhi", hi: "चन्द्रबिन्दु ँ — स्वर नाक से बोला जाता है; संस्कृत में यह मुख्यतः सन्धि में आता है", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-016, type: syllable, parts: ["क", "ो", "ऽ", "प", "ि"], sa: कोऽपि, iast: "ko'pi", en: "avagraha ऽ marks a dropped a: कः + अपि = कोऽपि ('someone'). It is not pronounced", hi: "अवग्रह ऽ लुप्त अ दिखाता है: कः + अपि = कोऽपि (कोई); इसका उच्चारण नहीं होता", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-017, type: picture_choice, picture: "🦢", sa: "हंसः", en: ["swan", "goose"], hi: ["हंस"], words: [{w: हंसः, stem: haMsa, g: m, case: 1, num: 1, hint: {en: "swan", hi: "हंस"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-018, type: picture_choice, picture: "🦁", sa: "सिंहः", en: ["lion"], hi: ["शेर", "सिंह"], words: [{w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-019, type: picture_choice, picture: "🦚", sa: "मयूरः", en: ["peacock"], hi: ["मोर"], words: [{w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u09-020, type: picture_choice, picture: "🌍", sa: "जगत्", en: ["world"], hi: ["संसार", "जगत", "दुनिया"], words: [{w: जगत्, stem: jagat, g: n, case: 1, num: 1, hint: {en: "world", hi: "संसार"}}], source: drafted, status: draft, reviewers: []}

@@ -1,0 +1,20 @@
+# Correct forms the grammar engine (vidyut 0.4.0) cannot derive from a simple analysis.
+# Each needs the derivation and a reviewer before any item using it can be approved.
+
+bhavan:
+  form: भवान्
+  analysis: bhavat ("you", honorific) — masculine, nominative, singular
+  rule: >-
+    bhavat is formed with the uṇādi suffix ḍavatu. 7.1.70 adds n (num), 6.4.14 lengthens the
+    vowel, 6.1.68 drops su, 8.2.23 drops the final t → भवान्.
+  reason: Pratipadika.basic("Bavat") does not know the ḍavatu origin and yields *भवत्.
+  status: draft
+  reviewers: []
+
+namaste:
+  form: नमस्ते
+  analysis: नमः (namas, n. nom. sg.) + ते (yuṣmad, enclitic dative) — "salutation to you"
+  rule: Visarga before t becomes s (8.3.34 visarjanīyasya saḥ).
+  reason: Fixed greeting written as one word; the validator checks words, not sandhi joins.
+  status: draft
+  reviewers: []

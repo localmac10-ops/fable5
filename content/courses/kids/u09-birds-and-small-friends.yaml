@@ -1,0 +1,244 @@
+unit: kids-u09
+course: kids
+section: 1
+order: 9
+title: {en: "Birds and small friends", hi: "पक्षी और नन्हे दोस्त"}
+goal:
+  en: "Name birds, insects and other animals."
+  hi: "पक्षियों, कीड़ों और दूसरे जानवरों के नाम।"
+tip:
+  en: "Say एषः for words that end in -अः, like एषः मयूरः. Say एषा for words that end in -आ, like एषा पिपीलिका. To say it is beautiful: मयूरः सुन्दरः।"
+  hi: "-अः वाले शब्द के साथ एषः कहें, जैसे एषः मयूरः। -आ वाले शब्द के साथ एषा, जैसे एषा पिपीलिका। सुंदर कहने के लिए: मयूरः सुन्दरः।"
+items:
+  - id: kids-u09-001
+    type: picture_choice
+    picture: "🦚"
+    sa: "मयूरः"
+    en: ["peacock"]
+    hi: ["मोर", "मयूर"]
+    words:
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-002
+    type: picture_choice
+    picture: "🦢"
+    sa: "हंसः"
+    en: ["swan", "goose"]
+    hi: ["हंस"]
+    words:
+      - {w: हंसः, stem: haMsa, g: m, case: 1, num: 1, hint: {en: "swan, goose", hi: "हंस"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-003
+    type: picture_choice
+    picture: "🦉"
+    sa: "उलूकः"
+    en: ["owl"]
+    hi: ["उल्लू"]
+    words:
+      - {w: उलूकः, stem: ulUka, g: m, case: 1, num: 1, hint: {en: "owl", hi: "उल्लू"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-004
+    type: picture_choice
+    picture: "🐓"
+    sa: "कुक्कुटः"
+    en: ["rooster", "cock"]
+    hi: ["मुर्गा"]
+    words:
+      - {w: कुक्कुटः, stem: kukkuwa, g: m, case: 1, num: 1, hint: {en: "rooster", hi: "मुर्गा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-005
+    type: picture_choice
+    picture: "🐸"
+    sa: "मण्डूकः"
+    en: ["frog"]
+    hi: ["मेंढक", "मेढक"]
+    words:
+      - {w: मण्डूकः, stem: maRqUka, g: m, case: 1, num: 1, hint: {en: "frog", hi: "मेंढक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-006
+    type: picture_choice
+    picture: "🐢"
+    sa: "कूर्मः"
+    en: ["tortoise", "turtle"]
+    hi: ["कछुआ"]
+    words:
+      - {w: कूर्मः, stem: kUrma, g: m, case: 1, num: 1, hint: {en: "tortoise", hi: "कछुआ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-007
+    type: picture_choice
+    picture: "🐇"
+    sa: "शशकः"
+    en: ["rabbit", "hare"]
+    hi: ["खरगोश"]
+    words:
+      - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-008
+    type: picture_choice
+    picture: "🐭"
+    sa: "मूषकः"
+    en: ["mouse", "rat"]
+    hi: ["चूहा", "मूषक"]
+    words:
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-009
+    type: picture_choice
+    picture: "🐜"
+    sa: "पिपीलिका"
+    en: ["ant"]
+    hi: ["चींटी", "चीटी"]
+    words:
+      - {w: पिपीलिका, stem: pipIlikA, g: f, case: 1, num: 1, hint: {en: "ant", hi: "चींटी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-010
+    type: picture_choice
+    picture: "🐝"
+    sa: "मधुमक्षिका"
+    en: ["bee", "honeybee"]
+    hi: ["मधुमक्खी"]
+    words:
+      - {w: मधुमक्षिका, stem: maDumakzikA, g: f, case: 1, num: 1, hint: {en: "bee", hi: "मधुमक्खी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-011
+    type: picture_choice
+    picture: "🦋"
+    sa: "चित्रपतङ्गः"
+    en: ["butterfly"]
+    hi: ["तितली"]
+    words:
+      - {w: चित्रपतङ्गः, stem: citrapataNga, g: m, case: 1, num: 1, hint: {en: "butterfly", hi: "तितली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-012
+    type: picture_choice
+    picture: "🐯"
+    sa: "व्याघ्रः"
+    en: ["tiger"]
+    hi: ["बाघ", "व्याघ्र"]
+    words:
+      - {w: व्याघ्रः, stem: vyAGra, g: m, case: 1, num: 1, hint: {en: "tiger", hi: "बाघ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-013
+    type: picture_choice
+    picture: "🦌"
+    sa: "हरिणः"
+    en: ["deer"]
+    hi: ["हिरण", "हिरन"]
+    words:
+      - {w: हरिणः, stem: hariRa, g: m, case: 1, num: 1, hint: {en: "deer", hi: "हिरण"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-014
+    type: picture_choice
+    picture: "🐫"
+    sa: "उष्ट्रः"
+    en: ["camel"]
+    hi: ["ऊँट"]
+    words:
+      - {w: उष्ट्रः, stem: uzwra, g: m, case: 1, num: 1, hint: {en: "camel", hi: "ऊँट"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-015
+    type: translate
+    sa: "एषः मयूरः।"
+    en: ["This is a peacock."]
+    hi: ["यह मोर है।", "यह मयूर है।", "यह एक मोर है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-016
+    type: translate
+    sa: "एषा पिपीलिका।"
+    en: ["This is an ant."]
+    hi: ["यह चींटी है।", "यह एक चींटी है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: पिपीलिका, stem: pipIlikA, g: f, case: 1, num: 1, hint: {en: "ant", hi: "चींटी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-017
+    type: translate
+    sa: "मयूरः सुन्दरः।"
+    en: ["The peacock is beautiful."]
+    hi: ["मोर सुंदर है।", "मोर सुन्दर है।", "मयूर सुंदर है।", "मयूर सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+      - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-018
+    type: translate
+    sa: "हंसः श्वेतवर्णः।"
+    en: ["The swan is white.", "The goose is white."]
+    hi: ["हंस सफ़ेद है।", "हंस सफ़ेद रंग का है।", "हंस सफेद है।", "हंस सफेद रंग का है।"]
+    word_order: free
+    words:
+      - {w: हंसः, stem: haMsa, g: m, case: 1, num: 1, hint: {en: "swan, goose", hi: "हंस"}}
+      - {w: श्वेतवर्णः, stem: SvetavarRa, g: m, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u09-019
+    type: translate
+    sa: "मण्डूकः हरितवर्णः।"
+    en: ["The frog is green."]
+    hi: ["मेंढक हरा है।", "मेंढक हरे रंग का है।"]
+    word_order: free
+    words:
+      - {w: मण्डूकः, stem: maRqUka, g: m, case: 1, num: 1, hint: {en: "frog", hi: "मेंढक"}}
+      - {w: हरितवर्णः, stem: haritavarRa, g: m, case: 1, num: 1, hint: {en: "green", hi: "हरा"}}
+    source: drafted
+    status: draft
+    reviewers: []

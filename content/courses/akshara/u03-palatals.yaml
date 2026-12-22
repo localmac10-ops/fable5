@@ -1,0 +1,25 @@
+unit: akshara-u03
+course: akshara
+section: 1
+order: 3
+title: {en: "Palatals (the c-row)", hi: "चवर्ग (तालव्य)"}
+goal:
+  en: "Read and say च छ ज झ ञ, and read your first picture words."
+  hi: "च छ ज झ ञ पढ़ना-बोलना, और पहले चित्र-शब्द पढ़ना।"
+tip:
+  en: "Palatals are said with the middle of the tongue against the hard palate. In IAST, c always means च and ch means the aspirated छ. Picture words end in ः (visarga): read गजः as gajaḥ, with a soft echo, 'gajaha'. This sign comes properly in unit 9."
+  hi: "तालव्य वर्ण जीभ का मध्य भाग कठोर तालु से लगाकर बोले जाते हैं। IAST में c = च और ch = छ। चित्र-शब्दों के अंत में ः (विसर्ग) है: गजः को हल्की गूँज के साथ 'गजह' पढ़ें। यह चिह्न इकाई 9 में विस्तार से आएगा।"
+items:
+  - {id: akshara-u03-001, type: letter, letter: च, iast: ca, en: "c: like 'ch' in 'church' but with no puff; IAST c is never 'k'", hi: "च — जीभ का मध्य भाग तालु पर; अल्पप्राण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-002, type: letter, letter: छ, iast: cha, en: "ch: च with a strong puff of air, like the ch-h in 'church-hill'", hi: "छ — च के साथ साँस का झोंका (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-003, type: sound_contrast, pair: [च, छ], en: "plain c vs aspirated ch", hi: "च (अल्पप्राण) और छ (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-004, type: letter, letter: ज, iast: ja, en: "j as in 'jam': voiced, no puff", hi: "ज — घोष, अल्पप्राण; 'जल' का ज", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-005, type: letter, letter: झ, iast: jha, en: "jh: j with a breathy puff, like the dge-h in 'hedgehog'", hi: "झ — ज के साथ साँस का झोंका (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-006, type: sound_contrast, pair: [ज, झ], en: "plain j vs breathy jh", hi: "ज (अल्पप्राण) और झ (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-007, type: letter, letter: ञ, iast: ña, en: "ñ: like 'ny' in 'canyon'; through the nose", hi: "ञ — तालु से, नाक से बोला गया वर्ण; 'पञ्च' (पंच) का ञ्", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-008, type: sound_contrast, pair: [क, च], en: "velar k vs palatal c: IAST 'c' is always च, never 'k'", hi: "कण्ठ्य क और तालव्य च", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-009, type: sound_contrast, pair: [ङ, ञ], en: "two nasals: ṅ at the soft palate, ñ at the hard palate", hi: "दो नासिक्य: ङ (कण्ठ्य) और ञ (तालव्य)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-010, type: syllable, parts: ["ग", "ज"], sa: गज, iast: gaja, en: "ga + ja = gaja: say both a's, not 'gaj'", hi: "ग + ज = गज — 'ग-ज' बोलें, 'गज्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-011, type: picture_choice, picture: "🐘", sa: "गजः", en: ["elephant"], hi: ["हाथी"], words: [{w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-012, type: picture_choice, picture: "🐐", sa: "अजः", en: ["goat", "he-goat"], hi: ["बकरा"], words: [{w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat (male)", hi: "बकरा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u03-013, type: picture_choice, picture: "🐦", sa: "खगः", en: ["bird"], hi: ["पक्षी", "चिड़िया"], words: [{w: खगः, stem: Kaga, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}], source: drafted, status: draft, reviewers: []}

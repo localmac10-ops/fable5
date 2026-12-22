@@ -1,0 +1,654 @@
+unit: adult-u11
+course: adult
+section: 2
+order: 1
+title: {en: "What is it like?", hi: "कैसा है?"}
+goal:
+  en: "Describe things: big, beautiful, old, new, hot, cold, sweet, and their colours."
+  hi: "चीज़ों का वर्णन करें: बड़ा, सुंदर, पुराना, नया, गरम, ठंडा, मीठा, और उनके रंग।"
+tip:
+  en: "A describing word takes the same gender, case and number as the thing it describes: नूतनं पुस्तकम् 'a new book' (neuter), नूतनः वृक्षः 'a new tree' (masculine), नूतना शाटिका 'a new sari' (feminine). Most of them follow the pattern -अः, -आ, -अम्; a few take -ई in the feminine: सुन्दरी, कीदृशी. To ask what something is like, use कीदृशः, कीदृशी or कीदृशम्."
+  hi: "विशेषण अपने विशेष्य का ही लिंग, विभक्ति और वचन लेता है: नूतनं पुस्तकम् 'नई पुस्तक' (नपुंसकलिंग), नूतनः वृक्षः 'नया पेड़' (पुंलिंग), नूतना शाटिका 'नई साड़ी' (स्त्रीलिंग)। अधिकतर रूप -अः, -आ, -अम् में बनते हैं; कुछ स्त्रीलिंग में -ई लेते हैं: सुन्दरी, कीदृशी। 'कैसा है' पूछने के लिए कीदृशः, कीदृशी या कीदृशम् कहें।"
+items:
+  - id: adult-u11-001
+    type: picture_choice
+    picture: "🛕"
+    sa: "मन्दिरम्"
+    en: ["a temple", "the temple", "temple"]
+    hi: ["मंदिर", "मन्दिर"]
+    words:
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-002
+    type: picture_choice
+    picture: "🌌"
+    sa: "आकाशः"
+    en: ["the sky", "sky"]
+    hi: ["आकाश", "आसमान"]
+    words:
+      - {w: आकाशः, stem: AkASa, g: m, case: 1, num: 1, hint: {en: "sky", hi: "आकाश"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-003
+    type: picture_choice
+    picture: "🐎"
+    sa: "अश्वः"
+    en: ["a horse", "the horse", "horse"]
+    hi: ["घोड़ा", "अश्व"]
+    words:
+      - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-004
+    type: picture_choice
+    picture: "🏞️"
+    sa: "नदी"
+    en: ["a river", "the river", "river"]
+    hi: ["नदी"]
+    words:
+      - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-005
+    type: translate
+    sa: "मन्दिरं विशालम् अस्ति।"
+    en: ["The temple is big.", "The temple is large.", "The temple is vast.", "The temple is huge."]
+    hi: ["मंदिर विशाल है।", "मंदिर बड़ा है।"]
+    word_order: free
+    words:
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+      - {w: विशालम्, stem: viSAla, g: n, case: 1, num: 1, hint: {en: "big, vast", hi: "विशाल, बड़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-006
+    type: translate
+    sa: "मन्दिरं सुन्दरम् अस्ति।"
+    en: ["The temple is beautiful."]
+    hi: ["मंदिर सुंदर है।", "मंदिर सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-007
+    type: translate
+    sa: "एतत् मन्दिरं पुरातनम् अस्ति।"
+    en: ["This temple is old.", "This temple is ancient."]
+    hi: ["यह मंदिर पुराना है।", "यह मंदिर प्राचीन है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+      - {w: पुरातनम्, stem: purAtana, g: n, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुराना"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-008
+    type: translate
+    sa: "मन्दिरं कीदृशम् अस्ति?"
+    en: ["What is the temple like?", "How is the temple?"]
+    hi: ["मंदिर कैसा है?"]
+    word_order: free
+    words:
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+      - {w: कीदृशम्, stem: kIdfSa, g: n, case: 1, num: 1, hint: {en: "what is it like? what kind of?", hi: "कैसा?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-009
+    type: translate
+    sa: "एषः वृक्षः उन्नतः अस्ति।"
+    en: ["This tree is tall.", "This tree is high."]
+    hi: ["यह पेड़ ऊँचा है।", "यह वृक्ष ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: उन्नतः, stem: unnata, g: m, case: 1, num: 1, hint: {en: "tall, high", hi: "ऊँचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-010
+    type: translate
+    sa: "वृक्षः कीदृशः अस्ति?"
+    en: ["What is the tree like?", "How is the tree?"]
+    hi: ["पेड़ कैसा है?", "वृक्ष कैसा है?"]
+    word_order: free
+    words:
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: कीदृशः, stem: kIdfSa, g: m, case: 1, num: 1, hint: {en: "what is it like? what kind of?", hi: "कैसा?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-011
+    type: translate
+    sa: "नदी दीर्घा अस्ति।"
+    en: ["The river is long."]
+    hi: ["नदी लंबी है।", "नदी लम्बी है।"]
+    word_order: free
+    words:
+      - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+      - {w: दीर्घा, stem: dIrGA, g: f, case: 1, num: 1, hint: {en: "long", hi: "लंबी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-012
+    type: translate
+    sa: "शाटिका नूतना अस्ति।"
+    en: ["The sari is new."]
+    hi: ["साड़ी नई है।"]
+    word_order: free
+    words:
+      - {w: शाटिका, stem: SAwikA, g: f, case: 1, num: 1, hint: {en: "sari", hi: "साड़ी"}}
+      - {w: नूतना, stem: nUtanA, g: f, case: 1, num: 1, hint: {en: "new", hi: "नई"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-013
+    type: translate
+    sa: "मम शाटिका सुन्दरी अस्ति।"
+    en: ["My sari is beautiful."]
+    hi: ["मेरी साड़ी सुंदर है।", "मेरी साड़ी सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: शाटिका, stem: SAwikA, g: f, case: 1, num: 1, hint: {en: "sari", hi: "साड़ी"}}
+      - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-014
+    type: translate
+    sa: "शाटिका कीदृशी अस्ति?"
+    en: ["What is the sari like?", "How is the sari?"]
+    hi: ["साड़ी कैसी है?"]
+    word_order: free
+    words:
+      - {w: शाटिका, stem: SAwikA, g: f, case: 1, num: 1, hint: {en: "sari", hi: "साड़ी"}}
+      - {w: कीदृशी, stem: kIdfSI, g: f, case: 1, num: 1, hint: {en: "what is it like? what kind of?", hi: "कैसी?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-015
+    type: translate
+    sa: "एतत् वस्त्रं नूतनम् अस्ति।"
+    en: ["This cloth is new.", "This garment is new."]
+    hi: ["यह कपड़ा नया है।", "यह वस्त्र नया है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: वस्त्रम्, stem: vastra, g: n, case: 1, num: 1, hint: {en: "cloth, garment", hi: "कपड़ा, वस्त्र"}}
+      - {w: नूतनम्, stem: nUtana, g: n, case: 1, num: 1, hint: {en: "new", hi: "नया"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-016
+    type: translate
+    sa: "एषः रक्तः वर्णः।"
+    en: ["This is the colour red.", "This is the red colour.", "This is the color red.", "This is the red color.", "This colour is red.", "This color is red."]
+    hi: ["यह लाल रंग है।", "यह रंग लाल है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: रक्तः, stem: rakta, g: m, case: 1, num: 1, hint: {en: "red", hi: "लाल"}}
+      - {w: वर्णः, stem: varRa, g: m, case: 1, num: 1, hint: {en: "colour", hi: "रंग"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-017
+    type: translate
+    sa: "पुष्पं रक्तम् अस्ति।"
+    en: ["The flower is red."]
+    hi: ["फूल लाल है।", "पुष्प लाल है।"]
+    word_order: free
+    words:
+      - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
+      - {w: रक्तम्, stem: rakta, g: n, case: 1, num: 1, hint: {en: "red", hi: "लाल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-018
+    type: translate
+    sa: "आकाशः नीलः अस्ति।"
+    en: ["The sky is blue."]
+    hi: ["आकाश नीला है।", "आसमान नीला है।"]
+    word_order: free
+    words:
+      - {w: आकाशः, stem: AkASa, g: m, case: 1, num: 1, hint: {en: "sky", hi: "आकाश"}}
+      - {w: नीलः, stem: nIla, g: m, case: 1, num: 1, hint: {en: "blue", hi: "नीला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-019
+    type: translate
+    sa: "शाटिका नीला अस्ति।"
+    en: ["The sari is blue."]
+    hi: ["साड़ी नीली है।"]
+    word_order: free
+    words:
+      - {w: शाटिका, stem: SAwikA, g: f, case: 1, num: 1, hint: {en: "sari", hi: "साड़ी"}}
+      - {w: नीला, stem: nIlA, g: f, case: 1, num: 1, hint: {en: "blue", hi: "नीली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-020
+    type: translate
+    sa: "वृक्षः हरितः अस्ति।"
+    en: ["The tree is green."]
+    hi: ["पेड़ हरा है।", "वृक्ष हरा है।"]
+    word_order: free
+    words:
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: हरितः, stem: harita, g: m, case: 1, num: 1, hint: {en: "green", hi: "हरा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-021
+    type: translate
+    sa: "दुग्धं श्वेतम् अस्ति।"
+    en: ["The milk is white.", "Milk is white."]
+    hi: ["दूध सफ़ेद है।", "दूध सफेद है।"]
+    word_order: free
+    words:
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+      - {w: श्वेतम्, stem: Sveta, g: n, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-022
+    type: translate
+    sa: "अश्वः श्वेतः अस्ति।"
+    en: ["The horse is white."]
+    hi: ["घोड़ा सफ़ेद है।", "घोड़ा सफेद है।"]
+    word_order: free
+    words:
+      - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+      - {w: श्वेतः, stem: Sveta, g: m, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-023
+    type: translate
+    sa: "कदलीफलं पीतम् अस्ति।"
+    en: ["The banana is yellow."]
+    hi: ["केला पीला है।"]
+    word_order: free
+    words:
+      - {w: कदलीफलम्, stem: kadalIPala, g: n, case: 1, num: 1, hint: {en: "banana", hi: "केला"}}
+      - {w: पीतम्, stem: pIta, g: n, case: 1, num: 1, hint: {en: "yellow", hi: "पीला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-024
+    type: translate
+    sa: "एतत् वस्त्रं कृष्णम् अस्ति।"
+    en: ["This cloth is black.", "This garment is black."]
+    hi: ["यह कपड़ा काला है।", "यह वस्त्र काला है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: वस्त्रम्, stem: vastra, g: n, case: 1, num: 1, hint: {en: "cloth, garment", hi: "कपड़ा, वस्त्र"}}
+      - {w: कृष्णम्, stem: kfzRa, g: n, case: 1, num: 1, hint: {en: "black", hi: "काला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-025
+    type: translate
+    sa: "शुकः सुन्दरः अस्ति।"
+    en: ["The parrot is beautiful.", "Shuka is beautiful.", "Shuka is handsome."]
+    hi: ["तोता सुंदर है।", "तोता सुन्दर है।", "शुक सुंदर है।", "शुक सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+      - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-026
+    type: translate
+    sa: "आम्रं मधुरम् अस्ति।"
+    en: ["The mango is sweet."]
+    hi: ["आम मीठा है।"]
+    word_order: free
+    words:
+      - {w: आम्रम्, stem: Amra, g: n, case: 1, num: 1, hint: {en: "mango", hi: "आम"}}
+      - {w: मधुरम्, stem: maDura, g: n, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-027
+    type: translate
+    sa: "मोदकः मधुरः अस्ति।"
+    en: ["The laddu is sweet.", "The modaka is sweet."]
+    hi: ["लड्डू मीठा है।", "मोदक मीठा है।"]
+    word_order: free
+    words:
+      - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+      - {w: मधुरः, stem: maDura, g: m, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-028
+    type: translate
+    sa: "चायम् उष्णम् अस्ति।"
+    en: ["The tea is hot.", "Tea is hot."]
+    hi: ["चाय गरम है।", "चाय गर्म है।"]
+    word_order: free
+    words:
+      - {w: चायम्, stem: cAya, g: n, case: 1, num: 1, hint: {en: "tea", hi: "चाय"}}
+      - {w: उष्णम्, stem: uzRa, g: n, case: 1, num: 1, hint: {en: "hot", hi: "गरम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-029
+    type: translate
+    sa: "जलं शीतलम् अस्ति।"
+    en: ["The water is cold.", "The water is cool.", "Water is cold.", "Water is cool."]
+    hi: ["पानी ठंडा है।", "जल ठंडा है।", "पानी शीतल है।"]
+    word_order: free
+    words:
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: शीतलम्, stem: SItala, g: n, case: 1, num: 1, hint: {en: "cold, cool", hi: "ठंडा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-030
+    type: translate
+    sa: "भोजनम् उत्तमम् अस्ति।"
+    en: ["The food is excellent.", "The food is very good.", "The meal is excellent.", "The meal is very good."]
+    hi: ["भोजन उत्तम है।", "भोजन बहुत अच्छा है।", "खाना उत्तम है।", "खाना बहुत अच्छा है।"]
+    word_order: free
+    words:
+      - {w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "food, meal", hi: "भोजन"}}
+      - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-031
+    type: translate
+    sa: "एषः उत्तमः छात्रः अस्ति।"
+    en: ["This is an excellent student.", "This is a very good student.", "He is an excellent student.", "He is a very good student."]
+    hi: ["यह उत्तम छात्र है।", "यह बहुत अच्छा छात्र है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-032
+    type: translate
+    sa: "सा उत्तमा शिक्षिका अस्ति।"
+    en: ["She is an excellent teacher.", "She is a very good teacher."]
+    hi: ["वह उत्तम शिक्षिका है।", "वह उत्तम अध्यापिका है।", "वह बहुत अच्छी शिक्षिका है।", "वह बहुत अच्छी अध्यापिका है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: उत्तमा, stem: uttamA, g: f, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छी"}}
+      - {w: शिक्षिका, stem: SikzikA, g: f, case: 1, num: 1, hint: {en: "teacher (woman)", hi: "शिक्षिका"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-033
+    type: translate
+    sa: "अहं नूतनं पुस्तकं पठामि।"
+    en: ["I am reading a new book.", "I am reading the new book.", "I read a new book.", "I read the new book."]
+    hi: ["मैं नई पुस्तक पढ़ता हूँ।", "मैं नई पुस्तक पढ़ती हूँ।", "मैं नई किताब पढ़ता हूँ।", "मैं नई किताब पढ़ती हूँ।", "मैं नई पुस्तक पढ़ रहा हूँ।", "मैं नई पुस्तक पढ़ रही हूँ।", "मैं नई किताब पढ़ रहा हूँ।", "मैं नई किताब पढ़ रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: नूतनम्, stem: nUtana, g: n, case: 2, num: 1, hint: {en: "new (with the object)", hi: "नया (कर्म के साथ)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-034
+    type: translate
+    sa: "सीता मधुरं फलं खादति।"
+    en: ["Sītā is eating a sweet fruit.", "Sītā is eating the sweet fruit.", "Sītā eats a sweet fruit.", "Sītā eats the sweet fruit."]
+    hi: ["सीता मीठा फल खाती है।", "सीता मीठा फल खा रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: मधुरम्, stem: maDura, g: n, case: 2, num: 1, hint: {en: "sweet (with the object)", hi: "मीठा (कर्म के साथ)"}}
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-035
+    type: translate
+    sa: "सः उष्णं दुग्धं पिबति।"
+    en: ["He is drinking hot milk.", "He drinks hot milk."]
+    hi: ["वह गरम दूध पीता है।", "वह गर्म दूध पीता है।", "वह गरम दूध पी रहा है।", "वह गर्म दूध पी रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: उष्णम्, stem: uzRa, g: n, case: 2, num: 1, hint: {en: "hot (with the object)", hi: "गरम (कर्म के साथ)"}}
+      - {w: दुग्धम्, stem: dugDa, g: n, case: 2, num: 1, hint: {en: "milk (object)", hi: "दूध (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u11-036
+    type: translate
+    sa: "अहं नीलम् आकाशं पश्यामि।"
+    en: ["I see the blue sky.", "I am looking at the blue sky.", "I look at the blue sky."]
+    hi: ["मैं नीला आकाश देखता हूँ।", "मैं नीला आकाश देखती हूँ।", "मैं नीले आकाश को देखता हूँ।", "मैं नीले आकाश को देखती हूँ।", "मैं नीला आकाश देख रहा हूँ।", "मैं नीला आकाश देख रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: नीलम्, stem: nIla, g: m, case: 2, num: 1, hint: {en: "blue (with the object)", hi: "नीले (कर्म के साथ)"}}
+      - {w: आकाशम्, stem: AkASa, g: m, case: 2, num: 1, hint: {en: "sky (object)", hi: "आकाश (कर्म)"}}
+      - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The temple of many colours", hi: "रंग-बिरंगा मंदिर"}
+  lines:
+    - who: mira
+      sa: "एतत् मन्दिरं विशालम् अस्ति।"
+      en: "This temple is huge."
+      hi: "यह मंदिर विशाल है।"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+        - {w: विशालम्, stem: viSAla, g: n, case: 1, num: 1, hint: {en: "big, vast", hi: "विशाल, बड़ा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "आम्। एतत् पुरातनम् अपि अस्ति।"
+      en: "Yes. It is old too."
+      hi: "हाँ। यह पुराना भी है।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: पुरातनम्, stem: purAtana, g: n, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुराना"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "भवत्याः शाटिका सुन्दरी अस्ति।"
+      en: "Your sari is beautiful."
+      hi: "आपकी साड़ी सुंदर है।"
+      words:
+        - {w: भवत्याः, stem: BavatI, g: f, case: 6, num: 1, hint: {en: "your (to a woman, polite)", hi: "आपका (स्त्री से)"}}
+        - {w: शाटिका, stem: SAwikA, g: f, case: 1, num: 1, hint: {en: "sari", hi: "साड़ी"}}
+        - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "धन्यवादः। शाटिका नूतना अस्ति।"
+      en: "Thank you. The sari is new."
+      hi: "धन्यवाद। साड़ी नई है।"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: शाटिका, stem: SAwikA, g: f, case: 1, num: 1, hint: {en: "sari", hi: "साड़ी"}}
+        - {w: नूतना, stem: nUtanA, g: f, case: 1, num: 1, hint: {en: "new", hi: "नई"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "अहं हरितः अस्मि। अहम् अपि सुन्दरः अस्मि!"
+      en: "I am green. I am beautiful too!"
+      hi: "मैं हरा हूँ। मैं भी सुंदर हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: हरितः, stem: harita, g: m, case: 1, num: 1, hint: {en: "green", hi: "हरा"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    - who: mira
+      sa: "आम्, त्वं सुन्दरः असि।"
+      en: "Yes, you are beautiful."
+      hi: "हाँ, तुम सुंदर हो।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+        - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    - who: lata
+      sa: "पुष्पं पश्यामि। पुष्पं रक्तम् अस्ति।"
+      en: "I see a flower. The flower is red."
+      hi: "मैं फूल देख रही हूँ। फूल लाल है।"
+      words:
+        - {w: पुष्पम्, stem: puzpa, g: n, case: 2, num: 1, hint: {en: "flower (object)", hi: "फूल (कर्म)"}}
+        - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+        - {w: पुष्पम्, stem: puzpa, g: n, case: 1, num: 1, hint: {en: "flower", hi: "फूल"}}
+        - {w: रक्तम्, stem: rakta, g: n, case: 1, num: 1, hint: {en: "red", hi: "लाल"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "अत्र जलम् अस्ति। जलं शीतलम् अस्ति।"
+      en: "There is water here. The water is cold."
+      hi: "यहाँ पानी है। पानी ठंडा है।"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+        - {w: शीतलम्, stem: SItala, g: n, case: 1, num: 1, hint: {en: "cold, cool", hi: "ठंडा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "मोदकः कुत्र अस्ति?"
+      en: "Where is the laddu?"
+      hi: "लड्डू कहाँ है?"
+      words:
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "मोदकः अत्र अस्ति। सः मधुरः अस्ति।"
+      en: "The laddu is here. It is sweet."
+      hi: "लड्डू यहाँ है। वह मीठा है।"
+      words:
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: मधुरः, stem: maDura, g: m, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "भोजनम् उत्तमम् अस्ति!"
+      en: "The food is excellent!"
+      hi: "भोजन बहुत अच्छा है!"
+      words:
+        - {w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "food, meal", hi: "भोजन"}}
+        - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+  questions:
+    - q: {en: "What is new?", hi: "नया क्या है?"}
+      options: [{en: "The temple", hi: "मंदिर"}, {en: "Latā's sari", hi: "लता की साड़ी"}, {en: "The flower", hi: "फूल"}]
+      answer: 1
+    - q: {en: "What colour is Shuka?", hi: "शुक किस रंग का है?"}
+      options: [{en: "Red", hi: "लाल"}, {en: "Blue", hi: "नीला"}, {en: "Green", hi: "हरा"}]
+      answer: 2
+    - q: {en: "What is the laddu like?", hi: "लड्डू कैसा है?"}
+      options: [{en: "Sweet", hi: "मीठा"}, {en: "Hot", hi: "गरम"}, {en: "Cold", hi: "ठंडा"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "हितं मनोहारि च दुर्लभं वचः।"
+  source:
+    en: "Kirātārjunīya 1.4, a poem by Bhāravi, about 1,400 years old"
+    hi: "किरातार्जुनीय 1.4, भारवि का काव्य, लगभग 1,400 वर्ष पुराना"
+  en: "Words that are both helpful and pleasing are rare."
+  hi: "जो बात हितकारी भी हो और मनभावन भी, वह दुर्लभ है।"
+  words:
+    - {w: हितम्, stem: hita, g: n, case: 1, num: 1, hint: {en: "helpful, good for you", hi: "हितकारी"}}
+    - {w: मनोहारि, stem: manohArin, g: n, case: 1, num: 1, hint: {en: "pleasing", hi: "मनभावन"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: दुर्लभम्, stem: durlaBa, g: n, case: 1, num: 1, hint: {en: "rare, hard to find", hi: "दुर्लभ"}}
+    - {w: वचः, stem: vacas, g: n, case: 1, num: 1, hint: {en: "words, speech", hi: "वचन, बात"}}

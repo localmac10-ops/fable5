@@ -1,0 +1,570 @@
+unit: adult-u01
+course: adult
+section: 1
+order: 1
+title: {en: "Greetings", hi: "अभिवादन"}
+goal:
+  en: "Greet people, ask and say names, say who you are and how you are, and use simple courtesy words."
+  hi: "अभिवादन करें, नाम पूछें और बताएँ, अपना परिचय और हालचाल बताएँ, और सरल शिष्टाचार के शब्द बोलें।"
+tip:
+  en: "Sanskrit has a polite 'you': भवान् for a man, भवती for a woman. 'Your name' is भवतः नाम (to a man) or भवत्याः नाम (to a woman). With भवान्/भवती the verb takes the 'he/she' form: भवान् कथम् अस्ति? 'How are you?' For yourself: अहं … अस्मि 'I am …'."
+  hi: "संस्कृत में आदरसूचक 'आप' है: पुरुष के लिए भवान्, स्त्री के लिए भवती। 'आपका नाम' = भवतः नाम (पुरुष से) या भवत्याः नाम (स्त्री से)। भवान्/भवती के साथ क्रिया 'वह' वाले रूप में आती है: भवान् कथम् अस्ति? 'आप कैसे हैं?' अपने लिए: अहं … अस्मि 'मैं … हूँ'।"
+items:
+  - id: adult-u01-001
+    type: translate
+    sa: "नमः।"
+    en: ["Hello.", "Greetings.", "Salutations.", "Namaste."]
+    hi: ["नमस्ते।", "नमस्कार।"]
+    word_order: fixed
+    words:
+      - {w: नमः, stem: namas, g: n, case: 1, num: 1, hint: {en: "salutation, hello", hi: "नमस्कार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-002
+    type: translate
+    sa: "नमस्ते।"
+    en: ["Hello.", "Greetings to you.", "Namaste."]
+    hi: ["नमस्ते।"]
+    word_order: fixed
+    words:
+      - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-003
+    type: translate
+    sa: "सुप्रभातम्।"
+    en: ["Good morning."]
+    hi: ["सुप्रभात।", "शुभ प्रभात।"]
+    word_order: fixed
+    words:
+      - {w: सुप्रभातम्, stem: supraBAta, g: n, case: 1, num: 1, hint: {en: "good morning", hi: "सुप्रभात"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-004
+    type: translate
+    sa: "भवतः नाम किम्?"
+    en: ["What is your name?"]
+    hi: ["आपका नाम क्या है?", "आपका क्या नाम है?"]
+    word_order: free
+    words:
+      - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-005
+    type: translate
+    sa: "मम नाम रामः।"
+    en: ["My name is Rāma.", "My name is Rama."]
+    hi: ["मेरा नाम राम है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-006
+    type: translate
+    sa: "भवत्याः नाम किम्?"
+    en: ["What is your name?"]
+    hi: ["आपका नाम क्या है?", "आपका क्या नाम है?"]
+    word_order: free
+    words:
+      - {w: भवत्याः, stem: BavatI, g: f, case: 6, num: 1, hint: {en: "your (to a woman, polite)", hi: "आपका (स्त्री से)"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-007
+    type: translate
+    sa: "मम नाम सीता।"
+    en: ["My name is Sītā.", "My name is Sita."]
+    hi: ["मेरा नाम सीता है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-008
+    type: translate
+    sa: "भवान् कः?"
+    en: ["Who are you?"]
+    hi: ["आप कौन हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-009
+    type: translate
+    sa: "अहं छात्रः अस्मि।"
+    en: ["I am a student."]
+    hi: ["मैं छात्र हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-010
+    type: translate
+    sa: "धन्यवादः।"
+    en: ["Thank you.", "Thanks."]
+    hi: ["धन्यवाद।", "शुक्रिया।"]
+    word_order: fixed
+    words:
+      - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-011
+    type: translate
+    sa: "पुनः मिलामः।"
+    en: ["See you again.", "We will meet again."]
+    hi: ["फिर मिलेंगे।"]
+    word_order: free
+    words:
+      - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+      - {w: मिलामः, dhatu: "06.0091", lakara: lat, person: 1, num: 3, hint: {en: "(we) meet", hi: "(हम) मिलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-012
+    type: translate
+    sa: "शुभरात्रिः।"
+    en: ["Good night."]
+    hi: ["शुभ रात्रि।", "शुभरात्रि।"]
+    word_order: fixed
+    words:
+      - {w: शुभरात्रिः, stem: SuBarAtri, g: f, case: 1, num: 1, hint: {en: "good night", hi: "शुभ रात्रि"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-013
+    type: translate
+    sa: "भवती का?"
+    en: ["Who are you?"]
+    hi: ["आप कौन हैं?"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-014
+    type: translate
+    sa: "अहं गीता अस्मि।"
+    en: ["I am Gītā.", "I am Gita.", "I'm Gita.", "I am Geeta."]
+    hi: ["मैं गीता हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-015
+    type: translate
+    sa: "अहम् अर्जुनः अस्मि।"
+    en: ["I am Arjuna.", "I am Arjun.", "I'm Arjun."]
+    hi: ["मैं अर्जुन हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-016
+    type: translate
+    sa: "मम नाम रविः।"
+    en: ["My name is Ravi."]
+    hi: ["मेरा नाम रवि है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-017
+    type: translate
+    sa: "मम नाम मीरा।"
+    en: ["My name is Mīrā.", "My name is Meera.", "My name is Mira."]
+    hi: ["मेरा नाम मीरा है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: f, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-018
+    type: translate
+    sa: "भवान् कथम् अस्ति?"
+    en: ["How are you?"]
+    hi: ["आप कैसे हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is (with भवान्: are)", hi: "है (भवान् के साथ: हैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-019
+    type: translate
+    sa: "भवती कथम् अस्ति?"
+    en: ["How are you?"]
+    hi: ["आप कैसी हैं?"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is (with भवती: are)", hi: "है (भवती के साथ: हैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-020
+    type: translate
+    sa: "अहं कुशली अस्मि।"
+    en: ["I am well.", "I am fine.", "I'm fine.", "I'm well."]
+    hi: ["मैं ठीक हूँ।", "मैं कुशल हूँ।", "मैं अच्छा हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: कुशली, stem: kuSalin, g: m, case: 1, num: 1, hint: {en: "well, fine (said by a man)", hi: "कुशल, ठीक (पुरुष)"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-021
+    type: translate
+    sa: "अहं कुशलिनी अस्मि।"
+    en: ["I am well.", "I am fine.", "I'm fine.", "I'm well."]
+    hi: ["मैं ठीक हूँ।", "मैं कुशल हूँ।", "मैं अच्छी हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: कुशलिनी, stem: kuSalin, g: f, case: 1, num: 1, hint: {en: "well, fine (said by a woman)", hi: "कुशल, ठीक (स्त्री)"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-022
+    type: translate
+    sa: "स्वागतम्।"
+    en: ["Welcome.", "You're welcome."]
+    hi: ["स्वागत है।", "आपका स्वागत है।"]
+    word_order: fixed
+    words:
+      - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-023
+    type: translate
+    sa: "तस्य नाम किम्?"
+    en: ["What is his name?", "What's his name?"]
+    hi: ["उसका नाम क्या है?", "उसका क्या नाम है?"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-024
+    type: translate
+    sa: "तस्य नाम कृष्णः।"
+    en: ["His name is Kṛṣṇa.", "His name is Krishna."]
+    hi: ["उसका नाम कृष्ण है।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: कृष्णः, stem: kfzRa, g: m, case: 1, num: 1, hint: {en: "Kṛṣṇa (a name)", hi: "कृष्ण"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-025
+    type: translate
+    sa: "तस्याः नाम किम्?"
+    en: ["What is her name?", "What's her name?"]
+    hi: ["उसका नाम क्या है?", "उसका क्या नाम है?"]
+    word_order: free
+    words:
+      - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-026
+    type: translate
+    sa: "तस्याः नाम उषा।"
+    en: ["Her name is Uṣā.", "Her name is Usha."]
+    hi: ["उसका नाम उषा है।"]
+    word_order: free
+    words:
+      - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: उषा, stem: uzA, g: f, case: 1, num: 1, hint: {en: "Uṣā (a name)", hi: "उषा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-027
+    type: translate
+    sa: "किं भवान् छात्रः?"
+    en: ["Are you a student?"]
+    hi: ["क्या आप छात्र हैं?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(question word: is…?, are…?)", hi: "क्या (प्रश्न)"}}
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-028
+    type: translate
+    sa: "आम्, अहं छात्रः अस्मि।"
+    en: ["Yes, I am a student.", "Yes, I'm a student."]
+    hi: ["हाँ, मैं छात्र हूँ।"]
+    word_order: fixed
+    words:
+      - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-029
+    type: translate
+    sa: "किं भवती शिक्षिका?"
+    en: ["Are you a teacher?"]
+    hi: ["क्या आप शिक्षिका हैं?", "क्या आप अध्यापिका हैं?", "क्या आप टीचर हैं?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(question word: is…?, are…?)", hi: "क्या (प्रश्न)"}}
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: शिक्षिका, stem: SikzikA, g: f, case: 1, num: 1, hint: {en: "teacher (woman)", hi: "शिक्षिका, अध्यापिका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-030
+    type: translate
+    sa: "न, अहं छात्रा अस्मि।"
+    en: ["No, I am a student.", "No, I'm a student."]
+    hi: ["नहीं, मैं छात्रा हूँ।"]
+    word_order: fixed
+    words:
+      - {w: न, ind: true, hint: {en: "no", hi: "नहीं"}}
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: छात्रा, stem: CAtrA, g: f, case: 1, num: 1, hint: {en: "student (woman)", hi: "छात्रा"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-031
+    type: translate
+    sa: "अहं शिक्षकः अस्मि।"
+    en: ["I am a teacher.", "I'm a teacher."]
+    hi: ["मैं शिक्षक हूँ।", "मैं अध्यापक हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: शिक्षकः, stem: Sikzaka, g: m, case: 1, num: 1, hint: {en: "teacher (man)", hi: "शिक्षक, अध्यापक"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-032
+    type: translate
+    sa: "क्षम्यताम्।"
+    en: ["Sorry.", "Excuse me.", "I'm sorry.", "Pardon me."]
+    hi: ["क्षमा कीजिए।", "माफ़ कीजिए।", "माफ कीजिए।"]
+    word_order: fixed
+    words:
+      - {w: क्षम्यताम्, exception: kshamyatam, hint: {en: "sorry, excuse me (lit. 'may it be forgiven')", hi: "क्षमा कीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u01-033
+    type: translate
+    sa: "अस्तु।"
+    en: ["OK.", "Okay.", "All right.", "Fine."]
+    hi: ["ठीक है।", "अच्छा।"]
+    word_order: fixed
+    words:
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words the unit has taught, and names.
+story:
+  title: {en: "Morning by the river", hi: "नदी के किनारे सुबह"}
+  lines:
+    - who: kabira
+      sa: "नमस्ते। स्वागतम्।"
+      en: "Hello. Welcome."
+      hi: "नमस्ते। स्वागत है।"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+    - who: ravi
+      sa: "नमस्ते। भवतः नाम किम्?"
+      en: "Hello. What is your name?"
+      hi: "नमस्ते। आपका नाम क्या है?"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    - who: kabira
+      sa: "मम नाम कबीरः। भवान् कः?"
+      en: "My name is Kabīra. Who are you?"
+      hi: "मेरा नाम कबीर है। आप कौन हैं?"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: कबीरः, stem: kabIra, g: m, case: 1, num: 1, hint: {en: "Kabīra (a name)", hi: "कबीर"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+    - who: ravi
+      sa: "अहं रविः अस्मि। अहं छात्रः अस्मि।"
+      en: "I am Ravi. I am a student."
+      hi: "मैं रवि हूँ। मैं छात्र हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    - who: kabira
+      sa: "भवान् कथम् अस्ति?"
+      en: "How are you?"
+      hi: "आप कैसे हैं?"
+      words:
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is (with भवान्: are)", hi: "है (भवान् के साथ: हैं)"}}
+    - who: ravi
+      sa: "अहं कुशली अस्मि। धन्यवादः।"
+      en: "I am well. Thank you."
+      hi: "मैं कुशल हूँ। धन्यवाद।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: कुशली, stem: kuSalin, g: m, case: 1, num: 1, hint: {en: "well, fine (said by a man)", hi: "कुशल, ठीक (पुरुष)"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+    - who: kabira
+      sa: "तस्याः नाम किम्?"
+      en: "What is her name?"
+      hi: "उसका नाम क्या है?"
+      words:
+        - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    - who: ravi
+      sa: "तस्याः नाम मीरा।"
+      en: "Her name is Mīrā."
+      hi: "उसका नाम मीरा है।"
+      words:
+        - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+    - who: mira
+      sa: "नमस्ते। अहं छात्रा अस्मि।"
+      en: "Hello. I am a student."
+      hi: "नमस्ते। मैं छात्रा हूँ।"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: छात्रा, stem: CAtrA, g: f, case: 1, num: 1, hint: {en: "student (woman)", hi: "छात्रा"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    - who: kabira
+      sa: "अस्तु। पुनः मिलामः।"
+      en: "OK. See you again."
+      hi: "ठीक है। फिर मिलेंगे।"
+      words:
+        - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+        - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+        - {w: मिलामः, dhatu: "06.0091", lakara: lat, person: 1, num: 3, hint: {en: "(we) meet", hi: "(हम) मिलते हैं"}}
+  questions:
+    - q: {en: "What is the old man's name?", hi: "वृद्ध का नाम क्या है?"}
+      options: [{en: "Ravi", hi: "रवि"}, {en: "Kabīra", hi: "कबीर"}, {en: "Arjuna", hi: "अर्जुन"}]
+      answer: 1
+    - q: {en: "Who is Ravi?", hi: "रवि कौन है?"}
+      options: [{en: "A student", hi: "एक छात्र"}, {en: "A teacher", hi: "एक शिक्षक"}, {en: "A boatman", hi: "एक नाविक"}]
+      answer: 0
+    - q: {en: "Who else is a student?", hi: "और कौन छात्रा है?"}
+      options: [{en: "Gītā", hi: "गीता"}, {en: "Sītā", hi: "सीता"}, {en: "Mīrā", hi: "मीरा"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अतिथिदेवो भव।"
+  source:
+    en: "Taittirīya Upaniṣad 1.11.2: a teacher's advice to students leaving school"
+    hi: "तैत्तिरीय उपनिषद् 1.11.2: विदा होते छात्रों को गुरु की सीख"
+  en: "Treat a guest as a god."
+  hi: "अतिथि को देवता मानो।"
+  words:
+    - {w: अतिथिदेवो, exception: atithidevo, hint: {en: "one whose god is the guest", hi: "जिसके लिए अतिथि देवता है"}}
+    - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "बनो"}}

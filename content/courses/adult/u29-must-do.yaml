@@ -1,0 +1,553 @@
+unit: adult-u29
+course: adult
+section: 3
+order: 9
+title: {en: "What must be done", hi: "क्या करना है"}
+goal:
+  en: "Say what must be done, and what we must protect: trees, water, the earth."
+  hi: "बताएँ कि क्या करना है, और किसकी रक्षा करनी है: पेड़, पानी, पृथ्वी।"
+tip:
+  en: "For 'I have to go', say मया गन्तव्यम् 'it is to be gone by me'. The doer is in the 'by' form: मया, त्वया, सर्वैः. The endings -तव्यम् and -नीयम् both mean 'must be done': कर्तव्यम्, करणीयम्. They match the thing: नदी रक्षणीया 'the river must be protected', वृक्षाः रक्षणीयाः 'the trees must be protected'."
+  hi: "'मुझे जाना है' के लिए मया गन्तव्यम्। करने वाला 'से' वाले रूप में आता है: मया, त्वया, सर्वैः। -तव्यम् और -नीयम् दोनों का अर्थ है 'करना है, करना चाहिए': कर्तव्यम्, करणीयम्। ये चीज़ के अनुसार बदलते हैं: नदी रक्षणीया 'नदी की रक्षा करनी है', वृक्षाः रक्षणीयाः 'पेड़ों की रक्षा करनी है'।"
+items:
+  - id: adult-u29-001
+    type: picture_choice
+    picture: "☂️"
+    sa: "छत्रम्"
+    en: ["an umbrella", "the umbrella", "umbrella"]
+    hi: ["छाता", "छतरी"]
+    words:
+      - {w: छत्रम्, stem: Catra, g: n, case: 1, num: 1, hint: {en: "umbrella", hi: "छाता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-002
+    type: picture_choice
+    picture: "🐍"
+    sa: "सर्पः"
+    en: ["a snake", "the snake", "snake"]
+    hi: ["साँप", "सर्प", "सांप"]
+    words:
+      - {w: सर्पः, stem: sarpa, g: m, case: 1, num: 1, hint: {en: "snake", hi: "साँप"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-003
+    type: picture_choice
+    picture: "🌍"
+    sa: "पृथ्वी"
+    en: ["the earth", "earth", "the world", "world"]
+    hi: ["पृथ्वी", "धरती"]
+    words:
+      - {w: पृथ्वी, stem: pfTvI, g: f, case: 1, num: 1, hint: {en: "the earth", hi: "पृथ्वी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-004
+    type: translate
+    sa: "मया गन्तव्यम्।"
+    en: ["I must go.", "I have to go.", "I need to go."]
+    hi: ["मुझे जाना है।", "मुझे जाना चाहिए।"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: गन्तव्यम्, dhatu: "01.1137", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must go, to be gone", hi: "जाना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-005
+    type: translate
+    sa: "त्वया पठितव्यम्।"
+    en: ["You must study.", "You must read.", "You have to study.", "You have to read.", "You need to study.", "You need to read."]
+    hi: ["तुम्हें पढ़ना है।", "तुम्हें पढ़ना चाहिए।"]
+    word_order: free
+    words:
+      - {w: त्वया, stem: yuzmad, g: m, case: 3, num: 1, hint: {en: "you (instrumental, with सह)", hi: "तुम्हारे (तृतीया)"}}
+      - {w: पठितव्यम्, dhatu: "01.0381", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must read, must study", hi: "पढ़ना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-006
+    type: translate
+    sa: "श्वः भवता आगन्तव्यम्।"
+    en: ["You must come tomorrow.", "You have to come tomorrow.", "Tomorrow you must come.", "Tomorrow you have to come."]
+    hi: ["कल आपको आना है।", "कल आपको आना चाहिए।", "आपको कल आना है।", "आपको कल आना चाहिए।"]
+    word_order: free
+    words:
+      - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+      - {w: भवता, stem: Bavat, g: m, case: 3, num: 1, hint: {en: "by you (to a man, polite)", hi: "आपको, आपसे (पु.)"}}
+      - {w: आगन्तव्यम्, pre: [AN], dhatu: "01.1137", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must come", hi: "आना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-007
+    type: translate
+    sa: "मया पत्रं लेखितव्यम्।"
+    en: ["I must write a letter.", "I must write the letter.", "I have to write a letter.", "I have to write the letter.", "I need to write a letter.", "I need to write the letter."]
+    hi: ["मुझे पत्र लिखना है।", "मुझे चिट्ठी लिखनी है।", "मुझे पत्र लिखना चाहिए।"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: पत्रम्, stem: patra, g: n, case: 1, num: 1, hint: {en: "letter", hi: "पत्र"}}
+      - {w: लेखितव्यम्, dhatu: "06.0092", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must be written", hi: "लिखना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-008
+    type: translate
+    sa: "एतत् कार्यं कर्तव्यम् अस्ति।"
+    en: ["This work must be done.", "This work has to be done."]
+    hi: ["यह काम करना है।", "यह काम करना चाहिए।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 1, num: 1, hint: {en: "work", hi: "काम"}}
+      - {w: कर्तव्यम्, dhatu: "08.0010", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must be done", hi: "करना है"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-009
+    type: translate
+    sa: "मया किं करणीयम्?"
+    en: ["What should I do?", "What must I do?", "What do I have to do?"]
+    hi: ["मुझे क्या करना चाहिए?", "मुझे क्या करना है?"]
+    word_order: free
+    words:
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: करणीयम्, dhatu: "08.0010", krt: anIyar, g: n, case: 1, num: 1, hint: {en: "should be done", hi: "करना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-010
+    type: translate
+    sa: "सर्वैः सत्यं वक्तव्यम्।"
+    en: ["Everyone must tell the truth.", "Everyone must speak the truth.", "Everyone should tell the truth.", "Everyone should speak the truth.", "All must tell the truth.", "All must speak the truth.", "All should tell the truth.", "All should speak the truth."]
+    hi: ["सबको सच बोलना चाहिए।", "सबको सच बोलना है।", "सबको सच कहना चाहिए।", "सबको सच कहना है।", "सबको सत्य बोलना चाहिए।", "सबको सत्य बोलना है।", "सबको सत्य कहना चाहिए।", "सबको सत्य कहना है।", "सभी को सच बोलना चाहिए।", "सभी को सच बोलना है।", "सभी को सच कहना चाहिए।", "सभी को सच कहना है।", "सभी को सत्य बोलना चाहिए।", "सभी को सत्य बोलना है।", "सभी को सत्य कहना चाहिए।", "सभी को सत्य कहना है।"]
+    word_order: free
+    words:
+      - {w: सर्वैः, stem: sarva, g: m, case: 3, num: 3, hint: {en: "by everyone", hi: "सबको, सबसे"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+      - {w: वक्तव्यम्, dhatu: "02.0058", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must be said", hi: "कहना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-011
+    type: translate
+    sa: "त्वया औषधं पातव्यम्।"
+    en: ["You must take the medicine.", "You must drink the medicine.", "You have to take the medicine.", "You have to drink the medicine.", "You must take medicine.", "You have to take medicine."]
+    hi: ["तुम्हें दवा पीनी है।", "तुम्हें दवा पीनी चाहिए।", "तुम्हें दवा लेनी है।", "तुम्हें दवा लेनी चाहिए।", "तुम्हें औषधि पीनी है।", "तुम्हें औषधि पीनी चाहिए।", "तुम्हें औषधि लेनी है।", "तुम्हें औषधि लेनी चाहिए।"]
+    word_order: free
+    words:
+      - {w: त्वया, stem: yuzmad, g: m, case: 3, num: 1, hint: {en: "you (instrumental, with सह)", hi: "तुम्हारे (तृतीया)"}}
+      - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+      - {w: पातव्यम्, dhatu: "01.1074", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must be drunk", hi: "पीना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-012
+    type: translate
+    sa: "धनं दातव्यम्।"
+    en: ["The money must be given.", "The money must be paid.", "The money has to be given.", "The money has to be paid.", "Money must be given."]
+    hi: ["पैसा देना है।", "पैसा देना हैं।", "पैसा देना चाहिए।", "पैसा देने है।", "पैसा देने हैं।", "पैसा देने चाहिए।", "धन देना है।", "धन देना हैं।", "धन देना चाहिए।", "धन देने है।", "धन देने हैं।", "धन देने चाहिए।", "पैसे देना है।", "पैसे देना हैं।", "पैसे देना चाहिए।", "पैसे देने है।", "पैसे देने हैं।", "पैसे देने चाहिए।"]
+    word_order: free
+    words:
+      - {w: धनम्, stem: Dana, g: n, case: 1, num: 1, hint: {en: "money, wealth", hi: "धन, पैसा"}}
+      - {w: दातव्यम्, dhatu: "03.0010", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must be given", hi: "देना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-013
+    type: translate
+    sa: "त्वया विश्रामः करणीयः।"
+    en: ["You should rest.", "You should take rest.", "You must rest.", "You must take rest."]
+    hi: ["तुम्हें आराम करना चाहिए।", "तुम्हें आराम करना है।", "तुम्हें विश्राम करना चाहिए।", "तुम्हें विश्राम करना है।"]
+    word_order: free
+    words:
+      - {w: त्वया, stem: yuzmad, g: m, case: 3, num: 1, hint: {en: "you (instrumental, with सह)", hi: "तुम्हारे (तृतीया)"}}
+      - {w: विश्रामः, stem: viSrAma, g: m, case: 1, num: 1, hint: {en: "rest", hi: "आराम, विश्राम"}}
+      - {w: करणीयः, dhatu: "08.0010", krt: anIyar, g: m, case: 1, num: 1, hint: {en: "should be done", hi: "करना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-014
+    type: translate
+    sa: "नियमः पालनीयः।"
+    en: ["The rule must be followed.", "The rule must be kept.", "The rule must be obeyed."]
+    hi: ["नियम का पालन करना चाहिए।", "नियम का पालन करना है।"]
+    word_order: free
+    words:
+      - {w: नियमः, stem: niyama, g: m, case: 1, num: 1, hint: {en: "rule", hi: "नियम"}}
+      - {w: पालनीयः, dhatu: "10.0098", krt: anIyar, g: m, case: 1, num: 1, hint: {en: "must be followed, kept", hi: "पालन करना है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-015
+    type: translate
+    sa: "एतत् पुस्तकं पठनीयम् अस्ति।"
+    en: ["This book is worth reading.", "This book should be read.", "This book must be read."]
+    hi: ["यह पुस्तक पढ़ने योग्य है।", "यह पुस्तक पढ़ने लायक है।", "यह पुस्तक पढ़नी चाहिए।", "यह किताब पढ़ने योग्य है।", "यह किताब पढ़ने लायक है।", "यह किताब पढ़नी चाहिए।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: पठनीयम्, dhatu: "01.0381", krt: anIyar, g: n, case: 1, num: 1, hint: {en: "worth reading, should be read", hi: "पढ़ने योग्य"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-016
+    type: translate
+    sa: "वृक्षाः रक्षणीयाः।"
+    en: ["Trees must be protected.", "Trees must be saved.", "The trees must be protected.", "The trees must be saved."]
+    hi: ["पेड़ों की रक्षा करनी चाहिए।", "पेड़ों की रक्षा करनी है।", "वृक्षों की रक्षा करनी चाहिए।", "वृक्षों की रक्षा करनी है।"]
+    word_order: free
+    words:
+      - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+      - {w: रक्षणीयाः, dhatu: "01.0746", krt: anIyar, g: m, case: 1, num: 3, hint: {en: "must be protected (many)", hi: "रक्षा करनी है (अनेक)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-017
+    type: translate
+    sa: "जलं रक्षणीयम्।"
+    en: ["Water must be protected.", "Water must be saved.", "The water must be protected.", "The water must be saved."]
+    hi: ["पानी की रक्षा करनी चाहिए।", "पानी बचाना चाहिए।", "पानी की रक्षा करनी है।", "जल की रक्षा करनी चाहिए।", "जल बचाना चाहिए।", "जल की रक्षा करनी है।"]
+    word_order: free
+    words:
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: रक्षणीयम्, dhatu: "01.0746", krt: anIyar, g: n, case: 1, num: 1, hint: {en: "must be protected", hi: "रक्षा करनी है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-018
+    type: translate
+    sa: "अस्माभिः पृथ्वी रक्षणीया।"
+    en: ["We must protect the earth.", "The earth must be protected by us."]
+    hi: ["हमें पृथ्वी की रक्षा करनी चाहिए।", "हमें पृथ्वी की रक्षा करनी है।", "हमें धरती की रक्षा करनी चाहिए।", "हमें धरती की रक्षा करनी है।"]
+    word_order: free
+    words:
+      - {w: अस्माभिः, stem: asmad, g: m, case: 3, num: 3, hint: {en: "by us", hi: "हमें, हमसे"}}
+      - {w: पृथ्वी, stem: pfTvI, g: f, case: 1, num: 1, hint: {en: "the earth", hi: "पृथ्वी"}}
+      - {w: रक्षणीया, dhatu: "01.0746", krt: anIyar, g: f, case: 1, num: 1, hint: {en: "must be protected", hi: "रक्षा करनी है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-019
+    type: translate
+    sa: "पृथ्वी अस्माकं माता अस्ति।"
+    en: ["The earth is our mother.", "Earth is our mother."]
+    hi: ["पृथ्वी हमारी माँ है।", "पृथ्वी हमारी माता है।", "धरती हमारी माँ है।", "धरती हमारी माता है।"]
+    word_order: free
+    words:
+      - {w: पृथ्वी, stem: pfTvI, g: f, case: 1, num: 1, hint: {en: "the earth", hi: "पृथ्वी"}}
+      - {w: अस्माकम्, stem: asmad, g: m, case: 6, num: 3, hint: {en: "our", hi: "हमारा"}}
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-020
+    type: translate
+    sa: "नदी स्वच्छा भवेत्।"
+    en: ["The river should be clean."]
+    hi: ["नदी साफ़ होनी चाहिए।", "नदी साफ़ हो।", "नदी साफ होनी चाहिए।", "नदी साफ हो।", "नदी स्वच्छ होनी चाहिए।", "नदी स्वच्छ हो।"]
+    word_order: free
+    words:
+      - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+      - {w: स्वच्छा, stem: svacCA, g: f, case: 1, num: 1, hint: {en: "clean", hi: "साफ़ (स्त्री)"}}
+      - {w: भवेत्, dhatu: "01.0001", lakara: vidhilin, person: 3, num: 1, hint: {en: "should be", hi: "होना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-021
+    type: translate
+    sa: "जलं मलिनम् अस्ति।"
+    en: ["The water is dirty."]
+    hi: ["पानी गंदा है।", "पानी गन्दा है।", "पानी मैला है।", "जल गंदा है।", "जल गन्दा है।", "जल मैला है।"]
+    word_order: free
+    words:
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: मलिनम्, stem: malina, g: n, case: 1, num: 1, hint: {en: "dirty", hi: "गंदा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-022
+    type: translate
+    sa: "उद्यानं स्वच्छम् अस्ति।"
+    en: ["The garden is clean.", "The park is clean."]
+    hi: ["उद्यान साफ़ है।", "उद्यान साफ है।", "उद्यान स्वच्छ है।", "बगीचा साफ़ है।", "बगीचा साफ है।", "बगीचा स्वच्छ है।", "पार्क साफ़ है।", "पार्क साफ है।", "पार्क स्वच्छ है।"]
+    word_order: free
+    words:
+      - {w: उद्यानम्, stem: udyAna, g: n, case: 1, num: 1, hint: {en: "garden, park", hi: "उद्यान, बगीचा"}}
+      - {w: स्वच्छम्, stem: svacCa, g: n, case: 1, num: 1, hint: {en: "clean", hi: "साफ़"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-023
+    type: translate
+    sa: "वर्षति। छत्रम् आनय।"
+    en: ["It is raining. Bring an umbrella.", "It is raining. Bring the umbrella.", "It's raining. Bring an umbrella.", "It's raining. Bring the umbrella."]
+    hi: ["बारिश हो रही है। छाता लाओ।", "बारिश हो रही है। छतरी लाओ।", "वर्षा हो रही है। छाता लाओ।", "वर्षा हो रही है। छतरी लाओ।"]
+    word_order: fixed
+    words:
+      - {w: वर्षति, dhatu: "01.0803", lakara: lat, person: 3, num: 1, hint: {en: "rains", hi: "बरसता है"}}
+      - {w: छत्रम्, stem: Catra, g: n, case: 2, num: 1, hint: {en: "umbrella (object)", hi: "छाता (कर्म)"}}
+      - {w: आनय, pre: [AN], dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "bring (to a friend)", hi: "लाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-024
+    type: translate
+    sa: "छत्रम् आवश्यकम् अस्ति।"
+    en: ["An umbrella is necessary.", "An umbrella is needed.", "The umbrella is necessary.", "The umbrella is needed."]
+    hi: ["छाता ज़रूरी है।", "छाता जरूरी है।", "छाता आवश्यक है।", "छतरी ज़रूरी है।", "छतरी जरूरी है।", "छतरी आवश्यक है।"]
+    word_order: free
+    words:
+      - {w: छत्रम्, stem: Catra, g: n, case: 1, num: 1, hint: {en: "umbrella", hi: "छाता"}}
+      - {w: आवश्यकम्, stem: AvaSyaka, g: n, case: 1, num: 1, hint: {en: "necessary, needed", hi: "ज़रूरी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-025
+    type: translate
+    sa: "वृक्षं मा छिनत्तु।"
+    en: ["Don't cut the tree.", "Do not cut the tree.", "Please don't cut the tree.", "Please do not cut the tree."]
+    hi: ["पेड़ मत काटिए।", "पेड़ मत काटें।", "वृक्ष मत काटिए।", "वृक्ष मत काटें।"]
+    word_order: free
+    words:
+      - {w: वृक्षम्, stem: vfkza, g: m, case: 2, num: 1, hint: {en: "tree (object)", hi: "पेड़ (कर्म)"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: छिनत्तु, dhatu: "07.0003", lakara: lot, person: 3, num: 1, hint: {en: "cut (please)", hi: "काटिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-026
+    type: translate
+    sa: "मार्गे अवकरं मा क्षिपतु।"
+    en: ["Don't throw rubbish on the road.", "Don't throw garbage on the road.", "Don't throw trash on the road.", "Do not throw rubbish on the road.", "Do not throw garbage on the road.", "Do not throw trash on the road.", "Please don't throw rubbish on the road.", "Please don't throw garbage on the road.", "Please don't throw trash on the road."]
+    hi: ["रास्ते में कूड़ा मत फेंकिए।", "रास्ते में कूड़ा मत फेंकें।", "रास्ते में कचरा मत फेंकिए।", "रास्ते में कचरा मत फेंकें।", "सड़क पर कूड़ा मत फेंकिए।", "सड़क पर कूड़ा मत फेंकें।", "सड़क पर कचरा मत फेंकिए।", "सड़क पर कचरा मत फेंकें।", "रास्ते पर कूड़ा मत फेंकिए।", "रास्ते पर कूड़ा मत फेंकें।", "रास्ते पर कचरा मत फेंकिए।", "रास्ते पर कचरा मत फेंकें।"]
+    word_order: free
+    words:
+      - {w: मार्गे, stem: mArga, g: m, case: 7, num: 1, hint: {en: "on the road (place)", hi: "सड़क पर"}}
+      - {w: अवकरम्, stem: avakara, g: m, case: 2, num: 1, hint: {en: "rubbish (object)", hi: "कूड़ा (कर्म)"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: क्षिपतु, dhatu: "06.0005", lakara: lot, person: 3, num: 1, hint: {en: "throw (please)", hi: "फेंकिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-027
+    type: translate
+    sa: "मा विस्मरतु।"
+    en: ["Don't forget.", "Do not forget.", "Please don't forget.", "Please do not forget."]
+    hi: ["भूलिए मत।", "मत भूलिए।", "मत भूलें।"]
+    word_order: free
+    words:
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: विस्मरतु, pre: [vi], dhatu: "01.1082", lakara: lot, person: 3, num: 1, hint: {en: "forget (please)", hi: "भूलिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-028
+    type: translate
+    sa: "वृक्षाणां मूलानि दीर्घाणि सन्ति।"
+    en: ["The roots of the trees are long.", "The roots of trees are long.", "roots of the trees are long.", "roots of trees are long.", "The trees' roots are long."]
+    hi: ["पेड़ों की जड़ें लंबी हैं।", "पेड़ों की जड़ें लम्बी हैं।", "वृक्षों की जड़ें लंबी हैं।", "वृक्षों की जड़ें लम्बी हैं।"]
+    word_order: free
+    words:
+      - {w: वृक्षाणाम्, stem: vfkza, g: m, case: 6, num: 3, hint: {en: "of the trees", hi: "पेड़ों की"}}
+      - {w: मूलानि, stem: mUla, g: n, case: 1, num: 3, hint: {en: "roots", hi: "जड़ें"}}
+      - {w: दीर्घाणि, stem: dIrGa, g: n, case: 1, num: 3, hint: {en: "long (many)", hi: "लंबी (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-029
+    type: translate
+    sa: "सेतुः मूलैः कृतः।"
+    en: ["The bridge is made of roots.", "The bridge was made with roots.", "The bridge is made with roots.", "The bridge was made from roots."]
+    hi: ["पुल जड़ों से बना है।", "पुल जड़ों से बनाया गया।", "पुल जड़ों से बनाया गया है।"]
+    word_order: free
+    words:
+      - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+      - {w: मूलैः, stem: mUla, g: n, case: 3, num: 3, hint: {en: "with roots", hi: "जड़ों से"}}
+      - {w: कृतः, dhatu: "08.0010", krt: kta, g: m, case: 1, num: 1, hint: {en: "made, done", hi: "बना, बनाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-030
+    type: translate
+    sa: "सर्पः शाखायाम् अस्ति।"
+    en: ["The snake is on the branch.", "A snake is on the branch.", "There is a snake on the branch."]
+    hi: ["साँप शाखा पर है।", "साँप डाली पर है।", "साँप डाल पर है।", "सर्प शाखा पर है।", "सर्प डाली पर है।", "सर्प डाल पर है।", "सांप शाखा पर है।", "सांप डाली पर है।", "सांप डाल पर है।"]
+    word_order: free
+    words:
+      - {w: सर्पः, stem: sarpa, g: m, case: 1, num: 1, hint: {en: "snake", hi: "साँप"}}
+      - {w: शाखायाम्, stem: SAKA, g: f, case: 7, num: 1, hint: {en: "on the branch", hi: "शाखा पर, डाली पर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-031
+    type: translate
+    sa: "वृक्षः छायां ददाति।"
+    en: ["The tree gives shade.", "A tree gives shade."]
+    hi: ["पेड़ छाया देता है।", "पेड़ छाँव देता है।", "वृक्ष छाया देता है।", "वृक्ष छाँव देता है।"]
+    word_order: free
+    words:
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: छायाम्, stem: CAyA, g: f, case: 2, num: 1, hint: {en: "shade, shadow (object)", hi: "छाया (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u29-032
+    type: translate
+    sa: "सर्पेण विश्रामः करणीयः।"
+    en: ["The snake must rest.", "The snake should rest.", "The snake has to rest."]
+    hi: ["साँप को आराम करना है।", "साँप को आराम करना चाहिए।", "साँप को विश्राम करना है।", "साँप को विश्राम करना चाहिए।", "सांप को आराम करना है।", "सांप को आराम करना चाहिए।", "सांप को विश्राम करना है।", "सांप को विश्राम करना चाहिए।", "सर्प को आराम करना है।", "सर्प को आराम करना चाहिए।", "सर्प को विश्राम करना है।", "सर्प को विश्राम करना चाहिए।"]
+    word_order: free
+    words:
+      - {w: सर्पेण, stem: sarpa, g: m, case: 3, num: 1, hint: {en: "by the snake", hi: "साँप को, साँप से"}}
+      - {w: विश्रामः, stem: viSrAma, g: m, case: 1, num: 1, hint: {en: "rest", hi: "आराम, विश्राम"}}
+      - {w: करणीयः, dhatu: "08.0010", krt: anIyar, g: m, case: 1, num: 1, hint: {en: "should be done", hi: "करना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The bridge of roots", hi: "जड़ों का पुल"}
+  lines:
+    - who: lata
+      sa: "पश्यतु! सेतुः मूलैः कृतः।"
+      en: "Look! The bridge is made of roots."
+      hi: "देखिए! पुल जड़ों से बना है।"
+      words:
+        - {w: पश्यतु, dhatu: "01.1143", lakara: lot, person: 3, num: 1, hint: {en: "please look", hi: "देखिए"}}
+        - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+        - {w: मूलैः, stem: mUla, g: n, case: 3, num: 3, hint: {en: "with roots", hi: "जड़ों से"}}
+        - {w: कृतः, dhatu: "08.0010", krt: kta, g: m, case: 1, num: 1, hint: {en: "made, done", hi: "बना, बनाया गया"}}
+    - who: arjuna
+      sa: "वृक्षाणां मूलानि दीर्घाणि सन्ति। सेतुः सुन्दरः अस्ति।"
+      en: "The roots of the trees are long. The bridge is beautiful."
+      hi: "पेड़ों की जड़ें लंबी हैं। पुल सुंदर है।"
+      words:
+        - {w: वृक्षाणाम्, stem: vfkza, g: m, case: 6, num: 3, hint: {en: "of the trees", hi: "पेड़ों की"}}
+        - {w: मूलानि, stem: mUla, g: n, case: 1, num: 3, hint: {en: "roots", hi: "जड़ें"}}
+        - {w: दीर्घाणि, stem: dIrGa, g: n, case: 1, num: 3, hint: {en: "long (many)", hi: "लंबी (अनेक)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+        - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+        - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "वृक्षाः रक्षणीयाः। नदी अपि रक्षणीया।"
+      en: "Trees must be protected. The river too."
+      hi: "पेड़ों की रक्षा करनी चाहिए। नदी की भी।"
+      words:
+        - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+        - {w: रक्षणीयाः, dhatu: "01.0746", krt: anIyar, g: m, case: 1, num: 3, hint: {en: "must be protected (many)", hi: "रक्षा करनी है (अनेक)"}}
+        - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: रक्षणीया, dhatu: "01.0746", krt: anIyar, g: f, case: 1, num: 1, hint: {en: "must be protected", hi: "रक्षा करनी है"}}
+    - who: arjuna
+      sa: "वर्षति! छत्रम् आवश्यकम् अस्ति।"
+      en: "It's raining! We need an umbrella."
+      hi: "बारिश हो रही है! छाता चाहिए।"
+      words:
+        - {w: वर्षति, dhatu: "01.0803", lakara: lat, person: 3, num: 1, hint: {en: "rains", hi: "बरसता है"}}
+        - {w: छत्रम्, stem: Catra, g: n, case: 1, num: 1, hint: {en: "umbrella", hi: "छाता"}}
+        - {w: आवश्यकम्, stem: AvaSyaka, g: n, case: 1, num: 1, hint: {en: "necessary, needed", hi: "ज़रूरी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "शाखायां सर्पः अस्ति! मया गन्तव्यम्!"
+      en: "There is a snake on the branch! I have to go!"
+      hi: "डाली पर साँप है! मुझे जाना है!"
+      words:
+        - {w: शाखायाम्, stem: SAKA, g: f, case: 7, num: 1, hint: {en: "on the branch", hi: "शाखा पर, डाली पर"}}
+        - {w: सर्पः, stem: sarpa, g: m, case: 1, num: 1, hint: {en: "snake", hi: "साँप"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+        - {w: गन्तव्यम्, dhatu: "01.1137", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must go, to be gone", hi: "जाना है"}}
+    - who: lata
+      sa: "मा चिन्तां करोतु, शुक। सर्पः स्वपिति।"
+      en: "Don't worry, Shuka. The snake is asleep."
+      hi: "चिंता मत करो, शुक। साँप सो रहा है।"
+      words:
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: चिन्ताम्, stem: cintA, g: f, case: 2, num: 1, hint: {en: "worry (object)", hi: "चिंता (कर्म)"}}
+        - {w: करोतु, dhatu: "08.0010", lakara: lot, person: 3, num: 1, hint: {en: "please do", hi: "कीजिए"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+        - {w: सर्पः, stem: sarpa, g: m, case: 1, num: 1, hint: {en: "snake", hi: "साँप"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    - who: shuka
+      sa: "सर्पेण विश्रामः करणीयः। मया भोजनं कर्तव्यम्!"
+      en: "The snake must rest. And I must eat!"
+      hi: "साँप को आराम करना है। और मुझे खाना खाना है!"
+      words:
+        - {w: सर्पेण, stem: sarpa, g: m, case: 3, num: 1, hint: {en: "by the snake", hi: "साँप को, साँप से"}}
+        - {w: विश्रामः, stem: viSrAma, g: m, case: 1, num: 1, hint: {en: "rest", hi: "आराम, विश्राम"}}
+        - {w: करणीयः, dhatu: "08.0010", krt: anIyar, g: m, case: 1, num: 1, hint: {en: "should be done", hi: "करना चाहिए"}}
+        - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+        - {w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "food, meal", hi: "भोजन"}}
+        - {w: कर्तव्यम्, dhatu: "08.0010", krt: tavya, g: n, case: 1, num: 1, hint: {en: "must be done", hi: "करना है"}}
+  questions:
+    - q: {en: "What is the bridge made of?", hi: "पुल किससे बना है?"}
+      options: [{en: "Stone", hi: "पत्थर से"}, {en: "Roots", hi: "जड़ों से"}, {en: "Iron", hi: "लोहे से"}]
+      answer: 1
+    - q: {en: "What do they need when it rains?", hi: "बारिश होने पर उन्हें क्या चाहिए?"}
+      options: [{en: "An umbrella", hi: "छाता"}, {en: "A lamp", hi: "दीया"}, {en: "A boat", hi: "नाव"}]
+      answer: 0
+    - q: {en: "What is the snake doing?", hi: "साँप क्या कर रहा है?"}
+      options: [{en: "Eating", hi: "खा रहा है"}, {en: "Coming closer", hi: "पास आ रहा है"}, {en: "Sleeping", hi: "सो रहा है"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "माता भूमिः पुत्रः अहं पृथिव्याः।"
+  source:
+    en: "Atharvaveda 12.1.12, from the hymn to the Earth"
+    hi: "अथर्ववेद 12.1.12, पृथ्वी सूक्त से"
+  en: "The earth is my mother, and I am her child."
+  hi: "भूमि मेरी माता है और मैं पृथ्वी का पुत्र हूँ।"
+  words:
+    - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माता"}}
+    - {w: भूमिः, stem: BUmi, g: f, case: 1, num: 1, hint: {en: "the earth, the land", hi: "भूमि"}}
+    - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son, child", hi: "पुत्र"}}
+    - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+    - {w: पृथिव्याः, stem: pfTivI, g: f, case: 6, num: 1, hint: {en: "of the earth", hi: "पृथ्वी का"}}

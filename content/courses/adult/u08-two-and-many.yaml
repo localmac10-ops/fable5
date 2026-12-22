@@ -1,0 +1,670 @@
+unit: adult-u08
+course: adult
+section: 1
+order: 8
+title: {en: "Two and many", hi: "दो और अनेक"}
+goal:
+  en: "Talk about two people or things (the dual) and about many (the plural), with the matching verb."
+  hi: "दो (द्विवचन) और अनेक (बहुवचन) व्यक्तियों या वस्तुओं के बारे में सही क्रिया के साथ बोलें।"
+tip:
+  en: "Sanskrit counts in three: one (एकवचन), exactly two (द्विवचन, the dual) and three or more (बहुवचन). Nouns and verbs both change: बालकः पठति 'a boy reads', बालकौ पठतः 'two boys read', बालकाः पठन्ति 'the boys read'. Feminine: बालिका → बालिके → बालिकाः. Neuter: फलम् → फले → फलानि. Verbs: -ति (one), -तः (two), -न्ति (three or more), and अस्ति → स्तः → सन्ति. Two people joined with च 'and' take the dual: रामः सीता च पठतः. ते is 'they' (men, three or more) or 'those two' (women or things): the verb tells you which."
+  hi: "संस्कृत में तीन वचन हैं: एकवचन (एक), द्विवचन (ठीक दो) और बहुवचन (तीन या अधिक)। संज्ञा और क्रिया दोनों बदलती हैं: बालकः पठति 'एक लड़का पढ़ता है', बालकौ पठतः 'दो लड़के पढ़ते हैं', बालकाः पठन्ति 'लड़के पढ़ते हैं'। स्त्रीलिंग: बालिका → बालिके → बालिकाः। नपुंसक: फलम् → फले → फलानि। क्रिया: -ति (एक), -तः (दो), -न्ति (अनेक), और अस्ति → स्तः → सन्ति। च 'और' से जुड़े दो व्यक्ति द्विवचन लेते हैं: रामः सीता च पठतः। ते = 'वे' (तीन या अधिक पुरुष) या 'वे दोनों' (स्त्रियाँ या वस्तुएँ): क्रिया से पता चलता है।"
+items:
+  - id: adult-u08-001
+    type: picture_choice
+    picture: "👦👦"
+    sa: "बालकौ"
+    en: ["two boys", "the two boys"]
+    hi: ["दो लड़के", "दो बालक"]
+    words:
+      - {w: बालकौ, stem: bAlaka, g: m, case: 1, num: 2, hint: {en: "two boys", hi: "दो लड़के"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-002
+    type: picture_choice
+    picture: "👧👧👧"
+    sa: "बालिकाः"
+    en: ["girls", "the girls"]
+    hi: ["लड़कियाँ", "बालिकाएँ"]
+    words:
+      - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls (three or more)", hi: "लड़कियाँ (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-003
+    type: picture_choice
+    picture: "🍎🍌"
+    sa: "फले"
+    en: ["two fruits", "the two fruits"]
+    hi: ["दो फल"]
+    words:
+      - {w: फले, stem: Pala, g: n, case: 1, num: 2, hint: {en: "two fruits", hi: "दो फल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-004
+    type: picture_choice
+    picture: "🍎🍌🍊"
+    sa: "फलानि"
+    en: ["fruits", "the fruits"]
+    hi: ["फल", "कई फल"]
+    words:
+      - {w: फलानि, stem: Pala, g: n, case: 1, num: 3, hint: {en: "fruits (three or more)", hi: "फल (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-005
+    type: translate
+    sa: "बालकौ पठतः।"
+    en: ["The two boys read.", "Two boys read.", "The two boys are reading.", "Two boys are reading."]
+    hi: ["दो लड़के पढ़ते हैं।", "दोनों लड़के पढ़ते हैं।", "दो लड़के पढ़ रहे हैं।", "दोनों लड़के पढ़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: बालकौ, stem: bAlaka, g: m, case: 1, num: 2, hint: {en: "two boys", hi: "दो लड़के"}}
+      - {w: पठतः, dhatu: "01.0381", lakara: lat, person: 3, num: 2, hint: {en: "(two) read", hi: "(दो) पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-006
+    type: translate
+    sa: "बालकाः पठन्ति।"
+    en: ["The boys read.", "The boys are reading.", "Boys read.", "Boys are reading."]
+    hi: ["लड़के पढ़ते हैं।", "बालक पढ़ते हैं।", "लड़के पढ़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys (three or more)", hi: "लड़के (बहुवचन)"}}
+      - {w: पठन्ति, dhatu: "01.0381", lakara: lat, person: 3, num: 3, hint: {en: "(they) read", hi: "पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-007
+    type: translate
+    sa: "बालिके गच्छतः।"
+    en: ["The two girls go.", "Two girls go.", "The two girls are going.", "Two girls are going."]
+    hi: ["दो लड़कियाँ जाती हैं।", "दोनों लड़कियाँ जाती हैं।", "दो लड़कियाँ जा रही हैं।", "दोनों लड़कियाँ जा रही हैं।"]
+    word_order: free
+    words:
+      - {w: बालिके, stem: bAlikA, g: f, case: 1, num: 2, hint: {en: "two girls", hi: "दो लड़कियाँ"}}
+      - {w: गच्छतः, dhatu: "01.1137", lakara: lat, person: 3, num: 2, hint: {en: "(two) go", hi: "(दो) जाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-008
+    type: translate
+    sa: "बालिकाः गच्छन्ति।"
+    en: ["The girls go.", "The girls are going.", "Girls go."]
+    hi: ["लड़कियाँ जाती हैं।", "लड़कियाँ जा रही हैं।", "बालिकाएँ जाती हैं।"]
+    word_order: free
+    words:
+      - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls (three or more)", hi: "लड़कियाँ (बहुवचन)"}}
+      - {w: गच्छन्ति, dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) go", hi: "जाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-009
+    type: translate
+    sa: "रामः सीता च पठतः।"
+    en: ["Rāma and Sītā read.", "Rama and Sita read.", "Rama and Sita are reading.", "Rama and Sita study."]
+    hi: ["राम और सीता पढ़ते हैं।", "राम और सीता पढ़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma", hi: "राम"}}
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā", hi: "सीता"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: पठतः, dhatu: "01.0381", lakara: lat, person: 3, num: 2, hint: {en: "(two) read", hi: "(दो) पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-010
+    type: translate
+    sa: "रविः गीता च गच्छतः।"
+    en: ["Ravi and Gītā go.", "Ravi and Gita go.", "Ravi and Gita are going."]
+    hi: ["रवि और गीता जाते हैं।", "रवि और गीता जा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: गीता, stem: gItA, g: f, case: 1, num: 1, hint: {en: "Gītā (a name)", hi: "गीता"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: गच्छतः, dhatu: "01.1137", lakara: lat, person: 3, num: 2, hint: {en: "(two) go", hi: "(दो) जाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-011
+    type: translate
+    sa: "उषा लता च हसतः।"
+    en: ["Uṣā and Latā laugh.", "Usha and Lata laugh.", "Usha and Lata are laughing."]
+    hi: ["उषा और लता हँसती हैं।", "उषा और लता हँस रही हैं।"]
+    word_order: free
+    words:
+      - {w: उषा, stem: uzA, g: f, case: 1, num: 1, hint: {en: "Uṣā (a name)", hi: "उषा"}}
+      - {w: लता, stem: latA, g: f, case: 1, num: 1, hint: {en: "Latā (a name)", hi: "लता"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: हसतः, dhatu: "01.0822", lakara: lat, person: 3, num: 2, hint: {en: "(two) laugh", hi: "(दो) हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-012
+    type: translate
+    sa: "माता पिता च गृहे स्तः।"
+    en: ["Mother and father are at home.", "Mom and Dad are at home.", "Mother and father are in the house.", "The mother and the father are at home."]
+    hi: ["माता और पिता घर पर हैं।", "माँ और पिताजी घर पर हैं।", "माता-पिता घर पर हैं।", "माता और पिता घर में हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माता, माँ"}}
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home (place)", hi: "घर पर (स्थान)"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-013
+    type: translate
+    sa: "तौ धावतः।"
+    en: ["The two of them run.", "Those two run.", "They both run.", "The two of them are running.", "They both are running."]
+    hi: ["वे दोनों दौड़ते हैं।", "वे दोनों दौड़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: तौ, stem: tad, g: m, case: 1, num: 2, hint: {en: "they two, those two (masc.)", hi: "वे दोनों (पुं.)"}}
+      - {w: धावतः, dhatu: "01.0685", lakara: lat, person: 3, num: 2, hint: {en: "(two) run", hi: "(दो) दौड़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-014
+    type: translate
+    sa: "ते क्रीडन्ति।"
+    en: ["They play.", "They are playing."]
+    hi: ["वे खेलते हैं।", "वे खेल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+      - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-015
+    type: translate
+    sa: "ताः हसन्ति।"
+    en: ["They laugh.", "They are laughing."]
+    hi: ["वे हँसती हैं।", "वे हँस रही हैं।"]
+    word_order: free
+    words:
+      - {w: ताः, stem: tad, g: f, case: 1, num: 3, hint: {en: "they (fem., three or more)", hi: "वे (स्त्री., बहुवचन)"}}
+      - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-016
+    type: translate
+    sa: "ते वदतः।"
+    en: ["The two of them talk.", "Those two talk.", "They both speak.", "The two of them are talking."]
+    hi: ["वे दोनों बात करती हैं।", "वे दोनों बोलती हैं।", "वे दोनों बात कर रही हैं।"]
+    word_order: free
+    words:
+      - {w: ते, stem: tad, g: f, case: 1, num: 2, hint: {en: "they two, those two (fem.)", hi: "वे दोनों (स्त्री.)"}}
+      - {w: वदतः, dhatu: "01.1164", lakara: lat, person: 3, num: 2, hint: {en: "(two) speak, talk", hi: "(दो) बोलती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-017
+    type: translate
+    sa: "छात्राः लिखन्ति।"
+    en: ["The students write.", "The students are writing.", "Students write."]
+    hi: ["छात्र लिखते हैं।", "छात्र लिख रहे हैं।"]
+    word_order: free
+    words:
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: लिखन्ति, dhatu: "06.0092", lakara: lat, person: 3, num: 3, hint: {en: "(they) write", hi: "लिखते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-018
+    type: translate
+    sa: "छात्रौ विद्यालयं गच्छतः।"
+    en: ["The two students go to school.", "Two students go to school.", "The two students are going to school."]
+    hi: ["दो छात्र विद्यालय जाते हैं।", "दोनों छात्र विद्यालय जाते हैं।", "दो छात्र स्कूल जाते हैं।", "दो छात्र विद्यालय जा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: छात्रौ, stem: CAtra, g: m, case: 1, num: 2, hint: {en: "two students", hi: "दो छात्र"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "(to) school (goal)", hi: "विद्यालय (को)"}}
+      - {w: गच्छतः, dhatu: "01.1137", lakara: lat, person: 3, num: 2, hint: {en: "(two) go", hi: "(दो) जाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-019
+    type: translate
+    sa: "द्वौ बालकौ खादतः।"
+    en: ["Two boys eat.", "Two boys are eating.", "The two boys are eating."]
+    hi: ["दो लड़के खाते हैं।", "दो लड़के खा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: द्वौ, stem: dvi, g: m, case: 1, num: 2, hint: {en: "two (masc.)", hi: "दो (पुं.)"}}
+      - {w: बालकौ, stem: bAlaka, g: m, case: 1, num: 2, hint: {en: "two boys", hi: "दो लड़के"}}
+      - {w: खादतः, dhatu: "01.0051", lakara: lat, person: 3, num: 2, hint: {en: "(two) eat", hi: "(दो) खाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-020
+    type: translate
+    sa: "द्वे बालिके नृत्यतः।"
+    en: ["Two girls dance.", "Two girls are dancing.", "The two girls are dancing."]
+    hi: ["दो लड़कियाँ नाचती हैं।", "दो लड़कियाँ नाच रही हैं।", "दो लड़कियाँ नृत्य करती हैं।"]
+    word_order: free
+    words:
+      - {w: द्वे, stem: dvi, g: f, case: 1, num: 2, hint: {en: "two (fem.)", hi: "दो (स्त्री.)"}}
+      - {w: बालिके, stem: bAlikA, g: f, case: 1, num: 2, hint: {en: "two girls", hi: "दो लड़कियाँ"}}
+      - {w: नृत्यतः, dhatu: "04.0010", lakara: lat, person: 3, num: 2, hint: {en: "(two) dance", hi: "(दो) नाचती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-021
+    type: translate
+    sa: "पञ्च बालकाः धावन्ति।"
+    en: ["Five boys run.", "Five boys are running."]
+    hi: ["पाँच लड़के दौड़ते हैं।", "पाँच लड़के दौड़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: पञ्च, stem: paYcan, g: m, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys (three or more)", hi: "लड़के (बहुवचन)"}}
+      - {w: धावन्ति, dhatu: "01.0685", lakara: lat, person: 3, num: 3, hint: {en: "(they) run", hi: "दौड़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-022
+    type: translate
+    sa: "सप्त बालिकाः क्रीडन्ति।"
+    en: ["Seven girls play.", "Seven girls are playing."]
+    hi: ["सात लड़कियाँ खेलती हैं।", "सात लड़कियाँ खेल रही हैं।"]
+    word_order: free
+    words:
+      - {w: सप्त, stem: saptan, g: f, case: 1, num: 3, hint: {en: "seven", hi: "सात"}}
+      - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls (three or more)", hi: "लड़कियाँ (बहुवचन)"}}
+      - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-023
+    type: translate
+    sa: "अत्र द्वे पुस्तके स्तः।"
+    en: ["There are two books here.", "Here are two books.", "Two books are here."]
+    hi: ["यहाँ दो पुस्तकें हैं।", "यहाँ दो किताबें हैं।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}
+      - {w: पुस्तके, stem: pustaka, g: n, case: 1, num: 2, hint: {en: "two books", hi: "दो पुस्तकें"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-024
+    type: translate
+    sa: "पुस्तकानि कुत्र सन्ति?"
+    en: ["Where are the books?"]
+    hi: ["पुस्तकें कहाँ हैं?", "किताबें कहाँ हैं?"]
+    word_order: free
+    words:
+      - {w: पुस्तकानि, stem: pustaka, g: n, case: 1, num: 3, hint: {en: "books (three or more)", hi: "पुस्तकें (बहुवचन)"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-025
+    type: translate
+    sa: "पुस्तकानि तत्र सन्ति।"
+    en: ["The books are there.", "The books are over there."]
+    hi: ["पुस्तकें वहाँ हैं।", "किताबें वहाँ हैं।"]
+    word_order: free
+    words:
+      - {w: पुस्तकानि, stem: pustaka, g: n, case: 1, num: 3, hint: {en: "books (three or more)", hi: "पुस्तकें (बहुवचन)"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-026
+    type: translate
+    sa: "उद्याने वृक्षाः सन्ति।"
+    en: ["There are trees in the garden.", "There are trees in the park.", "The trees are in the garden."]
+    hi: ["उद्यान में पेड़ हैं।", "बगीचे में पेड़ हैं।", "उद्यान में वृक्ष हैं।", "पार्क में पेड़ हैं।"]
+    word_order: free
+    words:
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-027
+    type: translate
+    sa: "उद्याने पुष्पाणि सन्ति।"
+    en: ["There are flowers in the garden.", "There are flowers in the park.", "The flowers are in the garden."]
+    hi: ["उद्यान में फूल हैं।", "बगीचे में फूल हैं।", "उद्यान में पुष्प हैं।"]
+    word_order: free
+    words:
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: पुष्पाणि, stem: puzpa, g: n, case: 1, num: 3, hint: {en: "flowers (three or more)", hi: "फूल (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-028
+    type: translate
+    sa: "खगौ वृक्षे स्तः।"
+    en: ["Two birds are in the tree.", "Two birds are on the tree.", "The two birds are in the tree."]
+    hi: ["दो पक्षी पेड़ पर हैं।", "दो चिड़ियाँ पेड़ पर हैं।", "दो पक्षी वृक्ष पर हैं।"]
+    word_order: free
+    words:
+      - {w: खगौ, stem: Kaga, g: m, case: 1, num: 2, hint: {en: "two birds", hi: "दो पक्षी"}}
+      - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-029
+    type: translate
+    sa: "गजाः वने सन्ति।"
+    en: ["The elephants are in the forest.", "There are elephants in the forest.", "Elephants are in the forest."]
+    hi: ["हाथी जंगल में हैं।", "जंगल में हाथी हैं।", "हाथी वन में हैं।"]
+    word_order: free
+    words:
+      - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-030
+    type: translate
+    sa: "मत्स्याः नद्यां सन्ति।"
+    en: ["The fish are in the river.", "There are fish in the river.", "Fish are in the river."]
+    hi: ["मछलियाँ नदी में हैं।", "नदी में मछलियाँ हैं।"]
+    word_order: free
+    words:
+      - {w: मत्स्याः, stem: matsya, g: m, case: 1, num: 3, hint: {en: "fish (three or more)", hi: "मछलियाँ (बहुवचन)"}}
+      - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-031
+    type: translate
+    sa: "के पठन्ति?"
+    en: ["Who is reading?", "Who reads?", "Who are reading?"]
+    hi: ["कौन-कौन पढ़ते हैं?", "कौन पढ़ रहे हैं?", "कौन पढ़ते हैं?"]
+    word_order: free
+    words:
+      - {w: के, stem: kim, g: m, case: 1, num: 3, hint: {en: "who? (three or more)", hi: "कौन? (बहुवचन)"}}
+      - {w: पठन्ति, dhatu: "01.0381", lakara: lat, person: 3, num: 3, hint: {en: "(they) read", hi: "पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-032
+    type: translate
+    sa: "बालकाः किं कुर्वन्ति?"
+    en: ["What are the boys doing?", "What do the boys do?"]
+    hi: ["लड़के क्या कर रहे हैं?", "लड़के क्या करते हैं?"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys (three or more)", hi: "लड़के (बहुवचन)"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: कुर्वन्ति, dhatu: "08.0010", lakara: lat, person: 3, num: 3, hint: {en: "(they) do", hi: "करते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-033
+    type: translate
+    sa: "छात्राः विद्यालये पठन्ति।"
+    en: ["The students study at school.", "The students study in the school.", "Students study at school.", "The students are studying at school."]
+    hi: ["छात्र विद्यालय में पढ़ते हैं।", "छात्र स्कूल में पढ़ते हैं।", "छात्र विद्यालय में पढ़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: विद्यालये, stem: vidyAlaya, g: m, case: 7, num: 1, hint: {en: "at school (place)", hi: "विद्यालय में (स्थान)"}}
+      - {w: पठन्ति, dhatu: "01.0381", lakara: lat, person: 3, num: 3, hint: {en: "(they) study, read", hi: "पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-034
+    type: translate
+    sa: "मित्राणि ग्रामे वसन्ति।"
+    en: ["The friends live in the village.", "The friends live in a village.", "Friends live in the village."]
+    hi: ["मित्र गाँव में रहते हैं।", "दोस्त गाँव में रहते हैं।"]
+    word_order: free
+    words:
+      - {w: मित्राणि, stem: mitra, g: n, case: 1, num: 3, hint: {en: "friends (three or more)", hi: "मित्र (बहुवचन)"}}
+      - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+      - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-035
+    type: translate
+    sa: "वयं पठामः।"
+    en: ["We read.", "We are reading.", "We study.", "We are studying."]
+    hi: ["हम पढ़ते हैं।", "हम पढ़ रहे हैं।", "हम पढ़ती हैं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we (three or more)", hi: "हम (बहुवचन)"}}
+      - {w: पठामः, dhatu: "01.0381", lakara: lat, person: 1, num: 3, hint: {en: "(we) read, study", hi: "(हम) पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-036
+    type: translate
+    sa: "आवां गच्छावः।"
+    en: ["We two are going.", "We both go.", "The two of us go.", "The two of us are going.", "We both are going."]
+    hi: ["हम दोनों जाते हैं।", "हम दोनों जा रहे हैं।", "हम दोनों जाती हैं।", "हम दोनों जा रही हैं।"]
+    word_order: free
+    words:
+      - {w: आवाम्, stem: asmad, g: m, case: 1, num: 2, hint: {en: "we two", hi: "हम दोनों"}}
+      - {w: गच्छावः, dhatu: "01.1137", lakara: lat, person: 1, num: 2, hint: {en: "(we two) go", hi: "(हम दोनों) जाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-037
+    type: translate
+    sa: "अश्वौ धावतः।"
+    en: ["The two horses run.", "Two horses run.", "Two horses are running.", "The two horses are running."]
+    hi: ["दो घोड़े दौड़ते हैं।", "दोनों घोड़े दौड़ते हैं।", "दो घोड़े दौड़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: अश्वौ, stem: aSva, g: m, case: 1, num: 2, hint: {en: "two horses", hi: "दो घोड़े"}}
+      - {w: धावतः, dhatu: "01.0685", lakara: lat, person: 3, num: 2, hint: {en: "(two) run", hi: "(दो) दौड़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-038
+    type: translate
+    sa: "अत्र कति छात्राः सन्ति?"
+    en: ["How many students are here?", "How many students are there here?", "How many students are there?"]
+    hi: ["यहाँ कितने छात्र हैं?"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: कति, ind: true, hint: {en: "how many?", hi: "कितने?"}}
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u08-039
+    type: translate
+    sa: "अत्र दश छात्राः सन्ति।"
+    en: ["There are ten students here.", "Ten students are here.", "Here are ten students."]
+    hi: ["यहाँ दस छात्र हैं।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: दश, stem: daSan, g: m, case: 1, num: 3, hint: {en: "ten", hi: "दस"}}
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "In the forest of Kaziranga", hi: "काज़ीरंगा के वन में"}
+  lines:
+    - who: lata
+      sa: "स्वागतम्। वने गजाः सन्ति।"
+      en: "Welcome. There are elephants in the forest."
+      hi: "स्वागत है। वन में हाथी हैं।"
+      words:
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "अत्र कति गजाः सन्ति?"
+      en: "How many elephants are here?"
+      hi: "यहाँ कितने हाथी हैं?"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: कति, ind: true, hint: {en: "how many?", hi: "कितने?"}}
+        - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: lata
+      sa: "अत्र पञ्च गजाः सन्ति।"
+      en: "There are five elephants here."
+      hi: "यहाँ पाँच हाथी हैं।"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: पञ्च, stem: paYcan, g: m, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+        - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: ravi
+      sa: "ते किं कुर्वन्ति?"
+      en: "What are they doing?"
+      hi: "वे क्या कर रहे हैं?"
+      words:
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: कुर्वन्ति, dhatu: "08.0010", lakara: lat, person: 3, num: 3, hint: {en: "(they) do", hi: "करते हैं"}}
+    - who: lata
+      sa: "ते नद्यां क्रीडन्ति।"
+      en: "They are playing in the river."
+      hi: "वे नदी में खेल रहे हैं।"
+      words:
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+        - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलते हैं"}}
+    - who: mira
+      sa: "खगौ कुत्र स्तः?"
+      en: "Where are the two birds?"
+      hi: "दोनों पक्षी कहाँ हैं?"
+      words:
+        - {w: खगौ, stem: Kaga, g: m, case: 1, num: 2, hint: {en: "two birds", hi: "दो पक्षी"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    - who: lata
+      sa: "खगौ वृक्षे स्तः।"
+      en: "The two birds are in the tree."
+      hi: "दोनों पक्षी पेड़ पर हैं।"
+      words:
+        - {w: खगौ, stem: Kaga, g: m, case: 1, num: 2, hint: {en: "two birds", hi: "दो पक्षी"}}
+        - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+        - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    - who: shuka
+      sa: "मम मित्राणि वने वसन्ति।"
+      en: "My friends live in the forest."
+      hi: "मेरे मित्र वन में रहते हैं।"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: मित्राणि, stem: mitra, g: n, case: 1, num: 3, hint: {en: "friends (three or more)", hi: "मित्र (बहुवचन)"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    - who: mira
+      sa: "बालिकाः हसन्ति। ताः धावन्ति।"
+      en: "The girls are laughing. They are running."
+      hi: "लड़कियाँ हँस रही हैं। वे दौड़ रही हैं।"
+      words:
+        - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls (three or more)", hi: "लड़कियाँ (बहुवचन)"}}
+        - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+        - {w: ताः, stem: tad, g: f, case: 1, num: 3, hint: {en: "they (fem., three or more)", hi: "वे (स्त्री., बहुवचन)"}}
+        - {w: धावन्ति, dhatu: "01.0685", lakara: lat, person: 3, num: 3, hint: {en: "(they) run", hi: "दौड़ते हैं"}}
+    - who: lata
+      sa: "द्वौ बालकौ अपि धावतः।"
+      en: "Two boys are running too."
+      hi: "दो लड़के भी दौड़ रहे हैं।"
+      words:
+        - {w: द्वौ, stem: dvi, g: m, case: 1, num: 2, hint: {en: "two (masc.)", hi: "दो (पुं.)"}}
+        - {w: बालकौ, stem: bAlaka, g: m, case: 1, num: 2, hint: {en: "two boys", hi: "दो लड़के"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: धावतः, dhatu: "01.0685", lakara: lat, person: 3, num: 2, hint: {en: "(two) run", hi: "(दो) दौड़ते हैं"}}
+    - who: ravi
+      sa: "मीरा लता च गच्छतः। अहम् अपि गच्छामि।"
+      en: "Mīrā and Latā are going. I am going too."
+      hi: "मीरा और लता जा रही हैं। मैं भी जा रहा हूँ।"
+      words:
+        - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+        - {w: लता, stem: latA, g: f, case: 1, num: 1, hint: {en: "Latā (a name)", hi: "लता"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: गच्छतः, dhatu: "01.1137", lakara: lat, person: 3, num: 2, hint: {en: "(two) go", hi: "(दो) जाती हैं"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+  questions:
+    - q: {en: "How many elephants are there?", hi: "कितने हाथी हैं?"}
+      options: [{en: "Two", hi: "दो"}, {en: "Five", hi: "पाँच"}, {en: "Seven", hi: "सात"}]
+      answer: 1
+    - q: {en: "Where are the elephants playing?", hi: "हाथी कहाँ खेल रहे हैं?"}
+      options: [{en: "In the river", hi: "नदी में"}, {en: "In the garden", hi: "बगीचे में"}, {en: "In the village", hi: "गाँव में"}]
+      answer: 0
+    - q: {en: "Where are the two birds?", hi: "दोनों पक्षी कहाँ हैं?"}
+      options: [{en: "In the river", hi: "नदी में"}, {en: "At home", hi: "घर में"}, {en: "In the tree", hi: "पेड़ पर"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सर्वे भवन्तु सुखिनः।"
+  source:
+    en: "A traditional prayer for everyone. Nobody knows who first wrote it"
+    hi: "सबके लिए एक पारंपरिक प्रार्थना। इसे सबसे पहले किसने लिखा, ज्ञात नहीं"
+  en: "May all be happy."
+  hi: "सब सुखी हों।"
+  words:
+    - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "all (plural)", hi: "सब (बहुवचन)"}}
+    - {w: भवन्तु, dhatu: "01.0001", lakara: lot, person: 3, num: 3, hint: {en: "may (they) be", hi: "हों"}}
+    - {w: सुखिनः, stem: suKin, g: m, case: 1, num: 3, hint: {en: "happy (plural)", hi: "सुखी (बहुवचन)"}}

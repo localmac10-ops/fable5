@@ -1,0 +1,27 @@
+unit: akshara-u05
+course: akshara
+section: 1
+order: 5
+title: {en: "Dentals (the t-row)", hi: "तवर्ग (दन्त्य)"}
+goal:
+  en: "Read and say त थ द ध न, and tell dental from retroflex."
+  hi: "त थ द ध न पढ़ना-बोलना, और दन्त्य-मूर्धन्य का अंतर पहचानना।"
+tip:
+  en: "For this row the tongue tip touches the back of the upper teeth; for the ṭ-row it curls back. English t and d are neither. IAST th and dh are aspirated t and d, never the 'th' of 'thin' or 'this'."
+  hi: "इस वर्ग में जीभ की नोक ऊपर के दाँतों के पीछे लगती है; टवर्ग में जीभ उलटती है। अंग्रेज़ी t/d दोनों से अलग हैं, इसलिए त/ट और द/ड का अंतर साफ़ रखें।"
+items:
+  - {id: akshara-u05-001, type: letter, letter: त, iast: ta, en: "t: tongue tip on the back of the upper teeth (not English t); no puff", hi: "त — जीभ की नोक ऊपर के दाँतों पर; अल्पप्राण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-002, type: letter, letter: थ, iast: tha, en: "th: t with a puff of air, as in 'hothouse'; never the 'th' of 'thin'", hi: "थ — त के साथ साँस का झोंका (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-003, type: sound_contrast, pair: [त, थ], en: "plain t vs aspirated th", hi: "त (अल्पप्राण) और थ (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-004, type: letter, letter: द, iast: da, en: "d: tongue tip on the upper teeth; voiced, no puff", hi: "द — जीभ की नोक दाँतों पर; घोष, अल्पप्राण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-005, type: letter, letter: ध, iast: dha, en: "dh: d with a breathy puff, as in 'redhead'; never the 'th' of 'this'", hi: "ध — द के साथ साँस का झोंका (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-006, type: sound_contrast, pair: [द, ध], en: "plain d vs breathy dh", hi: "द (अल्पप्राण) और ध (महाप्राण)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-007, type: letter, letter: न, iast: na, en: "n: tongue tip on the upper teeth; through the nose", hi: "न — जीभ की नोक दाँतों पर, नाक से", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-008, type: sound_contrast, pair: [त, ट], en: "dental t (tongue on the teeth) vs retroflex ṭ (tongue curled back)", hi: "दन्त्य त (जीभ दाँतों पर) और मूर्धन्य ट (जीभ उलटकर)", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-009, type: sound_contrast, pair: [द, ड], en: "dental d vs retroflex ḍ", hi: "दन्त्य द और मूर्धन्य ड", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-010, type: sound_contrast, pair: [न, ण], en: "dental n vs retroflex ṇ", hi: "दन्त्य न और मूर्धन्य ण", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-011, type: syllable, parts: ["अ", "थ"], sa: अथ, iast: atha, en: "a + tha = atha ('now', 'then'): a whole word", hi: "अ + थ = अथ (अब, तब) — पूरा शब्द; 'अथ्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-012, type: syllable, parts: ["ग", "ग", "न"], sa: गगन, iast: gagana, en: "ga + ga + na = gagana ('sky'): three syllables, not 'gagan'", hi: "ग + ग + न = गगन — तीन अक्षर; 'गगन्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-013, type: picture_choice, picture: "🍚", sa: "ओदनः", en: ["rice", "cooked rice"], hi: ["चावल", "भात"], words: [{w: ओदनः, stem: odana, g: m, case: 1, num: 1, hint: {en: "rice (cooked)", hi: "चावल, भात"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-014, type: picture_choice, picture: "🏖️", sa: "तटः", en: ["shore", "bank", "riverbank"], hi: ["किनारा", "तट"], words: [{w: तटः, stem: tawa, g: m, case: 1, num: 1, hint: {en: "shore, bank", hi: "किनारा"}}], source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u05-015, type: picture_choice, picture: "💅", sa: "नखः", en: ["nail", "fingernail"], hi: ["नाखून", "नख"], words: [{w: नखः, stem: naKa, g: m, case: 1, num: 1, hint: {en: "nail (of a finger)", hi: "नाखून"}}], source: drafted, status: draft, reviewers: []}
