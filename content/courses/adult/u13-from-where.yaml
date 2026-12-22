@@ -1,0 +1,713 @@
+unit: adult-u13
+course: adult
+section: 2
+order: 3
+title: {en: "From where?", hi: "कहाँ से?"}
+goal:
+  en: "Say where someone is coming from, and find your way: left, right, near, far."
+  hi: "बताएँ कि कोई कहाँ से आ रहा है, और रास्ता समझें: बाएँ, दाएँ, पास, दूर।"
+tip:
+  en: "For 'from', change the ending of the place: गृहम् becomes गृहात् 'from home', ग्रामः becomes ग्रामात् 'from the village', and नदी becomes नद्याः 'from the river'. The same form goes with पूर्वम् 'before' and अनन्तरम् 'after': भोजनात् पूर्वम् 'before the meal'. Put आ in front of 'go' and it turns around: गच्छति 'goes', आगच्छति 'comes'."
+  hi: "'से' (किसी जगह से) के लिए जगह का रूप बदलता है: गृहम् से गृहात् 'घर से', ग्रामः से ग्रामात् 'गाँव से', और नदी से नद्याः 'नदी से'। पूर्वम् 'पहले' और अनन्तरम् 'बाद' के साथ भी यही रूप आता है: भोजनात् पूर्वम् 'भोजन से पहले'। 'जाना' के आगे आ लगाने से अर्थ पलट जाता है: गच्छति 'जाता है', आगच्छति 'आता है'।"
+items:
+  - id: adult-u13-001
+    type: picture_choice
+    picture: "🛣️"
+    sa: "मार्गः"
+    en: ["a road", "the road", "road", "a way", "the way", "way"]
+    hi: ["रास्ता", "सड़क", "मार्ग"]
+    words:
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-002
+    type: picture_choice
+    picture: "🌉"
+    sa: "सेतुः"
+    en: ["a bridge", "the bridge", "bridge"]
+    hi: ["पुल", "सेतु"]
+    words:
+      - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-003
+    type: picture_choice
+    picture: "🐈"
+    sa: "मार्जारः"
+    en: ["a cat", "the cat", "cat"]
+    hi: ["बिल्ली", "बिल्ला"]
+    words:
+      - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-004
+    type: translate
+    sa: "एतत् रेलस्थानकम् अस्ति।"
+    en: ["This is the railway station.", "This is the train station.", "This is a railway station.", "This is a train station."]
+    hi: ["यह रेलवे स्टेशन है।", "यह स्टेशन है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: रेलस्थानकम्, stem: relasTAnaka, g: n, case: 1, num: 1, hint: {en: "railway station", hi: "रेलवे स्टेशन"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-005
+    type: translate
+    sa: "रविः गृहात् आगच्छति।"
+    en: ["Ravi comes from home.", "Ravi comes from the house.", "Ravi is coming from home.", "Ravi is coming from the house."]
+    hi: ["रवि घर से आता है।", "रवि घर से आ रहा है।"]
+    word_order: free
+    words:
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: गृहात्, stem: gfha, g: n, case: 5, num: 1, hint: {en: "from home, from the house", hi: "घर से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-006
+    type: translate
+    sa: "सः कुतः आगच्छति?"
+    en: ["Where is he coming from?", "Where does he come from?"]
+    hi: ["वह कहाँ से आता है?", "वह कहाँ से आ रहा है?"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कुतः, ind: true, hint: {en: "from where?", hi: "कहाँ से?"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-007
+    type: translate
+    sa: "सः ग्रामात् आगच्छति।"
+    en: ["He comes from the village.", "He comes from a village.", "He is coming from the village.", "He is coming from a village."]
+    hi: ["वह गाँव से आता है।", "वह गाँव से आ रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: ग्रामात्, stem: grAma, g: m, case: 5, num: 1, hint: {en: "from the village", hi: "गाँव से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-008
+    type: translate
+    sa: "त्वं कुतः आगच्छसि?"
+    en: ["Where are you coming from?", "Where do you come from?"]
+    hi: ["तुम कहाँ से आते हो?", "तुम कहाँ से आती हो?", "तुम कहाँ से आ रहे हो?", "तुम कहाँ से आ रही हो?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: कुतः, ind: true, hint: {en: "from where?", hi: "कहाँ से?"}}
+      - {w: आगच्छसि, pre: [AN], dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) come", hi: "आते हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-009
+    type: translate
+    sa: "अहं नगरात् आगच्छामि।"
+    en: ["I come from the city.", "I am coming from the city."]
+    hi: ["मैं शहर से आता हूँ।", "मैं शहर से आती हूँ।", "मैं शहर से आ रहा हूँ।", "मैं शहर से आ रही हूँ।", "मैं नगर से आता हूँ।", "मैं नगर से आती हूँ।", "मैं नगर से आ रहा हूँ।", "मैं नगर से आ रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: नगरात्, stem: nagara, g: n, case: 5, num: 1, hint: {en: "from the city", hi: "शहर से"}}
+      - {w: आगच्छामि, pre: [AN], dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) come", hi: "आता/आती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-010
+    type: translate
+    sa: "छात्राः विद्यालयात् आगच्छन्ति।"
+    en: ["The students come from school.", "The students are coming from school.", "Students come from school.", "Students are coming from school."]
+    hi: ["छात्र विद्यालय से आते हैं।", "छात्र विद्यालय से आ रहे हैं।", "छात्र स्कूल से आते हैं।", "छात्र स्कूल से आ रहे हैं।", "विद्यार्थी विद्यालय से आते हैं।", "विद्यार्थी विद्यालय से आ रहे हैं।", "विद्यार्थी स्कूल से आते हैं।", "विद्यार्थी स्कूल से आ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: विद्यालयात्, stem: vidyAlaya, g: m, case: 5, num: 1, hint: {en: "from school", hi: "विद्यालय से"}}
+      - {w: आगच्छन्ति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) come", hi: "आते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-011
+    type: translate
+    sa: "माता आपणात् आगच्छति।"
+    en: ["Mother comes from the shop.", "Mother is coming from the shop."]
+    hi: ["माँ दुकान से आती है।", "माँ दुकान से आ रही है।", "माँ दुकान से आती हैं।", "माँ दुकान से आ रही हैं।", "माता दुकान से आती है।", "माता दुकान से आ रही है।", "माता दुकान से आती हैं।", "माता दुकान से आ रही हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: आपणात्, stem: ApaRa, g: m, case: 5, num: 1, hint: {en: "from the shop", hi: "दुकान से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-012
+    type: translate
+    sa: "पिता कार्यालयात् आगच्छति।"
+    en: ["Father comes from the office.", "Father is coming from the office."]
+    hi: ["पिता कार्यालय से आते हैं।", "पिता कार्यालय से आ रहे हैं।", "पिता कार्यालय से आता है।", "पिता दफ़्तर से आते हैं।", "पिता दफ़्तर से आ रहे हैं।", "पिता दफ़्तर से आता है।", "पिता जी कार्यालय से आते हैं।", "पिता जी कार्यालय से आ रहे हैं।", "पिता जी कार्यालय से आता है।", "पिता जी दफ़्तर से आते हैं।", "पिता जी दफ़्तर से आ रहे हैं।", "पिता जी दफ़्तर से आता है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: कार्यालयात्, stem: kAryAlaya, g: m, case: 5, num: 1, hint: {en: "from the office", hi: "कार्यालय से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-013
+    type: translate
+    sa: "फलं वृक्षात् पतति।"
+    en: ["The fruit falls from the tree.", "The fruit is falling from the tree.", "A fruit falls from the tree.", "A fruit is falling from the tree."]
+    hi: ["फल पेड़ से गिरता है।", "फल पेड़ से गिर रहा है।", "फल वृक्ष से गिरता है।", "फल वृक्ष से गिर रहा है।"]
+    word_order: free
+    words:
+      - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+      - {w: वृक्षात्, stem: vfkza, g: m, case: 5, num: 1, hint: {en: "from the tree", hi: "पेड़ से"}}
+      - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls", hi: "गिरता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-014
+    type: translate
+    sa: "पर्णं वृक्षात् पतति।"
+    en: ["The leaf falls from the tree.", "The leaf is falling from the tree.", "A leaf falls from the tree.", "A leaf is falling from the tree."]
+    hi: ["पत्ता पेड़ से गिरता है।", "पत्ता पेड़ से गिर रहा है।", "पत्ता वृक्ष से गिरता है।", "पत्ता वृक्ष से गिर रहा है।", "पर्ण पेड़ से गिरता है।", "पर्ण पेड़ से गिर रहा है।", "पर्ण वृक्ष से गिरता है।", "पर्ण वृक्ष से गिर रहा है।"]
+    word_order: free
+    words:
+      - {w: पर्णम्, stem: parRa, g: n, case: 1, num: 1, hint: {en: "leaf", hi: "पत्ता"}}
+      - {w: वृक्षात्, stem: vfkza, g: m, case: 5, num: 1, hint: {en: "from the tree", hi: "पेड़ से"}}
+      - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls", hi: "गिरता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-015
+    type: translate
+    sa: "खगः वनात् आगच्छति।"
+    en: ["The bird comes from the forest.", "The bird is coming from the forest.", "A bird comes from the forest.", "A bird is coming from the forest."]
+    hi: ["पक्षी वन से आता है।", "पक्षी वन से आ रहा है।", "पक्षी वन से आती है।", "पक्षी वन से आ रही है।", "पक्षी जंगल से आता है।", "पक्षी जंगल से आ रहा है।", "पक्षी जंगल से आती है।", "पक्षी जंगल से आ रही है।", "चिड़िया वन से आता है।", "चिड़िया वन से आ रहा है।", "चिड़िया वन से आती है।", "चिड़िया वन से आ रही है।", "चिड़िया जंगल से आता है।", "चिड़िया जंगल से आ रहा है।", "चिड़िया जंगल से आती है।", "चिड़िया जंगल से आ रही है।"]
+    word_order: free
+    words:
+      - {w: खगः, stem: Kaga, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+      - {w: वनात्, stem: vana, g: n, case: 5, num: 1, hint: {en: "from the forest", hi: "वन से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-016
+    type: translate
+    sa: "सीता नद्याः जलम् आनयति।"
+    en: ["Sītā brings water from the river.", "Sītā is bringing water from the river."]
+    hi: ["सीता नदी से पानी लाती है।", "सीता नदी से पानी ला रही है।", "सीता नदी से जल लाती है।", "सीता नदी से जल ला रही है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: नद्याः, stem: nadI, g: f, case: 5, num: 1, hint: {en: "from the river", hi: "नदी से"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: आनयति, pre: [AN], dhatu: "01.1049", lakara: lat, person: 3, num: 1, hint: {en: "brings", hi: "लाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-017
+    type: translate
+    sa: "अहम् आपणात् फलानि आनयामि।"
+    en: ["I bring fruits from the shop.", "I bring fruit from the shop.", "I am bringing fruits from the shop.", "I am bringing fruit from the shop."]
+    hi: ["मैं दुकान से फल लाता हूँ।", "मैं दुकान से फल लाती हूँ।", "मैं दुकान से फल ला रहा हूँ।", "मैं दुकान से फल ला रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: आपणात्, stem: ApaRa, g: m, case: 5, num: 1, hint: {en: "from the shop", hi: "दुकान से"}}
+      - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+      - {w: आनयामि, pre: [AN], dhatu: "01.1049", lakara: lat, person: 1, num: 1, hint: {en: "(I) bring", hi: "लाता/लाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-018
+    type: translate
+    sa: "माता पाकशालायाः भोजनम् आनयति।"
+    en: ["Mother brings food from the kitchen.", "Mother brings the food from the kitchen.", "Mother is bringing food from the kitchen.", "Mother is bringing the food from the kitchen."]
+    hi: ["माँ रसोई से भोजन लाती है।", "माँ रसोई से भोजन ला रही है।", "माँ रसोई से भोजन लाती हैं।", "माँ रसोई से खाना लाती है।", "माँ रसोई से खाना ला रही है।", "माँ रसोई से खाना लाती हैं।", "माता रसोई से भोजन लाती है।", "माता रसोई से भोजन ला रही है।", "माता रसोई से भोजन लाती हैं।", "माता रसोई से खाना लाती है।", "माता रसोई से खाना ला रही है।", "माता रसोई से खाना लाती हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: पाकशालायाः, stem: pAkaSAlA, g: f, case: 5, num: 1, hint: {en: "from the kitchen", hi: "रसोई से"}}
+      - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+      - {w: आनयति, pre: [AN], dhatu: "01.1049", lakara: lat, person: 3, num: 1, hint: {en: "brings", hi: "लाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-019
+    type: translate
+    sa: "सः गृहात् निर्गच्छति।"
+    en: ["He leaves home.", "He leaves the house.", "He is leaving home.", "He is leaving the house.", "He goes out of the house.", "He is going out of the house."]
+    hi: ["वह घर से निकलता है।", "वह घर से निकल रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गृहात्, stem: gfha, g: n, case: 5, num: 1, hint: {en: "from home, from the house", hi: "घर से"}}
+      - {w: निर्गच्छति, pre: [nis], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "leaves, goes out", hi: "निकलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-020
+    type: translate
+    sa: "अहं प्रातः गृहात् निर्गच्छामि।"
+    en: ["I leave home in the morning.", "I leave the house in the morning.", "In the morning I leave home.", "In the morning I leave the house."]
+    hi: ["मैं सुबह घर से निकलता हूँ।", "मैं सुबह घर से निकलती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह"}}
+      - {w: गृहात्, stem: gfha, g: n, case: 5, num: 1, hint: {en: "from home, from the house", hi: "घर से"}}
+      - {w: निर्गच्छामि, pre: [nis], dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) leave, go out", hi: "निकलता/निकलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-021
+    type: translate
+    sa: "बालकाः उद्यानात् आगच्छन्ति।"
+    en: ["The boys come from the garden.", "The boys come from the park.", "The boys are coming from the garden.", "The boys are coming from the park."]
+    hi: ["लड़के बगीचे से आते हैं।", "लड़के बगीचे से आ रहे हैं।", "लड़के उद्यान से आते हैं।", "लड़के उद्यान से आ रहे हैं।", "लड़के बाग से आते हैं।", "लड़के बाग से आ रहे हैं।", "बालक बगीचे से आते हैं।", "बालक बगीचे से आ रहे हैं।", "बालक उद्यान से आते हैं।", "बालक उद्यान से आ रहे हैं।", "बालक बाग से आते हैं।", "बालक बाग से आ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: उद्यानात्, stem: udyAna, g: n, case: 5, num: 1, hint: {en: "from the garden", hi: "बगीचे से"}}
+      - {w: आगच्छन्ति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) come", hi: "आते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-022
+    type: translate
+    sa: "विद्यालयः गृहात् दूरे अस्ति।"
+    en: ["The school is far from home.", "The school is far from the house."]
+    hi: ["विद्यालय घर से दूर है।", "स्कूल घर से दूर है।"]
+    word_order: free
+    words:
+      - {w: विद्यालयः, stem: vidyAlaya, g: m, case: 1, num: 1, hint: {en: "school", hi: "विद्यालय"}}
+      - {w: गृहात्, stem: gfha, g: n, case: 5, num: 1, hint: {en: "from home, from the house", hi: "घर से"}}
+      - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-023
+    type: translate
+    sa: "रेलस्थानकं नगरात् दूरे अस्ति।"
+    en: ["The railway station is far from the city.", "The train station is far from the city."]
+    hi: ["रेलवे स्टेशन शहर से दूर है।", "रेलवे स्टेशन नगर से दूर है।", "स्टेशन शहर से दूर है।", "स्टेशन नगर से दूर है।"]
+    word_order: free
+    words:
+      - {w: रेलस्थानकम्, stem: relasTAnaka, g: n, case: 1, num: 1, hint: {en: "railway station", hi: "रेलवे स्टेशन"}}
+      - {w: नगरात्, stem: nagara, g: n, case: 5, num: 1, hint: {en: "from the city", hi: "शहर से"}}
+      - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-024
+    type: translate
+    sa: "आपणः गृहस्य समीपे अस्ति।"
+    en: ["The shop is near the house.", "The shop is near home."]
+    hi: ["दुकान घर के पास है।", "दुकान घर के समीप है।"]
+    word_order: free
+    words:
+      - {w: आपणः, stem: ApaRa, g: m, case: 1, num: 1, hint: {en: "shop, market", hi: "दुकान, बाज़ार"}}
+      - {w: गृहस्य, stem: gfha, g: n, case: 6, num: 1, hint: {en: "of the house", hi: "घर का"}}
+      - {w: समीपे, stem: samIpa, g: n, case: 7, num: 1, hint: {en: "near", hi: "पास"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-025
+    type: translate
+    sa: "विद्यालयस्य पुरतः वृक्षः अस्ति।"
+    en: ["There is a tree in front of the school.", "The tree is in front of the school."]
+    hi: ["विद्यालय के सामने पेड़ है।", "विद्यालय के सामने वृक्ष है।", "विद्यालय के आगे पेड़ है।", "विद्यालय के आगे वृक्ष है।", "स्कूल के सामने पेड़ है।", "स्कूल के सामने वृक्ष है।", "स्कूल के आगे पेड़ है।", "स्कूल के आगे वृक्ष है।", "विद्यालय के सामने एक पेड़ है।", "स्कूल के सामने एक पेड़ है।"]
+    word_order: free
+    words:
+      - {w: विद्यालयस्य, stem: vidyAlaya, g: m, case: 6, num: 1, hint: {en: "of the school", hi: "विद्यालय के"}}
+      - {w: पुरतः, ind: true, hint: {en: "in front, ahead", hi: "सामने, आगे"}}
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-026
+    type: translate
+    sa: "गृहस्य पृष्ठतः उद्यानम् अस्ति।"
+    en: ["There is a garden behind the house.", "There is a park behind the house.", "The garden is behind the house.", "The park is behind the house."]
+    hi: ["घर के पीछे बगीचा है।", "घर के पीछे उद्यान है।", "घर के पीछे बाग है।", "घर के पीछे एक बगीचा है।"]
+    word_order: free
+    words:
+      - {w: गृहस्य, stem: gfha, g: n, case: 6, num: 1, hint: {en: "of the house", hi: "घर का"}}
+      - {w: पृष्ठतः, ind: true, hint: {en: "behind", hi: "पीछे"}}
+      - {w: उद्यानम्, stem: udyAna, g: n, case: 1, num: 1, hint: {en: "garden, park", hi: "उद्यान, बगीचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-027
+    type: translate
+    sa: "मन्दिरं वामतः अस्ति।"
+    en: ["The temple is on the left.", "The temple is to the left."]
+    hi: ["मंदिर बाईं ओर है।", "मंदिर बाईं तरफ़ है।", "मंदिर बाएँ है।"]
+    word_order: free
+    words:
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+      - {w: वामतः, ind: true, hint: {en: "on the left", hi: "बाईं ओर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-028
+    type: translate
+    sa: "आपणः दक्षिणतः अस्ति।"
+    en: ["The shop is on the right.", "The shop is to the right."]
+    hi: ["दुकान दाईं ओर है।", "दुकान दाईं तरफ़ है।", "दुकान दाएँ है।"]
+    word_order: free
+    words:
+      - {w: आपणः, stem: ApaRa, g: m, case: 1, num: 1, hint: {en: "shop, market", hi: "दुकान, बाज़ार"}}
+      - {w: दक्षिणतः, ind: true, hint: {en: "on the right", hi: "दाईं ओर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-029
+    type: translate
+    sa: "सेतुः पुरतः अस्ति।"
+    en: ["The bridge is ahead.", "The bridge is in front."]
+    hi: ["पुल सामने है।", "पुल आगे है।", "सेतु सामने है।", "सेतु आगे है।"]
+    word_order: free
+    words:
+      - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+      - {w: पुरतः, ind: true, hint: {en: "in front, ahead", hi: "सामने, आगे"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-030
+    type: translate
+    sa: "आपणः मार्गस्य वामतः अस्ति।"
+    en: ["The shop is on the left of the road.", "The shop is to the left of the road."]
+    hi: ["दुकान रास्ते के बाईं ओर है।", "दुकान रास्ते के बाएँ है।", "दुकान सड़क के बाईं ओर है।", "दुकान सड़क के बाएँ है।", "दुकान रास्ते की बाईं ओर है।", "दुकान सड़क की बाईं ओर है।"]
+    word_order: free
+    words:
+      - {w: आपणः, stem: ApaRa, g: m, case: 1, num: 1, hint: {en: "shop, market", hi: "दुकान, बाज़ार"}}
+      - {w: मार्गस्य, stem: mArga, g: m, case: 6, num: 1, hint: {en: "of the road", hi: "रास्ते के"}}
+      - {w: वामतः, ind: true, hint: {en: "on the left", hi: "बाईं ओर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-031
+    type: translate
+    sa: "भोजनात् पूर्वम् अहं जलं पिबामि।"
+    en: ["Before the meal I drink water.", "I drink water before the meal.", "Before eating I drink water."]
+    hi: ["भोजन से पहले मैं पानी पीता हूँ।", "भोजन से पहले मैं पानी पीती हूँ।", "भोजन से पहले मैं जल पीता हूँ।", "भोजन से पहले मैं जल पीती हूँ।", "खाने से पहले मैं पानी पीता हूँ।", "खाने से पहले मैं पानी पीती हूँ।", "खाने से पहले मैं जल पीता हूँ।", "खाने से पहले मैं जल पीती हूँ।", "मैं भोजन से पहले पानी पीता हूँ।", "मैं भोजन से पहले पानी पीती हूँ।", "मैं भोजन से पहले जल पीता हूँ।", "मैं भोजन से पहले जल पीती हूँ।", "मैं खाने से पहले पानी पीता हूँ।", "मैं खाने से पहले पानी पीती हूँ।", "मैं खाने से पहले जल पीता हूँ।", "मैं खाने से पहले जल पीती हूँ।"]
+    word_order: free
+    words:
+      - {w: भोजनात्, stem: Bojana, g: n, case: 5, num: 1, hint: {en: "(before/after) the meal", hi: "भोजन से, भोजन के"}}
+      - {w: पूर्वम्, ind: true, hint: {en: "before (with a 'from' word)", hi: "पहले"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता/पीती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-032
+    type: translate
+    sa: "भोजनात् अनन्तरं सः स्वपिति।"
+    en: ["After the meal he sleeps.", "He sleeps after the meal.", "After eating he sleeps."]
+    hi: ["भोजन के बाद वह सोता है।", "भोजन के बाद वह सो जाता है।", "खाने के बाद वह सोता है।", "खाने के बाद वह सो जाता है।", "वह भोजन के बाद सोता है।", "वह भोजन के बाद सो जाता है।", "वह खाने के बाद सोता है।", "वह खाने के बाद सो जाता है।"]
+    word_order: free
+    words:
+      - {w: भोजनात्, stem: Bojana, g: n, case: 5, num: 1, hint: {en: "(before/after) the meal", hi: "भोजन से, भोजन के"}}
+      - {w: अनन्तरम्, ind: true, hint: {en: "after (with a 'from' word)", hi: "बाद"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps", hi: "सोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-033
+    type: translate
+    sa: "पठनात् अनन्तरम् अहं क्रीडामि।"
+    en: ["After studying I play.", "I play after studying.", "After reading I play."]
+    hi: ["पढ़ने के बाद मैं खेलता हूँ।", "पढ़ने के बाद मैं खेलती हूँ।", "मैं पढ़ने के बाद खेलता हूँ।", "मैं पढ़ने के बाद खेलती हूँ।"]
+    word_order: free
+    words:
+      - {w: पठनात्, stem: paWana, g: n, case: 5, num: 1, hint: {en: "(before/after) studying", hi: "पढ़ने से, पढ़ने के"}}
+      - {w: अनन्तरम्, ind: true, hint: {en: "after (with a 'from' word)", hi: "बाद"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: क्रीडामि, dhatu: "01.0405", lakara: lat, person: 1, num: 1, hint: {en: "(I) play", hi: "खेलता/खेलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-034
+    type: translate
+    sa: "मार्गः दीर्घः अस्ति।"
+    en: ["The road is long.", "The way is long."]
+    hi: ["रास्ता लंबा है।", "रास्ता लम्बा है।", "सड़क लंबी है।"]
+    word_order: free
+    words:
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+      - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-035
+    type: translate
+    sa: "अतिथिः आगच्छति।"
+    en: ["A guest is coming.", "A guest comes.", "The guest is coming.", "The guest comes."]
+    hi: ["अतिथि आ रहा है।", "अतिथि आता है।", "अतिथि आ रहे हैं।", "मेहमान आ रहा है।", "मेहमान आता है।", "मेहमान आ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: अतिथिः, stem: atiTi, g: m, case: 1, num: 1, hint: {en: "guest", hi: "अतिथि, मेहमान"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-036
+    type: translate
+    sa: "अतिथिः रेलस्थानकात् आगच्छति।"
+    en: ["A guest is coming from the railway station.", "A guest is coming from the train station.", "A guest comes from the railway station.", "A guest comes from the train station.", "The guest is coming from the railway station.", "The guest is coming from the train station.", "The guest comes from the railway station.", "The guest comes from the train station."]
+    hi: ["अतिथि रेलवे स्टेशन से आ रहा है।", "अतिथि रेलवे स्टेशन से आता है।", "अतिथि रेलवे स्टेशन से आ रहे हैं।", "अतिथि स्टेशन से आ रहा है।", "अतिथि स्टेशन से आता है।", "अतिथि स्टेशन से आ रहे हैं।", "मेहमान रेलवे स्टेशन से आ रहा है।", "मेहमान रेलवे स्टेशन से आता है।", "मेहमान रेलवे स्टेशन से आ रहे हैं।", "मेहमान स्टेशन से आ रहा है।", "मेहमान स्टेशन से आता है।", "मेहमान स्टेशन से आ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: अतिथिः, stem: atiTi, g: m, case: 1, num: 1, hint: {en: "guest", hi: "अतिथि, मेहमान"}}
+      - {w: रेलस्थानकात्, stem: relasTAnaka, g: n, case: 5, num: 1, hint: {en: "from the railway station", hi: "रेलवे स्टेशन से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-037
+    type: translate
+    sa: "लोकयानं कुतः आगच्छति?"
+    en: ["Where is the bus coming from?", "Where does the bus come from?"]
+    hi: ["बस कहाँ से आती है?", "बस कहाँ से आ रही है?"]
+    word_order: free
+    words:
+      - {w: लोकयानम्, stem: lokayAna, g: n, case: 1, num: 1, hint: {en: "bus", hi: "बस"}}
+      - {w: कुतः, ind: true, hint: {en: "from where?", hi: "कहाँ से?"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-038
+    type: translate
+    sa: "लोकयानं ग्रामात् आगच्छति।"
+    en: ["The bus comes from the village.", "The bus is coming from the village."]
+    hi: ["बस गाँव से आती है।", "बस गाँव से आ रही है।"]
+    word_order: free
+    words:
+      - {w: लोकयानम्, stem: lokayAna, g: n, case: 1, num: 1, hint: {en: "bus", hi: "बस"}}
+      - {w: ग्रामात्, stem: grAma, g: m, case: 5, num: 1, hint: {en: "from the village", hi: "गाँव से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-039
+    type: translate
+    sa: "मार्जारः गृहस्य पृष्ठतः अस्ति।"
+    en: ["The cat is behind the house."]
+    hi: ["बिल्ली घर के पीछे है।"]
+    word_order: free
+    words:
+      - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+      - {w: गृहस्य, stem: gfha, g: n, case: 6, num: 1, hint: {en: "of the house", hi: "घर का"}}
+      - {w: पृष्ठतः, ind: true, hint: {en: "behind", hi: "पीछे"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u13-040
+    type: translate
+    sa: "श्वः अतिथिः आगमिष्यति।"
+    en: ["A guest will come tomorrow.", "The guest will come tomorrow.", "Tomorrow a guest will come.", "Tomorrow the guest will come."]
+    hi: ["कल अतिथि आएगा।", "कल अतिथि आएँगे।", "कल मेहमान आएगा।", "कल मेहमान आएँगे।"]
+    word_order: free
+    words:
+      - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+      - {w: अतिथिः, stem: atiTi, g: m, case: 1, num: 1, hint: {en: "guest", hi: "अतिथि, मेहमान"}}
+      - {w: आगमिष्यति, exception: agamishyati-u10, hint: {en: "will come (आ + गम्)", hi: "आएगा (आ + गम्)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Which way to the station?", hi: "स्टेशन किधर है?"}
+  lines:
+    - who: kabira
+      sa: "भवान् कुतः आगच्छति?"
+      en: "Where are you coming from?"
+      hi: "आप कहाँ से आ रहे हैं?"
+      words:
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: कुतः, ind: true, hint: {en: "from where?", hi: "कहाँ से?"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    - who: ravi
+      sa: "अहं ग्रामात् आगच्छामि। रेलस्थानकं कुत्र अस्ति?"
+      en: "I am coming from the village. Where is the station?"
+      hi: "मैं गाँव से आ रहा हूँ। स्टेशन कहाँ है?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: ग्रामात्, stem: grAma, g: m, case: 5, num: 1, hint: {en: "from the village", hi: "गाँव से"}}
+        - {w: आगच्छामि, pre: [AN], dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) come", hi: "आता/आती हूँ"}}
+        - {w: रेलस्थानकम्, stem: relasTAnaka, g: n, case: 1, num: 1, hint: {en: "railway station", hi: "रेलवे स्टेशन"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "रेलस्थानकं सेतुः च पुरतः स्तः।"
+      en: "The station and the bridge are ahead."
+      hi: "स्टेशन और पुल सामने हैं।"
+      words:
+        - {w: रेलस्थानकम्, stem: relasTAnaka, g: n, case: 1, num: 1, hint: {en: "railway station", hi: "रेलवे स्टेशन"}}
+        - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: पुरतः, ind: true, hint: {en: "in front, ahead", hi: "सामने, आगे"}}
+        - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    - who: ravi
+      sa: "किं रेलस्थानकं दूरे अस्ति?"
+      en: "Is the station far?"
+      hi: "क्या स्टेशन दूर है?"
+      words:
+        - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+        - {w: रेलस्थानकम्, stem: relasTAnaka, g: n, case: 1, num: 1, hint: {en: "railway station", hi: "रेलवे स्टेशन"}}
+        - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "न। मार्गस्य वामतः मन्दिरम् अस्ति। रेलस्थानकं दक्षिणतः अस्ति।"
+      en: "No. There is a temple on the left of the road. The station is on the right."
+      hi: "नहीं। रास्ते के बाईं ओर मंदिर है। स्टेशन दाईं ओर है।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: मार्गस्य, stem: mArga, g: m, case: 6, num: 1, hint: {en: "of the road", hi: "रास्ते के"}}
+        - {w: वामतः, ind: true, hint: {en: "on the left", hi: "बाईं ओर"}}
+        - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: रेलस्थानकम्, stem: relasTAnaka, g: n, case: 1, num: 1, hint: {en: "railway station", hi: "रेलवे स्टेशन"}}
+        - {w: दक्षिणतः, ind: true, hint: {en: "on the right", hi: "दाईं ओर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "रेलस्थानकं वामतः अस्ति!"
+      en: "The station is on the left!"
+      hi: "स्टेशन बाईं ओर है!"
+      words:
+        - {w: रेलस्थानकम्, stem: relasTAnaka, g: n, case: 1, num: 1, hint: {en: "railway station", hi: "रेलवे स्टेशन"}}
+        - {w: वामतः, ind: true, hint: {en: "on the left", hi: "बाईं ओर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "न। त्वं न जानासि!"
+      en: "No. You don't know!"
+      hi: "नहीं। तुम नहीं जानते!"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: जानासि, dhatu: "09.0043", lakara: lat, person: 2, num: 1, hint: {en: "(you) know", hi: "जानते/जानती हो"}}
+    - who: ravi
+      sa: "धन्यवादः। अहं गच्छामि।"
+      en: "Thank you. I am going."
+      hi: "धन्यवाद। मैं जा रहा हूँ।"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    - who: shuka
+      sa: "न! भोजनात् पूर्वम् अहं न गमिष्यामि!"
+      en: "No! I will not go before the meal!"
+      hi: "नहीं! मैं भोजन से पहले नहीं जाऊँगा!"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: भोजनात्, stem: Bojana, g: n, case: 5, num: 1, hint: {en: "(before/after) the meal", hi: "भोजन से, भोजन के"}}
+        - {w: पूर्वम्, ind: true, hint: {en: "before (with a 'from' word)", hi: "पहले"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: गमिष्यामि, dhatu: "01.1137", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will go", hi: "जाऊँगा/जाऊँगी"}}
+    - who: kabira
+      sa: "अहं पाकशालायाः भोजनम् आनयामि।"
+      en: "I am bringing food from the kitchen."
+      hi: "मैं रसोई से भोजन ला रहा हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: पाकशालायाः, stem: pAkaSAlA, g: f, case: 5, num: 1, hint: {en: "from the kitchen", hi: "रसोई से"}}
+        - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+        - {w: आनयामि, pre: [AN], dhatu: "01.1049", lakara: lat, person: 1, num: 1, hint: {en: "(I) bring", hi: "लाता/लाती हूँ"}}
+    - who: shuka
+      sa: "भोजनात् अनन्तरम् अहं गमिष्यामि!"
+      en: "I will go after the meal!"
+      hi: "मैं भोजन के बाद जाऊँगा!"
+      words:
+        - {w: भोजनात्, stem: Bojana, g: n, case: 5, num: 1, hint: {en: "(before/after) the meal", hi: "भोजन से, भोजन के"}}
+        - {w: अनन्तरम्, ind: true, hint: {en: "after (with a 'from' word)", hi: "बाद"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गमिष्यामि, dhatu: "01.1137", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will go", hi: "जाऊँगा/जाऊँगी"}}
+  questions:
+    - q: {en: "Where is Ravi coming from?", hi: "रवि कहाँ से आ रहा है?"}
+      options: [{en: "The village", hi: "गाँव से"}, {en: "The city", hi: "शहर से"}, {en: "The temple", hi: "मंदिर से"}]
+      answer: 0
+    - q: {en: "Where is the station?", hi: "स्टेशन कहाँ है?"}
+      options: [{en: "On the left", hi: "बाईं ओर"}, {en: "On the right", hi: "दाईं ओर"}, {en: "Behind the temple", hi: "मंदिर के पीछे"}]
+      answer: 1
+    - q: {en: "When will Shuka go?", hi: "शुक कब जाएगा?"}
+      options: [{en: "Before the meal", hi: "भोजन से पहले"}, {en: "Tomorrow", hi: "कल"}, {en: "After the meal", hi: "भोजन के बाद"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "तमसः मा ज्योतिः गमय।"
+  source:
+    en: "Bṛhadāraṇyaka Upaniṣad 1.3.28"
+    hi: "बृहदारण्यक उपनिषद् 1.3.28"
+  en: "Lead me from darkness to light."
+  hi: "मुझे अँधेरे से उजाले की ओर ले चलो।"
+  words:
+    - {w: तमसः, stem: tamas, g: n, case: 5, num: 1, hint: {en: "from darkness", hi: "अँधेरे से"}}
+    - {w: मा, exception: ma-enclitic-u13, hint: {en: "me (short form of माम्)", hi: "मुझे (माम् का छोटा रूप)"}}
+    - {w: ज्योतिः, stem: jyotis, g: n, case: 2, num: 1, hint: {en: "to light", hi: "उजाले की ओर"}}
+    - {w: गमय, exception: gamaya-u13, hint: {en: "lead, make go", hi: "ले चलो"}}

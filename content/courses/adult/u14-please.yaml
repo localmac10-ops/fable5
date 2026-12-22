@@ -1,0 +1,682 @@
+unit: adult-u14
+course: adult
+section: 2
+order: 4
+title: {en: "Please…", hi: "कृपया…"}
+goal:
+  en: "Ask politely, invite people in, tell a friend what to do, and say 'don't'."
+  hi: "आदर से अनुरोध करें, किसी को बुलाएँ, मित्र को कुछ करने को कहें, और 'मत करो' कहें।"
+tip:
+  en: "To ask someone politely, use the form in -तु: उपविशतु 'please sit', पिबतु 'please drink'. To a friend or a child, use the short form: उपविश, पिब. Put मा in front for 'don't': मा धाव 'don't run'. कृपया means 'please'."
+  hi: "आदर से कहने के लिए -तु वाला रूप बोलें: उपविशतु 'बैठिए', पिबतु 'पीजिए'। मित्र या बच्चे से छोटा रूप: उपविश, पिब। 'मत' के लिए आगे मा लगाएँ: मा धाव 'मत दौड़ो'। कृपया का अर्थ हिंदी जैसा ही है।"
+items:
+  - id: adult-u14-001
+    type: picture_choice
+    picture: "🪟"
+    sa: "वातायनम्"
+    en: ["a window", "the window", "window"]
+    hi: ["खिड़की"]
+    words:
+      - {w: वातायनम्, stem: vAtAyana, g: n, case: 1, num: 1, hint: {en: "window", hi: "खिड़की"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-002
+    type: picture_choice
+    picture: "💰"
+    sa: "धनम्"
+    en: ["the money", "money", "wealth"]
+    hi: ["धन", "पैसा", "पैसे"]
+    words:
+      - {w: धनम्, stem: Dana, g: n, case: 1, num: 1, hint: {en: "money, wealth", hi: "धन, पैसा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-003
+    type: translate
+    sa: "कृपया उपविशतु।"
+    en: ["Please sit down.", "Please sit."]
+    hi: ["कृपया बैठिए।", "कृपया बैठें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: उपविशतु, pre: [upa], dhatu: "06.0160", lakara: lot, person: 3, num: 1, hint: {en: "please sit", hi: "बैठिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-004
+    type: translate
+    sa: "कृपया आगच्छतु।"
+    en: ["Please come."]
+    hi: ["कृपया आइए।", "कृपया आएँ।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: आगच्छतु, pre: [AN], dhatu: "01.1137", lakara: lot, person: 3, num: 1, hint: {en: "please come", hi: "आइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-005
+    type: translate
+    sa: "कृपया प्रविशतु।"
+    en: ["Please come in.", "Please enter."]
+    hi: ["कृपया अंदर आइए।", "कृपया प्रवेश कीजिए।", "कृपया अंदर आएँ।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: प्रविशतु, pre: [pra], dhatu: "06.0160", lakara: lot, person: 3, num: 1, hint: {en: "please come in", hi: "अंदर आइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-006
+    type: translate
+    sa: "अत्र उपविशतु।"
+    en: ["Sit here.", "Please sit here."]
+    hi: ["यहाँ बैठिए।", "यहाँ बैठें।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: उपविशतु, pre: [upa], dhatu: "06.0160", lakara: lot, person: 3, num: 1, hint: {en: "please sit", hi: "बैठिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-007
+    type: translate
+    sa: "जलं पिबतु।"
+    en: ["Drink water.", "Drink some water.", "Please drink water.", "Please drink some water.", "Have water.", "Have some water."]
+    hi: ["पानी पीजिए।", "पानी पिएँ।", "जल पीजिए।", "जल पिएँ।"]
+    word_order: free
+    words:
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबतु, dhatu: "01.1074", lakara: lot, person: 3, num: 1, hint: {en: "please drink", hi: "पीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-008
+    type: translate
+    sa: "फलं खादतु।"
+    en: ["Eat the fruit.", "Eat a fruit.", "Eat some fruit.", "Please eat the fruit.", "Please eat a fruit.", "Please eat some fruit."]
+    hi: ["फल खाइए।", "फल खाएँ।"]
+    word_order: free
+    words:
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+      - {w: खादतु, dhatu: "01.0051", lakara: lot, person: 3, num: 1, hint: {en: "please eat", hi: "खाइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-009
+    type: translate
+    sa: "कृपया शनैः वदतु।"
+    en: ["Please speak slowly.", "Please talk slowly."]
+    hi: ["कृपया धीरे बोलिए।", "कृपया धीरे बोलें।", "कृपया धीरे-धीरे बोलिए।", "कृपया धीरे-धीरे बोलें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: वदतु, dhatu: "01.1164", lakara: lot, person: 3, num: 1, hint: {en: "please speak, say", hi: "बोलिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-010
+    type: translate
+    sa: "कृपया पुनः वदतु।"
+    en: ["Please say it again.", "Please speak again.", "Please say that again."]
+    hi: ["कृपया फिर से बोलिए।", "कृपया फिर से कहिए।", "कृपया फिर से बोलें।", "कृपया फिर से कहें।", "कृपया दोबारा बोलिए।", "कृपया दोबारा कहिए।", "कृपया दोबारा बोलें।", "कृपया दोबारा कहें।", "कृपया फिर बोलिए।", "कृपया फिर कहिए।", "कृपया फिर बोलें।", "कृपया फिर कहें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+      - {w: वदतु, dhatu: "01.1164", lakara: lot, person: 3, num: 1, hint: {en: "please speak, say", hi: "बोलिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-011
+    type: translate
+    sa: "उच्चैः पठतु।"
+    en: ["Read loudly.", "Read aloud.", "Read out loud.", "Please read loudly.", "Please read aloud.", "Please read out loud."]
+    hi: ["ज़ोर से पढ़िए।", "ज़ोर से पढ़ें।", "जोर से पढ़िए।", "जोर से पढ़ें।"]
+    word_order: free
+    words:
+      - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+      - {w: पठतु, dhatu: "01.0381", lakara: lot, person: 3, num: 1, hint: {en: "please read", hi: "पढ़िए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-012
+    type: translate
+    sa: "अत्र पश्यतु।"
+    en: ["Look here.", "Please look here."]
+    hi: ["यहाँ देखिए।", "यहाँ देखें।", "इधर देखिए।", "इधर देखें।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: पश्यतु, dhatu: "01.1143", lakara: lot, person: 3, num: 1, hint: {en: "please look", hi: "देखिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-013
+    type: translate
+    sa: "पत्रं लिखतु।"
+    en: ["Write a letter.", "Write the letter.", "Please write a letter.", "Please write the letter."]
+    hi: ["पत्र लिखिए।", "पत्र लिखें।", "चिट्ठी लिखिए।", "चिट्ठी लिखें।"]
+    word_order: free
+    words:
+      - {w: पत्रम्, stem: patra, g: n, case: 2, num: 1, hint: {en: "letter (object)", hi: "पत्र, चिट्ठी (कर्म)"}}
+      - {w: लिखतु, dhatu: "06.0092", lakara: lot, person: 3, num: 1, hint: {en: "please write", hi: "लिखिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-014
+    type: translate
+    sa: "गीतं शृणोतु।"
+    en: ["Listen to the song.", "Listen to a song.", "Please listen to the song.", "Please listen to a song."]
+    hi: ["गीत सुनिए।", "गीत सुनें।", "गाना सुनिए।", "गाना सुनें।"]
+    word_order: free
+    words:
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: शृणोतु, dhatu: "01.1092", lakara: lot, person: 3, num: 1, hint: {en: "please listen", hi: "सुनिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-015
+    type: translate
+    sa: "कृपया पुस्तकं ददातु।"
+    en: ["Please give the book.", "Please give a book.", "Please give me the book.", "Please give me a book."]
+    hi: ["कृपया पुस्तक दीजिए।", "कृपया पुस्तक दें।", "कृपया किताब दीजिए।", "कृपया किताब दें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: ददातु, dhatu: "03.0010", lakara: lot, person: 3, num: 1, hint: {en: "please give", hi: "दीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-016
+    type: translate
+    sa: "कृपया जलम् आनयतु।"
+    en: ["Please bring water.", "Please bring some water.", "Please bring the water."]
+    hi: ["कृपया पानी लाइए।", "कृपया पानी लाएँ।", "कृपया जल लाइए।", "कृपया जल लाएँ।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: आनयतु, pre: [AN], dhatu: "01.1049", lakara: lot, person: 3, num: 1, hint: {en: "please bring", hi: "लाइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-017
+    type: translate
+    sa: "कृपया द्वारम् उद्घाटयतु।"
+    en: ["Please open the door."]
+    hi: ["कृपया दरवाज़ा खोलिए।", "कृपया दरवाज़ा खोलें।", "कृपया दरवाजा खोलिए।", "कृपया दरवाजा खोलें।", "कृपया द्वार खोलिए।", "कृपया द्वार खोलें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: द्वारम्, stem: dvAra, g: n, case: 2, num: 1, hint: {en: "door (object)", hi: "दरवाज़ा (कर्म)"}}
+      - {w: उद्घाटयतु, pre: [ud], dhatu: "10.0248", lakara: lot, person: 3, num: 1, hint: {en: "please open", hi: "खोलिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-018
+    type: translate
+    sa: "वातायनम् उद्घाटयतु।"
+    en: ["Open the window.", "Please open the window."]
+    hi: ["खिड़की खोलिए।", "खिड़की खोलें।"]
+    word_order: free
+    words:
+      - {w: वातायनम्, stem: vAtAyana, g: n, case: 2, num: 1, hint: {en: "window (object)", hi: "खिड़की (कर्म)"}}
+      - {w: उद्घाटयतु, pre: [ud], dhatu: "10.0248", lakara: lot, person: 3, num: 1, hint: {en: "please open", hi: "खोलिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-019
+    type: translate
+    sa: "क्षणं तिष्ठतु।"
+    en: ["Wait a moment.", "Wait for a moment.", "Please wait a moment.", "Please wait for a moment."]
+    hi: ["एक पल रुकिए।", "एक पल ठहरिए।", "एक पल रुकें।", "एक क्षण रुकिए।", "एक क्षण ठहरिए।", "एक क्षण रुकें।", "क्षण भर रुकिए।", "क्षण भर ठहरिए।", "क्षण भर रुकें।"]
+    word_order: free
+    words:
+      - {w: क्षणम्, stem: kzaRa, g: m, case: 2, num: 1, hint: {en: "for a moment", hi: "एक पल"}}
+      - {w: तिष्ठतु, dhatu: "01.1077", lakara: lot, person: 3, num: 1, hint: {en: "please stand, wait", hi: "रुकिए, ठहरिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-020
+    type: translate
+    sa: "चिन्तां मा करोतु।"
+    en: ["Don't worry.", "Do not worry.", "Please don't worry."]
+    hi: ["चिंता मत कीजिए।", "चिंता न करें।", "चिंता न कीजिए।", "चिंता मत करें।", "चिन्ता मत कीजिए।", "चिन्ता न करें।", "चिन्ता न कीजिए।", "चिन्ता मत करें।"]
+    word_order: free
+    words:
+      - {w: चिन्ताम्, stem: cintA, g: f, case: 2, num: 1, hint: {en: "worry (object)", hi: "चिंता (कर्म)"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: करोतु, dhatu: "08.0010", lakara: lot, person: 3, num: 1, hint: {en: "please do", hi: "कीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-021
+    type: translate
+    sa: "त्वं शीघ्रम् आगच्छ।"
+    en: ["Come quickly.", "Come fast.", "You come quickly.", "You come fast."]
+    hi: ["तुम जल्दी आओ।", "जल्दी आओ।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: शीघ्रम्, ind: true, hint: {en: "fast, quickly", hi: "तेज़, जल्दी"}}
+      - {w: आगच्छ, pre: [AN], dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "come (to a friend)", hi: "आओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-022
+    type: translate
+    sa: "त्वं गृहं गच्छ।"
+    en: ["Go home.", "You go home."]
+    hi: ["तुम घर जाओ।", "घर जाओ।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go (to a friend)", hi: "जाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-023
+    type: translate
+    sa: "अत्र उपविश।"
+    en: ["Sit here.", "Sit down here."]
+    hi: ["यहाँ बैठो।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: उपविश, pre: [upa], dhatu: "06.0160", lakara: lot, person: 2, num: 1, hint: {en: "sit (to a friend)", hi: "बैठो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-024
+    type: translate
+    sa: "उत्तिष्ठ।"
+    en: ["Get up.", "Stand up."]
+    hi: ["उठो।", "खड़े हो जाओ।"]
+    word_order: free
+    words:
+      - {w: उत्तिष्ठ, pre: [ud], dhatu: "01.1077", lakara: lot, person: 2, num: 1, hint: {en: "get up, stand up", hi: "उठो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-025
+    type: translate
+    sa: "सम्यक् पठ।"
+    en: ["Study well.", "Read well."]
+    hi: ["अच्छे से पढ़ो।", "अच्छी तरह पढ़ो।", "ठीक से पढ़ो।"]
+    word_order: free
+    words:
+      - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+      - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-026
+    type: translate
+    sa: "पुनः लिख।"
+    en: ["Write again.", "Write it again."]
+    hi: ["फिर से लिखो।", "दोबारा लिखो।", "फिर लिखो।"]
+    word_order: free
+    words:
+      - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+      - {w: लिख, dhatu: "06.0092", lakara: lot, person: 2, num: 1, hint: {en: "write (to a friend)", hi: "लिखो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-027
+    type: translate
+    sa: "प्रश्नं शृणु।"
+    en: ["Listen to the question."]
+    hi: ["प्रश्न सुनो।", "सवाल सुनो।"]
+    word_order: free
+    words:
+      - {w: प्रश्नम्, stem: praSna, g: m, case: 2, num: 1, hint: {en: "question (object)", hi: "प्रश्न, सवाल (कर्म)"}}
+      - {w: शृणु, dhatu: "01.1092", lakara: lot, person: 2, num: 1, hint: {en: "listen (to a friend)", hi: "सुनो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-028
+    type: translate
+    sa: "सत्यं वद।"
+    en: ["Speak the truth.", "Tell the truth."]
+    hi: ["सच बोलो।", "सत्य बोलो।"]
+    word_order: free
+    words:
+      - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "the truth (object)", hi: "सच (कर्म)"}}
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-029
+    type: translate
+    sa: "मा धाव।"
+    en: ["Don't run.", "Do not run."]
+    hi: ["मत दौड़ो।"]
+    word_order: free
+    words:
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: धाव, dhatu: "01.0685", lakara: lot, person: 2, num: 1, hint: {en: "run (to a friend)", hi: "दौड़ो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-030
+    type: translate
+    sa: "मा हस।"
+    en: ["Don't laugh.", "Do not laugh."]
+    hi: ["मत हँसो।"]
+    word_order: free
+    words:
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: हस, dhatu: "01.0822", lakara: lot, person: 2, num: 1, hint: {en: "laugh (to a friend)", hi: "हँसो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-031
+    type: translate
+    sa: "अत्र मा क्रीड।"
+    en: ["Don't play here.", "Do not play here."]
+    hi: ["यहाँ मत खेलो।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: क्रीड, dhatu: "01.0405", lakara: lot, person: 2, num: 1, hint: {en: "play (to a friend)", hi: "खेलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-032
+    type: translate
+    sa: "शब्दं मा कुरु।"
+    en: ["Don't make noise.", "Don't make a noise.", "Don't make any noise.", "Do not make noise.", "Do not make a noise.", "Do not make any noise."]
+    hi: ["शोर मत करो।", "आवाज़ मत करो।"]
+    word_order: free
+    words:
+      - {w: शब्दम्, stem: Sabda, g: m, case: 2, num: 1, hint: {en: "noise (object)", hi: "शोर, आवाज़ (कर्म)"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: कुरु, dhatu: "08.0010", lakara: lot, person: 2, num: 1, hint: {en: "do, make (to a friend)", hi: "करो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-033
+    type: translate
+    sa: "मार्गे मा धावतु।"
+    en: ["Don't run on the road.", "Do not run on the road.", "Please don't run on the road."]
+    hi: ["सड़क पर मत दौड़िए।", "सड़क पर मत दौड़ें।", "सड़क में मत दौड़िए।", "सड़क में मत दौड़ें।", "रास्ते पर मत दौड़िए।", "रास्ते पर मत दौड़ें।", "रास्ते में मत दौड़िए।", "रास्ते में मत दौड़ें।"]
+    word_order: free
+    words:
+      - {w: मार्गे, stem: mArga, g: m, case: 7, num: 1, hint: {en: "on the road (place)", hi: "सड़क पर"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: धावतु, dhatu: "01.0685", lakara: lot, person: 3, num: 1, hint: {en: "please run", hi: "दौड़िए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-034
+    type: translate
+    sa: "भवान् अत्र उपविशतु।"
+    en: ["You sit here.", "Please sit here.", "Sit here."]
+    hi: ["आप यहाँ बैठिए।", "आप यहाँ बैठें।"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: उपविशतु, pre: [upa], dhatu: "06.0160", lakara: lot, person: 3, num: 1, hint: {en: "please sit", hi: "बैठिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-035
+    type: translate
+    sa: "भवती अपि आगच्छतु।"
+    en: ["You come too.", "Please come too.", "You please come too.", "You also come."]
+    hi: ["आप भी आइए।", "आप भी आएँ।"]
+    word_order: free
+    words:
+      - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: आगच्छतु, pre: [AN], dhatu: "01.1137", lakara: lot, person: 3, num: 1, hint: {en: "please come", hi: "आइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-036
+    type: translate
+    sa: "वयं गच्छाम।"
+    en: ["Let's go.", "Let us go."]
+    hi: ["चलें।", "हम चलें।", "चलो चलें।", "हम जाएँ।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: गच्छाम, dhatu: "01.1137", lakara: lot, person: 1, num: 3, hint: {en: "let us go", hi: "चलें"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-037
+    type: translate
+    sa: "वयं क्रीडाम।"
+    en: ["Let's play.", "Let us play."]
+    hi: ["खेलें।", "हम खेलें।", "चलो खेलें।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: क्रीडाम, dhatu: "01.0405", lakara: lot, person: 1, num: 3, hint: {en: "let us play", hi: "खेलें"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-038
+    type: translate
+    sa: "मूल्यं किम् अस्ति?"
+    en: ["What is the price?", "What's the price?", "How much is it?"]
+    hi: ["दाम क्या है?", "मूल्य क्या है?", "कितने का है?"]
+    word_order: free
+    words:
+      - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-039
+    type: translate
+    sa: "कृपया धनं ददातु।"
+    en: ["Please give the money.", "Please give money.", "Please give me the money."]
+    hi: ["कृपया पैसे दीजिए।", "कृपया पैसे दें।", "कृपया पैसा दीजिए।", "कृपया पैसा दें।", "कृपया धन दीजिए।", "कृपया धन दें।"]
+    word_order: free
+    words:
+      - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+      - {w: धनम्, stem: Dana, g: n, case: 2, num: 1, hint: {en: "money (object)", hi: "पैसा (कर्म)"}}
+      - {w: ददातु, dhatu: "03.0010", lakara: lot, person: 3, num: 1, hint: {en: "please give", hi: "दीजिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-040
+    type: translate
+    sa: "सर्वे उपविशन्तु।"
+    en: ["Everyone, please sit down.", "Everyone, sit down.", "Everyone please sit down.", "Everyone sit down.", "Please sit down, everyone.", "Please sit down everyone."]
+    hi: ["सब बैठिए।", "सब बैठें।", "सब बैठ जाइए।", "सब लोग बैठिए।"]
+    word_order: free
+    words:
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: उपविशन्तु, pre: [upa], dhatu: "06.0160", lakara: lot, person: 3, num: 3, hint: {en: "please sit (to many)", hi: "बैठिए (बहुतों से)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u14-041
+    type: translate
+    sa: "सर्वे शृण्वन्तु।"
+    en: ["Everyone, please listen.", "Everyone, listen.", "Everyone please listen.", "Everyone listen.", "Please listen, everyone.", "Please listen everyone."]
+    hi: ["सब सुनिए।", "सब सुनें।", "सब लोग सुनिए।"]
+    word_order: free
+    words:
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: शृण्वन्तु, dhatu: "01.1092", lakara: lot, person: 3, num: 3, hint: {en: "please listen (to many)", hi: "सुनिए (बहुतों से)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "At Kabīra's tea stall", hi: "कबीर की चाय की दुकान पर"}
+  lines:
+    - who: kabira
+      sa: "स्वागतम्! कृपया उपविशतु।"
+      en: "Welcome! Please sit down."
+      hi: "स्वागत है! कृपया बैठिए।"
+      words:
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+        - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+        - {w: उपविशतु, pre: [upa], dhatu: "06.0160", lakara: lot, person: 3, num: 1, hint: {en: "please sit", hi: "बैठिए"}}
+    - who: mira
+      sa: "धन्यवादः। कृपया जलं ददातु।"
+      en: "Thank you. Please give me some water."
+      hi: "धन्यवाद। कृपया पानी दीजिए।"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: कृपया, stem: kfpA, g: f, case: 3, num: 1, hint: {en: "please (with kindness)", hi: "कृपया"}}
+        - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+        - {w: ददातु, dhatu: "03.0010", lakara: lot, person: 3, num: 1, hint: {en: "please give", hi: "दीजिए"}}
+    - who: kabira
+      sa: "चायम् अपि पिबतु।"
+      en: "Have some tea too."
+      hi: "चाय भी पीजिए।"
+      words:
+        - {w: चायम्, stem: cAya, g: n, case: 2, num: 1, hint: {en: "tea (object)", hi: "चाय (कर्म)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: पिबतु, dhatu: "01.1074", lakara: lot, person: 3, num: 1, hint: {en: "please drink", hi: "पीजिए"}}
+    - who: shuka
+      sa: "मोदकम् आनयतु! शीघ्रम्!"
+      en: "Bring a laddu! Quickly!"
+      hi: "लड्डू लाइए! जल्दी!"
+      words:
+        - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "laddu, a round sweet (object)", hi: "लड्डू, मोदक (कर्म)"}}
+        - {w: आनयतु, pre: [AN], dhatu: "01.1049", lakara: lot, person: 3, num: 1, hint: {en: "please bring", hi: "लाइए"}}
+        - {w: शीघ्रम्, ind: true, hint: {en: "fast, quickly", hi: "तेज़, जल्दी"}}
+    - who: mira
+      sa: "शब्दं मा कुरु। अत्र उपविश।"
+      en: "Don't make noise. Sit here."
+      hi: "शोर मत करो। यहाँ बैठो।"
+      words:
+        - {w: शब्दम्, stem: Sabda, g: m, case: 2, num: 1, hint: {en: "noise (object)", hi: "शोर, आवाज़ (कर्म)"}}
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: कुरु, dhatu: "08.0010", lakara: lot, person: 2, num: 1, hint: {en: "do, make (to a friend)", hi: "करो"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: उपविश, pre: [upa], dhatu: "06.0160", lakara: lot, person: 2, num: 1, hint: {en: "sit (to a friend)", hi: "बैठो"}}
+    - who: kabira
+      sa: "चिन्तां मा करोतु। मोदकः अत्र अस्ति।"
+      en: "Don't worry. The laddu is here."
+      hi: "चिंता मत कीजिए। लड्डू यहाँ है।"
+      words:
+        - {w: चिन्ताम्, stem: cintA, g: f, case: 2, num: 1, hint: {en: "worry (object)", hi: "चिंता (कर्म)"}}
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: करोतु, dhatu: "08.0010", lakara: lot, person: 3, num: 1, hint: {en: "please do", hi: "कीजिए"}}
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "मूल्यं किम् अस्ति?"
+      en: "What is the price?"
+      hi: "दाम क्या है?"
+      words:
+        - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "मूल्यं न अस्ति। भवती अतिथिः अस्ति।"
+      en: "There is no price. You are a guest."
+      hi: "कोई दाम नहीं। आप अतिथि हैं।"
+      words:
+        - {w: मूल्यम्, stem: mUlya, g: n, case: 1, num: 1, hint: {en: "price", hi: "दाम, मूल्य"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: भवती, stem: BavatI, g: f, case: 1, num: 1, hint: {en: "you (to a woman, polite)", hi: "आप (स्त्री)"}}
+        - {w: अतिथिः, stem: atiTi, g: m, case: 1, num: 1, hint: {en: "guest", hi: "अतिथि, मेहमान"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "धन्यवादः! रेलयानम् आगच्छति। वयं गच्छाम।"
+      en: "Thank you! The train is coming. Let's go."
+      hi: "धन्यवाद! ट्रेन आ रही है। चलें।"
+      words:
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+        - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: गच्छाम, dhatu: "01.1137", lakara: lot, person: 1, num: 3, hint: {en: "let us go", hi: "चलें"}}
+    - who: shuka
+      sa: "मा गच्छ! अहं खादामि!"
+      en: "Don't go! I am eating!"
+      hi: "मत जाओ! मैं खा रहा हूँ!"
+      words:
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go (to a friend)", hi: "जाओ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: खादामि, dhatu: "01.0051", lakara: lat, person: 1, num: 1, hint: {en: "(I) eat", hi: "खाता/खाती हूँ"}}
+    - who: kabira
+      sa: "शनैः खादतु!"
+      en: "Eat slowly!"
+      hi: "धीरे खाइए!"
+      words:
+        - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+        - {w: खादतु, dhatu: "01.0051", lakara: lot, person: 3, num: 1, hint: {en: "please eat", hi: "खाइए"}}
+  questions:
+    - q: {en: "What does Mīrā ask for first?", hi: "मीरा पहले क्या माँगती है?"}
+      options: [{en: "Tea", hi: "चाय"}, {en: "Water", hi: "पानी"}, {en: "A laddu", hi: "लड्डू"}]
+      answer: 1
+    - q: {en: "What is the price?", hi: "दाम क्या है?"}
+      options: [{en: "Ten", hi: "दस"}, {en: "Five", hi: "पाँच"}, {en: "Nothing, she is a guest", hi: "कुछ नहीं, वे अतिथि हैं"}]
+      answer: 2
+    - q: {en: "Why doesn't Shuka want to go?", hi: "शुक क्यों नहीं जाना चाहता?"}
+      options: [{en: "He is eating", hi: "वह खा रहा है"}, {en: "He is sleeping", hi: "वह सो रहा है"}, {en: "He is reading", hi: "वह पढ़ रहा है"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "उत्तिष्ठत जाग्रत।"
+  source:
+    en: "Kaṭha Upaniṣad 1.3.14"
+    hi: "कठोपनिषद् 1.3.14"
+  en: "Arise! Awake!"
+  hi: "उठो! जागो!"
+  words:
+    - {w: उत्तिष्ठत, pre: [ud], dhatu: "01.1077", lakara: lot, person: 2, num: 3, hint: {en: "arise, all of you", hi: "तुम सब उठो"}}
+    - {w: जाग्रत, exception: jagrata-u14, hint: {en: "awake, all of you", hi: "तुम सब जागो"}}

@@ -3,7 +3,7 @@
 // Rules: docs/app-architecture.md, "Progress engine contract".
 
 import type { Outcome, SessionResult } from '../lesson/result.ts';
-import { levelCount, levelItems, levelStart, sectionUnits } from '../plan.ts';
+import { levelCount, levelItems, levelStart, sections, sectionUnits } from '../plan.ts';
 import type { Course, Item, Unit } from '../types.ts';
 import { awardBadges } from './badges.ts';
 import { localDay } from './dates.ts';
@@ -176,6 +176,26 @@ export function checkpointUnlocked(p: ProfileProgress, units: Unit[], course: Co
 
 export function checkpointKey(course: Course, section: number): string {
   return `${course}:${section}`;
+}
+
+/**
+ * Where the learner is on the path: the first open, unfinished unit, or `cp:<section>` for a
+ * section's open checkpoint. A learner who goes on without taking a checkpoint is not sent back
+ * to it until the units run out.
+ */
+export function pathTarget(p: ProfileProgress, units: Unit[], course: Course): string | null {
+  const openCheckpoint = (sec: number) => !p.checkpoints[checkpointKey(course, sec)] && checkpointUnlocked(p, units, course, sec);
+  const secs = sections(units, course);
+  for (const sec of secs) {
+    for (const u of sectionUnits(units, course, sec)) {
+      if (p.units[u.unit]?.completed) continue;
+      if (isUnitUnlocked(p, units, u.unit)) return u.unit;
+    }
+    const wentOn = courseUnits(units, course).some((u) => u.section > sec && p.units[u.unit]);
+    if (openCheckpoint(sec) && !wentOn) return `cp:${sec}`;
+  }
+  const left = secs.find(openCheckpoint);
+  return left === undefined ? null : `cp:${left}`;
 }
 
 // ---------------------------------------------------------------------------------------------

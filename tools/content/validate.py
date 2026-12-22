@@ -3,7 +3,8 @@
 For every unit file under content/courses/ it checks:
   - schema: required fields, allowed values, unique ids;
   - grammar: every Sanskrit word is derived by vidyut-prakriya from its stated analysis
-    (stem + gender/case/number, or dhatu code + lakara/person/number), or is a listed exception;
+    (stem + gender/case/number, or dhatu code + lakara/person/number or an infinitive/absolutive,
+    with any prefixes), or is a listed exception;
   - vocabulary: every stem/root is in the base lexicon or a reviewed supplement
     (data/lexicon/supplement/*.tsv);
   - spelling: the sentence equals its words, with म् written as ं before a consonant;
@@ -27,7 +28,7 @@ import sys
 
 import yaml
 from vidyut.lipi import Scheme, transliterate
-from vidyut.prakriya import (Dhatu, Gana, Lakara, Linga, Pada, Pratipadika, Prayoga, Purusha,
+from vidyut.prakriya import (Dhatu, Gana, Krt, Lakara, Linga, Pada, Pratipadika, Prayoga, Purusha,
                              Vacana, Vibhakti, Vyakarana)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -47,6 +48,8 @@ NUMBERS = {1: Vacana.Eka, 2: Vacana.Dvi, 3: Vacana.Bahu}
 PERSONS = {1: Purusha.Uttama, 2: Purusha.Madhyama, 3: Purusha.Prathama}  # 1 = "I"
 LAKARAS = {"lat": Lakara.Lat, "lrt": Lakara.Lrt, "lot": Lakara.Lot, "lan": Lakara.Lan,
            "vidhilin": Lakara.VidhiLin}
+# Verb forms that never change: "to do" (tumun) and "having done" (ktvA; -ya after a prefix, 7.1.37).
+KRTS = {"tumun": Krt.tumun, "ktvA": Krt.ktvA}
 GANAS = [Gana.Bhvadi, Gana.Adadi, Gana.Juhotyadi, Gana.Divadi, Gana.Svadi, Gana.Tudadi,
          Gana.Rudhadi, Gana.Tanadi, Gana.Kryadi, Gana.Curadi]
 # Grammar-engine stems whose DCS lemma is spelled differently.
@@ -54,7 +57,8 @@ LEXICON_ALIASES = {"asmad": "mad", "yuzmad": "tvad", "kim": "ka"}
 # Stems whose full paradigm vidyut 0.4.0 derives wrongly from a simple analysis (e.g. *Bavatam for
 # Bavantam), and numerals 2-10, whose forms outside their own number are non-words (*dvasya).
 # No distractors are exported for them, so learners never see a non-word.
-NO_DISTRACTORS = {"Bavat", "dvi", "tri", "catur", "paYcan", "zaz", "saptan", "azwan", "navan", "daSan"}
+NO_DISTRACTORS = {"Bavat", "dvi", "tri", "catur", "paYcan", "zaz", "saptan", "azwan", "navan", "daSan",
+                  "dvAdaSan"}
 # Who can speak in a story: the drawings in app/src/components/art/people.ts, and the parrot.
 SPEAKERS = ("ravi", "mira", "lata", "arjuna", "kabira", "shuka")
 PUNCT = "?!.,।॥"
@@ -120,11 +124,32 @@ class Validator:
                     return True
         return False
 
-    def derive_verb(self, code, lakara, person, number):
-        dhatu = Dhatu.mula(self.dhatupatha[code], GANAS[int(code[:2]) - 1])
+    def in_lexicon(self, stem, gender):
+        """The lexicon lists an adjective once, by its -a stem: feminine nUtanA, kIdfSI count as nUtana, kIdfSa."""
+        if LEXICON_ALIASES.get(stem, stem) in self.lexicon:
+            return True
+        row = self.lexicon.get(stem[:-1] + "a") if gender == "f" and stem[-1] in "AI" else None
+        return bool(row and row["pos"] in ("adj", "pron"))
+
+    def dhatu(self, code, prefixes=()):
+        return Dhatu.mula(self.dhatupatha[code], GANAS[int(code[:2]) - 1], prefixes=list(prefixes))
+
+    def derive_krt(self, code, krt, prefixes=()):
+        return {p.text for p in self.v.derive(Pratipadika.krdanta(self.dhatu(code, prefixes), KRTS[krt]))}
+
+    def derive_verb(self, code, lakara, person, number, prefixes=()):
+        dhatu = self.dhatu(code, prefixes)
         pada = Pada.Tinanta(dhatu=dhatu, prayoga=Prayoga.Kartari, lakara=LAKARAS[lakara],
                             purusha=PERSONS[person], vacana=NUMBERS[number])
         return {p.text for p in self.v.derive(pada)}
+
+    def own_forms(self, word):
+        """Every correct form of the word's own analysis (paWatu also has paWatAt)."""
+        if "stem" in word:
+            return self.derive_nominal(word["stem"], word["g"], word["case"], word["num"])
+        if "krt" in word:
+            return self.derive_krt(word["dhatu"], word["krt"], word.get("pre", []))
+        return self.derive_verb(word["dhatu"], word["lakara"], word["person"], word["num"], word.get("pre", []))
 
     def check_word(self, where, word):
         w = word.get("w")
@@ -155,19 +180,20 @@ class Validator:
             if not self.root_in_lexicon(code):
                 self.error(where, f"{w}: root {code} not in the lexicon")
             try:
-                forms = self.derive_verb(code, word["lakara"], word["person"], word["num"])
+                forms = self.own_forms(word)
             except KeyError as e:
                 return self.error(where, f"{w}: bad verb analysis {e}")
             if form not in forms:
-                self.error(where, f"{w} is not {code} {word['lakara']} {word['person']}/{word['num']} "
+                what = word.get("krt") or f"{word['lakara']} {word['person']}/{word['num']}"
+                self.error(where, f"{w} is not {'+'.join([*word.get('pre', []), code])} {what} "
                                   f"(engine gives {', '.join(sorted(forms)) or 'nothing'})")
             return
         if "stem" in word:
             stem = word["stem"]
-            if LEXICON_ALIASES.get(stem, stem) not in self.lexicon:
+            if not self.in_lexicon(stem, word.get("g")):
                 self.error(where, f"{w}: stem {stem} not in the lexicon")
             try:
-                forms = self.derive_nominal(stem, word["g"], word["case"], word["num"])
+                forms = self.own_forms(word)
             except KeyError as e:
                 return self.error(where, f"{w}: bad nominal analysis {e}")
             if form not in forms:
@@ -318,10 +344,18 @@ class Validator:
                     continue
                 for num in NUMBERS:
                     forms |= self.derive_nominal(word["stem"], word["g"], case, num)
+        elif "krt" in word:  # "to read" against "having read", "reads", "will read"
+            pre = word.get("pre", [])
+            for krt in KRTS:
+                forms |= self.derive_krt(word["dhatu"], krt, pre)
+            for lakara in ("lat", "lrt"):
+                forms |= self.derive_verb(word["dhatu"], lakara, 3, 1, pre)
         elif "dhatu" in word:
             for person in PERSONS:
                 for num in NUMBERS:
-                    forms |= self.derive_verb(word["dhatu"], word["lakara"], person, num)
+                    forms |= self.derive_verb(word["dhatu"], word["lakara"], person, num, word.get("pre", []))
+        if "stem" in word or "dhatu" in word:
+            forms -= self.own_forms(word)  # an equally right form is not a wrong answer (etad for etat)
         forms.discard(slp1(word["w"]))
         return sorted(transliterate(f, Scheme.Slp1, Scheme.Devanagari) for f in forms)
 

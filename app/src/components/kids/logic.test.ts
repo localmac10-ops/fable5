@@ -94,7 +94,7 @@ test('profileReport: week time, units and levels for the kids course', () => {
   assert.equal(r.weekSeconds, 425);
   assert.equal(r.week.length, 7);
   assert.equal(r.unitsDone, 1);
-  assert.equal(r.unitsTotal, 8);
+  assert.equal(r.unitsTotal, units.filter((u) => u.course === 'kids').length);
   assert.equal(r.levelsDone, 3);
   assert.ok(r.levelsTotal >= 16);
   assert.equal(r.stickers, 3);

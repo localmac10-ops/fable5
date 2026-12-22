@@ -14,6 +14,8 @@ export type Word = {
   case?: number;
   num?: number;
   dhatu?: string;
+  pre?: string[]; // prefixes (upasarga, SLP1): आ + गम् in आगच्छति
+  krt?: 'tumun' | 'ktvA'; // "to do" or "having done": forms that never change
   lakara?: string;
   person?: number;
   ind?: boolean;

@@ -1,0 +1,710 @@
+unit: adult-u15
+course: adult
+section: 2
+order: 5
+title: {en: "Days and seasons", hi: "दिन और ऋतुएँ"}
+goal:
+  en: "Name the days of the week and the six seasons, and talk about the sky and the weather."
+  hi: "सप्ताह के दिनों और छह ऋतुओं के नाम बताएँ, और आकाश और मौसम की बात करें।"
+tip:
+  en: "Each day is the name of a planet plus वासरः 'day': रविवासरः is the Sun's day, सोमवासरः the Moon's day. For 'on Monday', the ending changes: सोमवासरे. India counts six seasons: वसन्तः spring, ग्रीष्मः summer, वर्षा rains, शरत् autumn, हेमन्तः early winter, शिशिरः late winter."
+  hi: "हर दिन का नाम किसी ग्रह के नाम में वासरः 'दिन' जोड़कर बनता है: रविवासरः सूर्य का दिन, सोमवासरः चंद्र का दिन। 'सोमवार को' के लिए अंत बदलता है: सोमवासरे। भारत में छह ऋतुएँ हैं: वसन्तः, ग्रीष्मः, वर्षा, शरत्, हेमन्तः, शिशिरः।"
+items:
+  - id: adult-u15-001
+    type: picture_choice
+    picture: "☀️"
+    sa: "सूर्यः"
+    en: ["the sun", "sun"]
+    hi: ["सूरज", "सूर्य"]
+    words:
+      - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-002
+    type: picture_choice
+    picture: "🌙"
+    sa: "चन्द्रः"
+    en: ["the moon", "moon"]
+    hi: ["चाँद", "चंद्रमा", "चंद्र", "चन्द्र"]
+    words:
+      - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-003
+    type: picture_choice
+    picture: "⭐"
+    sa: "तारा"
+    en: ["a star", "the star", "star"]
+    hi: ["तारा", "सितारा"]
+    words:
+      - {w: तारा, stem: tArA, g: f, case: 1, num: 1, hint: {en: "star", hi: "तारा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-004
+    type: picture_choice
+    picture: "☁️"
+    sa: "मेघः"
+    en: ["a cloud", "the cloud", "cloud"]
+    hi: ["बादल", "मेघ"]
+    words:
+      - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-005
+    type: translate
+    sa: "अद्य सोमवासरः अस्ति।"
+    en: ["Today is Monday.", "It is Monday today."]
+    hi: ["आज सोमवार है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: सोमवासरः, stem: somavAsara, g: m, case: 1, num: 1, hint: {en: "Monday", hi: "सोमवार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-006
+    type: translate
+    sa: "श्वः मङ्गलवासरः भविष्यति।"
+    en: ["Tomorrow will be Tuesday.", "Tomorrow is Tuesday."]
+    hi: ["कल मंगलवार होगा।", "कल मंगलवार है।"]
+    word_order: free
+    words:
+      - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+      - {w: मङ्गलवासरः, stem: maNgalavAsara, g: m, case: 1, num: 1, hint: {en: "Tuesday", hi: "मंगलवार"}}
+      - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-007
+    type: translate
+    sa: "परश्वः बुधवासरः भविष्यति।"
+    en: ["The day after tomorrow will be Wednesday.", "The day after tomorrow is Wednesday."]
+    hi: ["परसों बुधवार होगा।", "परसों बुधवार है।"]
+    word_order: free
+    words:
+      - {w: परश्वः, ind: true, hint: {en: "the day after tomorrow", hi: "परसों"}}
+      - {w: बुधवासरः, stem: buDavAsara, g: m, case: 1, num: 1, hint: {en: "Wednesday", hi: "बुधवार"}}
+      - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-008
+    type: translate
+    sa: "अद्य गुरुवासरः अस्ति।"
+    en: ["Today is Thursday.", "It is Thursday today."]
+    hi: ["आज गुरुवार है।", "आज बृहस्पतिवार है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: गुरुवासरः, stem: guruvAsara, g: m, case: 1, num: 1, hint: {en: "Thursday", hi: "गुरुवार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-009
+    type: translate
+    sa: "ह्यः शुक्रवासरः आसीत्।"
+    en: ["Yesterday was Friday."]
+    hi: ["कल शुक्रवार था।"]
+    word_order: free
+    words:
+      - {w: ह्यः, ind: true, hint: {en: "yesterday", hi: "कल (बीता हुआ)"}}
+      - {w: शुक्रवासरः, stem: SukravAsara, g: m, case: 1, num: 1, hint: {en: "Friday", hi: "शुक्रवार"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-010
+    type: translate
+    sa: "अद्य शनिवासरः अस्ति।"
+    en: ["Today is Saturday.", "It is Saturday today."]
+    hi: ["आज शनिवार है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: शनिवासरः, stem: SanivAsara, g: m, case: 1, num: 1, hint: {en: "Saturday", hi: "शनिवार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-011
+    type: translate
+    sa: "ह्यः रविवासरः आसीत्।"
+    en: ["Yesterday was Sunday."]
+    hi: ["कल रविवार था।", "कल इतवार था।"]
+    word_order: free
+    words:
+      - {w: ह्यः, ind: true, hint: {en: "yesterday", hi: "कल (बीता हुआ)"}}
+      - {w: रविवासरः, stem: ravivAsara, g: m, case: 1, num: 1, hint: {en: "Sunday", hi: "रविवार"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-012
+    type: translate
+    sa: "अद्य कः वासरः अस्ति?"
+    en: ["What day is it today?", "Which day is it today?", "What day is today?", "Which day is today?"]
+    hi: ["आज कौन-सा दिन है?", "आज कौन-सा वार है?", "आज कौन सा दिन है?", "आज कौन सा वार है?"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: वासरः, stem: vAsara, g: m, case: 1, num: 1, hint: {en: "day (of the week)", hi: "दिन, वार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-013
+    type: translate
+    sa: "रविवासरे विद्यालयः न अस्ति।"
+    en: ["There is no school on Sunday.", "On Sunday there is no school."]
+    hi: ["रविवार को विद्यालय नहीं है।", "रविवार को विद्यालय नहीं होता।", "रविवार को स्कूल नहीं है।", "रविवार को स्कूल नहीं होता।", "इतवार को विद्यालय नहीं है।", "इतवार को विद्यालय नहीं होता।", "इतवार को स्कूल नहीं है।", "इतवार को स्कूल नहीं होता।"]
+    word_order: free
+    words:
+      - {w: रविवासरे, stem: ravivAsara, g: m, case: 7, num: 1, hint: {en: "on Sunday (time)", hi: "रविवार को"}}
+      - {w: विद्यालयः, stem: vidyAlaya, g: m, case: 1, num: 1, hint: {en: "school", hi: "विद्यालय"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-014
+    type: translate
+    sa: "सोमवासरे अहं विद्यालयं गच्छामि।"
+    en: ["On Monday I go to school.", "I go to school on Monday."]
+    hi: ["सोमवार को मैं विद्यालय जाता हूँ।", "सोमवार को मैं विद्यालय जाती हूँ।", "सोमवार को मैं स्कूल जाता हूँ।", "सोमवार को मैं स्कूल जाती हूँ।", "मैं सोमवार को विद्यालय जाता हूँ।", "मैं सोमवार को विद्यालय जाती हूँ।", "मैं सोमवार को स्कूल जाता हूँ।", "मैं सोमवार को स्कूल जाती हूँ।"]
+    word_order: free
+    words:
+      - {w: सोमवासरे, stem: somavAsara, g: m, case: 7, num: 1, hint: {en: "on Monday (time)", hi: "सोमवार को"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "(to) school", hi: "विद्यालय (को)"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-015
+    type: translate
+    sa: "शनिवासरे वयं क्रीडामः।"
+    en: ["On Saturday we play.", "We play on Saturday."]
+    hi: ["शनिवार को हम खेलते हैं।", "शनिवार को हम खेलती हैं।", "हम शनिवार को खेलते हैं।"]
+    word_order: free
+    words:
+      - {w: शनिवासरे, stem: SanivAsara, g: m, case: 7, num: 1, hint: {en: "on Saturday (time)", hi: "शनिवार को"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: क्रीडामः, dhatu: "01.0405", lakara: lat, person: 1, num: 3, hint: {en: "(we) play", hi: "खेलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-016
+    type: translate
+    sa: "सप्ताहे सप्त दिनानि सन्ति।"
+    en: ["There are seven days in a week.", "In a week there are seven days."]
+    hi: ["सप्ताह में सात दिन होते हैं।", "सप्ताह में सात दिन हैं।", "हफ़्ते में सात दिन होते हैं।", "हफ़्ते में सात दिन हैं।", "हफ्ते में सात दिन होते हैं।", "हफ्ते में सात दिन हैं।"]
+    word_order: free
+    words:
+      - {w: सप्ताहे, stem: saptAha, g: m, case: 7, num: 1, hint: {en: "in a week (time)", hi: "सप्ताह में"}}
+      - {w: सप्त, stem: saptan, g: f, case: 1, num: 3, hint: {en: "seven", hi: "सात"}}
+      - {w: दिनानि, stem: dina, g: n, case: 1, num: 3, hint: {en: "days", hi: "दिन (बहुत)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-017
+    type: translate
+    sa: "वर्षे द्वादश मासाः सन्ति।"
+    en: ["There are twelve months in a year.", "In a year there are twelve months."]
+    hi: ["वर्ष में बारह महीने होते हैं।", "वर्ष में बारह महीने हैं।", "साल में बारह महीने होते हैं।", "साल में बारह महीने हैं।"]
+    word_order: free
+    words:
+      - {w: वर्षे, stem: varza, g: n, case: 7, num: 1, hint: {en: "in a year (time)", hi: "वर्ष में"}}
+      - {w: द्वादश, stem: dvAdaSan, g: m, case: 1, num: 3, hint: {en: "twelve", hi: "बारह"}}
+      - {w: मासाः, stem: mAsa, g: m, case: 1, num: 3, hint: {en: "months", hi: "महीने"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-018
+    type: translate
+    sa: "एषः सप्ताहः दीर्घः अस्ति।"
+    en: ["This week is long."]
+    hi: ["यह सप्ताह लंबा है।", "यह सप्ताह लम्बा है।", "यह हफ़्ता लंबा है।", "यह हफ़्ता लम्बा है।", "यह हफ्ता लंबा है।", "यह हफ्ता लम्बा है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: सप्ताहः, stem: saptAha, g: m, case: 1, num: 1, hint: {en: "week", hi: "सप्ताह, हफ़्ता"}}
+      - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-019
+    type: translate
+    sa: "एतत् नूतनं वर्षम् अस्ति।"
+    en: ["This is the new year.", "This is a new year.", "It is the new year.", "It is a new year."]
+    hi: ["यह नया वर्ष है।", "यह नया साल है।", "यह नव वर्ष है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: नूतनम्, stem: nUtana, g: n, case: 1, num: 1, hint: {en: "new", hi: "नया"}}
+      - {w: वर्षम्, stem: varza, g: n, case: 1, num: 1, hint: {en: "year", hi: "वर्ष, साल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-020
+    type: translate
+    sa: "दिनम् उष्णम् अस्ति।"
+    en: ["The day is hot."]
+    hi: ["दिन गरम है।", "दिन गर्म है।"]
+    word_order: free
+    words:
+      - {w: दिनम्, stem: dina, g: n, case: 1, num: 1, hint: {en: "day", hi: "दिन"}}
+      - {w: उष्णम्, stem: uzRa, g: n, case: 1, num: 1, hint: {en: "hot", hi: "गरम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-021
+    type: translate
+    sa: "षट् ऋतवः सन्ति।"
+    en: ["There are six seasons."]
+    hi: ["छह ऋतुएँ हैं।", "छह ऋतुएँ होती हैं।", "छः ऋतुएँ हैं।"]
+    word_order: free
+    words:
+      - {w: षट्, stem: zaz, g: n, case: 1, num: 3, hint: {en: "six", hi: "छह"}}
+      - {w: ऋतवः, stem: ftu, g: m, case: 1, num: 3, hint: {en: "seasons", hi: "ऋतुएँ"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-022
+    type: translate
+    sa: "वसन्तः उत्तमः ऋतुः अस्ति।"
+    en: ["Spring is an excellent season.", "Spring is a very good season.", "Spring is the best season."]
+    hi: ["वसंत उत्तम ऋतु है।", "वसंत बहुत अच्छी ऋतु है।", "वसन्त उत्तम ऋतु है।", "वसन्त बहुत अच्छी ऋतु है।", "वसंत बहुत अच्छा मौसम है।"]
+    word_order: free
+    words:
+      - {w: वसन्तः, stem: vasanta, g: m, case: 1, num: 1, hint: {en: "spring", hi: "वसंत"}}
+      - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: ऋतुः, stem: ftu, g: m, case: 1, num: 1, hint: {en: "season", hi: "ऋतु, मौसम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-023
+    type: translate
+    sa: "वसन्ते पुष्पाणि सन्ति।"
+    en: ["There are flowers in spring.", "In spring there are flowers."]
+    hi: ["वसंत में फूल होते हैं।", "वसंत में फूल हैं।", "वसंत में पुष्प होते हैं।", "वसंत में पुष्प हैं।", "वसन्त में फूल होते हैं।", "वसन्त में फूल हैं।", "वसन्त में पुष्प होते हैं।", "वसन्त में पुष्प हैं।"]
+    word_order: free
+    words:
+      - {w: वसन्ते, stem: vasanta, g: m, case: 7, num: 1, hint: {en: "in spring (time)", hi: "वसंत में"}}
+      - {w: पुष्पाणि, stem: puzpa, g: n, case: 1, num: 3, hint: {en: "flowers (three or more)", hi: "फूल (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-024
+    type: translate
+    sa: "इदानीं ग्रीष्मः अस्ति।"
+    en: ["It is summer now.", "Now it is summer."]
+    hi: ["अभी गर्मी है।", "अभी ग्रीष्म है।", "अब गर्मी है।", "अब ग्रीष्म है।"]
+    word_order: free
+    words:
+      - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+      - {w: ग्रीष्मः, stem: grIzma, g: m, case: 1, num: 1, hint: {en: "summer", hi: "गर्मी, ग्रीष्म"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-025
+    type: translate
+    sa: "ग्रीष्मे वयम् आम्रं खादामः।"
+    en: ["In summer we eat mangoes.", "In summer we eat mango.", "In summer we eat a mango.", "We eat mangoes in summer.", "We eat mango in summer.", "We eat a mango in summer."]
+    hi: ["गर्मी में हम आम खाते हैं।", "गर्मी में हम आम खाती हैं।", "ग्रीष्म में हम आम खाते हैं।", "ग्रीष्म में हम आम खाती हैं।", "हम गर्मी में आम खाते हैं।"]
+    word_order: free
+    words:
+      - {w: ग्रीष्मे, stem: grIzma, g: m, case: 7, num: 1, hint: {en: "in summer (time)", hi: "गर्मी में"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: आम्रम्, stem: Amra, g: n, case: 2, num: 1, hint: {en: "mango (object)", hi: "आम (कर्म)"}}
+      - {w: खादामः, dhatu: "01.0051", lakara: lat, person: 1, num: 3, hint: {en: "(we) eat", hi: "खाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-026
+    type: translate
+    sa: "सूर्यः उष्णः अस्ति।"
+    en: ["The sun is hot."]
+    hi: ["सूरज गरम है।", "सूरज गर्म है।", "सूर्य गरम है।", "सूर्य गर्म है।"]
+    word_order: free
+    words:
+      - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+      - {w: उष्णः, stem: uzRa, g: m, case: 1, num: 1, hint: {en: "hot", hi: "गरम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-027
+    type: translate
+    sa: "मेघः वर्षति।"
+    en: ["The cloud rains.", "The cloud is raining.", "It is raining."]
+    hi: ["बादल बरसता है।", "बादल बरस रहा है।", "बारिश हो रही है।"]
+    word_order: free
+    words:
+      - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+      - {w: वर्षति, dhatu: "01.0803", lakara: lat, person: 3, num: 1, hint: {en: "rains", hi: "बरसता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-028
+    type: translate
+    sa: "शरदि आकाशः नीलः अस्ति।"
+    en: ["In autumn the sky is blue.", "The sky is blue in autumn."]
+    hi: ["शरद में आकाश नीला है।", "शरद में आकाश नीला होता है।", "शरद में आसमान नीला है।", "शरद में आसमान नीला होता है।"]
+    word_order: free
+    words:
+      - {w: शरदि, stem: Sarad, g: f, case: 7, num: 1, hint: {en: "in autumn (time)", hi: "शरद में"}}
+      - {w: आकाशः, stem: AkASa, g: m, case: 1, num: 1, hint: {en: "sky", hi: "आकाश"}}
+      - {w: नीलः, stem: nIla, g: m, case: 1, num: 1, hint: {en: "blue", hi: "नीला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-029
+    type: translate
+    sa: "हेमन्ते वायुः शीतलः अस्ति।"
+    en: ["In early winter the wind is cool.", "In early winter the wind is cold.", "In early winter the air is cool.", "In early winter the air is cold.", "In winter the wind is cool.", "In winter the wind is cold.", "In winter the air is cool.", "In winter the air is cold.", "The wind is cool in early winter.", "The wind is cool in winter.", "The wind is cold in early winter.", "The wind is cold in winter.", "The air is cool in early winter.", "The air is cool in winter.", "The air is cold in early winter.", "The air is cold in winter."]
+    hi: ["हेमंत में हवा ठंडी है।", "हेमंत में हवा ठंडी होती है।", "हेमंत में वायु शीतल है।", "हेमंत में वायु शीतल होती है।", "हेमन्त में हवा ठंडी है।", "हेमन्त में हवा ठंडी होती है।", "हेमन्त में वायु शीतल है।", "हेमन्त में वायु शीतल होती है।"]
+    word_order: free
+    words:
+      - {w: हेमन्ते, stem: hemanta, g: m, case: 7, num: 1, hint: {en: "in early winter (time)", hi: "हेमंत में"}}
+      - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+      - {w: शीतलः, stem: SItala, g: m, case: 1, num: 1, hint: {en: "cool, cold", hi: "ठंडा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-030
+    type: translate
+    sa: "शिशिरे जलं शीतलम् अस्ति।"
+    en: ["In late winter the water is cold.", "In late winter water is cold.", "In winter the water is cold.", "In winter water is cold.", "The water is cold in late winter.", "The water is cold in winter.", "Water is cold in late winter.", "Water is cold in winter."]
+    hi: ["शिशिर में पानी ठंडा है।", "शिशिर में पानी ठंडा होता है।", "शिशिर में जल ठंडा है।", "शिशिर में जल ठंडा होता है।"]
+    word_order: free
+    words:
+      - {w: शिशिरे, stem: SiSira, g: m, case: 7, num: 1, hint: {en: "in late winter (time)", hi: "शिशिर में"}}
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: शीतलम्, stem: SItala, g: n, case: 1, num: 1, hint: {en: "cold, cool", hi: "ठंडा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-031
+    type: translate
+    sa: "आकाशे मेघाः सन्ति।"
+    en: ["There are clouds in the sky.", "The clouds are in the sky."]
+    hi: ["आकाश में बादल हैं।", "आसमान में बादल हैं।"]
+    word_order: free
+    words:
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: मेघाः, stem: meGa, g: m, case: 1, num: 3, hint: {en: "clouds", hi: "बादल (बहुत)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-032
+    type: translate
+    sa: "आकाशे चन्द्रः अस्ति।"
+    en: ["The moon is in the sky.", "There is a moon in the sky."]
+    hi: ["आकाश में चाँद है।", "आकाश में चंद्रमा है।", "आसमान में चाँद है।", "आसमान में चंद्रमा है।"]
+    word_order: free
+    words:
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-033
+    type: translate
+    sa: "रात्रौ आकाशे ताराः सन्ति।"
+    en: ["At night there are stars in the sky.", "There are stars in the sky at night."]
+    hi: ["रात में आकाश में तारे होते हैं।", "रात में आकाश में तारे हैं।", "रात में आकाश में सितारे होते हैं।", "रात में आकाश में सितारे हैं।", "रात में आसमान में तारे होते हैं।", "रात में आसमान में तारे हैं।", "रात में आसमान में सितारे होते हैं।", "रात में आसमान में सितारे हैं।", "रात को आसमान में तारे होते हैं।"]
+    word_order: free
+    words:
+      - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: ताराः, stem: tArA, g: f, case: 1, num: 3, hint: {en: "stars", hi: "तारे"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-034
+    type: translate
+    sa: "प्रातः सूर्यः उदेति।"
+    en: ["The sun rises in the morning.", "In the morning the sun rises."]
+    hi: ["सुबह सूरज उगता है।", "सुबह सूरज निकलता है।", "सुबह सूर्य उगता है।", "सुबह सूर्य निकलता है।", "प्रातः सूरज उगता है।", "प्रातः सूरज निकलता है।", "प्रातः सूर्य उगता है।", "प्रातः सूर्य निकलता है।"]
+    word_order: free
+    words:
+      - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह"}}
+      - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+      - {w: उदेति, pre: [ud], dhatu: "02.0040", lakara: lat, person: 3, num: 1, hint: {en: "rises", hi: "उगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-035
+    type: translate
+    sa: "रात्रिः शीतला अस्ति।"
+    en: ["The night is cool.", "The night is cold."]
+    hi: ["रात ठंडी है।", "रात ठण्डी है।"]
+    word_order: free
+    words:
+      - {w: रात्रिः, stem: rAtri, g: f, case: 1, num: 1, hint: {en: "night", hi: "रात"}}
+      - {w: शीतला, stem: SItalA, g: f, case: 1, num: 1, hint: {en: "cool, cold", hi: "ठंडी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-036
+    type: translate
+    sa: "अद्य मम जन्मदिनम् अस्ति।"
+    en: ["Today is my birthday.", "It is my birthday today."]
+    hi: ["आज मेरा जन्मदिन है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: जन्मदिनम्, stem: janmadina, g: n, case: 1, num: 1, hint: {en: "birthday", hi: "जन्मदिन"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-037
+    type: translate
+    sa: "तव जन्मदिनं कदा अस्ति?"
+    en: ["When is your birthday?"]
+    hi: ["तुम्हारा जन्मदिन कब है?", "तेरा जन्मदिन कब है?"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: जन्मदिनम्, stem: janmadina, g: n, case: 1, num: 1, hint: {en: "birthday", hi: "जन्मदिन"}}
+      - {w: कदा, ind: true, hint: {en: "when?", hi: "कब?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-038
+    type: translate
+    sa: "ह्यः मम जन्मदिनम् आसीत्।"
+    en: ["Yesterday was my birthday.", "It was my birthday yesterday."]
+    hi: ["कल मेरा जन्मदिन था।"]
+    word_order: free
+    words:
+      - {w: ह्यः, ind: true, hint: {en: "yesterday", hi: "कल (बीता हुआ)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: जन्मदिनम्, stem: janmadina, g: n, case: 1, num: 1, hint: {en: "birthday", hi: "जन्मदिन"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u15-039
+    type: translate
+    sa: "श्वः उत्सवः भविष्यति।"
+    en: ["Tomorrow there will be a festival.", "There will be a festival tomorrow.", "The festival will be tomorrow."]
+    hi: ["कल उत्सव होगा।", "कल त्योहार होगा।"]
+    word_order: free
+    words:
+      - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+      - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival", hi: "उत्सव, त्योहार"}}
+      - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Under the stars", hi: "तारों के नीचे"}
+  lines:
+    - who: lata
+      sa: "अद्य कः वासरः अस्ति?"
+      en: "What day is it today?"
+      hi: "आज कौन-सा दिन है?"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: वासरः, stem: vAsara, g: m, case: 1, num: 1, hint: {en: "day (of the week)", hi: "दिन, वार"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "अद्य सोमवासरः अस्ति। ह्यः रविवासरः आसीत्।"
+      en: "Today is Monday. Yesterday was Sunday."
+      hi: "आज सोमवार है। कल रविवार था।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: सोमवासरः, stem: somavAsara, g: m, case: 1, num: 1, hint: {en: "Monday", hi: "सोमवार"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: ह्यः, ind: true, hint: {en: "yesterday", hi: "कल (बीता हुआ)"}}
+        - {w: रविवासरः, stem: ravivAsara, g: m, case: 1, num: 1, hint: {en: "Sunday", hi: "रविवार"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: lata
+      sa: "श्वः मम जन्मदिनम् अस्ति!"
+      en: "Tomorrow is my birthday!"
+      hi: "कल मेरा जन्मदिन है!"
+      words:
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: जन्मदिनम्, stem: janmadina, g: n, case: 1, num: 1, hint: {en: "birthday", hi: "जन्मदिन"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "श्वः उत्सवः भविष्यति! अहं मोदकं खादिष्यामि!"
+      en: "Tomorrow there will be a festival! I will eat a laddu!"
+      hi: "कल उत्सव होगा! मैं लड्डू खाऊँगा!"
+      words:
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival", hi: "उत्सव, त्योहार"}}
+        - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "laddu, a round sweet (object)", hi: "लड्डू, मोदक (कर्म)"}}
+        - {w: खादिष्यामि, dhatu: "01.0051", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will eat", hi: "खाऊँगा/खाऊँगी"}}
+    - who: arjuna
+      sa: "आकाशे चन्द्रः अस्ति। ताराः अपि सन्ति।"
+      en: "The moon is in the sky. There are stars too."
+      hi: "आकाश में चाँद है। तारे भी हैं।"
+      words:
+        - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+        - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: ताराः, stem: tArA, g: f, case: 1, num: 3, hint: {en: "stars", hi: "तारे"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: lata
+      sa: "चन्द्रः श्वेतः अस्ति। चन्द्रः सुन्दरः अस्ति।"
+      en: "The moon is white. The moon is beautiful."
+      hi: "चाँद सफ़ेद है। चाँद सुंदर है।"
+      words:
+        - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+        - {w: श्वेतः, stem: Sveta, g: m, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+        - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "चन्द्रः मोदकः अस्ति!"
+      en: "The moon is a laddu!"
+      hi: "चाँद लड्डू है!"
+      words:
+        - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "न! चन्द्रः मोदकः न अस्ति।"
+      en: "No! The moon is not a laddu."
+      hi: "नहीं! चाँद लड्डू नहीं है।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "रात्रिः शीतला अस्ति। वायुः अपि शीतलः अस्ति।"
+      en: "The night is cool. The wind is cool too."
+      hi: "रात ठंडी है। हवा भी ठंडी है।"
+      words:
+        - {w: रात्रिः, stem: rAtri, g: f, case: 1, num: 1, hint: {en: "night", hi: "रात"}}
+        - {w: शीतला, stem: SItalA, g: f, case: 1, num: 1, hint: {en: "cool, cold", hi: "ठंडी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: शीतलः, stem: SItala, g: m, case: 1, num: 1, hint: {en: "cool, cold", hi: "ठंडा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "वसन्तः मह्यं रोचते। वसन्ते पुष्पाणि सन्ति।"
+      en: "I like spring. There are flowers in spring."
+      hi: "मुझे वसंत पसंद है। वसंत में फूल होते हैं।"
+      words:
+        - {w: वसन्तः, stem: vasanta, g: m, case: 1, num: 1, hint: {en: "spring", hi: "वसंत"}}
+        - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+        - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+        - {w: वसन्ते, stem: vasanta, g: m, case: 7, num: 1, hint: {en: "in spring (time)", hi: "वसंत में"}}
+        - {w: पुष्पाणि, stem: puzpa, g: n, case: 1, num: 3, hint: {en: "flowers (three or more)", hi: "फूल (बहुवचन)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: shuka
+      sa: "ग्रीष्मः मह्यं रोचते। ग्रीष्मे वयम् आम्रं खादामः!"
+      en: "I like summer. In summer we eat mangoes!"
+      hi: "मुझे गर्मी पसंद है। गर्मी में हम आम खाते हैं!"
+      words:
+        - {w: ग्रीष्मः, stem: grIzma, g: m, case: 1, num: 1, hint: {en: "summer", hi: "गर्मी, ग्रीष्म"}}
+        - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+        - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+        - {w: ग्रीष्मे, stem: grIzma, g: m, case: 7, num: 1, hint: {en: "in summer (time)", hi: "गर्मी में"}}
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: आम्रम्, stem: Amra, g: n, case: 2, num: 1, hint: {en: "mango (object)", hi: "आम (कर्म)"}}
+        - {w: खादामः, dhatu: "01.0051", lakara: lat, person: 1, num: 3, hint: {en: "(we) eat", hi: "खाते हैं"}}
+  questions:
+    - q: {en: "When is Latā's birthday?", hi: "लता का जन्मदिन कब है?"}
+      options: [{en: "Today", hi: "आज"}, {en: "Tuesday", hi: "मंगलवार को"}, {en: "Sunday", hi: "रविवार को"}]
+      answer: 1
+    - q: {en: "What does Shuka say the moon is?", hi: "शुक के हिसाब से चाँद क्या है?"}
+      options: [{en: "A laddu", hi: "लड्डू"}, {en: "A star", hi: "तारा"}, {en: "A mango", hi: "आम"}]
+      answer: 0
+    - q: {en: "Why does Shuka like summer?", hi: "शुक को गर्मी क्यों पसंद है?"}
+      options: [{en: "For the flowers", hi: "फूलों के लिए"}, {en: "For the mangoes", hi: "आम के लिए"}, {en: "For the wind", hi: "हवा के लिए"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "कालः न यातः वयम् एव याताः।"
+  source:
+    en: "Vairāgyaśataka, Bhartṛhari's hundred verses on letting go (verse 7 in common editions)"
+    hi: "वैराग्यशतक, भर्तृहरि (प्रचलित संस्करणों में श्लोक 7)"
+  en: "Time has not passed; it is we who have passed."
+  hi: "समय नहीं बीता, हम ही बीत गए।"
+  words:
+    - {w: कालः, stem: kAla, g: m, case: 1, num: 1, hint: {en: "time", hi: "समय"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: यातः, stem: yAta, g: m, case: 1, num: 1, hint: {en: "gone, passed", hi: "गया, बीता"}}
+    - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+    - {w: एव, ind: true, hint: {en: "only, indeed", hi: "ही"}}
+    - {w: याताः, stem: yAta, g: m, case: 1, num: 3, hint: {en: "gone, passed (many)", hi: "गए, बीते"}}

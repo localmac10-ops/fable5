@@ -73,6 +73,25 @@ class ValidatorTest(unittest.TestCase):
         self.assertNotIn("अह", self.v.distractors({"w": "अहम्", "stem": "asmad", "g": "m", "case": 1, "num": 1}))
         self.assertEqual(self.v.distractors({"w": "द्वे", "stem": "dvi", "g": "n", "case": 1, "num": 2}), [])
 
+    def test_distractors_leave_out_equally_right_forms(self):
+        etat = self.v.distractors({"w": "एतत्", "stem": "etad", "g": "n", "case": 1, "num": 1})
+        self.assertNotIn("एतद्", etat)
+        self.assertIn("एतस्य", etat)
+        pathatu = self.v.distractors({"w": "पठतु", "dhatu": "01.0381", "lakara": "lot", "person": 3, "num": 1})
+        self.assertNotIn("पठतात्", pathatu)
+        self.assertIn("पठन्तु", pathatu)
+
+    def test_prefixes_infinitive_and_absolutive(self):
+        self.assertEqual(self.word(w="आगच्छति", pre=["AN"], dhatu="01.1137", lakara="lat", person=3, num=1), [])
+        self.assertEqual(self.word(w="पठितुम्", dhatu="01.0381", krt="tumun"), [])
+        self.assertEqual(self.word(w="गत्वा", dhatu="01.1137", krt="ktvA"), [])
+        self.assertEqual(self.word(w="आगत्य", pre=["AN"], dhatu="01.1137", krt="ktvA"), [])
+        self.assertEqual(len(self.word(w="गमितुम्", dhatu="01.1137", krt="tumun")), 1)
+        self.assertIn("पठित्वा", self.v.distractors({"w": "पठितुम्", "dhatu": "01.0381", "krt": "tumun"}))
+
+    def test_feminine_adjective(self):
+        self.assertEqual(self.word(w="नूतना", stem="nUtanA", g="f", case=1, num=1), [])
+
     def test_story_and_verse(self):
         rama = {"w": "रामः", "stem": "rAma", "g": "m", "case": 1, "num": 1, "hint": {"en": "x", "hi": "x"}}
         text = {"en": "x", "hi": "x"}

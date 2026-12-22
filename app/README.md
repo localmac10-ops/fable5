@@ -18,7 +18,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
   - a learner for me, or for my child;
   - can you read Devanagari? (if not, you start on the Akṣara script path);
   - daily goal.
-- **Learn:** courses are Sanskrit for Everyone (10 units) and Akṣara (10 units). Each unit has a guidebook, and its levels are zig-zag nodes (done / current / locked). You can also:
+- **Learn:** courses are Sanskrit for Everyone (20 units in two sections) and Akṣara (10 units). Each unit has a guidebook, and its levels are zig-zag nodes (done / current / locked). You can also:
   - **Jump here?** (test out) to skip ahead;
   - try an optional **unit challenge**;
   - take a **checkpoint** at the end of a section.
@@ -49,7 +49,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
   - a 7-day XP chart and a days-learned calendar.
 - **Settings:** language, reading help (Roman or another Indian script), daily goal, report history, reset, licenses.
 - **Kids World** (ages 5–10):
-  - a playful path of 8 units;
+  - a playful path of 12 units;
   - a sticker for every level and a sticker book;
   - days learned instead of a streak number;
   - a break suggestion after 15 minutes;

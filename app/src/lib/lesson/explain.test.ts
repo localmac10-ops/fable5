@@ -4,6 +4,7 @@ import { test } from 'node:test';
 
 import pack from '../../content/pack.json' with { type: 'json' };
 import { explainSentence, findWord, grammar, role, sentenceWords, whyForm } from '../explain.ts';
+import { lexeme } from '../kc.ts';
 import type { Pack, SentenceItem } from '../types.ts';
 
 const items = (pack as Pack).units.flatMap((u) => u.items);
@@ -43,4 +44,20 @@ test('sentence words keep the punctuation that follows them', () => {
   const at = (sa: string) => sentenceWords({ sa, words: [] }).map((w) => [w.text, w.after]);
   assert.deepEqual(at('नमस्ते। भवतः नाम किम्?'), [['नमस्ते', '।'], ['भवतः', ''], ['नाम', ''], ['किम्', '?']]);
   assert.deepEqual(at('आम्, अहं छात्रः अस्मि।'), [['आम्', ','], ['अहं', ''], ['छात्रः', ''], ['अस्मि', '।']]);
+});
+
+test('"to do" and "having done" forms are explained as forms that never change', () => {
+  const words = items.flatMap((i) => ('words' in i ? i.words : []));
+  const gantum = words.find((w) => w.krt === 'tumun')!;
+  const krtva = words.find((w) => w.krt === 'ktvA')!;
+  assert.equal(grammar(gantum, 'en'), 'infinitive (to do)');
+  assert.equal(grammar(krtva, 'hi'), 'क्त्वा/ल्यप् (करके)');
+  for (const w of [gantum, krtva]) for (const lang of ['en', 'hi'] as const) assert.ok(role(w, lang) && whyForm(w, lang).endsWith(w.w));
+});
+
+test('a prefixed verb is a word of its own: आगच्छति is not गच्छति', () => {
+  const words = items.flatMap((i) => ('words' in i ? i.words : []));
+  const lex = (form: string) => lexeme(words.find((w) => w.w === form)!);
+  assert.equal(lex('गच्छति'), 'lex:01.1137');
+  assert.equal(lex('आगच्छति'), 'lex:AN+01.1137');
 });

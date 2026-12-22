@@ -8,7 +8,7 @@ Namaste [NAME],
 
 I'm [YOUR_NAME], and I'm building **Shuka (शुकः)**, a free, nonprofit app for learning Sanskrit. It has short daily lessons for adults, a script course for people who can't yet read Devanagari, and a picture course for children aged 5 to 10. Instructions are in English and Hindi. There are no ads, no fees and no accounts.
 
-The course has 662 lesson items. Every Sanskrit word is already checked against Pāṇini's grammar by an open-source grammar engine. But a machine can't tell whether a sentence is *natural*, whether a translation is *right*, or whether something suits a child. Only a teacher can, and that is where I'm hoping you could help.
+The course has 1,108 lesson items. Every Sanskrit word is already checked against Pāṇini's grammar by an open-source grammar engine. But a machine can't tell whether a sentence is *natural*, whether a translation is *right*, or whether something suits a child. Only a teacher can, and that is where I'm hoping you could help.
 
 **What it involves**
 - 1 to 2 hours a week, from home, at your own pace.
@@ -40,7 +40,7 @@ Namaste 🙏 I'm building *Shuka*, a free, nonprofit app for learning Sanskrit f
 
 मैं [YOUR_NAME] हूँ। मैं **शुक (शुकः)** बना रहा/रही हूँ, संस्कृत सीखने का एक निःशुल्क, गैर-लाभकारी ऐप। इसमें बड़ों के लिए रोज़ के छोटे पाठ हैं, देवनागरी न पढ़ पाने वालों के लिए लिपि-पाठ्यक्रम है, और 5 से 10 वर्ष के बच्चों के लिए चित्रों वाला पाठ्यक्रम है। निर्देश हिन्दी और अंग्रेज़ी में हैं। न कोई विज्ञापन, न शुल्क, न खाता।
 
-पाठ्यक्रम में 662 पाठ-इकाइयाँ हैं। हर संस्कृत शब्द एक ओपन-सोर्स व्याकरण-इंजन से पाणिनीय व्याकरण पर जाँचा जा चुका है। पर वाक्य *स्वाभाविक* है या नहीं, अनुवाद *सही* है या नहीं, बच्चों के लिए *उपयुक्त* है या नहीं, यह मशीन नहीं बता सकती। यह केवल एक शिक्षक बता सकता है। इसी में आपका सहयोग चाहिए।
+पाठ्यक्रम में 1,108 पाठ-इकाइयाँ हैं। हर संस्कृत शब्द एक ओपन-सोर्स व्याकरण-इंजन से पाणिनीय व्याकरण पर जाँचा जा चुका है। पर वाक्य *स्वाभाविक* है या नहीं, अनुवाद *सही* है या नहीं, बच्चों के लिए *उपयुक्त* है या नहीं, यह मशीन नहीं बता सकती। यह केवल एक शिक्षक बता सकता है। इसी में आपका सहयोग चाहिए।
 
 **क्या करना होगा**
 - सप्ताह में 1–2 घंटे, घर से, अपनी सुविधा से।

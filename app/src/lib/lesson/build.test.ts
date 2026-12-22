@@ -348,11 +348,13 @@ test('adult levels after the first include typing Sanskrit', () => {
   }
 });
 
+const pathOrder = (a: Unit, b: Unit) => a.section - b.section || a.order - b.order;
+
 test('every word is taught, in this level or an earlier one, before it is asked', () => {
   for (const unit of units) {
     const known = new Set(
       units
-        .filter((u) => u.course === unit.course && u.order < unit.order)
+        .filter((u) => u.course === unit.course && pathOrder(u, unit) < 0)
         .flatMap((u) => u.items.flatMap((i) => ('words' in i ? i.words.map((w) => saNormalize(w.w)) : []))),
     );
     for (let level = 0; level < levelCount(unit); level++) {
@@ -377,7 +379,7 @@ test('story: the conversation, its questions, then the verse; only words taught 
     const list = buildStory(unit, 'hi');
     assert.deepEqual(list.map((e) => e.kind), ['story', ...unit.story!.questions.map(() => 'question'), ...(unit.verse ? ['verse'] : [])]);
     assertSession(list, 'hi', `${unit.unit} story`, true);
-    const soFar = units.filter((u) => u.course === unit.course && u.order <= unit.order);
+    const soFar = units.filter((u) => u.course === unit.course && pathOrder(u, unit) <= 0);
     const taught = new Set(soFar.flatMap((u) => u.items).flatMap((i) => ('words' in i ? i.words.map((w) => w.w) : [])));
     for (const w of unit.story!.lines.flatMap((l) => l.words)) {
       assert.ok(taught.has(w.w) || w.hint?.en.includes('a name'), `${unit.unit} story: ${w.w}`);

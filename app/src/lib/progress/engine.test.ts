@@ -17,6 +17,7 @@ import {
   MISTAKES_CAP,
   newAppState,
   newProfileProgress,
+  pathTarget,
   sessionXp,
   taughtUnit,
   todayXp,
@@ -282,6 +283,24 @@ test('checkpoint: unlocked when all section units are completed; passing records
   assert.equal(passed.summary.sectionPassed, 1);
   assert.equal(passed.summary.xp, 30);
   assert.ok(passed.summary.badgesEarned.includes('checkpoint-adult-1'));
+});
+
+test('path: a finished section points at its checkpoint, but never sends a learner back to it', () => {
+  // Synthetic adult course: section 1 = u1..u3, section 2 = u4, u5, section 3 = adult-u08.
+  const after = (...ids: string[]) => {
+    const p = newProfileProgress();
+    for (const id of ids) p.units[id] = { ...p.units[id], completed: true, levelsDone: 2 };
+    return p;
+  };
+  const target = (p: ProfileProgress) => pathTarget(p, synthetic, 'adult');
+  assert.equal(target(after()), 'u1');
+  const first = after('u1', 'u2', 'u3');
+  assert.equal(target(first), 'cp:1');
+  assert.ok(isUnitUnlocked(first, synthetic, 'u4'), 'the checkpoint does not lock the next section');
+  assert.equal(target({ ...first, checkpoints: { 'adult:1': true } }), 'u4');
+  assert.equal(target(after('u1', 'u2', 'u3', 'u4')), 'u5', 'went on without it');
+  assert.equal(target(after('u1', 'u2', 'u3', 'u4', 'u5', 'adult-u08')), 'cp:3');
+  assert.equal(target({ ...after('u1', 'u2', 'u3', 'u4', 'u5', 'adult-u08'), checkpoints: { 'adult:3': true } }), 'cp:1', 'units run out: earlier checkpoints');
 });
 
 test('challenge: marks the unit challengeDone', () => {

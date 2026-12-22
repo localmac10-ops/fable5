@@ -1,0 +1,172 @@
+unit: kids-u12
+course: kids
+section: 1
+order: 12
+title: {en: "Going places", hi: "घूमने चलें"}
+goal:
+  en: "Name things that travel on the road, on water and in the sky."
+  hi: "सड़क, पानी और आकाश में चलने वाली चीज़ों के नाम।"
+tip:
+  en: "यानम् means something you ride in. Add another word in front: विमानम् flies, रेलयानम् runs on rails, लोकयानम् carries many people. गच्छति means 'goes'."
+  hi: "यानम् यानी सवारी। आगे दूसरा शब्द जोड़ें: रेलयानम् पटरी पर चलता है, लोकयानम् में बहुत लोग बैठते हैं, और विमानम् उड़ता है। गच्छति का अर्थ है 'जाता है'।"
+items:
+  - id: kids-u12-001
+    type: picture_choice
+    picture: "🚗"
+    sa: "कारयानम्"
+    en: ["car"]
+    hi: ["कार", "गाड़ी"]
+    words:
+      - {w: कारयानम्, stem: kArayAna, g: n, case: 1, num: 1, hint: {en: "car", hi: "कार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-002
+    type: picture_choice
+    picture: "🚌"
+    sa: "लोकयानम्"
+    en: ["bus"]
+    hi: ["बस"]
+    words:
+      - {w: लोकयानम्, stem: lokayAna, g: n, case: 1, num: 1, hint: {en: "bus", hi: "बस"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-003
+    type: picture_choice
+    picture: "🚂"
+    sa: "रेलयानम्"
+    en: ["train"]
+    hi: ["रेलगाड़ी", "ट्रेन", "रेल"]
+    words:
+      - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-004
+    type: picture_choice
+    picture: "✈️"
+    sa: "विमानम्"
+    en: ["aeroplane", "airplane", "plane"]
+    hi: ["हवाई जहाज़", "हवाई जहाज", "विमान"]
+    words:
+      - {w: विमानम्, stem: vimAna, g: n, case: 1, num: 1, hint: {en: "aeroplane", hi: "हवाई जहाज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-005
+    type: picture_choice
+    picture: "⛵"
+    sa: "नौका"
+    en: ["boat"]
+    hi: ["नाव", "नौका"]
+    words:
+      - {w: नौका, stem: nOkA, g: f, case: 1, num: 1, hint: {en: "boat", hi: "नाव"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-006
+    type: picture_choice
+    picture: "🚲"
+    sa: "द्विचक्रिका"
+    en: ["bicycle", "bike", "cycle"]
+    hi: ["साइकिल"]
+    words:
+      - {w: द्विचक्रिका, stem: dvicakrikA, g: f, case: 1, num: 1, hint: {en: "bicycle", hi: "साइकिल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-007
+    type: picture_choice
+    picture: "🛺"
+    sa: "त्रिचक्रिका"
+    en: ["auto-rickshaw", "auto", "rickshaw"]
+    hi: ["ऑटो रिक्शा", "ऑटो", "रिक्शा"]
+    words:
+      - {w: त्रिचक्रिका, stem: tricakrikA, g: f, case: 1, num: 1, hint: {en: "auto-rickshaw", hi: "ऑटो रिक्शा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-008
+    type: picture_choice
+    picture: "🛣️"
+    sa: "मार्गः"
+    en: ["road"]
+    hi: ["सड़क", "रास्ता"]
+    words:
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road", hi: "सड़क"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-009
+    type: picture_choice
+    picture: "🌉"
+    sa: "सेतुः"
+    en: ["bridge"]
+    hi: ["पुल"]
+    words:
+      - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-010
+    type: translate
+    sa: "एतत् विमानम्।"
+    en: ["This is an aeroplane.", "This is an airplane.", "This is a plane."]
+    hi: ["यह हवाई जहाज़ है।", "यह हवाई जहाज है।", "यह विमान है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: विमानम्, stem: vimAna, g: n, case: 1, num: 1, hint: {en: "aeroplane", hi: "हवाई जहाज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-011
+    type: translate
+    sa: "एषा मम द्विचक्रिका।"
+    en: ["This is my bicycle.", "This is my bike.", "This is my cycle."]
+    hi: ["यह मेरी साइकिल है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+      - {w: द्विचक्रिका, stem: dvicakrikA, g: f, case: 1, num: 1, hint: {en: "bicycle", hi: "साइकिल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-012
+    type: translate
+    sa: "लोकयानं गच्छति।"
+    en: ["The bus goes.", "The bus is going."]
+    hi: ["बस जाती है।", "बस जा रही है।"]
+    word_order: free
+    words:
+      - {w: लोकयानम्, stem: lokayAna, g: n, case: 1, num: 1, hint: {en: "bus", hi: "बस"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है, जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u12-013
+    type: translate
+    sa: "नौका गच्छति।"
+    en: ["The boat goes.", "The boat is going."]
+    hi: ["नाव जाती है।", "नाव जा रही है।", "नौका जाती है।", "नौका जा रही है।"]
+    word_order: free
+    words:
+      - {w: नौका, stem: nOkA, g: f, case: 1, num: 1, hint: {en: "boat", hi: "नाव"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है, जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []

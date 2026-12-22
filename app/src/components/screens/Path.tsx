@@ -16,22 +16,9 @@ import { openSession } from '@/components/screens/nav';
 import { fmt, type ScreenStrings } from '@/components/screens/strings';
 import { Button, colors, Icon, type IconName, IconText, Pill, radius, size, T } from '@/components/ui';
 import { levelCount, sections, sectionUnits } from '@/lib/plan';
-import { checkpointKey, checkpointUnlocked, courseUnits, isUnitUnlocked, levelState } from '@/lib/progress/engine';
+import { checkpointKey, checkpointUnlocked, isUnitUnlocked, levelState, pathTarget } from '@/lib/progress/engine';
 import type { ProfileProgress } from '@/lib/progress/model';
 import type { Course, Lang, LetterItem, Unit } from '@/lib/types';
-
-/** Where the learner is: the first open, unfinished unit, else an open checkpoint. */
-function findTarget(p: ProfileProgress, course: Course): string | null {
-  for (const u of courseUnits(UNITS, course)) {
-    if (p.units[u.unit]?.completed) continue;
-    if (!isUnitUnlocked(p, UNITS, u.unit)) break;
-    return u.unit;
-  }
-  for (const sec of sections(UNITS, course)) {
-    if (!p.checkpoints[checkpointKey(course, sec)] && checkpointUnlocked(p, UNITS, course, sec)) return `cp:${sec}`;
-  }
-  return null;
-}
 
 type SheetState =
   | { kind: 'guide'; unit: Unit }
@@ -51,7 +38,7 @@ export function CoursePath(props: PathProps) {
   // On the web, onLayout fires only when a view changes size, not when it moves, so the offsets
   // cached below go stale when blocks above grow or shrink. When the current unit moves (usually
   // while a session covers this screen), remount so every block measures afresh once shown.
-  const target = findTarget(props.progress, props.course);
+  const target = pathTarget(props.progress, UNITS, props.course);
   const seen = useRef(false);
   const animate = seen.current;
   seen.current = true;

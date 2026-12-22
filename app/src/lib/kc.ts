@@ -6,7 +6,8 @@
 import type { Item, Word } from './types.ts';
 
 export function lexeme(word: Word): string {
-  return `lex:${word.stem ?? word.dhatu ?? word.w}`;
+  // A prefix makes a new word: आगच्छति "comes" is not गच्छति "goes".
+  return `lex:${[...(word.pre ?? []), word.stem ?? word.dhatu ?? word.w].join('+')}`;
 }
 
 export function kcsForWord(word: Word): string[] {

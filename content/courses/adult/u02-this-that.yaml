@@ -393,7 +393,7 @@ items:
     word_order: free
     words:
       - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
-      - {w: मम, stem: asmad, g: n, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
       - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
     source: drafted
     status: draft
