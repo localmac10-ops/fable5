@@ -19,7 +19,8 @@ jobs:
       - name: Validate course content (grammar engine, lexicon, spelling, review status)
         run: python tools/content/validate.py --export /tmp/pack.json
       - name: App content pack is up to date
-        run: diff -q /tmp/pack.json app/src/content/pack.json || (echo "Run: python tools/content/validate.py --export app/src/content/pack.json" && exit 1)
+        run: |
+          diff -q /tmp/pack.json app/src/content/pack.json || (echo "Run: python tools/content/validate.py --export app/src/content/pack.json" && exit 1)
 
   app:
     runs-on: ubuntu-latest
