@@ -17,6 +17,8 @@ export default function Learn() {
   const { profile, progress, updateProfile } = useApp();
   const [picker, setPicker] = useState(false);
   const scrollRef = useRef<ScrollViewInstance>(null);
+  // Rounded, so the path re-renders only every few hundred points of scrolling.
+  const [scrollY, setScrollY] = useState(0);
   if (!profile || !progress) return null;
   const t = sT(profile.lang);
   const course: Course = ADULT_COURSES.includes(profile.course) ? profile.course : 'adult';
@@ -27,8 +29,8 @@ export default function Learn() {
   };
 
   return (
-    <Page header={<StatsBar onCourse={() => setPicker(true)} maxWidth={width.path} />} scrollRef={scrollRef} contentStyle={{ maxWidth: width.path }}>
-      <CoursePath key={course} course={course} progress={progress} lang={profile.lang} t={t} scrollRef={scrollRef} />
+    <Page header={<StatsBar onCourse={() => setPicker(true)} maxWidth={width.path} />} scrollRef={scrollRef} onScroll={(y) => setScrollY(Math.round(y / 300) * 300)} contentStyle={{ maxWidth: width.path }}>
+      <CoursePath key={course} course={course} progress={progress} lang={profile.lang} t={t} scrollRef={scrollRef} scrollY={scrollY} />
 
       <Sheet visible={picker} onClose={() => setPicker(false)} closeLabel={t.close}>
         <H size={size.lg}>{t.chooseCourse}</H>

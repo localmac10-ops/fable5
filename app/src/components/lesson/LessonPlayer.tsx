@@ -3,7 +3,7 @@
 // work in the web preview). Reports the finished session through onFinish.
 
 import { type ReactNode, useEffect, useMemo, useRef, useState } from 'react';
-import { AccessibilityInfo, BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, BackHandler, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Shuka } from '@/components/art';
@@ -148,86 +148,84 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
 
   return (
     <SafeAreaView style={s.fill}>
-      <KeyboardAvoidingView style={s.fill} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-        <View style={s.top}>
-          <Pressable accessibilityRole="button" accessibilityLabel={t.close} onPress={() => setQuitOpen(true)} hitSlop={8} style={[s.icon, kid && s.iconKid]}>
-            <Icon name="x" color={colors.muted} />
-          </Pressable>
-          <View
-            style={[s.progress, kid && { height: 20 }, !canReport && { marginRight: 8 }]}
-            accessibilityRole="progressbar"
-            accessibilityLabel={t.progress}
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-valuenow={pct}>
-            <View style={[s.progressFill, { width: `${pct}%` }]} />
-          </View>
-          {canReport && (
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={t.report}
-              onPress={() => setReportOpen(true)}
-              disabled={reported.includes(ex.id)}
-              hitSlop={8}
-              style={s.icon}>
-              <Icon name="flag" size={20} color={reported.includes(ex.id) ? colors.line : colors.muted} />
-            </Pressable>
-          )}
+      <View style={s.top}>
+        <Pressable accessibilityRole="button" accessibilityLabel={t.close} onPress={() => setQuitOpen(true)} hitSlop={8} style={[s.icon, kid && s.iconKid]}>
+          <Icon name="x" color={colors.muted} />
+        </Pressable>
+        <View
+          style={[s.progress, kid && { height: 20 }, !canReport && { marginRight: 8 }]}
+          accessibilityRole="progressbar"
+          accessibilityLabel={t.progress}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={pct}>
+          <View style={[s.progressFill, { width: `${pct}%` }]} />
         </View>
-        {thanks && (
-          <View style={s.notes} accessibilityLiveRegion="polite">
-            <Pill icon="check" label={t.reportThanks} color={colors.leafDark} bg={colors.leafLight} />
+        {canReport && (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t.report}
+            onPress={() => setReportOpen(true)}
+            disabled={reported.includes(ex.id)}
+            hitSlop={8}
+            style={s.icon}>
+            <Icon name="flag" size={20} color={reported.includes(ex.id) ? colors.line : colors.muted} />
+          </Pressable>
+        )}
+      </View>
+      {thanks && (
+        <View style={s.notes} accessibilityLiveRegion="polite">
+          <Pill icon="check" label={t.reportThanks} color={colors.leafDark} bg={colors.leafLight} />
+        </View>
+      )}
+
+      <ScrollView contentContainerStyle={s.body} keyboardShouldPersistTaps="handled">
+        {ex ? (
+          <ExerciseView
+            key={`${ex.id}@${session.pos}`}
+            ex={ex}
+            lang={lang}
+            romanize={roman}
+            kid={kid}
+            t={t}
+            locked={feedback !== null}
+            onAnswer={onAnswer}
+            onSubmit={() => (feedback ? next() : check())}
+          />
+        ) : (
+          <View style={{ alignItems: 'center', paddingTop: 80 }}>
+            <Shuka size={176} />
           </View>
         )}
+      </ScrollView>
 
-        <ScrollView contentContainerStyle={s.body} keyboardShouldPersistTaps="handled">
-          {ex ? (
-            <ExerciseView
-              key={`${ex.id}@${session.pos}`}
-              ex={ex}
-              lang={lang}
-              romanize={roman}
-              kid={kid}
-              t={t}
-              locked={feedback !== null}
-              onAnswer={onAnswer}
-              onSubmit={() => (feedback ? next() : check())}
-            />
-          ) : (
-            <View style={{ alignItems: 'center', paddingTop: 80 }}>
-              <Shuka size={176} />
-            </View>
-          )}
-        </ScrollView>
-
-        {/* Matching checks itself, pair by pair: no button until it is done. */}
-        {ex?.kind === 'match_pairs' && !feedback ? null : (
-          <View style={[s.footer, tone && { backgroundColor: tone.bg }]}>
-            <View style={s.footerInner}>
-              {feedback && ex && (
-                <FeedbackPanel
-                  feedback={feedback}
-                  ex={ex}
-                  lang={lang}
-                  romanize={roman}
-                  kid={kid}
-                  t={t}
-                  requeued={requeued}
-                  showWhy={showWhy}
-                  onToggleWhy={() => setShowWhy((w) => !w)}
-                />
-              )}
-              <Button
-                label={footer.label}
-                tone={feedback?.verdict === 'wrong' ? 'red' : feedback ? 'leaf' : 'primary'}
-                disabled={footer.disabled}
-                onPress={footer.onPress}
-                style={kid ? { minHeight: 60 } : undefined}
+      {/* Matching checks itself, pair by pair: no button until it is done. */}
+      {ex?.kind === 'match_pairs' && !feedback ? null : (
+        <View style={[s.footer, tone && { backgroundColor: tone.bg }]}>
+          <View style={s.footerInner}>
+            {feedback && ex && (
+              <FeedbackPanel
+                feedback={feedback}
+                ex={ex}
+                lang={lang}
+                romanize={roman}
+                kid={kid}
+                t={t}
+                requeued={requeued}
+                showWhy={showWhy}
+                onToggleWhy={() => setShowWhy((w) => !w)}
               />
-            </View>
+            )}
+            <Button
+              label={footer.label}
+              tone={feedback?.verdict === 'wrong' ? 'red' : feedback ? 'leaf' : 'primary'}
+              disabled={footer.disabled}
+              onPress={footer.onPress}
+              style={kid ? { minHeight: 60 } : undefined}
+            />
           </View>
-        )}
-      </KeyboardAvoidingView>
+        </View>
+      )}
 
       {quitOpen && (
         <Sheet onDismiss={() => setQuitOpen(false)} label={t.quitTitle} dismissLabel={t.keepGoing}>

@@ -27,6 +27,7 @@ export function Page({
   header,
   footer,
   scrollRef,
+  onScroll,
   edges = ['top', 'left', 'right'],
   contentStyle,
 }: {
@@ -35,13 +36,21 @@ export function Page({
   /** Stays at the bottom of the screen (the page's main button). */
   footer?: ReactNode;
   scrollRef?: Ref<ScrollViewInstance>;
+  /** The scroll offset, at most ten times a second. */
+  onScroll?(y: number): void;
   edges?: Edge[];
   contentStyle?: StyleProp<ViewStyle>;
 }) {
   return (
     <SafeAreaView edges={edges} style={s.fill}>
       {header}
-      <ScrollView ref={scrollRef} style={s.fill} contentContainerStyle={[s.content, contentStyle]} keyboardShouldPersistTaps="handled">
+      <ScrollView
+        ref={scrollRef}
+        onScroll={onScroll && ((e) => onScroll(e.nativeEvent.contentOffset.y))}
+        scrollEventThrottle={100}
+        style={s.fill}
+        contentContainerStyle={[s.content, contentStyle]}
+        keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
       {footer ? <View style={s.footer}>{footer}</View> : null}

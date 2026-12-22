@@ -4,6 +4,7 @@ import { TiroDevanagariSanskrit_400Regular } from '@expo-google-fonts/tiro-devan
 import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import { KeyboardAvoidingView } from 'react-native';
 
 import { colors } from '@/components/ui';
 import { AppProvider } from '@/lib/progress/store';
@@ -16,7 +17,10 @@ export default function RootLayout() {
   return (
     <AppProvider>
       <StatusBar style="dark" />
-      <Stack screenOptions={{ headerShown: false, title: 'Shuka', contentStyle: { backgroundColor: colors.bg } }} />
+      {/* Android no longer shrinks the window for the keyboard, which would cover the button under a text box. */}
+      <KeyboardAvoidingView behavior="padding" style={{ flex: 1, backgroundColor: colors.bg }}>
+        <Stack screenOptions={{ headerShown: false, title: 'Shuka', contentStyle: { backgroundColor: colors.bg } }} />
+      </KeyboardAvoidingView>
     </AppProvider>
   );
 }

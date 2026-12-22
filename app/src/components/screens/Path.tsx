@@ -1,12 +1,13 @@
 // The Learn path for one course: sections → one card per unit. A card shows the place on the
 // journey (or the unit's letters), the goal, a straight row of numbered levels, and the one thing
 // to do next. Completed units offer their story and a challenge; locked ones, a jump-ahead test.
+// All but the latest completed unit fold to one row, so the path stays short and quick to open.
 //
 // Renders a fragment of blocks that sit directly in the page's ScrollView, so each block's
 // onLayout `y` is its offset in the scroll content.
 
 import { Fragment, type RefObject, useCallback, useEffect, useRef, useState } from 'react';
-import { type LayoutChangeEvent, Pressable, type ScrollViewInstance, StyleSheet, View } from 'react-native';
+import { type LayoutChangeEvent, Platform, Pressable, type ScrollViewInstance, StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { Person, Place, Shuka } from '@/components/art';
 import { UNITS, unitNumber } from '@/components/screens/content';
@@ -16,7 +17,7 @@ import { openSession } from '@/components/screens/nav';
 import { fmt, type ScreenStrings } from '@/components/screens/strings';
 import { Button, colors, Icon, type IconName, IconText, Pill, radius, size, T } from '@/components/ui';
 import { levelCount, sections, sectionUnits } from '@/lib/plan';
-import { checkpointKey, checkpointUnlocked, isUnitUnlocked, levelState, pathTarget } from '@/lib/progress/engine';
+import { checkpointKey, checkpointUnlocked, courseUnits, isUnitUnlocked, levelState, pathTarget } from '@/lib/progress/engine';
 import type { ProfileProgress } from '@/lib/progress/model';
 import type { Course, Lang, LetterItem, Unit } from '@/lib/types';
 
@@ -32,6 +33,8 @@ type PathProps = {
   lang: Lang;
   t: ScreenStrings;
   scrollRef: RefObject<ScrollViewInstance | null>;
+  /** Where the page is scrolled to, roughly. */
+  scrollY: number;
 };
 
 export function CoursePath(props: PathProps) {
@@ -45,7 +48,7 @@ export function CoursePath(props: PathProps) {
   return <PathBlocks key={target ?? 'end'} {...props} target={target} animate={animate} />;
 }
 
-function PathBlocks({ course, progress: p, lang, t, scrollRef, target, animate }: PathProps & { target: string | null; animate: boolean }) {
+function PathBlocks({ course, progress: p, lang, t, scrollRef, scrollY, target, animate }: PathProps & { target: string | null; animate: boolean }) {
   const [sheet, setSheet] = useState<SheetState>(null);
   const blockY = useRef<Record<string, number>>({});
   const scrolled = useRef(false);
@@ -71,6 +74,7 @@ function PathBlocks({ course, progress: p, lang, t, scrollRef, target, animate }
   };
 
   const close = () => setSheet(null);
+  const latest = courseUnits(UNITS, course).findLast((u) => p.units[u.unit]?.completed)?.unit;
 
   return (
     <>
@@ -97,6 +101,8 @@ function PathBlocks({ course, progress: p, lang, t, scrollRef, target, animate }
                 p={p}
                 lang={lang}
                 t={t}
+                scrollY={scrollY}
+                startOpen={u.unit === latest}
                 onLayout={onBlock(u.unit)}
                 onGuide={() => setSheet({ kind: 'guide', unit: u })}
                 onJump={() => setSheet({ kind: 'jump', unit: u })}
@@ -179,6 +185,8 @@ function UnitCard({
   p,
   lang,
   t,
+  scrollY,
+  startOpen,
   onLayout,
   onGuide,
   onJump,
@@ -188,6 +196,8 @@ function UnitCard({
   p: ProfileProgress;
   lang: Lang;
   t: ScreenStrings;
+  scrollY: number;
+  startOpen: boolean;
   onLayout(e: LayoutChangeEvent): void;
   onGuide(): void;
   onJump(): void;
@@ -199,13 +209,46 @@ function UnitCard({
   const count = levelCount(unit);
   const title = unit.title[lang];
   const stop = stopOf(unit);
+  const [open, setOpen] = useState(startOpen);
+  // On a phone, draw the scene only within a screen of what is visible: thirty at once freeze it.
+  const screen = useWindowDimensions().height;
+  const [y, setY] = useState<number | null>(null);
+  const near = Platform.OS === 'web' || (y !== null && y > scrollY - screen && y < scrollY + 2 * screen);
   const current = Array.from({ length: count }, (_, k) => k).find((k) => unlocked && levelState(p, unit, k) === 'current');
 
+  const place = `${fmt(t.unitN, { n: unitNumber(unit) })}${stop ? ` · ${stop.name[lang]}` : ''}`;
+
+  if (completed && !open) {
+    return (
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={`${place}. ${title}. ${up?.testedOut ? t.testedOut : t.unitDone}`}
+        accessibilityState={{ expanded: false }}
+        onPress={() => setOpen(true)}
+        onLayout={onLayout}
+        style={({ pressed }) => [st.card, st.folded, pressed && { backgroundColor: colors.primaryLight }]}>
+        <View style={[st.dot, st.dotDone]}>
+          <Icon name="check" size={18} color={colors.bg} stroke={3} />
+        </View>
+        <View style={{ flex: 1 }}>
+          <Muted>{place}</Muted>
+          <T bold>{title}</T>
+        </View>
+        <Icon name="chevron-down" size={20} color={colors.muted} />
+      </Pressable>
+    );
+  }
+
   return (
-    <View style={[st.card, current !== undefined && { borderColor: colors.primary, borderWidth: 2 }]} onLayout={onLayout}>
+    <View
+      style={[st.card, current !== undefined && { borderColor: colors.primary, borderWidth: 2 }]}
+      onLayout={(e) => {
+        if (e.nativeEvent.layout.height > 0) setY(e.nativeEvent.layout.y);
+        onLayout(e);
+      }}>
       <View style={!unlocked && { opacity: 0.45 }}>
-        {stop ? <Place id={stop.place} height={148} /> : <Letters unit={unit} />}
-        {stop?.host ? (
+        {stop ? <Place id={stop.place} height={148} blank={!near} /> : <Letters unit={unit} />}
+        {stop?.host && near ? (
           <View style={st.host}>
             <Person id={stop.host} size={52} />
           </View>
@@ -215,10 +258,7 @@ function UnitCard({
       <View style={st.body}>
         <View style={st.head}>
           <View style={{ flex: 1, gap: 4 }}>
-            <Muted>
-              {fmt(t.unitN, { n: unitNumber(unit) })}
-              {stop ? ` · ${stop.name[lang]}` : ''}
-            </Muted>
+            <Muted>{place}</Muted>
             <H size={size.lg}>{title}</H>
           </View>
           <IconButton icon="book-open" label={fmt(t.guidebookFor, { u: title })} onPress={onGuide} color={colors.primary} />
@@ -317,6 +357,7 @@ const DOT = 36;
 const st = StyleSheet.create({
   card: { borderRadius: radius.lg, borderWidth: 1, borderColor: colors.lineDark, backgroundColor: colors.bg, overflow: 'hidden' },
   body: { padding: 16, gap: 16 },
+  folded: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 64, paddingHorizontal: 16, paddingVertical: 8 },
   head: { flexDirection: 'row', alignItems: 'flex-start', gap: 8 },
   host: { position: 'absolute', right: 16, bottom: 12, borderRadius: radius.full, borderWidth: 3, borderColor: colors.bg },
   letters: { height: 104, backgroundColor: colors.primaryLight, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16 },
