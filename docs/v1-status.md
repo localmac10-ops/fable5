@@ -28,6 +28,15 @@
 - **Launch kit:** web hosting on Vercel, Android/Google Play config with EAS, the Play listing in English and Hindi, an original parrot icon set and screenshots. See [launch/](launch/README.md).
 - **Volunteer outreach drafts:** see [outreach/](outreach/README.md).
 
+## Added on 2026-12-22
+
+- **A journey across India:** units are stops (Varanasi, Jaipur, Kutch, Srinagar …) with drawn scenes and recurring travellers. One type, spacing and colour system, own drawings, and one picture set replace mixed fonts and phone emoji.
+- **Words are taught before they are asked.** Each unit opens with its goal and one grammar point.
+- **Unit 1 is complete as a pattern for the rest:** lessons, then a conversation ("Morning by the river") with questions, then a line from the Taittirīya Upaniṣad. Units 2–10 still need a story and a verse.
+- **Reading help in the learner's own script**, for people who can't read Devanagari yet.
+- **One honest note** at the start and in settings says that no Sanskrit teacher has reviewed the course yet.
+- **Content fixes:** ॠ and ऌ added; obscure practice words replaced; Hindi wording made consistent.
+
 ## Not built (needs a decision, money or volunteers)
 
 - **Audio:** no Sanskrit TTS passed the bar, and there's no budget for voices. Needs volunteer recordings (`CONTRIBUTING.md`).
@@ -55,5 +64,6 @@ These come from the AI review passes. All items stay `draft` until a human appro
    - modern coinages: clock times -वादनम्, नारङ्गवर्णः, द्विचक्रिका, लोकयानम्.
 3. **Genders:** ओदनः/ओदनम्, चायम्/चायः, नारिकेलम्/नारिकेलः.
 4. **Script path:** units 3–7 picture words carry ः/म् before unit 9 teaches the signs; reading drills use bare stems (गज, नगर). Some spellings use anusvāra (संतोष) where सन्तोष is the classical spelling.
-5. **Kids pictures:** brother/sister share the boy/girl emoji; 🏞️ for river; 🫓 needs newer devices.
-6. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति. Each needs a reviewer to confirm its derivation.
+5. **Kids pictures:** brother/sister share the boy/girl pictures; is the river picture clear enough?
+6. **Unit 1 story:** is the conversation natural Sanskrit, and are the forms of address right for an old man and a student?
+7. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो. Each needs a reviewer to confirm its derivation.

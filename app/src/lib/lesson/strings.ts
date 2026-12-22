@@ -111,7 +111,7 @@ const hi: Shape = {
   whichPicture: 'कौन-सा चित्र है?',
   translate: 'इस वाक्य का अनुवाद करें',
   toSanskrit: 'इसे संस्कृत में लिखें',
-  typeLang: 'इसे हिंदी में लिखें',
+  typeLang: 'इसे हिन्दी में लिखें',
   typeSanskrit: 'इसे संस्कृत में टाइप करें',
   typeLetter: 'यह अक्षर देवनागरी में टाइप करें',
   fillEnding: 'सही रूप चुनें',

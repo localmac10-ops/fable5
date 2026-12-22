@@ -4,8 +4,8 @@ section: 1
 order: 1
 title: {en: "Vowels", hi: "स्वर"}
 goal:
-  en: "Recognize and say the vowels, and hear the difference between short and long."
-  hi: "स्वर पहचानें, बोलें, और ह्रस्व-दीर्घ का अंतर सुनें।"
+  en: "Recognize and say the vowels, and tell short from long."
+  hi: "स्वर पहचानें, बोलें, और ह्रस्व-दीर्घ का अंतर पहचानें।"
 tip:
   en: "Sanskrit vowels come in short/long pairs: अ/आ, इ/ई, उ/ऊ. A long vowel is held about twice as long. ए and ओ are always long."
   hi: "संस्कृत में स्वर ह्रस्व-दीर्घ जोड़ों में आते हैं: अ/आ, इ/ई, उ/ऊ। दीर्घ स्वर लगभग दुगुना लंबा बोला जाता है। ए और ओ सदा दीर्घ होते हैं।"

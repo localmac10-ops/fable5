@@ -11,7 +11,7 @@ Respected [TITLE NAME],
 Namaste. I'm writing to invite [DEPARTMENT / ORGANISATION] to take part in **Shuka (शुकः)**, a free, nonprofit, open-source app for learning Sanskrit, designed for adult beginners and for children aged 5 to 10, with instructions in English and Hindi.
 
 **About Shuka**
-- A Duolingo-style course: short daily lessons, spaced review, and gentle motivation without ads or fees.
+- Short daily lessons on a journey across India, spaced review, and gentle motivation without ads or fees.
 - Three courses so far: a Devanagari script course (10 units), *Sanskrit for Everyone* (10 units) and *Kids World* (8 units), 662 items in all.
 - Every Sanskrit form is verified against Pāṇinian grammar by an open-source grammar engine (vidyut-prakriya). The 50,000-word base vocabulary is ranked by frequency in the Digital Corpus of Sanskrit.
 - The code is MIT-licensed and the course content is CC BY-NC-SA, so the course stays free for everyone.

@@ -57,7 +57,7 @@ export function FeedbackPanel({
       {showAnswer ? (
         <View style={{ gap: 4 }}>
           {f.picture ? <Pic of={f.picture} size={48} /> : null}
-          <T style={{ fontSize: size.lg }}>{f.answer}</T>
+          <T sa={!!f.answerRoman} style={{ fontSize: f.answerRoman ? size.xl : size.lg }}>{f.answer}</T>
           {romanize && f.answerRoman ? <T style={{ color: colors.muted }}>{readingOf(f.answer, romanize, f.answerRoman)}</T> : null}
         </View>
       ) : null}

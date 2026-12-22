@@ -51,7 +51,7 @@ Item mix per unit: `letter` items (each letter with an IAST and a pronunciation 
 
 ### Kids World: course `kids`, section 1
 
-Mostly `picture_choice` (emoji pictures), plus 3–5 short `translate` sentences (एषः/एषा …) per unit. 10–16 items per unit. Words in nominative singular unless the unit is about numbers.
+Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app shows the same picture from one set on every device, so a new emoji must also be added with `app/scripts/build-art.mjs`), plus 3–5 short `translate` sentences (एषः/एषा …) per unit. 10–16 items per unit. Words in nominative singular unless the unit is about numbers.
 
 | Unit | File | Theme |
 |---|---|---|
@@ -63,6 +63,15 @@ Mostly `picture_choice` (emoji pictures), plus 3–5 short `translate` sentences
 | 6 | u06-colors | colors as nouns (e.g. रक्तवर्णः) with 🔴🟢🔵 … |
 | 7 | u07-nature | सूर्यः, चन्द्रः, वृक्षः, पुष्पम्, नदी, पर्वतः … |
 | 8 | u08-my-day | नमः, सुप्रभातम्, अहं बालकः/बालिका, एषः मम … |
+
+## Story and verse (once per unit)
+
+After its levels, a unit can have a conversation and one line from an old text. See `content/courses/adult/u01-greetings.yaml`.
+
+- `story`: a title, 8–12 `lines` and 2–4 `questions`. Each line has a `speaker` (one of the cast listed in `SPEAKERS` in `tools/content/validate.py`), the Sanskrit, translations and word analysis like any sentence. Use only words and forms taught up to this unit.
+- `verse`: one short line from an out-of-copyright text, with translations, word analysis and its exact source.
+
+The validator checks both like normal items.
 
 ## Files you own (parallel authors)
 

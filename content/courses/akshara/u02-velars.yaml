@@ -4,8 +4,8 @@ section: 1
 order: 2
 title: {en: "Velars (the k-row)", hi: "कवर्ग (कण्ठ्य)"}
 goal:
-  en: "Read and say क ख ग घ ङ, and hear plain vs aspirated."
-  hi: "क ख ग घ ङ पढ़ना-बोलना, और अल्पप्राण-महाप्राण का अंतर सुनना।"
+  en: "Read and say क ख ग घ ङ, and tell plain from aspirated."
+  hi: "क ख ग घ ङ पढ़ना-बोलना, और अल्पप्राण-महाप्राण का अंतर पहचानना।"
 tip:
   en: "All five are said with the back of the tongue against the soft palate. Every consonant letter includes a short a: क is ka, never just 'k'. ख and घ add a strong puff of breath (aspirated)."
   hi: "पाँचों वर्ण जीभ का पिछला भाग कोमल तालु से लगाकर बोले जाते हैं। हर व्यंजन-अक्षर में ह्रस्व अ होता है: क = 'क' (ka), केवल 'क्' नहीं। ख और घ में साँस का ज़ोरदार झोंका होता है (महाप्राण)।"
@@ -19,5 +19,5 @@ items:
   - {id: akshara-u02-007, type: sound_contrast, pair: [क, ग], en: "k vs g: your throat buzzes (voiced) only on ग", hi: "क (अघोष) और ग (घोष) — ग में गले में कंपन होता है", source: drafted, status: draft, reviewers: []}
   - {id: akshara-u02-008, type: sound_contrast, pair: [ख, घ], en: "kh vs gh: both have a puff; घ is also voiced", hi: "ख और घ — दोनों महाप्राण; घ घोष भी है", source: drafted, status: draft, reviewers: []}
   - {id: akshara-u02-009, type: letter, letter: ङ, iast: ṅa, en: "ṅ: the 'ng' of 'sing', here with a vowel: ṅa; through the nose", hi: "ङ — नाक से बोला जाने वाला कण्ठ्य वर्ण; 'गङ्गा' (गंगा) का ङ्", source: drafted, status: draft, reviewers: []}
-  - {id: akshara-u02-010, type: syllable, parts: ["ए", "क"], sa: एक, iast: eka, en: "e + ka = eka ('one'): say the final a, not 'ek'", hi: "ए + क = एक (eka) — अंतिम अ भी बोलें; हिंदी की तरह 'एक्' नहीं", source: drafted, status: draft, reviewers: []}
+  - {id: akshara-u02-010, type: syllable, parts: ["ए", "क"], sa: एक, iast: eka, en: "e + ka = eka ('one'): say the final a, not 'ek'", hi: "ए + क = एक (eka) — अंतिम अ भी बोलें; हिन्दी की तरह 'एक्' नहीं", source: drafted, status: draft, reviewers: []}
   - {id: akshara-u02-011, type: syllable, parts: ["ख", "ग"], sa: खग, iast: khaga, en: "kha + ga = khaga ('bird'): two full syllables", hi: "ख + ग = खग (पक्षी) — दोनों अक्षर पूरे बोलें", source: drafted, status: draft, reviewers: []}

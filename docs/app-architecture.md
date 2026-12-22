@@ -23,7 +23,7 @@ Contracts change only through the lead. If you need a change, describe it in you
 ## Rules for everyone
 
 - **No new npm dependencies.** Already installed: `ts-fsrs`, `@indic-transliteration/sanscript`, `@react-native-async-storage/async-storage`, `expo-router`, `expo-font`, `react-native-safe-area-context`, `react-native-screens`.
-- **No image assets or absolute URLs.** Icons are text or emoji. The single-file preview (`npm run build:preview`) must keep working.
+- **Pictures are SVG strings in code** (`src/components/art/`), drawn with `react-native-svg`: `Icon` (line icons), `Pic` (content pictures, looked up by the emoji in the YAML), `Shuka`, `Avatar` and the journey scenes. Never render a phone's own emoji. No raw font sizes: use the tokens in `src/components/theme.ts` (`theme.test.ts` checks both rules). No absolute URLs. The single-file preview (`npm run build:preview`) must keep working.
 - **No git commands** that change state. The lead commits.
 - **Imports:** inside `src/lib/**`, use relative imports with the `.ts` extension, so Node's test runner can load them. In components and routes, use the `@/` alias.
 - **Tests:** `src/lib/**/*.test.ts` with `node:test`; run with `npm test`. Typecheck with `npm run typecheck`. Don't run `expo export` or `build:preview` during Wave 1 (shared `dist/`).
@@ -94,7 +94,7 @@ BADGES: { id: string; icon: string; name: Localized; desc: Localized }[];
   - finish 2 levels;
   - plus one of: a perfect session, or a review session.
   - Rewards: 10–20 gems.
-- **Kids:** each finished kids level earns a sticker (an emoji from that level's pictures).
+- **Kids:** each finished kids level earns a sticker (one of that level's pictures).
 - **Storage:** AsyncStorage key `shuka:v1`; tolerate missing or corrupt data (start fresh) and storage errors (keep working in memory).
 
 ## Lesson engine contract (`src/lib/lesson/`, `src/components/lesson/`)
@@ -103,6 +103,7 @@ BADGES: { id: string; icon: string; name: Localized; desc: Localized }[];
 // builders: deterministic given inputs (seed with ids), unit-tested
 buildLevel(unit: Unit, level: number, lang: Lang, kid: boolean): Exercise[];    // the level's new items (plan.ts) + 2–3 recycled items from earlier levels
 buildReview(units: Unit[], dueKcIds: string[], mistakeIds: string[], lang: Lang, kid: boolean, max?: number): Exercise[];
+buildStory(unit: Unit, lang: Lang): Exercise[];            // conversation → questions → a line from an old text
 buildCheckpoint(units: Unit[], lang: Lang): Exercise[];   // ~15, sampled across the section's units, production-heavy
 buildTestOut(unit: Unit, lang: Lang): Exercise[];         // ~10, production-heavy
 buildChallenge(unit: Unit, lang: Lang): Exercise[];       // ~12, typing and fill-the-ending
@@ -110,7 +111,7 @@ buildChallenge(unit: Unit, lang: Lang): Exercise[];       // ~12, typing and fil
 // <LessonPlayer/>: runs any exercise list; reports and quits through callbacks
 type LessonPlayerProps = {
   kind: SessionKind; course: Course; unit?: string; level?: number; section?: number;
-  exercises: Exercise[]; lang: Lang; romanize: boolean; kid: boolean;
+  exercises: Exercise[]; lang: Lang; romanize: HelpScript | false; kid: boolean;
   onFinish(result: SessionResult): void;       // after the last exercise; the caller shows the summary
   onQuit(): void;
   onReport?(itemId: string, reason: Report['reason']): void;
@@ -121,6 +122,10 @@ type LessonPlayerProps = {
 
 | Kind | What the learner does |
 |---|---|
+| `tip` | Read the unit's goal and one grammar point (first level of a unit, not for kids) |
+| `teach` | See 1–3 new words with their meaning, just before they are first asked |
+| `story`, `question` | Read a conversation (tap a word, show a line's translation), then answer questions about it |
+| `verse` | Read one line from an old text, with its source |
 | `letter_intro`, `letter_pick` | Learn, then pick, a letter |
 | `contrast` | Compare a sound pair |
 | `syllable_build` | Join parts into a syllable, or pick the syllable for given parts |
@@ -130,6 +135,10 @@ type LessonPlayerProps = {
 | `type_sanskrit` | Type Sanskrit: Devanagari via the on-screen Sanskrit keyboard, or Roman (IAST/ITRANS/Harvard-Kyoto) converted with Sanscript |
 | `fill_ending` | A sentence with one word blank; pick the right form from the word plus its `distractors` |
 | `match_pairs` | Match 4–5 pairs: Sanskrit ↔ meaning, or ↔ picture for kids |
+
+`tip`, `teach`, `story` and `verse` are not graded (`UNGRADED` in `exercise.ts`). A test checks that no level asks for a word before it has been shown.
+
+**Reading help** (`src/lib/translit.ts`): Sanskrit can be shown with a second line in Roman (IAST) or in another Indian script (`HELP_SCRIPTS`), chosen per profile as `helpScript`.
 
 **Answer checking** (PRD §6.6):
 
@@ -145,8 +154,8 @@ type LessonPlayerProps = {
 | Route | What it is |
 |---|---|
 | `/` | Entry: splash → `/onboarding` (no profiles) → `/profiles` (none active) → `/kids` (kid) → `/learn` |
-| `/onboarding` | Language → me / my child → (me) name, reads Devanagari?, daily goal; (child) name + avatar |
-| `/(tabs)/learn` · `practice` · `quests` · `profile` | Tabs (`expo-router/js-tabs`, emoji tab bar) |
+| `/onboarding` | Language → me / my child → (me) name, reads Devanagari?, reading-help script (only for those who don't), daily goal; (child) name + avatar |
+| `/(tabs)/learn` · `practice` · `quests` · `profile` | Tabs (`expo-router/js-tabs`, line-icon tab bar; a side rail on wide screens) |
 | `/session?kind=&unit=&level=&course=&section=` | The only place sessions run, for adults and kids; summary afterwards |
 | `/settings`, `/words` | Adult settings; learned words with strength |
 | `/kids`, `/kids/stickers` | Kids home (path, practice, days-learned strip), sticker book |
@@ -163,5 +172,5 @@ Other screens:
 
 - onboarding: language, who is learning, reads Devanagari?, daily goal, name;
 - session screens for level, review, checkpoint, test-out and challenge, each followed by a session summary;
-- settings: language, romanization, daily goal, reset;
+- settings: language, reading help and its script, daily goal, reset;
 - kids home with a sticker book, a parent gate, a parent dashboard, and a profile switcher.

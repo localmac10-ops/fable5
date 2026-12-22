@@ -227,7 +227,7 @@ export function SanskritLine({
   const big = { fontSize, lineHeight: leading(fontSize) };
   return (
     <View style={{ gap: 8 }}>
-      <View style={s.sentence}>
+      <View style={[s.sentence, kid && { justifyContent: 'center' }]}>
         {words.map((w, i) => {
           if (i === blank) {
             const color = fillState === 'right' ? colors.leafDark : fillState === 'wrong' ? colors.red : colors.ink;
@@ -240,7 +240,7 @@ export function SanskritLine({
           if (!w.word) {
             return (
               <T key={i} sa style={big}>
-                {w.text}
+                {w.text + w.after}
               </T>
             );
           }
@@ -252,15 +252,16 @@ export function SanskritLine({
               accessibilityHint={t.tapWord}
               aria-expanded={tip === i}
               onPress={() => setTip(tip === i ? null : i)}
-              style={{ minHeight: target(kid), minWidth: target(kid), justifyContent: 'center', alignItems: 'center' }}>
+              style={{ minHeight: target(kid), minWidth: target(kid), flexDirection: 'row', alignItems: 'center' }}>
               <T sa style={[s.saWord, big, tip === i && { backgroundColor: colors.primaryLight }]}>
                 {w.text}
               </T>
+              {w.after ? <T sa style={[big, { marginLeft: 3 }]}>{w.after}</T> : null}
             </Pressable>
           );
         })}
       </View>
-      {romanize && blank === undefined && <Muted style={{ fontSize: compact ? size.sm : size.md }}>{readingOf(item.sa, romanize, item.sa_iast)}</Muted>}
+      {romanize && blank === undefined && <Muted style={{ fontSize: compact ? size.sm : size.md, textAlign: kid ? 'center' : 'left' }}>{readingOf(item.sa, romanize, item.sa_iast)}</Muted>}
       {tipWord ? (
         <View style={s.wordTip} accessibilityLiveRegion="polite">
           <T bold>
@@ -270,7 +271,7 @@ export function SanskritLine({
           {!kid && grammar(tipWord, lang) ? <Muted>{grammar(tipWord, lang)}</Muted> : null}
         </View>
       ) : compact ? null : (
-        <Muted style={{ fontSize: size.xs }}>{t.tapWord}</Muted>
+        <Muted style={{ fontSize: size.xs, textAlign: kid ? 'center' : 'left' }}>{t.tapWord}</Muted>
       )}
     </View>
   );
@@ -308,7 +309,7 @@ export const s = StyleSheet.create({
   answerLine: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, borderBottomWidth: 2, borderColor: colors.lineDark, paddingBottom: 8 },
   bank: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   sentence: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 12 },
-  saWord: { borderBottomWidth: 2, borderColor: colors.muted, borderStyle: 'dashed', paddingHorizontal: 2 },
+  saWord: { borderBottomWidth: 2, borderColor: colors.muted, borderStyle: 'dashed' },
   blank: { borderBottomWidth: 3, borderColor: colors.ink, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
   wordTip: { backgroundColor: colors.card, borderRadius: radius.md, padding: 12, borderWidth: 1, borderColor: colors.line, gap: 2 },
   card: { padding: 12, borderRadius: radius.md, borderWidth: 2, borderColor: colors.line, minWidth: 120, alignItems: 'center' },

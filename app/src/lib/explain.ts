@@ -88,10 +88,15 @@ export function explainSentence(item: SentenceItem, lang: Lang): WordNote[] {
   return item.words.map((w) => wordNote(w, lang));
 }
 
-/** The sentence split into displayable words, each with its analysis when known (tap a word). */
-export function sentenceWords(item: Pick<SentenceItem, 'sa' | 'words'>): { text: string; word?: Word }[] {
+/** The sentence split into displayable words, each with its analysis when known (tap a word) and the punctuation after it. */
+export function sentenceWords(item: Pick<SentenceItem, 'sa' | 'words'>): { text: string; word?: Word; after: string }[] {
   const words = alignWords(item);
-  return tokens(item.sa).map((text, i) => ({ text, word: words[i] }));
+  const sa = item.sa.normalize('NFC');
+  let at = 0;
+  return tokens(sa).map((text, i) => {
+    at = sa.indexOf(text, at) + text.length;
+    return { text, word: words[i], after: /^\s*([।॥?!,]*)/.exec(sa.slice(at))![1] };
+  });
 }
 
 /** Finds the analysis of a Sanskrit word form anywhere in the given items (म्/ं-insensitive). */

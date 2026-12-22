@@ -49,7 +49,7 @@ Regenerate the icon and feature graphic with `node tools/brand/parrot.mjs <outDi
 > • Works offline. Optional cloud sync keeps progress across phone, tablet and web with a private sync code: no account and no email.
 >
 > HONEST NOTE
-> The course is new, and our volunteer Sanskrit teachers are still reviewing it. Lessons marked "not yet reviewed" may change. Spot a mistake? Tap ⚑ in any lesson to report it.
+> This is an early version. Every word is checked by a grammar engine, but no Sanskrit teacher has reviewed the lessons yet, so some may change. There is no audio yet. Spot a mistake? Tap ⚑ in any lesson to report it.
 >
 > Every Sanskrit word is checked against Pāṇini's grammar by an open-source grammar engine. The code is open source (MIT) and the course is CC BY-NC-SA.
 
@@ -84,7 +84,7 @@ Regenerate the icon and feature graphic with `node tools/brand/parrot.mjs <outDi
 > • बिना इंटरनेट के चलता है। वैकल्पिक क्लाउड सिंक एक निजी सिंक कोड से फ़ोन, टैबलेट और वेब पर प्रगति साथ रखता है। इसके लिए न खाता चाहिए, न ईमेल।
 >
 > स्पष्ट सूचना
-> पाठ्यक्रम नया है और हमारे स्वयंसेवी संस्कृत शिक्षक अभी उसकी समीक्षा कर रहे हैं। "समीक्षा बाकी" वाले पाठ बदल सकते हैं। कोई गलती दिखे तो किसी भी पाठ में ⚑ दबाकर बताएँ।
+> यह आरंभिक संस्करण है। हर शब्द व्याकरण-इंजन से जाँचा गया है, पर अभी किसी संस्कृत शिक्षक ने पाठों की समीक्षा नहीं की है, इसलिए कुछ पाठ बदल सकते हैं। अभी ध्वनि नहीं है। कोई गलती दिखे तो किसी भी पाठ में ⚑ दबाकर बताएँ।
 >
 > हर संस्कृत शब्द एक ओपन-सोर्स व्याकरण-इंजन से पाणिनि के व्याकरण पर जाँचा जाता है। कोड ओपन-सोर्स (MIT) है और पाठ्यक्रम CC BY-NC-SA है।
 

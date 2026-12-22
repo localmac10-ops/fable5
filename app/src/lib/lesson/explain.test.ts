@@ -38,3 +38,9 @@ test('tap-a-word: sentence words line up with their analysis even when spelled �
   assert.equal(words[0].word?.w, 'अहम्');
   assert.equal(findWord('अहं', [sentence('adult-u01-009')])?.w, 'अहम्');
 });
+
+test('sentence words keep the punctuation that follows them', () => {
+  const at = (sa: string) => sentenceWords({ sa, words: [] }).map((w) => [w.text, w.after]);
+  assert.deepEqual(at('नमस्ते। भवतः नाम किम्?'), [['नमस्ते', '।'], ['भवतः', ''], ['नाम', ''], ['किम्', '?']]);
+  assert.deepEqual(at('आम्, अहं छात्रः अस्मि।'), [['आम्', ','], ['अहं', ''], ['छात्रः', ''], ['अस्मि', '।']]);
+});

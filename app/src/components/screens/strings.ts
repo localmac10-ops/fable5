@@ -284,7 +284,7 @@ const hi: Shape = {
   obChildSub: '5–10 वर्ष · चित्र, टाइपिंग नहीं',
   obNameTitle: 'मैं आपको क्या कहूँ?',
   obNamePh: 'आपका नाम',
-  obReadsTitle: 'क्या आप देवनागरी (हिंदी लिपि) पढ़ सकते हैं?',
+  obReadsTitle: 'क्या आप देवनागरी (हिन्दी लिपि) पढ़ सकते हैं?',
   obReadsYes: 'हाँ, पढ़ना आता है',
   obReadsYesSub: '"सबके लिए संस्कृत" से शुरू करें',
   obReadsNo: 'अभी नहीं',

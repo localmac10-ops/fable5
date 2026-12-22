@@ -27,3 +27,8 @@ separately:
   - data/lexicon/   CC BY-NC-SA 3.0 (see data/lexicon/README.md)
   - content/        CC BY-NC-SA 4.0
   - data/grammar/   MIT (vidyut / ashtadhyayi.com, see data/grammar/README.md)
+
+Third-party art and fonts used in the app:
+  - app/src/components/art/pictures.ts   Fluent Emoji, (c) Microsoft Corporation, MIT
+  - app/src/components/art/icons.ts      Lucide, (c) Lucide contributors, ISC
+  - Mukta (Ek Type) and Tiro Devanagari Sanskrit (Tiro Typeworks), SIL Open Font License 1.1

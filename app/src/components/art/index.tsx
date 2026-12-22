@@ -26,11 +26,11 @@ export const Person = memo(function Person({ id, size = 56 }: { id: PersonId; si
   return <SvgXml xml={useUnique(PEOPLE[id])} width={size} height={size} aria-hidden />;
 });
 
-/** A place on the journey, filling the width of its container and cropped to `height`. */
+/** A place on the journey, filling the width of its container. At least `height` tall; wider screens show the whole scene. */
 export const Place = memo(function Place({ id, height, style }: { id: PlaceId; height: number; style?: StyleProp<ViewStyle> }) {
   return (
-    <View style={[{ height, overflow: 'hidden' }, style]} aria-hidden>
-      <SvgXml xml={useUnique(SCENES[id])} width="100%" height="100%" preserveAspectRatio="xMidYMax slice" />
+    <View style={[{ width: '100%', minHeight: height, aspectRatio: 680 / 280, overflow: 'hidden' }, style]} aria-hidden>
+      <SvgXml xml={useUnique(SCENES[id])} width="100%" height="100%" preserveAspectRatio="xMidYMax slice" style={{ position: 'absolute' }} />
     </View>
   );
 });

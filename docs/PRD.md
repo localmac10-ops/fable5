@@ -323,7 +323,7 @@ Curriculum spec  →  Draft (from sources or LLM)  →  Automatic checks  →  H
 ## 11. Accessibility and inclusion (WCAG 2.2 AA target)
 
 - Adjustable text size; Devanagari rendered larger than Latin by default (lesson from Little Guru reviews).
-- Font: Noto Sans/Serif Devanagari, verified on all supported Android versions for correct conjunct and mātrā rendering.
+- Fonts: Mukta (interface and Hindi) and Tiro Devanagari Sanskrit (Sanskrit), bundled and verified on all supported Android versions for correct conjunct and mātrā rendering.
 - Screen-reader labels on all controls; all audio has text; all text-critical exercises have audio.
 - Color is never the only signal (correct/incorrect also uses icons and haptics); color-blind-safe palette.
 - Large touch targets; no time pressure by default (timed challenges are opt-in).
@@ -463,7 +463,7 @@ provenance: {drafted_by: llm, checks: passed, reviewers: [rev-07, rev-12], appro
 | Zero budget → too few reviewers to keep up | High | High | Sources-first content needs less review; engine-generated forms need none; spot-checks; recruit volunteers from Phase 0; launch scope sized to reviewer capacity |
 | Store fees unpaid → no store listing | Medium | Medium | Web/PWA launch first; Apple nonprofit fee waiver |
 | Funding runs out | Medium | High | Low-cost architecture; diversified funding; open source so it can outlive the team |
-| Devanagari rendering bugs on some Android devices | Medium | Medium | Bundled Noto fonts; device-matrix testing |
+| Devanagari rendering bugs on some Android devices | Medium | Medium | Bundled fonts; device-matrix testing |
 | Reviewer disagreement on "correct" forms | Medium | Low | Lead reviewer decides; accept documented variants |
 
 ## 18. Sources (research for this draft)

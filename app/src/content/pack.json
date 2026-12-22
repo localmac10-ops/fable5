@@ -10,8 +10,8 @@
     "hi": "स्वर"
    },
    "goal": {
-    "en": "Recognize and say the vowels, and hear the difference between short and long.",
-    "hi": "स्वर पहचानें, बोलें, और ह्रस्व-दीर्घ का अंतर सुनें।"
+    "en": "Recognize and say the vowels, and tell short from long.",
+    "hi": "स्वर पहचानें, बोलें, और ह्रस्व-दीर्घ का अंतर पहचानें।"
    },
    "tip": {
     "en": "Sanskrit vowels come in short/long pairs: अ/आ, इ/ई, उ/ऊ. A long vowel is held about twice as long. ए and ओ are always long.",
@@ -212,8 +212,8 @@
     "hi": "कवर्ग (कण्ठ्य)"
    },
    "goal": {
-    "en": "Read and say क ख ग घ ङ, and hear plain vs aspirated.",
-    "hi": "क ख ग घ ङ पढ़ना-बोलना, और अल्पप्राण-महाप्राण का अंतर सुनना।"
+    "en": "Read and say क ख ग घ ङ, and tell plain from aspirated.",
+    "hi": "क ख ग घ ङ पढ़ना-बोलना, और अल्पप्राण-महाप्राण का अंतर पहचानना।"
    },
    "tip": {
     "en": "All five are said with the back of the tongue against the soft palate. Every consonant letter includes a short a: क is ka, never just 'k'. ख and घ add a strong puff of breath (aspirated).",
@@ -337,7 +337,7 @@
      "sa": "एक",
      "iast": "eka",
      "en": "e + ka = eka ('one'): say the final a, not 'ek'",
-     "hi": "ए + क = एक (eka) — अंतिम अ भी बोलें; हिंदी की तरह 'एक्' नहीं",
+     "hi": "ए + क = एक (eka) — अंतिम अ भी बोलें; हिन्दी की तरह 'एक्' नहीं",
      "source": "drafted",
      "status": "draft",
      "reviewers": [],
@@ -7272,7 +7272,7 @@
    },
    "tip": {
     "en": "Every Sanskrit noun has a gender, and 'this'/'that' match it. Masculine (often -ः): एषः वृक्षः, सः आसन्दः. Feminine (often -आ, -ई): एषा बालिका, सा लेखनी. Neuter (often -म्): एतत् पुस्तकम्, तत् गृहम्. No word for 'is' is needed: एतत् पुस्तकम् = 'This is a book.' Ask with कः (m), का (f), किम् (n).",
-    "hi": "संस्कृत में हर संज्ञा का लिंग होता है, और 'यह'/'वह' उसी के अनुसार बदलते हैं। पुंलिंग (प्रायः -ः): एषः वृक्षः, सः आसन्दः। स्त्रीलिंग (प्रायः -आ, -ई): एषा बालिका, सा लेखनी। नपुंसकलिंग (प्रायः -म्): एतत् पुस्तकम्, तत् गृहम्। 'है' के लिए अलग शब्द ज़रूरी नहीं: एतत् पुस्तकम् = 'यह किताब है।' प्रश्न: कः (पुं.), का (स्त्री.), किम् (नपुं.)। ध्यान दें: लिंग हिंदी से अलग हो सकता है — आसन्दः (कुर्सी) पुंलिंग है।"
+    "hi": "संस्कृत में हर संज्ञा का लिंग होता है, और 'यह'/'वह' उसी के अनुसार बदलते हैं। पुंलिंग (प्रायः -ः): एषः वृक्षः, सः आसन्दः। स्त्रीलिंग (प्रायः -आ, -ई): एषा बालिका, सा लेखनी। नपुंसकलिंग (प्रायः -म्): एतत् पुस्तकम्, तत् गृहम्। 'है' के लिए अलग शब्द ज़रूरी नहीं: एतत् पुस्तकम् = 'यह किताब है।' प्रश्न: कः (पुं.), का (स्त्री.), किम् (नपुं.)। ध्यान दें: लिंग हिन्दी से अलग हो सकता है — आसन्दः (कुर्सी) पुंलिंग है।"
    },
    "items": [
     {

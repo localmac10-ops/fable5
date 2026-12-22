@@ -22,7 +22,7 @@ export function StatsBar({ onCourse, maxWidth = MAX_W }: { onCourse?: () => void
 
   return (
     <View style={s.wrap}>
-      <View style={[s.row, { maxWidth }]}>
+      <View style={[s.row, { maxWidth: maxWidth - 32 }]}>
         {onCourse ? (
           <Pressable
             accessibilityRole="button"
@@ -41,7 +41,7 @@ export function StatsBar({ onCourse, maxWidth = MAX_W }: { onCourse?: () => void
           <StatPill icon="⚡" value={`${xp}/${goal}`} label={fmt(t.statToday, { n: xp, g: goal })} />
         </View>
       </View>
-      <View style={[s.row, { maxWidth }]}>
+      <View style={[s.row, { maxWidth: maxWidth - 32 }]}>
         <ProgressBar value={xp} max={goal} label={fmt(t.statToday, { n: xp, g: goal })} height={4} color={xp >= goal ? colors.leaf : colors.marigold} />
       </View>
     </View>

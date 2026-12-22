@@ -2,7 +2,7 @@
 
 ## X / Threads (≤ 280)
 
-> Building Shuka (शुकः): a free, nonprofit, Duolingo-style app to learn Sanskrit, for grown-ups and kids, in English & Hindi. No ads, no fees, no accounts.
+> Building Shuka (शुकः): a free, nonprofit app to learn Sanskrit, for grown-ups and kids, in English & Hindi. No ads, no fees, no accounts.
 > Looking for Sanskrit teachers/students to review lessons and voices to record them 🙏
 > Try it: [WEB_APP_URL]
 
@@ -21,7 +21,7 @@
 
 ## Reddit (r/sanskrit)
 
-**Title:** I made a free, nonprofit Duolingo-style Sanskrit course (adults + kids, English/Hindi). Looking for reviewers.
+**Title:** I made a free, nonprofit Sanskrit course (adults + kids, English/Hindi). Looking for reviewers.
 
 > Namaste r/sanskrit! I've been building **Shuka**, a free app with no ads and no accounts for learning Sanskrit in small daily steps:
 > - a Devanagari script course, *Sanskrit for Everyone* (10 units, through dual/plural, instrumental/dative and the future), and a picture course for kids

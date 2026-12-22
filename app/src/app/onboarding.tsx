@@ -87,8 +87,10 @@ export default function Onboarding() {
           <Mascot text={t.obHello} sub={t.obHelloSub} />
           <View style={st.group}>
             <H size={size.lg}>{t.obLangTitle}</H>
-            <OptionCard icon="A" title="English" sub="Explanations in English" selected={lang === 'en'} onPress={() => setLang('en')} />
-            <OptionCard icon="अ" title="हिन्दी" sub="हिंदी में समझाया जाएगा" selected={lang === 'hi'} onPress={() => setLang('hi')} />
+            <View style={st.languages}>
+              <OptionCard icon="A" title="English" sub="Explanations in English" selected={lang === 'en'} onPress={() => setLang('en')} style={st.language} />
+              <OptionCard icon="अ" title="हिन्दी" sub="हिन्दी में समझाया जाएगा" selected={lang === 'hi'} onPress={() => setLang('hi')} style={st.language} />
+            </View>
           </View>
         </>
       ) : null}
@@ -217,6 +219,9 @@ function AvatarButton({ emoji, selected, onPress }: { emoji: string; selected: b
 const st = StyleSheet.create({
   top: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', width: '100%', maxWidth: MAX_W, alignSelf: 'center', paddingHorizontal: 8, paddingVertical: 4 },
   side: { width: 44, height: 44 },
+  languages: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
+  /** Side by side when there is room. */
+  language: { flexGrow: 1, flexBasis: 240 },
   group: { gap: 12 },
   note: { backgroundColor: colors.marigoldLight, borderRadius: radius.md, padding: 16 },
   dots: { flexDirection: 'row', gap: 8 },

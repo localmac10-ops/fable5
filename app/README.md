@@ -47,13 +47,13 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
   - streak freezes, earned at 7-day milestones or bought with earned gems (never money);
   - words and letters learned;
   - a 7-day XP chart and a days-learned calendar.
-- **Settings:** language, romanization, daily goal, report history, reset, licenses.
+- **Settings:** language, reading help (Roman or another Indian script), daily goal, report history, reset, licenses.
 - **Kids World** (ages 5–10):
   - a playful path of 8 units;
   - a sticker for every level and a sticker book;
   - days learned instead of a streak number;
   - a break suggestion after 15 minutes;
-  - no typing, no romanization by default, no social features, no tracking.
+  - no typing, no reading help by default, no social features, no tracking.
 - **Grown-ups:** a parent gate (PIN or a times-table question) leads to:
   - a dashboard for each child (time, words, letters, units, stickers, recent mistakes);
   - child settings;
@@ -63,7 +63,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
 - **Persistence:** saved to AsyncStorage (localStorage on web), versioned, with field-level recovery from corrupt data.
 - **Cloud sync (optional):** off by default. A household sync code opens a cloud copy on Supabase; each sync merges progress from both sides (`src/lib/sync/`, schema in `supabase/migrations/`). Privacy policy at `/privacy`.
 
-All lesson content is a **draft** until human Sanskrit reviewers approve it. Lessons show a "Sample content · not yet reviewed" label until then.
+All lesson content is a **draft** until human Sanskrit reviewers approve it. A note at the start and in settings says so until then.
 
 ## Not built yet
 
@@ -71,7 +71,7 @@ All lesson content is a **draft** until human Sanskrit reviewers approve it. Les
 - **Speech exercises** (ASR).
 - **Daily reminder notifications:** needs a device build.
 - **Hindi-medium sequencing:** a cognate-based fast track that skips the script path for Hindi readers.
-- **Later PRD items:** leagues, friends, stories, the Śloka track, sandhi exercises, the dictionary.
+- **Later PRD items:** leagues, friends, stories for units 2–10, the Śloka track, sandhi exercises, the dictionary.
 
 ## Code map
 
