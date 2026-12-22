@@ -14,7 +14,7 @@ import { GrownUpGate } from '@/components/kids/ParentGate';
 import { goalOptions, useProfileAdmin } from '@/components/kids/ProfileForms';
 import { MistakesList, ReportStats, WeekBars } from '@/components/kids/Report';
 import { kidsT, LANG_NAMES } from '@/components/kids/strings';
-import { Button, colors, Pill } from '@/components/ui';
+import { Button, colors, Pill, radius, size } from '@/components/ui';
 import { localDay, newProfileProgress } from '@/lib/progress/engine';
 import { useApp } from '@/lib/progress/store';
 import type { Lang } from '@/lib/types';
@@ -63,15 +63,15 @@ function ProfileDetail() {
   };
 
   return (
-    <Page header={<TopBar title={`${target.avatar} ${target.name}`} backLabel={t.back} onBack={back} />}>
+    <Page header={<TopBar title={target.name} backLabel={t.back} onBack={back} />}>
       <Card>
         <View style={s.head}>
           <Avatar emoji={target.avatar} size={64} />
           <View style={{ flex: 1, gap: 4 }}>
-            <T bold style={{ fontSize: 20 }}>{target.name}</T>
+            <T bold style={{ fontSize: size.lg }}>{target.name}</T>
             <Muted>{kid ? t.kindKid : t.kindAdult}</Muted>
           </View>
-          {isActive ? <Pill label={`✓ ${t.active}`} color={colors.greenDark} bg={colors.greenLight} /> : null}
+          {isActive ? <Pill icon="check" label={t.active} /> : null}
         </View>
         {isActive ? null : (
           <Button
@@ -88,7 +88,7 @@ function ProfileDetail() {
         <>
           <SectionTitle>{t.thisWeek}</SectionTitle>
           <Card>
-            <T bold style={{ fontSize: 22 }}>{t.minutes(fmtMinutes(report.weekSeconds))}</T>
+            <T bold style={{ fontSize: size.lg }}>{t.minutes(fmtMinutes(report.weekSeconds))}</T>
             <WeekBars week={report.week} lang={lang} today={localDay(now)} />
           </Card>
           <ReportStats report={report} lang={lang} />
@@ -99,7 +99,7 @@ function ProfileDetail() {
           </Card>
 
           <SectionTitle>{t.settings}</SectionTitle>
-          <Card style={{ gap: 14 }}>
+          <Card style={{ gap: 16 }}>
             <View style={{ gap: 8 }}>
               <T bold>{t.instructionLang}</T>
               <Segmented
@@ -118,7 +118,7 @@ function ProfileDetail() {
               style={({ pressed }) => [s.switchRow, pressed && { opacity: 0.7 }]}>
               <View style={{ flex: 1, gap: 2 }}>
                 <T bold>{t.romanize}</T>
-                <Muted style={{ fontSize: 13 }}>{t.romanizeHint}</Muted>
+                <Muted style={{ fontSize: size.xs }}>{t.romanizeHint}</Muted>
               </View>
               <View style={[s.track, target.romanize && s.trackOn]}>
                 <View style={[s.knob, target.romanize && s.knobOn]} />
@@ -136,7 +136,7 @@ function ProfileDetail() {
       {confirming ? (
         <Card style={{ borderColor: colors.red, backgroundColor: colors.redLight }}>
           <T bold accessibilityRole="alert">
-            ⚠️ {t.deleteConfirm(target.name)}
+            {t.deleteConfirm(target.name)}
           </T>
           <View style={s.confirmRow}>
             <Button label={t.cancel} tone="plain" onPress={() => setConfirming(false)} style={{ flex: 1 }} />
@@ -144,10 +144,10 @@ function ProfileDetail() {
           </View>
         </Card>
       ) : (
-        <Button label={`🗑️ ${t.deleteProfile}`} tone="plain" onPress={() => setConfirming(true)} />
+        <Button label={t.deleteProfile} icon="trash-2" tone="plain" onPress={() => setConfirming(true)} />
       )}
 
-      <Button label={`👪 ${t.parentTitle}`} tone="plain" onPress={back} />
+      <Button label={t.parentTitle} icon="arrow-left" tone="plain" onPress={back} />
     </Page>
   );
 }
@@ -155,9 +155,9 @@ function ProfileDetail() {
 const s = StyleSheet.create({
   head: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   switchRow: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 56 },
-  track: { width: 52, height: 30, borderRadius: 15, backgroundColor: colors.line, padding: 3, justifyContent: 'center' },
-  trackOn: { backgroundColor: colors.green },
-  knob: { width: 24, height: 24, borderRadius: 12, backgroundColor: '#fff' },
+  track: { width: 52, height: 30, borderRadius: radius.md, backgroundColor: colors.line, padding: 4, justifyContent: 'center' },
+  trackOn: { backgroundColor: colors.primary },
+  knob: { width: 24, height: 24, borderRadius: radius.md, backgroundColor: colors.bg },
   knobOn: { alignSelf: 'flex-end' },
-  confirmRow: { flexDirection: 'row', gap: 10, flexWrap: 'wrap' },
+  confirmRow: { flexDirection: 'row', gap: 12, flexWrap: 'wrap' },
 });

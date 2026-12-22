@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 
-import { T } from '@/components/ui';
+import { size, T } from '@/components/ui';
 
 import { Choice, choiceState, type ExerciseProps, Grid, Muted, Prompt } from '../kit';
 
@@ -11,7 +11,7 @@ export function LetterPick({ ex, lang, kid, t, locked, onAnswer }: ExerciseProps
   const { item } = ex;
   const desc = item[lang];
   return (
-    <View style={{ gap: 16 }}>
+    <View style={{ gap: 24 }}>
       {ex.mode === 'sound' ? (
         <>
           <Prompt>
@@ -23,7 +23,7 @@ export function LetterPick({ ex, lang, kid, t, locked, onAnswer }: ExerciseProps
       ) : (
         <View style={{ alignItems: 'center', gap: 4 }}>
           <Prompt kid={kid}>{t.sameLetter}</Prompt>
-          <T style={{ fontSize: 96, lineHeight: 140 }}>{item.letter}</T>
+          <T sa style={{ fontSize: size.poster }}>{item.letter}</T>
         </View>
       )}
       <Grid>
@@ -38,7 +38,7 @@ export function LetterPick({ ex, lang, kid, t, locked, onAnswer }: ExerciseProps
               setPicked(l);
               onAnswer({ type: 'choice', value: l });
             }}>
-            <T style={{ fontSize: 56, lineHeight: 84 }}>{l}</T>
+            <T sa style={{ fontSize: size.glyph }}>{l}</T>
           </Choice>
         ))}
       </Grid>

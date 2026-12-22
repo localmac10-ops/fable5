@@ -73,11 +73,11 @@ items:
   - id: adult-u09-005
     type: translate
     sa: "मीरा रविणा सह पठति।"
-    en: ["Meera studies with Ravi.", "Meera reads with Ravi.", "Meera is studying with Ravi.", "Mira studies with Ravi.", "Mīrā studies with Ravi."]
+    en: ["Mīrā studies with Ravi.", "Meera studies with Ravi.", "Meera reads with Ravi.", "Meera is studying with Ravi.", "Mira studies with Ravi."]
     hi: ["मीरा रवि के साथ पढ़ती है।", "मीरा रवि के साथ पढ़ रही है।"]
     word_order: free
     words:
-      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
       - {w: रविणा, stem: ravi, g: m, case: 3, num: 1, hint: {en: "Ravi (instrumental, with सह)", hi: "रवि (तृतीया)"}}
       - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
       - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ती है"}}
@@ -354,7 +354,7 @@ items:
     type: translate
     sa: "माता लोकयानेन गच्छति।"
     en: ["Mother goes by bus.", "Mother is going by bus.", "The mother goes by bus.", "Mom goes by bus."]
-    hi: ["माँ बस से जाती है।", "माता बस से जाती हैं।", "माँ बस से जा रही है।", "माताजी बस से जाती हैं।"]
+    hi: ["माँ बस से जाती हैं।", "माँ बस से जाती है।", "माता बस से जाती हैं।", "माँ बस से जा रही है।", "माताजी बस से जाती हैं।"]
     word_order: free
     words:
       - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
@@ -472,7 +472,7 @@ items:
     type: translate
     sa: "माता मह्यं मोदकं ददाति।"
     en: ["Mother gives me a laddu.", "Mother gives me a sweet.", "Mother gives a laddu to me.", "Mother is giving me a laddu.", "Mom gives me a laddu.", "Mother gives me a ladoo."]
-    hi: ["माँ मुझे लड्डू देती है।", "माँ मुझे मिठाई देती है।", "माता मुझे मोदक देती हैं।", "माँ मुझे लड्डू दे रही है।"]
+    hi: ["माँ मुझे लड्डू देती हैं।", "माँ मुझे लड्डू देती है।", "माँ मुझे मिठाई देती है।", "माता मुझे मोदक देती हैं।", "माँ मुझे लड्डू दे रही है।"]
     word_order: free
     words:
       - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
@@ -530,7 +530,7 @@ items:
   - id: adult-u09-037
     type: translate
     sa: "मीरायै दुग्धं रोचते।"
-    en: ["Meera likes milk.", "Mira likes milk.", "Mīrā likes milk."]
+    en: ["Mīrā likes milk.", "Meera likes milk.", "Mira likes milk."]
     hi: ["मीरा को दूध अच्छा लगता है।", "मीरा को दूध पसंद है।"]
     word_order: free
     words:
@@ -588,11 +588,11 @@ items:
   - id: adult-u09-041
     type: translate
     sa: "मीरा मात्रा सह लोकयानेन गच्छति।"
-    en: ["Meera goes by bus with her mother.", "Meera goes with her mother by bus.", "Meera is going by bus with her mother.", "Mira goes by bus with her mother.", "Meera goes by bus with mother."]
+    en: ["Mīrā goes by bus with her mother.", "Meera goes by bus with her mother.", "Meera goes with her mother by bus.", "Meera is going by bus with her mother.", "Mira goes by bus with her mother.", "Meera goes by bus with mother."]
     hi: ["मीरा माँ के साथ बस से जाती है।", "मीरा अपनी माँ के साथ बस से जाती है।", "मीरा माँ के साथ बस से जा रही है।", "मीरा बस से माँ के साथ जाती है।"]
     word_order: free
     words:
-      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
       - {w: मात्रा, stem: mAtf, g: f, case: 3, num: 1, hint: {en: "mother (instrumental, with सह)", hi: "माँ (तृतीया)"}}
       - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
       - {w: लोकयानेन, stem: lokayAna, g: n, case: 3, num: 1, hint: {en: "by bus (means)", hi: "बस से (करण)"}}

@@ -9,7 +9,7 @@ import { appendDigit } from '@/components/kids/logic';
 import { NumPad } from '@/components/kids/NumPad';
 import { GrownUpGate } from '@/components/kids/ParentGate';
 import { kidsT } from '@/components/kids/strings';
-import { Button, colors } from '@/components/ui';
+import { Button, colors, IconText, radius, size } from '@/components/ui';
 import { useApp } from '@/lib/progress/store';
 
 export default function ParentPin() {
@@ -66,24 +66,24 @@ function PinScreen() {
   const entering = step === 'choose' || step === 'again';
 
   return (
-    <Page header={<TopBar title={`🔢 ${t.pinTitle}`} backLabel={t.back} onBack={() => backOr('/parent')} />}>
+    <Page header={<TopBar title={t.pinTitle} backLabel={t.back} onBack={() => backOr('/parent')} />}>
       {note ? (
-        <T bold style={{ color: note.ok ? colors.greenDark : colors.red }} accessibilityRole="alert">
-          {note.ok ? '✓' : '✗'} {note.text}
+        <T bold style={{ color: note.ok ? colors.leafDark : colors.red }} accessibilityRole="alert">
+          {note.text}
         </T>
       ) : null}
 
       {step === 'view' ? (
         <Card>
-          <T>{pin ? `🔐 ${t.pinOn}` : `🧮 ${t.pinOff}`}</T>
+          <IconText icon={pin ? 'lock' : 'calculator'}>{pin ? t.pinOn : t.pinOff}</IconText>
           <Button label={pin ? t.pinChange : t.pinSet} onPress={begin} />
           {pin ? <Button label={t.pinClear} tone="plain" onPress={() => setStep('clear')} /> : null}
-          {pin ? <Muted style={{ fontSize: 14 }}>{t.pinNote}</Muted> : null}
+          {pin ? <Muted style={{ fontSize: size.sm }}>{t.pinNote}</Muted> : null}
         </Card>
       ) : null}
 
       {step === 'clear' ? (
-        <Card style={{ borderColor: colors.saffron, backgroundColor: colors.saffronLight }}>
+        <Card style={{ borderColor: colors.marigold, backgroundColor: colors.marigoldLight }}>
           <T bold>{t.pinClearConfirm}</T>
           <View style={s.row}>
             <Button label={t.cancel} tone="plain" onPress={() => setStep('view')} style={{ flex: 1 }} />
@@ -103,7 +103,7 @@ function PinScreen() {
 
       {entering ? (
         <View style={{ gap: 16 }}>
-          <T bold style={{ fontSize: 20, textAlign: 'center' }} accessibilityRole="header">
+          <T bold style={{ fontSize: size.lg, textAlign: 'center' }} accessibilityRole="header">
             {step === 'choose' ? t.pinChoose : t.pinAgain}
           </T>
           <View style={s.dots} accessible accessibilityLabel={t.pinDots(value.length)}>
@@ -128,8 +128,8 @@ function PinScreen() {
 }
 
 const s = StyleSheet.create({
-  row: { flexDirection: 'row', gap: 10, flexWrap: 'wrap' },
-  dots: { flexDirection: 'row', gap: 18, justifyContent: 'center', paddingVertical: 8 },
-  dot: { width: 22, height: 22, borderRadius: 11, borderWidth: 3, borderColor: colors.ink },
+  row: { flexDirection: 'row', gap: 12, flexWrap: 'wrap' },
+  dots: { flexDirection: 'row', gap: 16, justifyContent: 'center', paddingVertical: 8 },
+  dot: { width: 22, height: 22, borderRadius: radius.md, borderWidth: 3, borderColor: colors.ink },
   dotOn: { backgroundColor: colors.ink },
 });

@@ -7,7 +7,7 @@ import { saNormalize, tokens } from '../answer.ts';
 import { kcsForItem } from '../kc.ts';
 import { levelCount, levelItems, levelStart, sectionUnits } from '../plan.ts';
 import type { Item, Lang, Pack, SentenceItem, Unit } from '../types.ts';
-import { buildChallenge, buildCheckpoint, buildLevel, buildReview, buildTestOut, langTileWords } from './build.ts';
+import { buildChallenge, buildCheckpoint, buildLevel, buildReview, buildStory, buildTestOut, langTileWords } from './build.ts';
 import { checkAnswer } from './check.ts';
 import { canType } from './keyboard.ts';
 import { type Answer, type Exercise, isTyping } from './exercise.ts';
@@ -19,8 +19,14 @@ const PRODUCTION = new Set(['to_sanskrit', 'type_lang', 'type_sanskrit', 'fill_e
 /** The answer a perfect learner would give. */
 function rightAnswer(ex: Exercise, lang: Lang): Answer | null {
   switch (ex.kind) {
+    case 'tip':
+    case 'teach':
+    case 'story':
+    case 'verse':
     case 'letter_intro':
       return null;
+    case 'question':
+      return { type: 'choice', value: ex.correct };
     case 'letter_pick':
       return { type: 'choice', value: ex.item.letter };
     case 'contrast':
@@ -107,7 +113,9 @@ test('every level of every unit builds, deterministically, with valid exercises'
           const where = `${unit.unit} L${level} ${lang}${kid ? ' kid' : ''}`;
           const list = buildLevel(unit, level, lang, kid);
           assert.deepEqual(buildLevel(unit, level, lang, kid), list, `${where}: deterministic`);
-          assert.ok(list.length >= 5 && list.length <= 20, `${where}: ${list.length} exercises`);
+          const asked = list.filter((e) => e.kind !== 'tip' && e.kind !== 'teach').length;
+          assert.ok(asked >= 5 && asked <= 20, `${where}: ${asked} exercises`);
+          assert.ok(list.length <= 26, `${where}: ${list.length} screens`);
           assertSession(list, lang, where, kid || unit.course === 'kids');
           // Every new item of the level is practised.
           const ids = new Set(list.flatMap((e) => (e.kind === 'match_pairs' ? e.pairs.map((p) => p.itemId) : [e.itemId])));
@@ -271,7 +279,7 @@ test('syllables: pick then join; contrasts are graded when both sounds are known
 test('exercise knowledge components come from kc.ts', () => {
   const unit = units.find((u) => u.unit === 'adult-u03')!;
   for (const ex of buildLevel(unit, 0, 'en', false)) {
-    if (ex.kind === 'match_pairs') continue;
+    if (ex.kind === 'match_pairs' || ex.kind === 'tip' || ex.kind === 'teach') continue;
     const item = unit.items.find((i) => i.id === ex.itemId) as SentenceItem;
     assert.deepEqual(ex.kcs, kcsForItem(item));
   }
@@ -338,4 +346,41 @@ test('adult levels after the first include typing Sanskrit', () => {
       assert.ok(buildLevel(unit, level, 'en', false, units).some((e) => e.kind === 'type_sanskrit'), `${unit.unit} L${level}`);
     }
   }
+});
+
+test('every word is taught, in this level or an earlier one, before it is asked', () => {
+  for (const unit of units) {
+    const known = new Set(
+      units
+        .filter((u) => u.course === unit.course && u.order < unit.order)
+        .flatMap((u) => u.items.flatMap((i) => ('words' in i ? i.words.map((w) => saNormalize(w.w)) : []))),
+    );
+    for (let level = 0; level < levelCount(unit); level++) {
+      const list = buildLevel(unit, level, 'en', unit.course === 'kids', units);
+      assert.equal(list[0].kind === 'tip', level === 0 && unit.course !== 'kids', `${unit.unit} L${level}: tip`);
+      for (const ex of list) {
+        if (ex.kind === 'teach') {
+          assert.ok(ex.cards.length >= 1 && ex.cards.length <= 5, `${ex.id}: ${ex.cards.length} cards`);
+          for (const c of ex.cards) known.add(saNormalize(c.word.w));
+        } else if ('item' in ex && 'words' in ex.item) {
+          for (const w of ex.item.words) assert.ok(known.has(saNormalize(w.w)), `${unit.unit} L${level} ${ex.id}: ${w.w} not taught yet`);
+        }
+      }
+    }
+  }
+});
+
+test('story: the conversation, its questions, then the verse; only words the unit taught, and names', () => {
+  const withStory = units.filter((u) => u.story);
+  assert.ok(withStory.length > 0);
+  for (const unit of withStory) {
+    const list = buildStory(unit, 'hi');
+    assert.deepEqual(list.map((e) => e.kind), ['story', ...unit.story!.questions.map(() => 'question'), ...(unit.verse ? ['verse'] : [])]);
+    assertSession(list, 'hi', `${unit.unit} story`, true);
+    const taught = new Set(unit.items.flatMap((i) => ('words' in i ? i.words.map((w) => w.w) : [])));
+    for (const w of unit.story!.lines.flatMap((l) => l.words)) {
+      assert.ok(taught.has(w.w) || w.hint?.en.includes('a name'), `${unit.unit} story: ${w.w}`);
+    }
+  }
+  assert.deepEqual(buildStory({ ...withStory[0], story: undefined }, 'en'), []);
 });

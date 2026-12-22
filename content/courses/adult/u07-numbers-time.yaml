@@ -534,11 +534,11 @@ items:
   - id: adult-u07-040
     type: translate
     sa: "मीरा कदा पठति?"
-    en: ["When does Meera study?", "When does Meera read?", "When does Mīrā study?"]
+    en: ["When does Mīrā study?", "When does Meera study?", "When does Meera read?"]
     hi: ["मीरा कब पढ़ती है?"]
     word_order: free
     words:
-      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
       - {w: कदा, ind: true, hint: {en: "when?", hi: "कब?"}}
       - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ती है"}}
     source: drafted

@@ -7,7 +7,7 @@ import { useFocusEffect } from 'expo-router';
 import { useCallback, useState, type ReactNode } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { Button, colors } from '@/components/ui';
+import { Button, colors, Icon, radius, size } from '@/components/ui';
 import { useApp } from '@/lib/progress/store';
 import type { Lang } from '@/lib/types';
 
@@ -71,19 +71,17 @@ export function ParentGate({ lang, onPass, onCancel }: ParentGateProps) {
 
   return (
     <Center bg={kidColors.bg}>
-      <View style={{ alignItems: 'center', gap: 6 }}>
-        <T style={{ fontSize: 48, lineHeight: 64 }} accessibilityElementsHidden importantForAccessibility="no">
-          🔐
-        </T>
-        <T bold style={{ fontSize: 26, textAlign: 'center' }} accessibilityRole="header">
+      <View style={{ alignItems: 'center', gap: 8 }}>
+        <Icon name="lock" size={48} color={colors.primary} />
+        <T bold style={{ fontSize: size.xl, textAlign: 'center' }} accessibilityRole="header">
           {t.gateTitle}
         </T>
-        <Muted style={{ textAlign: 'center', fontSize: 16 }}>{t.gateKid}</Muted>
+        <Muted style={{ textAlign: 'center', fontSize: size.md }}>{t.gateKid}</Muted>
       </View>
 
       {mode === 'pin' ? (
         <View style={{ alignItems: 'center', gap: 12 }}>
-          <T bold style={{ fontSize: 18 }}>{t.gatePin}</T>
+          <T bold style={{ fontSize: size.lg }}>{t.gatePin}</T>
           <View style={s.dots} accessible accessibilityLabel={t.pinDots(value.length)}>
             {[0, 1, 2, 3].map((i) => (
               <View key={i} style={[s.dot, i < value.length && s.dotOn]} />
@@ -91,13 +89,13 @@ export function ParentGate({ lang, onPass, onCancel }: ParentGateProps) {
           </View>
         </View>
       ) : (
-        <View style={{ alignItems: 'center', gap: 10 }}>
-          <T bold style={{ fontSize: 18, textAlign: 'center' }}>{t.gateQuestion}</T>
-          <T bold style={{ fontSize: 40 }} accessibilityLabel={`${q.a} × ${q.b}`}>
+        <View style={{ alignItems: 'center', gap: 12 }}>
+          <T bold style={{ fontSize: size.lg, textAlign: 'center' }}>{t.gateQuestion}</T>
+          <T bold style={{ fontSize: size.xxxl }} accessibilityLabel={`${q.a} × ${q.b}`}>
             {q.a} × {q.b} = ?
           </T>
           <View style={s.answer} accessible accessibilityLabel={t.answerBox(value)} accessibilityLiveRegion="polite">
-            <T bold style={{ fontSize: 30, color: value ? colors.ink : colors.muted }}>{value || ' '}</T>
+            <T bold style={{ fontSize: size.xxl, color: value ? colors.ink : colors.muted }}>{value || ' '}</T>
           </View>
         </View>
       )}
@@ -105,7 +103,7 @@ export function ParentGate({ lang, onPass, onCancel }: ParentGateProps) {
       <View style={{ minHeight: 24 }} accessibilityLiveRegion="polite">
         {error ? (
           <T bold style={{ color: colors.red, textAlign: 'center' }} accessibilityRole="alert">
-            ✗ {error}
+            {error}
           </T>
         ) : null}
       </View>
@@ -137,7 +135,7 @@ function LinkButton({ label, onPress }: { label: string; onPress: () => void }) 
       accessibilityLabel={label}
       onPress={onPress}
       style={({ pressed }) => [{ minHeight: 48, justifyContent: 'center', alignSelf: 'center', paddingHorizontal: 12 }, pressed && { opacity: 0.6 }]}>
-      <T bold style={{ color: colors.greenDark, textDecorationLine: 'underline' }}>{label}</T>
+      <T bold style={{ color: colors.primaryDark, textDecorationLine: 'underline' }}>{label}</T>
     </Pressable>
   );
 }
@@ -171,13 +169,13 @@ export function GrownUpGate({
 }
 
 const s = StyleSheet.create({
-  dots: { flexDirection: 'row', gap: 18, paddingVertical: 8 },
-  dot: { width: 22, height: 22, borderRadius: 11, borderWidth: 3, borderColor: colors.ink },
+  dots: { flexDirection: 'row', gap: 16, paddingVertical: 8 },
+  dot: { width: 22, height: 22, borderRadius: radius.md, borderWidth: 3, borderColor: colors.ink },
   dotOn: { backgroundColor: colors.ink },
   answer: {
     minWidth: 140,
     minHeight: 60,
-    borderRadius: 14,
+    borderRadius: radius.md,
     borderWidth: 2,
     borderColor: colors.line,
     backgroundColor: colors.bg,

@@ -2,7 +2,7 @@
 
 import { StyleSheet, View } from 'react-native';
 
-import { colors } from '@/components/ui';
+import { colors, radius, size } from '@/components/ui';
 import type { Lang } from '@/lib/types';
 
 import { Muted, Stat, T } from './kit';
@@ -23,11 +23,11 @@ export function WeekBars({ week, lang, today }: { week: ProfileReport['week']; l
         const isToday = d.day === today;
         return (
           <View key={d.day} style={s.barCol} accessible accessibilityLabel={t.dayMinutes(t.dayLong[i], m)}>
-            <T style={{ fontSize: 12, color: colors.muted }}>{m}</T>
+            <T style={{ fontSize: size.xs, color: colors.muted }}>{m}</T>
             <View style={s.barTrack}>
               <View style={[s.bar, { height: h }]} />
             </View>
-            <T bold={isToday} style={{ fontSize: 12, color: isToday ? colors.ink : colors.muted }}>
+            <T bold={isToday} style={{ fontSize: size.xs, color: isToday ? colors.ink : colors.muted }}>
               {t.dayShort[i]}
             </T>
           </View>
@@ -62,13 +62,13 @@ export function MistakesList({ items, lang, romanize }: { items: (ItemText & { i
       {items.map((m) => (
         <View key={m.id} style={s.mistake} accessible accessibilityLabel={`${m.sa}: ${m.meaning}`}>
           <View style={{ flexShrink: 1 }}>
-            <T style={{ fontSize: 22, lineHeight: 34 }}>{m.sa}</T>
-            {romanize && m.iast ? <Muted style={{ fontSize: 13 }}>{m.iast}</Muted> : null}
+            <T sa style={{ fontSize: size.lg }}>{m.sa}</T>
+            {romanize && m.iast ? <Muted style={{ fontSize: size.xs }}>{m.iast}</Muted> : null}
           </View>
           <T style={{ color: colors.muted, flexShrink: 1, textAlign: 'right' }}>{m.meaning}</T>
         </View>
       ))}
-      <Muted style={{ fontSize: 13 }}>{t.mistakesNote}</Muted>
+      <Muted style={{ fontSize: size.xs }}>{t.mistakesNote}</Muted>
     </View>
   );
 }
@@ -82,19 +82,19 @@ const s = StyleSheet.create({
     height: BAR_MAX,
     justifyContent: 'flex-end',
     backgroundColor: colors.card,
-    borderRadius: 6,
+    borderRadius: radius.sm,
     overflow: 'hidden',
   },
-  bar: { width: '100%', backgroundColor: colors.green, borderRadius: 6 },
+  bar: { width: '100%', backgroundColor: colors.primary, borderRadius: radius.sm },
   stats: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   mistake: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     gap: 12,
-    paddingVertical: 6,
-    paddingHorizontal: 10,
-    borderRadius: 10,
+    paddingVertical: 8,
+    paddingHorizontal: 12,
+    borderRadius: radius.sm,
     backgroundColor: colors.card,
   },
 });

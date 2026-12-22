@@ -1,7 +1,9 @@
 import { type ReactNode, useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { colors, T } from '@/components/ui';
+import { colors, Icon, Pic, radius, size, T } from '@/components/ui';
+
+import { readingOf } from '@/lib/translit';
 
 import { type ExerciseProps, Prompt } from '../kit';
 
@@ -55,8 +57,9 @@ export function MatchPairs({ ex, romanize, kid, t, locked, onAnswer }: ExerciseP
     if (wrong && wrong[side === 'l' ? 0 : 1] === i) return 'wrong';
     return (side === 'l' ? left : right) === i ? 'selected' : 'idle';
   };
-  const showRoman = romanize && ex.right !== 'roman';
-  const minHeight = kid ? 72 : 60;
+  const help = ex.right !== 'roman' && romanize;
+  // One height for both columns, so the rows line up.
+  const minHeight = (help ? 76 : 64) + (ex.right === 'picture' ? 12 : 0);
 
   return (
     <View style={{ gap: 16 }}>
@@ -65,8 +68,8 @@ export function MatchPairs({ ex, romanize, kid, t, locked, onAnswer }: ExerciseP
         <View style={s.column}>
           {ex.pairs.map((p, i) => (
             <PairCell key={p.sa} state={cell(i, 'l')} label={p.sa} t={t} minHeight={minHeight} onPress={() => tapLeft(i)}>
-              <T style={{ fontSize: kid ? 30 : 24, lineHeight: kid ? 46 : 38 }}>{p.sa}</T>
-              {showRoman ? <T style={{ fontSize: 12, color: colors.muted }}>{p.iast}</T> : null}
+              <T sa style={{ fontSize: kid ? size.xxl : size.xl, textAlign: 'center' }}>{p.sa}</T>
+              {help ? <T style={{ fontSize: size.xs, color: colors.muted }}>{readingOf(p.sa, help, p.iast)}</T> : null}
             </PairCell>
           ))}
         </View>
@@ -75,9 +78,11 @@ export function MatchPairs({ ex, romanize, kid, t, locked, onAnswer }: ExerciseP
             const p = ex.pairs[i];
             return (
               <PairCell key={p.right} state={cell(i, 'r')} label={p.right} t={t} minHeight={minHeight} onPress={() => tapRight(i)}>
-                <T style={ex.right === 'picture' ? { fontSize: kid ? 48 : 40, lineHeight: kid ? 66 : 56 } : { fontSize: ex.right === 'roman' ? 20 : 16, textAlign: 'center' }}>
-                  {p.right}
-                </T>
+                {ex.right === 'picture' ? (
+                  <Pic of={p.right} size={48} />
+                ) : (
+                  <T style={{ fontSize: ex.right === 'roman' ? size.lg : size.md, textAlign: 'center' }}>{p.right}</T>
+                )}
               </PairCell>
             );
           })}
@@ -115,27 +120,29 @@ function PairCell({
       onPress={onPress}
       style={[s.cell, { minHeight }, style]}>
       {children}
-      {state === 'done' && <T style={s.mark}>✓</T>}
-      {state === 'wrong' && <T style={[s.mark, { color: colors.red }]}>✗</T>}
+      {state === 'done' || state === 'wrong' ? (
+        <View style={s.mark}>
+          <Icon name={state === 'done' ? 'check' : 'x'} size={16} color={state === 'done' ? colors.leaf : colors.red} stroke={3} />
+        </View>
+      ) : null}
     </Pressable>
   );
 }
 
 const s = StyleSheet.create({
   columns: { flexDirection: 'row', gap: 12 },
-  column: { flex: 1, gap: 10 },
+  column: { flex: 1, gap: 12 },
   cell: {
-    borderRadius: 14,
+    borderRadius: radius.md,
     borderWidth: 2,
-    borderBottomWidth: 4,
     borderColor: colors.line,
     backgroundColor: colors.bg,
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 6,
+    padding: 8,
   },
-  selected: { borderColor: colors.green, backgroundColor: colors.greenLight },
+  selected: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
   wrong: { borderColor: colors.red, backgroundColor: colors.redLight },
-  done: { borderColor: colors.line, backgroundColor: colors.card, opacity: 0.55 },
-  mark: { position: 'absolute', top: 2, right: 8, fontSize: 14, color: colors.greenDark },
+  done: { borderColor: colors.leafLight, backgroundColor: colors.leafLight, opacity: 0.7 },
+  mark: { position: 'absolute', top: 8, right: 8 },
 });

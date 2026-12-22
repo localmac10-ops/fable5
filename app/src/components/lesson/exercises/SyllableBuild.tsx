@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 
-import { T } from '@/components/ui';
+import { size, T } from '@/components/ui';
 
 import { Choice, choiceState, type ExerciseProps, Grid, Prompt, showSign, TileBoard } from '../kit';
 
@@ -11,12 +11,12 @@ export function SyllableBuild({ ex, kid, t, locked, onAnswer }: ExerciseProps<'s
   const { item } = ex;
   if (ex.mode === 'join') {
     return (
-      <View style={{ gap: 16 }}>
+      <View style={{ gap: 24 }}>
         <Prompt kid={kid}>{t.syllableJoin}</Prompt>
         {kid ? (
-          <T style={{ fontSize: 72, lineHeight: 110, textAlign: 'center' }}>{item.sa}</T>
+          <T sa style={{ fontSize: size.glyph, textAlign: 'center' }}>{item.sa}</T>
         ) : (
-          <T bold style={{ fontSize: 28 }}>{item.iast}</T>
+          <T bold style={{ fontSize: size.xl }}>{item.iast}</T>
         )}
         <TileBoard
           tiles={ex.tiles.map(showSign)}
@@ -34,9 +34,9 @@ export function SyllableBuild({ ex, kid, t, locked, onAnswer }: ExerciseProps<'s
     );
   }
   return (
-    <View style={{ gap: 16 }}>
+    <View style={{ gap: 24 }}>
       <Prompt kid={kid}>{t.syllablePick}</Prompt>
-      <T style={{ fontSize: 40, lineHeight: 64, textAlign: 'center' }}>{item.parts.map(showSign).join(' + ')}</T>
+      <T sa style={{ fontSize: size.xxxl, textAlign: 'center' }}>{item.parts.map(showSign).join(' + ')}</T>
       <Grid>
         {ex.options.map((o) => (
           <Choice
@@ -49,7 +49,7 @@ export function SyllableBuild({ ex, kid, t, locked, onAnswer }: ExerciseProps<'s
               setPicked(o);
               onAnswer({ type: 'choice', value: o });
             }}>
-            <T style={{ fontSize: 48, lineHeight: 76 }}>{o}</T>
+            <T sa style={{ fontSize: size.xxxl }}>{o}</T>
           </Choice>
         ))}
       </Grid>

@@ -69,3 +69,40 @@ export function readings(text: string): string[] {
 export function toIast(deva: string): string {
   return Sanscript.t(deva.normalize('NFC'), 'devanagari', 'iast').replace(/\|+/g, '').trim();
 }
+
+// ---------------------------------------------------------------- reading help
+
+/** Scripts the reading help under Sanskrit can use: Roman (IAST), or one the learner reads already. */
+export const HELP_SCRIPTS = ['iast', 'bengali', 'gujarati', 'gurmukhi', 'kannada', 'malayalam', 'oriya', 'tamil', 'telugu'] as const;
+export type HelpScript = (typeof HELP_SCRIPTS)[number];
+
+export const HELP_SCRIPT_NAMES: Record<HelpScript, string> = {
+  iast: 'Roman (IAST)',
+  bengali: 'বাংলা',
+  gujarati: 'ગુજરાતી',
+  gurmukhi: 'ਪੰਜਾਬੀ',
+  kannada: 'ಕನ್ನಡ',
+  malayalam: 'മലയാളം',
+  oriya: 'ଓଡ଼ିଆ',
+  tamil: 'தமிழ்',
+  telugu: 'తెలుగు',
+};
+
+/** Gurmukhi has no letters for these sounds; Punjabi writes them with the nearest ones. */
+const GURMUKHI_NEAREST: [RegExp, string][] = [
+  [/ष/g, 'श'],
+  [/ऋ/g, 'रि'],
+  [/ृ/g, '्रि'],
+  [/ॠ/g, 'री'],
+  [/ॄ/g, '्री'],
+  [/ऽ/g, '’'],
+];
+
+/** How to read a Sanskrit form, in the learner's help script. `iast`: the stored romanization, if any. */
+export function readingOf(deva: string, help: HelpScript, iast?: string): string {
+  if (help === 'iast') return (iast ?? toIast(deva)).replace(/[।॥|]/g, '').trim();
+  let src = deva.normalize('NFC').replace(/[।॥]/g, '').trim();
+  if (help === 'gurmukhi') for (const [from, to] of GURMUKHI_NEAREST) src = src.replace(from, to);
+  // Tamil has one letter for क ख ग घ: raised numbers tell them apart, as in printed Sanskrit books.
+  return Sanscript.t(src, 'devanagari', help === 'tamil' ? 'tamil_superscripted' : help);
+}

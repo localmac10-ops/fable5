@@ -6,7 +6,8 @@ import { type ReactNode, useEffect, useMemo, useRef, useState } from 'react';
 import { AccessibilityInfo, BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { Button, colors, Pill, T } from '@/components/ui';
+import { Shuka } from '@/components/art';
+import { Button, colors, Icon, Pill, radius, size, T } from '@/components/ui';
 import {
   advance,
   type Answer,
@@ -28,6 +29,7 @@ import {
   startSession,
 } from '@/lib/lesson';
 import type { Report } from '@/lib/progress/model';
+import type { HelpScript } from '@/lib/translit';
 import type { Course, Lang } from '@/lib/types';
 
 import { ExerciseView } from './ExerciseView';
@@ -41,7 +43,7 @@ export type LessonPlayerProps = {
   section?: number;
   exercises: Exercise[];
   lang: Lang;
-  romanize: boolean;
+  romanize: HelpScript | false;
   kid: boolean;
   onFinish(result: SessionResult): void; // after the last exercise; the caller shows the summary
   onQuit(): void;
@@ -61,7 +63,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
   // Kids never type, whatever the caller passes (PRD §8).
   const exercises = useMemo(() => (kid ? given.filter((e) => !isTyping(e)) : given), [given, kid]);
   const t = lessonT(lang, kid);
-  const roman = romanize && !kid;
+  const roman = kid ? false : romanize;
 
   const [session, setSession] = useState(() => startSession(exercises));
   const [answer, setAnswer] = useState<Answer | null>(null);
@@ -79,7 +81,6 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
   const index = currentIndex(session);
   const ex = index !== undefined ? exercises[index] : undefined;
   const graded = ex ? isGraded(ex) : false;
-  const isDraft = useMemo(() => exercises.some((e) => e.kind !== 'match_pairs' && e.item.status !== 'approved'), [exercises]);
 
   useEffect(() => {
     if (ex || finished.current) return;
@@ -150,10 +151,10 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
       <KeyboardAvoidingView style={s.fill} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <View style={s.top}>
           <Pressable accessibilityRole="button" accessibilityLabel={t.close} onPress={() => setQuitOpen(true)} hitSlop={8} style={[s.icon, kid && s.iconKid]}>
-            <T bold style={{ fontSize: 24, color: colors.muted }}>✕</T>
+            <Icon name="x" color={colors.muted} />
           </Pressable>
           <View
-            style={[s.progress, kid && { height: 22 }]}
+            style={[s.progress, kid && { height: 20 }, !canReport && { marginRight: 8 }]}
             accessibilityRole="progressbar"
             accessibilityLabel={t.progress}
             aria-valuemin={0}
@@ -169,18 +170,13 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
               disabled={reported.includes(ex.id)}
               hitSlop={8}
               style={s.icon}>
-              <T style={{ fontSize: 22, color: reported.includes(ex.id) ? colors.line : colors.muted }}>⚑</T>
+              <Icon name="flag" size={20} color={reported.includes(ex.id) ? colors.line : colors.muted} />
             </Pressable>
           )}
         </View>
-        {(isDraft || thanks) && (
-          <View style={s.notes}>
-            {isDraft && <Pill label={t.draft} color="#92400E" bg={colors.saffronLight} />}
-            {thanks && (
-              <View accessibilityLiveRegion="polite">
-                <Pill label={`✓ ${t.reportThanks}`} color={colors.greenDark} bg={colors.greenLight} />
-              </View>
-            )}
+        {thanks && (
+          <View style={s.notes} accessibilityLiveRegion="polite">
+            <Pill icon="check" label={t.reportThanks} color={colors.leafDark} bg={colors.leafLight} />
           </View>
         )}
 
@@ -199,7 +195,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
             />
           ) : (
             <View style={{ alignItems: 'center', paddingTop: 80 }}>
-              <T style={{ fontSize: 96 }}>🦜</T>
+              <Shuka size={176} />
             </View>
           )}
         </ScrollView>
@@ -221,7 +217,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
             )}
             <Button
               label={footer.label}
-              tone={feedback?.verdict === 'wrong' ? 'red' : 'green'}
+              tone={feedback?.verdict === 'wrong' ? 'red' : feedback ? 'leaf' : 'primary'}
               disabled={footer.disabled}
               onPress={footer.onPress}
               style={kid ? { minHeight: 60 } : undefined}
@@ -232,7 +228,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
 
       {quitOpen && (
         <Sheet onDismiss={() => setQuitOpen(false)} label={t.quitTitle} dismissLabel={t.keepGoing}>
-          <T bold style={{ fontSize: 22 }}>{t.quitTitle}</T>
+          <T bold style={{ fontSize: size.lg }}>{t.quitTitle}</T>
           <T style={{ color: colors.muted }}>{t.quitBody}</T>
           <Button label={t.keepGoing} onPress={() => setQuitOpen(false)} style={kid ? { minHeight: 60 } : undefined} />
           <Button label={t.quit} tone="plain" onPress={onQuit} style={kid ? { minHeight: 60 } : undefined} />
@@ -241,7 +237,7 @@ function Player({ kind, course, unit, level, section, exercises: given, lang, ro
 
       {reportOpen && ex && (
         <Sheet onDismiss={() => setReportOpen(false)} label={t.reportTitle} dismissLabel={t.cancel}>
-          <T bold style={{ fontSize: 20 }}>{t.reportTitle}</T>
+          <T bold style={{ fontSize: size.lg }}>{t.reportTitle}</T>
           {REASONS.map((r) => (
             <Pressable key={r} accessibilityRole="button" accessibilityLabel={t.reasons[r]} onPress={() => report(r)} style={s.reason}>
               <T>{t.reasons[r]}</T>
@@ -274,20 +270,20 @@ function Sheet({ children, onDismiss, label, dismissLabel }: { children: ReactNo
 
 const s = StyleSheet.create({
   fill: { flex: 1, backgroundColor: colors.bg },
-  top: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 12, paddingVertical: 8, maxWidth: 640, width: '100%', alignSelf: 'center' },
+  top: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 8, paddingVertical: 8, maxWidth: 560, width: '100%', alignSelf: 'center' },
   icon: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   iconKid: { minWidth: 56, minHeight: 56 },
-  progress: { flex: 1, height: 16, borderRadius: 8, backgroundColor: colors.line, overflow: 'hidden' },
-  progressFill: { height: '100%', backgroundColor: colors.green, borderRadius: 8 },
-  notes: { paddingHorizontal: 16, gap: 6, maxWidth: 560, width: '100%', alignSelf: 'center', alignItems: 'flex-start' },
-  body: { padding: 16, gap: 16, maxWidth: 560, width: '100%', alignSelf: 'center', paddingBottom: 32 },
-  footer: { borderTopWidth: 2, borderColor: colors.line },
+  progress: { flex: 1, height: 12, borderRadius: radius.sm, backgroundColor: colors.line, overflow: 'hidden' },
+  progressFill: { height: '100%', backgroundColor: colors.leaf, borderRadius: radius.sm },
+  notes: { paddingHorizontal: 16, gap: 8, maxWidth: 560, width: '100%', alignSelf: 'center', alignItems: 'flex-start' },
+  body: { flexGrow: 1, padding: 16, gap: 24, maxWidth: 560, width: '100%', alignSelf: 'center', paddingBottom: 32 },
+  footer: { borderTopWidth: 1, borderColor: colors.line },
   footerInner: { padding: 16, gap: 12, maxWidth: 560, width: '100%', alignSelf: 'center' },
-  overlay: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, backgroundColor: 'rgba(17,24,39,0.45)', justifyContent: 'flex-end' },
+  overlay: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, backgroundColor: colors.overlay, justifyContent: 'flex-end' },
   sheet: {
     backgroundColor: colors.bg,
-    borderTopLeftRadius: 20,
-    borderTopRightRadius: 20,
+    borderTopLeftRadius: radius.lg,
+    borderTopRightRadius: radius.lg,
     padding: 20,
     paddingBottom: 32,
     gap: 12,
@@ -298,8 +294,8 @@ const s = StyleSheet.create({
   reason: {
     minHeight: 48,
     justifyContent: 'center',
-    paddingHorizontal: 14,
-    borderRadius: 12,
+    paddingHorizontal: 16,
+    borderRadius: radius.md,
     borderWidth: 2,
     borderColor: colors.line,
   },

@@ -1,22 +1,23 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 
-import { T } from '@/components/ui';
+import { Pic, size, T } from '@/components/ui';
 
-import { AudioSoon, Choice, choiceState, type ExerciseProps, Grid, Muted, Prompt } from '../kit';
+import { readingOf } from '@/lib/translit';
+
+import { Choice, choiceState, type ExerciseProps, Grid, Muted, Prompt } from '../kit';
 
 /** Pick the picture for a Sanskrit word. */
 export function PicturePick({ ex, romanize, kid, t, locked, onAnswer }: ExerciseProps<'picture_pick'>) {
   const [picked, setPicked] = useState<string | null>(null);
   const { item } = ex;
   return (
-    <View style={{ gap: 16 }}>
+    <View style={{ gap: 24 }}>
       <Prompt kid={kid}>{t.whichPicture}</Prompt>
       <View>
-        <T bold style={{ fontSize: kid ? 44 : 36, lineHeight: kid ? 66 : 54 }}>{item.sa}</T>
-        {romanize && <Muted>{item.sa_iast}</Muted>}
+        <T sa style={{ fontSize: size.xxxl, textAlign: kid ? 'center' : 'left' }}>{item.sa}</T>
+        {romanize && <Muted>{readingOf(item.sa, romanize, item.sa_iast)}</Muted>}
       </View>
-      {kid && <AudioSoon t={t} />}
       <Grid>
         {ex.options.map((o) => (
           <Choice
@@ -29,7 +30,7 @@ export function PicturePick({ ex, romanize, kid, t, locked, onAnswer }: Exercise
               setPicked(o.id);
               onAnswer({ type: 'choice', value: o.id });
             }}>
-            <T style={{ fontSize: kid ? 72 : 64, lineHeight: kid ? 100 : 90 }}>{o.picture}</T>
+            <Pic of={o.picture} size={80} />
           </Choice>
         ))}
       </Grid>

@@ -8,7 +8,8 @@ export type SessionKind =
   | 'review' // practice hub: due cards and past mistakes
   | 'checkpoint' // end-of-section test
   | 'testout' // jump ahead: pass to skip a unit
-  | 'challenge'; // optional, harder replay of a finished unit
+  | 'challenge' // optional, harder replay of a finished unit
+  | 'story'; // optional: a finished unit's story, questions about it, and its verse
 
 export type Outcome = {
   itemId: string;
@@ -20,7 +21,7 @@ export type Outcome = {
 export type SessionResult = {
   kind: SessionKind;
   course: Course;
-  unit?: string; // level / testout / challenge
+  unit?: string; // level / testout / challenge / story
   level?: number; // level index (0-based) for kind 'level'
   section?: number; // checkpoint
   outcomes: Outcome[];

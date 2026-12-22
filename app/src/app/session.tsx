@@ -2,7 +2,7 @@
 //   /session?kind=level&unit=adult-u01&level=0
 //   /session?kind=review[&course=…]
 //   /session?kind=checkpoint&course=adult&section=1
-//   /session?kind=testout&unit=…   /session?kind=challenge&unit=…
+//   /session?kind=testout&unit=…   /session?kind=challenge&unit=…   /session?kind=story&unit=…
 // Builds the exercises, plays them with <LessonPlayer/>, records the result and shows the
 // summary. Continue goes back where the learner came from; quitting records nothing.
 
@@ -17,12 +17,14 @@ import { H, Splash } from '@/components/screens/kit';
 import { goBack } from '@/components/screens/nav';
 import { sT } from '@/components/screens/strings';
 import { Summary } from '@/components/screens/Summary';
-import { Button, colors, T } from '@/components/ui';
+import { Shuka } from '@/components/art';
+import { Button, colors, size } from '@/components/ui';
 import {
   buildChallenge,
   buildCheckpoint,
   buildLevel,
   buildReview,
+  buildStory,
   buildTestOut,
   type Exercise,
   type SessionKind,
@@ -34,7 +36,7 @@ import { useApp } from '@/lib/progress/store';
 import { levelCount, sectionUnits } from '@/lib/plan';
 import type { Course, Unit } from '@/lib/types';
 
-const KINDS: SessionKind[] = ['level', 'review', 'checkpoint', 'testout', 'challenge'];
+const KINDS: SessionKind[] = ['level', 'review', 'checkpoint', 'testout', 'challenge', 'story'];
 const COURSES: Course[] = ['akshara', 'adult', 'kids'];
 
 type Params = { kind?: string; unit?: string; level?: string; course?: string; section?: string };
@@ -59,7 +61,7 @@ function parseSpec(params: Params, profile: Profile): Spec | null {
   const courseParam = COURSES.find((c) => c === one(params.course));
   if (courseParam && !ownWorld(courseParam)) return null;
   const unit = findUnit(one(params.unit));
-  if (kind === 'level' || kind === 'testout' || kind === 'challenge') {
+  if (kind === 'level' || kind === 'testout' || kind === 'challenge' || kind === 'story') {
     if (!unit || !ownWorld(unit.course)) return null;
     if (kind !== 'level') return { kind, course: unit.course, unit };
     const level = Math.min(levelCount(unit) - 1, Math.max(0, int(one(params.level), 0)));
@@ -84,6 +86,8 @@ function build(spec: Spec, profile: Profile, p: ProfileProgress): Exercise[] {
       return spec.unit ? buildTestOut(spec.unit, lang, UNITS) : [];
     case 'challenge':
       return spec.unit ? buildChallenge(spec.unit, lang, UNITS) : [];
+    case 'story':
+      return spec.unit ? buildStory(spec.unit, lang) : [];
     case 'checkpoint':
       return buildCheckpoint(sectionUnits(UNITS, spec.course, spec.section ?? 1), lang, UNITS);
     case 'review': {
@@ -105,11 +109,11 @@ export function ErrorBoundary({ retry }: ErrorBoundaryProps) {
   const kid = profile?.kind === 'kid';
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 16 }}>
-      <T style={{ fontSize: 72 }}>🦜</T>
-      <H size={20} style={{ textAlign: 'center', maxWidth: 420 }}>
+      <Shuka />
+      <H size={size.lg} style={{ textAlign: 'center', maxWidth: 420 }}>
         {t.sessionError}
       </H>
-      <View style={{ width: '100%', maxWidth: 420, gap: 10 }}>
+      <View style={{ width: '100%', maxWidth: 420, gap: 12 }}>
         <Button label={t.tryAgain} onPress={() => void retry()} />
         <Button label={t.back} tone="plain" onPress={() => goBack(kid ? '/kids' : '/learn')} />
       </View>
@@ -159,8 +163,8 @@ function SessionRunner({ params, profile, progress }: { params: Params; profile:
   if (!spec || exercises.length === 0) {
     return (
       <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 16 }}>
-        <T style={{ fontSize: 72 }}>🦜</T>
-        <H size={20} style={{ textAlign: 'center', maxWidth: 420 }}>
+        <Shuka />
+        <H size={size.lg} style={{ textAlign: 'center', maxWidth: 420 }}>
           {spec?.kind === 'review' ? t.nothingToReview : t.sessionNotFound}
         </H>
         <View style={{ width: '100%', maxWidth: 420 }}>
@@ -208,7 +212,7 @@ function SessionRunner({ params, profile, progress }: { params: Params; profile:
       section={spec.section}
       exercises={exercises}
       lang={profile.lang}
-      romanize={profile.romanize}
+      romanize={profile.romanize && profile.helpScript}
       kid={kid}
       onFinish={onFinish}
       onQuit={leave}

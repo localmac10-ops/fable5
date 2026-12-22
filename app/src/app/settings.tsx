@@ -12,9 +12,10 @@ import { SyncCard } from '@/components/screens/SyncCard';
 import { Card, H, Muted, Page, Segmented, Splash, TopBar } from '@/components/screens/kit';
 import { goBack } from '@/components/screens/nav';
 import { DAILY_GOAL_OPTIONS, fmt, sT } from '@/components/screens/strings';
-import { Button, colors, T } from '@/components/ui';
+import { Button, colors, IconText, radius, size, T } from '@/components/ui';
 import { lessonT } from '@/lib/lesson';
 import { useApp } from '@/lib/progress/store';
+import { HELP_SCRIPT_NAMES, HELP_SCRIPTS, type HelpScript, readingOf } from '@/lib/translit';
 import type { Lang } from '@/lib/types';
 
 export default function Settings() {
@@ -33,7 +34,7 @@ export default function Settings() {
   return (
     <Page header={<TopBar title={t.settingsTitle} backLabel={t.back} onBack={() => goBack('/profile')} />}>
       <Card>
-        <H size={18}>{t.language}</H>
+        <H size={size.lg}>{t.language}</H>
         <Segmented<Lang>
           label={t.language}
           value={profile.lang}
@@ -55,45 +56,58 @@ export default function Settings() {
           style={st.toggleRow}>
           <View style={{ flex: 1, gap: 2 }}>
             <T bold>{t.romanization}</T>
-            <Muted style={{ fontSize: 13 }}>{t.romanizationSub}</Muted>
+            <Muted style={{ fontSize: size.xs }}>{t.romanizationSub}</Muted>
           </View>
           <View style={[st.track, profile.romanize && st.trackOn]}>
             <View style={[st.knob, profile.romanize && st.knobOn]} />
           </View>
-          <T bold style={{ width: 40, color: profile.romanize ? colors.greenDark : colors.muted }}>
+          <T bold style={{ width: 40, color: profile.romanize ? colors.primaryDark : colors.muted }}>
             {profile.romanize ? t.on : t.off}
           </T>
         </Pressable>
+        {profile.romanize ? (
+          <>
+            <T bold>{t.helpScript}</T>
+            <Segmented<HelpScript>
+              label={t.helpScript}
+              value={profile.helpScript}
+              onChange={(helpScript) => updateProfile({ helpScript })}
+              options={HELP_SCRIPTS.map((x) => ({ value: x, label: HELP_SCRIPT_NAMES[x], sub: readingOf('नमस्ते', x) }))}
+              columns={3}
+            />
+          </>
+        ) : null}
       </Card>
 
       <Card>
-        <H size={18}>{t.dailyGoal}</H>
+        <H size={size.lg}>{t.dailyGoal}</H>
         <Segmented<number>
           label={t.dailyGoal}
           value={profile.dailyGoalXp}
           onChange={(dailyGoalXp) => updateProfile({ dailyGoalXp })}
           options={DAILY_GOAL_OPTIONS.map((g) => ({ value: g, label: t.goalNames[g], sub: `${g} XP` }))}
+          columns={2}
         />
       </Card>
 
       <SyncCard lang={profile.lang} />
 
       <Card>
-        <H size={18}>⚑ {t.reports}</H>
+        <H size={size.lg}>{t.reports}</H>
         {reports.length === 0 ? (
           <Muted>{t.reportsEmpty}</Muted>
         ) : (
           <>
-            <Muted style={{ fontSize: 13 }}>{t.reportsNote}</Muted>
+            <Muted style={{ fontSize: size.xs }}>{t.reportsNote}</Muted>
             {reports.map((r, i) => {
               const item = reportedItem(r.itemId, profile.lang);
               const when = new Date(r.at);
               return (
                 <View key={`${r.at}-${i}`} style={st.report}>
-                  <T bold style={{ fontSize: 18 }}>{item.text}</T>
+                  <T bold style={{ fontSize: size.lg }}>{item.text}</T>
                   <T>{reasons[r.reason] ?? r.reason}</T>
-                  {r.note ? <Muted style={{ fontSize: 13 }}>“{r.note}”</Muted> : null}
-                  <Muted style={{ fontSize: 12 }}>
+                  {r.note ? <Muted style={{ fontSize: size.xs }}>“{r.note}”</Muted> : null}
+                  <Muted style={{ fontSize: size.xs }}>
                     {item.unit ? `${item.unit} · ` : ''}
                     {when.getDate()} {t.months[when.getMonth()]} {when.getFullYear()}
                   </Muted>
@@ -105,10 +119,10 @@ export default function Settings() {
       </Card>
 
       <Card style={confirming ? { borderColor: colors.red, backgroundColor: colors.redLight } : undefined}>
-        <H size={18}>{t.reset}</H>
+        <H size={size.lg}>{t.reset}</H>
         {resetDone ? (
           <View accessibilityLiveRegion="polite">
-            <T style={{ color: colors.greenDark }}>✓ {t.resetDone}</T>
+            <IconText icon="check" color={colors.leafDark}>{t.resetDone}</IconText>
           </View>
         ) : confirming ? (
           <>
@@ -133,16 +147,18 @@ export default function Settings() {
       </Card>
 
       <Card>
-        <H size={18}>🦜 {t.about}</H>
+        <H size={size.lg}>{t.about}</H>
         <T>{t.aboutFree}</T>
+        <IconText icon="info">{t.earlyVersion}</IconText>
         <Muted>{t.privacy}</Muted>
         <Button label={t.privacyPolicy} tone="plain" onPress={() => router.push('/privacy')} />
         <T bold>{t.licenses}</T>
-        <T>• {t.licenseCode}</T>
-        <T>• {t.licenseContent}</T>
+        <T>{t.licenseCode}</T>
+        <T>{t.licenseContent}</T>
+        <T>{t.licenseArt}</T>
         <T bold>{t.sources}</T>
         <T>{t.sourcesBody}</T>
-        <Muted style={{ fontSize: 13 }}>{fmt(t.version, { v: version })}</Muted>
+        <Muted style={{ fontSize: size.xs }}>{fmt(t.version, { v: version })}</Muted>
       </Card>
     </Page>
   );
@@ -150,9 +166,9 @@ export default function Settings() {
 
 const st = StyleSheet.create({
   toggleRow: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48 },
-  track: { width: 52, height: 30, borderRadius: 15, backgroundColor: colors.line, padding: 3, justifyContent: 'center' },
-  trackOn: { backgroundColor: colors.green },
-  knob: { width: 24, height: 24, borderRadius: 12, backgroundColor: '#fff' },
+  track: { width: 52, height: 30, borderRadius: radius.md, backgroundColor: colors.line, padding: 4, justifyContent: 'center' },
+  trackOn: { backgroundColor: colors.primary },
+  knob: { width: 24, height: 24, borderRadius: radius.md, backgroundColor: colors.bg },
   knobOn: { alignSelf: 'flex-end' },
-  report: { gap: 2, paddingVertical: 10, borderTopWidth: 1, borderColor: colors.line },
+  report: { gap: 2, paddingVertical: 12, borderTopWidth: 1, borderColor: colors.line },
 });

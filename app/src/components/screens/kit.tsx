@@ -16,29 +16,24 @@ import {
 } from 'react-native';
 import { SafeAreaView, type Edge } from 'react-native-safe-area-context';
 
-import { colors, font, T } from '@/components/ui';
+import { Shuka } from '@/components/art';
+import { colors, font, Icon, type IconName, leading, Mark, radius, size, T, width } from '@/components/ui';
 
-export const MAX_W = 560;
-
-export const tone = {
-  saffronDark: '#B45309',
-  saffronText: '#92400E',
-  lockedBg: '#E5E7EB',
-  lockedEdge: '#C4C9D1',
-  blue: '#2563EB',
-  blueLight: '#DBEAFE',
-};
+export const MAX_W = width.column;
 
 /** A full screen with a centred, phone-width scrolling column. */
 export function Page({
   children,
   header,
+  footer,
   scrollRef,
   edges = ['top', 'left', 'right'],
   contentStyle,
 }: {
   children: ReactNode;
   header?: ReactNode;
+  /** Stays at the bottom of the screen (the page's main button). */
+  footer?: ReactNode;
   scrollRef?: Ref<ScrollViewInstance>;
   edges?: Edge[];
   contentStyle?: StyleProp<ViewStyle>;
@@ -49,21 +44,22 @@ export function Page({
       <ScrollView ref={scrollRef} style={s.fill} contentContainerStyle={[s.content, contentStyle]} keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
+      {footer ? <View style={s.footer}>{footer}</View> : null}
     </SafeAreaView>
   );
 }
 
 /** A heading (announced as one by screen readers). */
-export function H({ children, size = 22, style }: { children: ReactNode; size?: number; style?: StyleProp<TextStyle> }) {
+export function H({ children, size: fontSize = size.xl, style }: { children: ReactNode; size?: number; style?: StyleProp<TextStyle> }) {
   return (
-    <Text accessibilityRole="header" style={[{ fontFamily: font.bold, fontSize: size, color: colors.ink }, style]}>
+    <Text accessibilityRole="header" style={[{ fontFamily: font.bold, fontSize, lineHeight: leading(fontSize), color: colors.ink }, style]}>
       {children}
     </Text>
   );
 }
 
 export function Muted({ children, style }: { children: ReactNode; style?: StyleProp<TextStyle> }) {
-  return <T style={[{ color: colors.muted, fontSize: 15 }, style]}>{children}</T>;
+  return <T style={[{ color: colors.muted, fontSize: size.sm }, style]}>{children}</T>;
 }
 
 /** A back button and a title, for pages pushed on top of the tabs. */
@@ -71,8 +67,8 @@ export function TopBar({ title, onBack, backLabel, right }: { title: string; onB
   return (
     <View style={s.topBar}>
       <View style={s.topBarInner}>
-        <IconButton icon="←" label={backLabel} onPress={onBack} />
-        <H size={20} style={{ flex: 1 }}>
+        <IconButton icon="arrow-left" label={backLabel} onPress={onBack} />
+        <H size={size.lg} style={{ flex: 1 }}>
           {title}
         </H>
         {right}
@@ -81,12 +77,10 @@ export function TopBar({ title, onBack, backLabel, right }: { title: string; onB
   );
 }
 
-export function IconButton({ icon, label, onPress, size = 24 }: { icon: string; label: string; onPress(): void; size?: number }) {
+export function IconButton({ icon, label, onPress, color = colors.muted }: { icon: IconName; label: string; onPress(): void; color?: string }) {
   return (
     <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress} hitSlop={6} style={({ pressed }) => [s.iconBtn, pressed && { opacity: 0.6 }]}>
-      <T bold style={{ fontSize: size, color: colors.muted }}>
-        {icon}
-      </T>
+      <Icon name={icon} color={color} />
     </Pressable>
   );
 }
@@ -100,7 +94,7 @@ export function ProgressBar({
   value,
   max,
   label,
-  color = colors.green,
+  color = colors.leaf,
   height = 12,
 }: {
   value: number;
@@ -131,6 +125,7 @@ export function OptionCard({
   selected,
   onPress,
   a11y,
+  style,
 }: {
   icon?: string;
   title: string;
@@ -138,6 +133,7 @@ export function OptionCard({
   selected?: boolean;
   onPress(): void;
   a11y?: string;
+  style?: StyleProp<ViewStyle>;
 }) {
   return (
     <Pressable
@@ -146,25 +142,19 @@ export function OptionCard({
       accessibilityState={{ selected: !!selected }}
       aria-pressed={selected === undefined ? undefined : selected}
       onPress={onPress}
-      style={({ pressed }) => [s.option, selected && s.optionSelected, pressed && { borderBottomWidth: 2, marginTop: 2 }]}>
+      style={({ pressed }) => [s.option, (selected || pressed) && s.optionSelected, style]}>
       {icon ? (
         <View style={[s.optionIcon, selected && { backgroundColor: colors.bg }]}>
-          <T bold style={{ fontSize: 26 }}>
-            {icon}
-          </T>
+          <Mark of={icon} size={28} color={colors.primary} />
         </View>
       ) : null}
       <View style={{ flex: 1, gap: 2 }}>
-        <T bold style={{ fontSize: 18, color: selected ? colors.greenDark : colors.ink }}>
+        <T bold style={{ fontSize: size.lg, color: selected ? colors.primaryDark : colors.ink }}>
           {title}
         </T>
         {sub ? <Muted>{sub}</Muted> : null}
       </View>
-      {selected ? (
-        <T bold style={{ fontSize: 20, color: colors.greenDark }}>
-          ✓
-        </T>
-      ) : null}
+      {selected ? <Icon name="check" color={colors.primary} stroke={3} /> : null}
     </Pressable>
   );
 }
@@ -175,11 +165,14 @@ export function Segmented<V extends string | number>({
   value,
   onChange,
   label,
+  columns,
 }: {
   options: { value: V; label: string; sub?: string }[];
   value: V;
   onChange(v: V): void;
   label: string;
+  /** Lay the options out in rows of this many (default: one row). */
+  columns?: number;
 }) {
   return (
     <View accessibilityRole="radiogroup" accessibilityLabel={label} style={s.segments}>
@@ -193,11 +186,11 @@ export function Segmented<V extends string | number>({
             accessibilityState={{ checked: on }}
             aria-checked={on}
             onPress={() => onChange(o.value)}
-            style={[s.segment, on && s.segmentOn]}>
-            <T bold style={{ color: on ? colors.greenDark : colors.ink, fontSize: 15, textAlign: 'center' }}>
+            style={[s.segment, columns ? { flexBasis: `${Math.floor(100 / columns) - 4}%` } : null, on && s.segmentOn]}>
+            <T bold style={{ color: on ? colors.primaryDark : colors.ink, fontSize: size.sm, textAlign: 'center' }}>
               {o.label}
             </T>
-            {o.sub ? <T style={{ color: on ? colors.greenDark : colors.muted, fontSize: 12, textAlign: 'center' }}>{o.sub}</T> : null}
+            {o.sub ? <T style={{ color: on ? colors.primaryDark : colors.muted, fontSize: size.xs, textAlign: 'center' }}>{o.sub}</T> : null}
           </Pressable>
         );
       })}
@@ -209,12 +202,12 @@ export function Segmented<V extends string | number>({
 export function Stat({ icon, value, label }: { icon: string; value: string | number; label: string }) {
   return (
     <View style={s.stat} accessible accessibilityLabel={`${label}: ${value}`}>
-      <T style={{ fontSize: 22 }}>{icon}</T>
+      <Mark of={icon} size={28} color={colors.primary} />
       <View style={{ flex: 1 }}>
-        <T bold style={{ fontSize: 20 }}>
+        <T bold style={{ fontSize: size.lg }}>
           {value}
         </T>
-        <Muted style={{ fontSize: 13 }}>{label}</Muted>
+        <Muted style={{ fontSize: size.xs }}>{label}</Muted>
       </View>
     </View>
   );
@@ -250,8 +243,8 @@ export function Sheet({
 export function Splash() {
   return (
     <View style={[s.fill, { alignItems: 'center', justifyContent: 'center', gap: 8 }]} accessibilityLabel="Shuka" accessible>
-      <T style={{ fontSize: 80 }}>🦜</T>
-      <T bold style={{ fontSize: 28, color: colors.greenDark }}>
+      <Shuka size={140} />
+      <T bold style={{ fontSize: size.xl, color: colors.primaryDark }}>
         Shuka · शुकः
       </T>
     </View>
@@ -261,25 +254,25 @@ export function Splash() {
 export const s = StyleSheet.create({
   fill: { flex: 1, backgroundColor: colors.bg },
   content: { padding: 16, gap: 16, maxWidth: MAX_W, width: '100%', alignSelf: 'center', paddingBottom: 40 },
-  topBar: { borderBottomWidth: 2, borderColor: colors.line, backgroundColor: colors.bg },
-  topBarInner: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 8, paddingVertical: 6, maxWidth: MAX_W, width: '100%', alignSelf: 'center' },
-  iconBtn: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderRadius: 12 },
-  card: { borderWidth: 2, borderColor: colors.line, borderRadius: 16, padding: 16, gap: 10, backgroundColor: colors.bg },
+  footer: { padding: 16, gap: 12, maxWidth: MAX_W, width: '100%', alignSelf: 'center' },
+  topBar: { borderBottomWidth: 1, borderColor: colors.line, backgroundColor: colors.bg },
+  topBarInner: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 8, paddingVertical: 8, maxWidth: MAX_W, width: '100%', alignSelf: 'center' },
+  iconBtn: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderRadius: radius.md },
+  card: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: 16, gap: 12, backgroundColor: colors.bg },
   bar: { width: '100%', backgroundColor: colors.line, overflow: 'hidden' },
   option: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 14,
-    padding: 14,
+    gap: 16,
+    padding: 16,
     minHeight: 64,
-    borderRadius: 16,
+    borderRadius: radius.md,
     borderWidth: 2,
-    borderBottomWidth: 4,
     borderColor: colors.line,
     backgroundColor: colors.bg,
   },
-  optionSelected: { borderColor: colors.green, backgroundColor: colors.greenLight },
-  optionIcon: { width: 52, height: 52, borderRadius: 14, backgroundColor: colors.greenLight, alignItems: 'center', justifyContent: 'center' },
+  optionSelected: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
+  optionIcon: { width: 52, height: 52, borderRadius: radius.md, backgroundColor: colors.primaryLight, alignItems: 'center', justifyContent: 'center' },
   segments: { flexDirection: 'row', gap: 8, flexWrap: 'wrap' },
   segment: {
     flexGrow: 1,
@@ -287,31 +280,30 @@ export const s = StyleSheet.create({
     minWidth: 72,
     minHeight: 48,
     paddingHorizontal: 8,
-    paddingVertical: 6,
-    borderRadius: 12,
+    paddingVertical: 8,
+    borderRadius: radius.md,
     borderWidth: 2,
-    borderBottomWidth: 4,
     borderColor: colors.line,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  segmentOn: { borderColor: colors.green, backgroundColor: colors.greenLight },
+  segmentOn: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
   stat: {
     flexGrow: 1,
     flexBasis: '45%',
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
+    gap: 12,
     padding: 12,
-    borderRadius: 14,
-    borderWidth: 2,
+    borderRadius: radius.md,
+    borderWidth: 1,
     borderColor: colors.line,
   },
-  overlay: { flex: 1, backgroundColor: 'rgba(17,24,39,0.45)', justifyContent: 'flex-end' },
+  overlay: { flex: 1, backgroundColor: colors.overlay, justifyContent: 'flex-end' },
   sheet: {
     backgroundColor: colors.bg,
-    borderTopLeftRadius: 20,
-    borderTopRightRadius: 20,
+    borderTopLeftRadius: radius.lg,
+    borderTopRightRadius: radius.lg,
     maxHeight: '85%',
     maxWidth: MAX_W,
     width: '100%',

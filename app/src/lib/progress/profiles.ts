@@ -6,7 +6,7 @@ import type { AppState, Profile, ProfileProgress } from './model.ts';
 
 /** What onboarding must provide; the rest has defaults (kids: romanize off, Kids course). */
 export type NewProfile = Pick<Profile, 'name' | 'kind' | 'lang'> &
-  Partial<Pick<Profile, 'avatar' | 'romanize' | 'readsDevanagari' | 'course' | 'dailyGoalXp'>>;
+  Partial<Pick<Profile, 'avatar' | 'romanize' | 'helpScript' | 'readsDevanagari' | 'course' | 'dailyGoalXp'>>;
 
 export const DAILY_GOALS = [10, 20, 30, 50] as const;
 
@@ -20,6 +20,7 @@ export function makeProfile(input: NewProfile, id: string, createdAt: number): P
     avatar: input.avatar ?? (kid ? '🐘' : '🦜'),
     lang: input.lang,
     romanize: input.romanize ?? !kid,
+    helpScript: input.helpScript ?? 'iast',
     readsDevanagari,
     // Kid profiles are Kids World only.
     course: kid ? 'kids' : (input.course ?? (readsDevanagari ? 'adult' : 'akshara')),

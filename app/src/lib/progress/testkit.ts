@@ -17,6 +17,7 @@ export const adult: Profile = {
   avatar: '🦜',
   lang: 'en',
   romanize: true,
+  helpScript: 'iast',
   readsDevanagari: true,
   course: 'adult',
   dailyGoalXp: 20,

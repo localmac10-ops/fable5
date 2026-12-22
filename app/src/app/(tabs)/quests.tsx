@@ -6,7 +6,7 @@ import { StyleSheet, View } from 'react-native';
 import { Card, H, Muted, Page, ProgressBar } from '@/components/screens/kit';
 import { StatsBar } from '@/components/screens/StatsBar';
 import { fmt, sT } from '@/components/screens/strings';
-import { colors, T } from '@/components/ui';
+import { colors, Icon, Pic, radius, size, T } from '@/components/ui';
 import { badgesFor, todayQuests } from '@/lib/progress/engine';
 import type { QuestKind } from '@/lib/progress/model';
 import { useApp } from '@/lib/progress/store';
@@ -26,31 +26,31 @@ export default function Quests() {
   return (
     <Page header={<StatsBar />}>
       <View style={{ gap: 2 }}>
-        <H size={26}>{t.questsTitle}</H>
+        <H>{t.questsTitle}</H>
         <Muted>{t.questsSub}</Muted>
       </View>
 
-      <Card style={{ gap: 18 }}>
+      <Card style={{ gap: 16 }}>
         {quests.map((q) => {
           const title = questTitle(q, lang);
           const progressLabel = fmt(t.questProgress, { p: q.progress, t: q.target });
           return (
             <View key={q.id} style={s.quest} accessible accessibilityLabel={`${title}. ${q.done ? t.questDone : progressLabel}. +${q.reward} ${t.ratna}`}>
-              <View style={[s.questIcon, q.done && { backgroundColor: colors.greenLight }]}>
-                <T style={{ fontSize: 26 }}>{q.done ? '✅' : QUEST_ICON[q.kind]}</T>
+              <View style={[s.questIcon, q.done && { backgroundColor: colors.leafLight }]}>
+                {q.done ? <Icon name="check" color={colors.leaf} stroke={3} /> : <Pic of={QUEST_ICON[q.kind]} size={28} />}
               </View>
-              <View style={{ flex: 1, gap: 6 }}>
+              <View style={{ flex: 1, gap: 8 }}>
                 <T bold>{title}</T>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                   <View style={{ flex: 1 }}>
-                    <ProgressBar value={q.progress} max={q.target} label={progressLabel} color={q.done ? colors.green : colors.saffron} />
+                    <ProgressBar value={q.progress} max={q.target} label={progressLabel} color={q.done ? colors.leaf : colors.marigold} />
                   </View>
-                  <T style={{ fontSize: 13, color: q.done ? colors.greenDark : colors.muted }}>{q.done ? `✓ ${t.questDone}` : progressLabel}</T>
+                  <T bold={q.done} style={{ fontSize: size.xs, color: q.done ? colors.leafDark : colors.muted }}>{q.done ? t.questDone : progressLabel}</T>
                 </View>
               </View>
               <View style={s.reward}>
-                <T style={{ fontSize: 16 }}>💎</T>
-                <T bold style={{ color: '#1D4ED8' }}>{q.reward}</T>
+                <Pic of="💎" size={20} />
+                <T bold>{q.reward}</T>
               </View>
             </View>
           );
@@ -58,7 +58,7 @@ export default function Quests() {
       </Card>
 
       <View style={{ gap: 2 }}>
-        <H size={24}>{t.badgesTitle}</H>
+        <H>{t.badgesTitle}</H>
         <Muted>{fmt(t.badgesCount, { n: earned, m: badges.length })}</Muted>
       </View>
       <View style={s.grid}>
@@ -71,13 +71,16 @@ export default function Quests() {
               accessible
               accessibilityLabel={`${b.name[lang]}. ${has ? t.badgeEarned : t.badgeLocked}. ${b.desc[lang]}`}>
               <View style={[s.badgeIcon, !has && { backgroundColor: colors.line }]}>
-                <T style={{ fontSize: 30, opacity: has ? 1 : 0.35 }}>{b.icon}</T>
+                <Pic of={b.icon} size={36} faded={!has} />
               </View>
-              <T bold style={{ textAlign: 'center', fontSize: 14, color: has ? colors.ink : colors.muted }}>
+              <T bold style={{ textAlign: 'center', fontSize: size.sm, color: has ? colors.ink : colors.muted }}>
                 {b.name[lang]}
               </T>
-              <T style={{ textAlign: 'center', fontSize: 12, color: colors.muted }}>{b.desc[lang]}</T>
-              <T bold style={{ fontSize: 11, color: has ? colors.greenDark : colors.muted }}>{has ? `✓ ${t.badgeEarned}` : `🔒 ${t.badgeLocked}`}</T>
+              <T style={{ flex: 1, textAlign: 'center', fontSize: size.xs, color: colors.muted }}>{b.desc[lang]}</T>
+              <View style={s.badgeState}>
+                <Icon name={has ? 'check' : 'lock'} size={14} color={has ? colors.leafDark : colors.muted} stroke={3} />
+                <T bold style={{ fontSize: size.xs, color: has ? colors.leafDark : colors.muted }}>{has ? t.badgeEarned : t.badgeLocked}</T>
+              </View>
             </View>
           );
         })}
@@ -88,11 +91,12 @@ export default function Quests() {
 
 const s = StyleSheet.create({
   quest: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  questIcon: { width: 48, height: 48, borderRadius: 12, backgroundColor: colors.saffronLight, alignItems: 'center', justifyContent: 'center' },
+  questIcon: { width: 48, height: 48, borderRadius: radius.md, backgroundColor: colors.marigoldLight, alignItems: 'center', justifyContent: 'center' },
   reward: { flexDirection: 'row', alignItems: 'center', gap: 2, minWidth: 44, justifyContent: 'flex-end' },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
-  badge: { flexBasis: '30%', flexGrow: 1, minWidth: 140, alignItems: 'center', gap: 6, padding: 12, borderRadius: 16, borderWidth: 2 },
-  badgeOn: { borderColor: colors.saffron, backgroundColor: '#FFFBEB' },
-  badgeOff: { borderColor: colors.line, backgroundColor: colors.card },
-  badgeIcon: { width: 60, height: 60, borderRadius: 30, backgroundColor: colors.saffronLight, alignItems: 'center', justifyContent: 'center' },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
+  badge: { flexBasis: '40%', flexGrow: 1, alignItems: 'center', gap: 8, padding: 16, borderRadius: radius.md, borderWidth: 1 },
+  badgeState: { flexDirection: 'row', alignItems: 'center', gap: 4 },
+  badgeOn: { borderColor: colors.marigold, backgroundColor: colors.card },
+  badgeOff: { borderColor: colors.line, backgroundColor: colors.bg },
+  badgeIcon: { width: 60, height: 60, borderRadius: radius.lg, backgroundColor: colors.marigoldLight, alignItems: 'center', justifyContent: 'center' },
 });

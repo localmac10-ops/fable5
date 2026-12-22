@@ -7,7 +7,7 @@ import { useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 
 import { Card, H, Muted } from '@/components/screens/kit';
-import { Button, colors, font, T } from '@/components/ui';
+import { Button, colors, font, IconText, radius, size, T } from '@/components/ui';
 import { formatSyncCode, parseSyncCode } from '@/lib/sync/code';
 import { useApp } from '@/lib/progress/store';
 import type { Lang } from '@/lib/types';
@@ -96,18 +96,18 @@ export function SyncCard({ lang }: { lang: Lang }) {
 
   return (
     <Card>
-      <H size={18}>☁️ {t.title}</H>
+      <H size={size.lg}>{t.title}</H>
       {sync.code ? (
         <>
-          <T style={{ color: colors.greenDark }}>✓ {t.on}</T>
-          <Muted style={{ fontSize: 13 }}>{sync.busy ? t.syncing : sync.lastAt ? t.last(when(sync.lastAt, lang)) : t.never}</Muted>
+          <IconText icon="check" color={colors.leafDark}>{t.on}</IconText>
+          <Muted style={{ fontSize: size.xs }}>{sync.busy ? t.syncing : sync.lastAt ? t.last(when(sync.lastAt, lang)) : t.never}</Muted>
           {showCode ? (
             <View style={st.codeBox}>
-              <Muted style={{ fontSize: 13 }}>{t.yourCode}</Muted>
+              <Muted style={{ fontSize: size.xs }}>{t.yourCode}</Muted>
               <Text style={st.code} selectable>
                 {formatSyncCode(sync.code)}
               </Text>
-              <Muted style={{ fontSize: 13 }}>{t.keepCode}</Muted>
+              <Muted style={{ fontSize: size.xs }}>{t.keepCode}</Muted>
             </View>
           ) : null}
           <Button label={showCode ? t.hide : t.show} tone="plain" onPress={() => setShowCode(!showCode)} />
@@ -126,7 +126,7 @@ export function SyncCard({ lang }: { lang: Lang }) {
       ) : (
         <>
           <Muted>{t.off}</Muted>
-          <Muted style={{ fontSize: 13 }}>{t.what}</Muted>
+          <Muted style={{ fontSize: size.xs }}>{t.what}</Muted>
           {mode === 'join' ? (
             <View style={{ gap: 8 }}>
               <T bold>{t.codeLabel}</T>
@@ -165,16 +165,16 @@ export function SyncCard({ lang }: { lang: Lang }) {
 }
 
 const st = StyleSheet.create({
-  codeBox: { gap: 4, padding: 12, borderRadius: 12, backgroundColor: colors.greenLight },
-  code: { fontFamily: font.bold, fontSize: 17, color: colors.greenDark },
-  confirm: { gap: 8, padding: 12, borderRadius: 12, backgroundColor: colors.redLight },
+  codeBox: { gap: 4, padding: 12, borderRadius: radius.md, backgroundColor: colors.primaryLight },
+  code: { fontFamily: font.bold, fontSize: size.md, color: colors.primaryDark },
+  confirm: { gap: 8, padding: 12, borderRadius: radius.md, backgroundColor: colors.redLight },
   input: {
     borderWidth: 2,
     borderColor: colors.line,
-    borderRadius: 12,
-    paddingHorizontal: 14,
+    borderRadius: radius.md,
+    paddingHorizontal: 16,
     paddingVertical: 12,
-    fontSize: 18,
+    fontSize: size.lg,
     fontFamily: font.regular,
     letterSpacing: 1,
     color: colors.ink,

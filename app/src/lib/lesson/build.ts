@@ -1,6 +1,8 @@
 // Lesson builders: content items → exercise lists. Pure and deterministic (seeded by ids), so
 // the same inputs always give the same session.
 //
+// New words are shown (teach) just before they are first asked.
+//
 // Mix: introductions and recognition first, then a match-pairs round, then production
 // (build/typing/fill-the-ending) interleaved with a few recycled items. Kids get no typing
 // and no fill-the-ending: pictures, letters, matching and simple tile translations.
@@ -8,9 +10,9 @@
 import { alignWords, equivalentSanskrit, sameSanskrit, saNormalize, sentenceTarget, tokens } from '../answer.ts';
 import { kcsForItem, kcsForWord } from '../kc.ts';
 import { levelItems, levelStart } from '../plan.ts';
-import { toIast } from '../translit.ts';
+import { type HelpScript, readingOf } from '../translit.ts';
 import type { ContrastItem, Item, Lang, LetterItem, SentenceItem, SyllableItem, Unit } from '../types.ts';
-import { type Exercise, type ExerciseKind, type MatchPair, shuffle } from './exercise.ts';
+import { type Exercise, type ExerciseKind, type MatchPair, shuffle, type TeachCard } from './exercise.ts';
 
 export const LEVEL_TARGET = 15; // exercises in a level (PRD §6.2: ~12–15)
 export const KID_LEVEL_TARGET = 10;
@@ -21,6 +23,8 @@ export const TESTOUT_SIZE = 10;
 export const CHALLENGE_SIZE = 12;
 const OPTIONS = 4; // choices in a pick exercise
 const TILE_DISTRACTORS = 3;
+const TEACH_WORDS = 4; // new words on one teaching card
+const TEACH_ITEMS = 3; // items asked after it
 
 /**
  * lang/kid: who plays. pool: items for options and tiles (usually the unit). all: every item
@@ -280,6 +284,42 @@ function recognise(item: Item, ctx: Ctx): Exercise[] {
   }
 }
 
+/**
+ * The level's new items in small groups: first the words the learner has not met (in these exact
+ * forms), then the group's introductions and recognition. `known` holds the forms met so far.
+ */
+function introduce(fresh: Item[], known: Set<string>, ctx: Ctx): Exercise[] {
+  const out: Exercise[] = [];
+  let group: Item[] = [];
+  let cards: TeachCard[] = [];
+  const flush = () => {
+    if (cards.length) out.push({ id: '', itemId: group[0].id, kcs: [], kind: 'teach', cards });
+    out.push(...group.flatMap((i) => recognise(i, ctx)));
+    group = [];
+    cards = [];
+  };
+  for (const item of fresh) {
+    const add: TeachCard[] = [];
+    for (const word of isSentence(item) ? item.words : []) {
+      const form = saNormalize(word.w);
+      if (known.has(form)) continue;
+      known.add(form);
+      add.push({ word, ...(isSentence(item) && item.picture && item.words.length === 1 ? { picture: item.picture } : {}) });
+    }
+    if (group.length >= TEACH_ITEMS || (cards.length && cards.length + add.length > TEACH_WORDS)) flush();
+    group.push(item);
+    cards.push(...add);
+  }
+  flush();
+  return out;
+}
+
+/** Word forms met before this level: earlier levels, and earlier units of the course. */
+function knownForms(unit: Unit, earlier: Item[], pack: Unit[]): Set<string> {
+  const before = pack.filter((u) => u.course === unit.course && (u.section < unit.section || (u.section === unit.section && u.order < unit.order)));
+  return new Set([...itemsOf(before), ...earlier].filter(isSentence).flatMap((i) => i.words.map((w) => saNormalize(w.w))));
+}
+
 // type_sanskrit comes early: a level's production budget can be just three exercises, and adults
 // should type Sanskrit from level 2 on (level 1 builds it from tiles instead). Recycled items
 // already bring a type_lang (RECYCLE_ROTATION).
@@ -371,18 +411,21 @@ export function buildLevel(unit: Unit, level: number, lang: Lang, kid: boolean, 
   const earlier = unit.items.slice(0, levelStart(unit, level));
   const recycled = shuffle(earlier, seed + ':recycle').slice(0, Math.min(RECYCLED, earlier.length));
 
-  const recognition = fresh.flatMap((i) => recognise(i, ctx));
+  const intro = introduce(fresh, knownForms(unit, earlier, pack ?? []), ctx);
+  const recognition = intro.filter((e) => e.kind !== 'teach').length;
+  const tip: Exercise | null =
+    level === 0 && !k ? { id: '', itemId: fresh[0].id, kcs: [], kind: 'tip', title: unit.title[lang], goal: unit.goal[lang], body: unit.tip[lang] } : null;
   // Only items introduced by the end of this level: never words from later levels.
   const match = matchPairs([...fresh, ...earlier], ctx, fresh);
   const review = recycled.map((i, n) => practise(i, n, RECYCLE_ROTATION, ctx)).filter((e) => e !== null);
 
   const target = k ? KID_LEVEL_TARGET : LEVEL_TARGET;
-  const budget = Math.max(2, target - recognition.length - (match ? 1 : 0) - review.length);
+  const budget = Math.max(2, target - recognition - (match ? 1 : 0) - review.length);
   const producible = fresh.filter((i) => i.type === 'syllable' || (!k && isSentence(i)));
   const rotation = level === 0 ? LEVEL_ROTATION.map((x) => (x === 'type_sanskrit' ? 'to_sanskrit' : x)) : LEVEL_ROTATION;
   const production = spread(producible, budget).map((i, n) => produce(i, n, rotation, ctx));
 
-  return finalize([...recognition, match, ...interleave(production.filter((e) => e !== null), review)]);
+  return finalize([tip, ...intro, match, ...interleave(production.filter((e) => e !== null), review)]);
 }
 
 /** Practice hub: past mistakes, then items covering due knowledge components, then a top-up. */
@@ -487,14 +530,29 @@ export function buildChallenge(unit: Unit, lang: Lang, pack?: Unit[]): Exercise[
   return kid ? withMatch(out, unit.items, ctx) : out;
 }
 
+/** A finished unit's story, questions about it, and its verse. Empty when the unit has no story. */
+export function buildStory(unit: Unit, lang: Lang): Exercise[] {
+  const { story, verse } = unit;
+  if (!story) return [];
+  const base = { id: '', itemId: `${unit.unit}-story`, kcs: [] };
+  return finalize([
+    { ...base, kind: 'story', story },
+    ...story.questions.map((q, i): Exercise => {
+      const options = q.options.map((o) => o[lang]);
+      return { ...base, kind: 'question', question: q.q[lang], options: shuffle(options, `${unit.unit}:q${i}`), correct: options[q.answer] };
+    }),
+    verse ? { ...base, kind: 'verse', verse } : null,
+  ]);
+}
+
 /** Kids sessions end with a picture-matching round when there are enough pictures. */
 function withMatch(list: Exercise[], items: Item[], ctx: Ctx): Exercise[] {
   const m = matchPairs(items, ctx);
   return m ? finalize([...list, m]) : list;
 }
 
-/** IAST for a Devanagari form (distractors carry no stored romanization). */
-export function romanOf(form: string, item?: SentenceItem): string {
+/** The reading help for a Devanagari form (distractors carry no stored romanization). */
+export function romanOf(form: string, help: HelpScript, item?: SentenceItem): string {
   const w = item?.words.find((x) => sameSanskrit(x.w, form));
-  return w?.iast ?? toIast(form);
+  return readingOf(form, help, w?.iast);
 }

@@ -4,7 +4,7 @@
 
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { colors, T } from '@/components/ui';
+import { colors, Icon, radius, size, T } from '@/components/ui';
 import type { LessonStrings } from '@/lib/lesson';
 import { backspace, CONSONANT_ROWS, DIGITS, keyContext, pressKey, SIGNS, vowelLabel, VOWELS } from '@/lib/lesson/keyboard';
 
@@ -69,15 +69,15 @@ export function SanskritKeyboard({
         </>
       ) : null}
       <View style={[s.row, { marginTop: 4 }]}>
-        <Key label={`␣ ${t.space}`} a11y={t.space} wide disabled={disabled} onPress={() => press(' ')} />
-        <Key label="⌫" a11y={t.backspace} disabled={disabled || !value} onPress={() => !disabled && onChange(backspace(value))} />
+        <Key label={t.space} a11y={t.space} wide disabled={disabled} onPress={() => press(' ')} />
+        <Key icon a11y={t.backspace} disabled={disabled || !value} onPress={() => !disabled && onChange(backspace(value))} />
         <Key label={t.clear} a11y={t.clear} disabled={disabled || !value} onPress={() => !disabled && onChange('')} />
       </View>
     </View>
   );
 }
 
-function Key({ label, a11y, onPress, disabled, wide }: { label: string; a11y: string; onPress(): void; disabled?: boolean; wide?: boolean }) {
+function Key({ label = '', icon, a11y, onPress, disabled, wide }: { label?: string; /** The delete key. */ icon?: boolean; a11y: string; onPress(): void; disabled?: boolean; wide?: boolean }) {
   return (
     <Pressable
       accessibilityRole="button"
@@ -85,25 +85,24 @@ function Key({ label, a11y, onPress, disabled, wide }: { label: string; a11y: st
       aria-disabled={!!disabled}
       disabled={disabled}
       onPress={onPress}
-      style={({ pressed }) => [s.key, wide && { flexGrow: 1 }, disabled && { opacity: 0.4 }, pressed && { backgroundColor: colors.greenLight }]}>
-      <T style={{ fontSize: label.length > 3 ? 15 : 22 }}>{label}</T>
+      style={({ pressed }) => [s.key, wide && { flexGrow: 1 }, disabled && { opacity: 0.4 }, pressed && { backgroundColor: colors.primaryLight }]}>
+      {icon ? <Icon name="delete" /> : <T style={{ fontSize: label.length > 3 ? size.sm : size.lg }}>{label}</T>}
     </Pressable>
   );
 }
 
 const s = StyleSheet.create({
-  board: { backgroundColor: colors.card, borderRadius: 16, borderWidth: 1, borderColor: colors.line, padding: 8, gap: 4 },
-  heading: { fontSize: 12, color: colors.muted, marginLeft: 4 },
+  board: { backgroundColor: colors.card, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, padding: 8, gap: 4 },
+  heading: { fontSize: size.xs, color: colors.muted, marginLeft: 4 },
   row: { flexDirection: 'row', flexWrap: 'wrap', gap: 4 },
   vargas: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 4 },
   varga: { flexDirection: 'row', gap: 4 },
   key: {
     minWidth: 46,
     minHeight: 48,
-    paddingHorizontal: 6,
-    borderRadius: 10,
+    paddingHorizontal: 8,
+    borderRadius: radius.sm,
     borderWidth: 1,
-    borderBottomWidth: 3,
     borderColor: colors.line,
     backgroundColor: colors.bg,
     alignItems: 'center',

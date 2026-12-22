@@ -353,7 +353,7 @@ items:
     type: translate
     sa: "उद्याने वृक्षाः सन्ति।"
     en: ["There are trees in the garden.", "There are trees in the park.", "The trees are in the garden."]
-    hi: ["बगीचे में पेड़ हैं।", "उद्यान में वृक्ष हैं।", "पार्क में पेड़ हैं।"]
+    hi: ["उद्यान में पेड़ हैं।", "बगीचे में पेड़ हैं।", "उद्यान में वृक्ष हैं।", "पार्क में पेड़ हैं।"]
     word_order: free
     words:
       - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
@@ -367,7 +367,7 @@ items:
     type: translate
     sa: "उद्याने पुष्पाणि सन्ति।"
     en: ["There are flowers in the garden.", "There are flowers in the park.", "The flowers are in the garden."]
-    hi: ["बगीचे में फूल हैं।", "उद्यान में फूल हैं।", "उद्यान में पुष्प हैं।"]
+    hi: ["उद्यान में फूल हैं।", "बगीचे में फूल हैं।", "उद्यान में पुष्प हैं।"]
     word_order: free
     words:
       - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}

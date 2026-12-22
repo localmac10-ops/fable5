@@ -135,6 +135,28 @@
      "reviewers": []
     },
     {
+     "id": "akshara-u01-015",
+     "type": "letter",
+     "letter": "ॠ",
+     "iast": "ṝ",
+     "en": "long vowel r: ऋ held about twice as long; found in few words",
+     "hi": "दीर्घ ॠ — ऋ से लगभग दुगुना लंबा; कम शब्दों में मिलता है",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
+     "id": "akshara-u01-016",
+     "type": "letter",
+     "letter": "ऌ",
+     "iast": "ḷ",
+     "en": "vowel l: an l that acts as a vowel; very rare",
+     "hi": "स्वर ऌ — स्वर के रूप में ल्; बहुत कम मिलता है",
+     "source": "docs/pronunciation.md",
+     "status": "draft",
+     "reviewers": []
+    },
+    {
      "id": "akshara-u01-011",
      "type": "letter",
      "letter": "ए",
@@ -336,22 +358,6 @@
      "status": "draft",
      "reviewers": [],
      "sa_iast": "khaga"
-    },
-    {
-     "id": "akshara-u02-012",
-     "type": "syllable",
-     "parts": [
-      "ओ",
-      "घ"
-     ],
-     "sa": "ओघ",
-     "iast": "ogha",
-     "en": "o + gha = ogha ('flood'): long o, then aspirated gha",
-     "hi": "ओ + घ = ओघ (बाढ़) — दीर्घ ओ, फिर महाप्राण घ",
-     "source": "drafted",
-     "status": "draft",
-     "reviewers": [],
-     "sa_iast": "ogha"
     }
    ]
   },
@@ -846,104 +852,52 @@
     {
      "id": "akshara-u04-012",
      "type": "picture_choice",
-     "picture": "🦌",
-     "sa": "एणः",
+     "picture": "🐦",
+     "sa": "चटकः",
      "en": [
-      "antelope",
-      "deer"
+      "sparrow"
      ],
      "hi": [
-      "हिरण",
-      "मृग"
+      "गौरैया",
+      "चिड़ा"
      ],
      "words": [
       {
-       "w": "एणः",
-       "stem": "eRa",
+       "w": "चटकः",
+       "stem": "cawaka",
        "g": "m",
        "case": 1,
        "num": 1,
        "hint": {
-        "en": "antelope",
-        "hi": "हिरण"
+        "en": "sparrow",
+        "hi": "गौरैया"
        },
-       "iast": "eṇaḥ",
-       "gloss": "kind of antelope; gazelle-eyed woman",
+       "iast": "caṭakaḥ",
+       "gloss": "sparrow; of a poet; female sparrow",
        "distractors": [
-        "एणम्",
-        "एणयोः",
-        "एणस्य",
-        "एणाः",
-        "एणात्",
-        "एणाद्",
-        "एणानाम्",
-        "एणान्",
-        "एणाभ्याम्",
-        "एणाय",
-        "एणे",
-        "एणेन",
-        "एणेभ्यः",
-        "एणेषु",
-        "एणैः",
-        "एणौ"
+        "चटकम्",
+        "चटकयोः",
+        "चटकस्य",
+        "चटकाः",
+        "चटकात्",
+        "चटकाद्",
+        "चटकानाम्",
+        "चटकान्",
+        "चटकाभ्याम्",
+        "चटकाय",
+        "चटके",
+        "चटकेन",
+        "चटकेभ्यः",
+        "चटकेषु",
+        "चटकैः",
+        "चटकौ"
        ]
       }
      ],
      "source": "drafted",
      "status": "draft",
      "reviewers": [],
-     "sa_iast": "eṇaḥ"
-    },
-    {
-     "id": "akshara-u04-013",
-     "type": "picture_choice",
-     "picture": "🛖",
-     "sa": "उटजः",
-     "en": [
-      "hut",
-      "hut of leaves"
-     ],
-     "hi": [
-      "कुटिया",
-      "झोपड़ी"
-     ],
-     "words": [
-      {
-       "w": "उटजः",
-       "stem": "uwaja",
-       "g": "m",
-       "case": 1,
-       "num": 1,
-       "hint": {
-        "en": "hut (of leaves)",
-        "hi": "कुटिया"
-       },
-       "iast": "uṭajaḥ",
-       "gloss": "hut of leaves",
-       "distractors": [
-        "उटजम्",
-        "उटजयोः",
-        "उटजस्य",
-        "उटजाः",
-        "उटजात्",
-        "उटजाद्",
-        "उटजानाम्",
-        "उटजान्",
-        "उटजाभ्याम्",
-        "उटजाय",
-        "उटजे",
-        "उटजेन",
-        "उटजेभ्यः",
-        "उटजेषु",
-        "उटजैः",
-        "उटजौ"
-       ]
-      }
-     ],
-     "source": "drafted",
-     "status": "draft",
-     "reviewers": [],
-     "sa_iast": "uṭajaḥ"
+     "sa_iast": "caṭakaḥ"
     }
    ]
   },
@@ -6184,7 +6138,1124 @@
      "reviewers": [],
      "sa_iast": "astu."
     }
-   ]
+   ],
+   "story": {
+    "title": {
+     "en": "Morning by the river",
+     "hi": "नदी के किनारे सुबह"
+    },
+    "lines": [
+     {
+      "who": "kabira",
+      "sa": "नमस्ते। स्वागतम्।",
+      "en": "Hello. Welcome.",
+      "hi": "नमस्ते। स्वागत है।",
+      "words": [
+       {
+        "w": "नमस्ते",
+        "exception": "namaste",
+        "hint": {
+         "en": "hello (to you)",
+         "hi": "नमस्ते"
+        },
+        "iast": "namaste",
+        "distractors": []
+       },
+       {
+        "w": "स्वागतम्",
+        "stem": "svAgata",
+        "g": "n",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "welcome",
+         "hi": "स्वागत"
+        },
+        "iast": "svāgatam",
+        "gloss": "welcome; legitimately come by or acquired; greeting of ‘welcome, ’ welcome",
+        "distractors": [
+         "स्वागतयोः",
+         "स्वागतस्य",
+         "स्वागतात्",
+         "स्वागताद्",
+         "स्वागतानाम्",
+         "स्वागतानि",
+         "स्वागताभ्याम्",
+         "स्वागताय",
+         "स्वागते",
+         "स्वागतेन",
+         "स्वागतेभ्यः",
+         "स्वागतेषु",
+         "स्वागतैः"
+        ]
+       }
+      ],
+      "sa_iast": "namaste. svāgatam."
+     },
+     {
+      "who": "ravi",
+      "sa": "नमस्ते। भवतः नाम किम्?",
+      "en": "Hello. What is your name?",
+      "hi": "नमस्ते। आपका नाम क्या है?",
+      "words": [
+       {
+        "w": "नमस्ते",
+        "exception": "namaste",
+        "hint": {
+         "en": "hello (to you)",
+         "hi": "नमस्ते"
+        },
+        "iast": "namaste",
+        "distractors": []
+       },
+       {
+        "w": "भवतः",
+        "stem": "Bavat",
+        "g": "m",
+        "case": 6,
+        "num": 1,
+        "hint": {
+         "en": "your (to a man, polite)",
+         "hi": "आपका (पुरुष से)"
+        },
+        "iast": "bhavataḥ",
+        "gloss": "being; present",
+        "distractors": []
+       },
+       {
+        "w": "नाम",
+        "stem": "nAman",
+        "g": "n",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "name",
+         "hi": "नाम"
+        },
+        "iast": "nāma",
+        "gloss": "mark, token; form, manner; name, application",
+        "distractors": [
+         "नामनि",
+         "नामनी",
+         "नामभिः",
+         "नामभ्यः",
+         "नामभ्याम्",
+         "नामसु",
+         "नामानि",
+         "नाम्नः",
+         "नाम्ना",
+         "नाम्नाम्",
+         "नाम्नि",
+         "नाम्नी",
+         "नाम्ने",
+         "नाम्नोः"
+        ]
+       },
+       {
+        "w": "किम्",
+        "stem": "kim",
+        "g": "n",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "what?",
+         "hi": "क्या?"
+        },
+        "iast": "kim",
+        "gloss": "who?; what?",
+        "distractors": [
+         "कयोः",
+         "कस्मात्",
+         "कस्माद्",
+         "कस्मिन्",
+         "कस्मै",
+         "कस्य",
+         "कानि",
+         "काभ्याम्",
+         "के",
+         "केन",
+         "केभ्यः",
+         "केषाम्",
+         "केषु",
+         "कैः"
+        ]
+       }
+      ],
+      "sa_iast": "namaste. bhavataḥ nāma kim?"
+     },
+     {
+      "who": "kabira",
+      "sa": "मम नाम कबीरः। भवान् कः?",
+      "en": "My name is Kabīra. Who are you?",
+      "hi": "मेरा नाम कबीर है। आप कौन हैं?",
+      "words": [
+       {
+        "w": "मम",
+        "stem": "asmad",
+        "g": "m",
+        "case": 6,
+        "num": 1,
+        "hint": {
+         "en": "my",
+         "hi": "मेरा"
+        },
+        "iast": "mama",
+        "gloss": "I; we",
+        "distractors": [
+         "अस्मत्",
+         "अस्मद्",
+         "अस्मभ्यम्",
+         "अस्माकम्",
+         "अस्मान्",
+         "अस्माभिः",
+         "अस्मासु",
+         "अहम्",
+         "आवयोः",
+         "आवाभ्याम्",
+         "आवाम्",
+         "मत्",
+         "मद्",
+         "मया",
+         "मयि",
+         "मह्यम्",
+         "माम्",
+         "वयम्"
+        ]
+       },
+       {
+        "w": "नाम",
+        "stem": "nAman",
+        "g": "n",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "name",
+         "hi": "नाम"
+        },
+        "iast": "nāma",
+        "gloss": "mark, token; form, manner; name, application",
+        "distractors": [
+         "नामनि",
+         "नामनी",
+         "नामभिः",
+         "नामभ्यः",
+         "नामभ्याम्",
+         "नामसु",
+         "नामानि",
+         "नाम्नः",
+         "नाम्ना",
+         "नाम्नाम्",
+         "नाम्नि",
+         "नाम्नी",
+         "नाम्ने",
+         "नाम्नोः"
+        ]
+       },
+       {
+        "w": "कबीरः",
+        "stem": "kabIra",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "Kabīra (a name)",
+         "hi": "कबीर"
+        },
+        "iast": "kabīraḥ",
+        "gloss": "Kabīra (a name)",
+        "distractors": [
+         "कबीरम्",
+         "कबीरयोः",
+         "कबीरस्य",
+         "कबीराः",
+         "कबीराणाम्",
+         "कबीरात्",
+         "कबीराद्",
+         "कबीरान्",
+         "कबीराभ्याम्",
+         "कबीराय",
+         "कबीरे",
+         "कबीरेण",
+         "कबीरेभ्यः",
+         "कबीरेषु",
+         "कबीरैः",
+         "कबीरौ"
+        ]
+       },
+       {
+        "w": "भवान्",
+        "exception": "bhavan",
+        "hint": {
+         "en": "you (to a man, polite)",
+         "hi": "आप (पुरुष)"
+        },
+        "iast": "bhavān",
+        "distractors": []
+       },
+       {
+        "w": "कः",
+        "stem": "kim",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "who? (masculine)",
+         "hi": "कौन? (पुं.)"
+        },
+        "iast": "kaḥ",
+        "gloss": "who?; what?",
+        "distractors": [
+         "कम्",
+         "कयोः",
+         "कस्मात्",
+         "कस्माद्",
+         "कस्मिन्",
+         "कस्मै",
+         "कस्य",
+         "कान्",
+         "काभ्याम्",
+         "के",
+         "केन",
+         "केभ्यः",
+         "केषाम्",
+         "केषु",
+         "कैः",
+         "कौ"
+        ]
+       }
+      ],
+      "sa_iast": "mama nāma kabīraḥ. bhavān kaḥ?"
+     },
+     {
+      "who": "ravi",
+      "sa": "अहं रविः अस्मि। अहं छात्रः अस्मि।",
+      "en": "I am Ravi. I am a student.",
+      "hi": "मैं रवि हूँ। मैं छात्र हूँ।",
+      "words": [
+       {
+        "w": "अहम्",
+        "stem": "asmad",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "I",
+         "hi": "मैं"
+        },
+        "iast": "aham",
+        "gloss": "I; we",
+        "distractors": [
+         "अस्मत्",
+         "अस्मद्",
+         "अस्मभ्यम्",
+         "अस्माकम्",
+         "अस्मान्",
+         "अस्माभिः",
+         "अस्मासु",
+         "आवयोः",
+         "आवाभ्याम्",
+         "आवाम्",
+         "मत्",
+         "मद्",
+         "मम",
+         "मया",
+         "मयि",
+         "मह्यम्",
+         "माम्",
+         "वयम्"
+        ]
+       },
+       {
+        "w": "रविः",
+        "stem": "ravi",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "Ravi (a name)",
+         "hi": "रवि"
+        },
+        "iast": "raviḥ",
+        "gloss": "sun; sun-god; son of the sun, planet Saturn",
+        "distractors": [
+         "रवयः",
+         "रवये",
+         "रविणा",
+         "रविभिः",
+         "रविभ्यः",
+         "रविभ्याम्",
+         "रविम्",
+         "रविषु",
+         "रवी",
+         "रवीणाम्",
+         "रवीन्",
+         "रवेः",
+         "रवौ",
+         "रव्योः"
+        ]
+       },
+       {
+        "w": "अस्मि",
+        "dhatu": "02.0060",
+        "lakara": "lat",
+        "person": 1,
+        "num": 1,
+        "hint": {
+         "en": "(I) am",
+         "hi": "हूँ"
+        },
+        "iast": "asmi",
+        "gloss": "be, exist; happen, take place; dwell, be found in",
+        "distractors": [
+         "असि",
+         "अस्ति",
+         "सन्ति",
+         "स्तः",
+         "स्थ",
+         "स्थः",
+         "स्मः",
+         "स्वः"
+        ]
+       },
+       {
+        "w": "अहम्",
+        "stem": "asmad",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "I",
+         "hi": "मैं"
+        },
+        "iast": "aham",
+        "gloss": "I; we",
+        "distractors": [
+         "अस्मत्",
+         "अस्मद्",
+         "अस्मभ्यम्",
+         "अस्माकम्",
+         "अस्मान्",
+         "अस्माभिः",
+         "अस्मासु",
+         "आवयोः",
+         "आवाभ्याम्",
+         "आवाम्",
+         "मत्",
+         "मद्",
+         "मम",
+         "मया",
+         "मयि",
+         "मह्यम्",
+         "माम्",
+         "वयम्"
+        ]
+       },
+       {
+        "w": "छात्रः",
+        "stem": "CAtra",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "student",
+         "hi": "छात्र"
+        },
+        "iast": "chātraḥ",
+        "gloss": "student, pupil",
+        "distractors": [
+         "छात्रम्",
+         "छात्रयोः",
+         "छात्रस्य",
+         "छात्राः",
+         "छात्राणाम्",
+         "छात्रात्",
+         "छात्राद्",
+         "छात्रान्",
+         "छात्राभ्याम्",
+         "छात्राय",
+         "छात्रे",
+         "छात्रेण",
+         "छात्रेभ्यः",
+         "छात्रेषु",
+         "छात्रैः",
+         "छात्रौ"
+        ]
+       },
+       {
+        "w": "अस्मि",
+        "dhatu": "02.0060",
+        "lakara": "lat",
+        "person": 1,
+        "num": 1,
+        "hint": {
+         "en": "(I) am",
+         "hi": "हूँ"
+        },
+        "iast": "asmi",
+        "gloss": "be, exist; happen, take place; dwell, be found in",
+        "distractors": [
+         "असि",
+         "अस्ति",
+         "सन्ति",
+         "स्तः",
+         "स्थ",
+         "स्थः",
+         "स्मः",
+         "स्वः"
+        ]
+       }
+      ],
+      "sa_iast": "ahaṃ raviḥ asmi. ahaṃ chātraḥ asmi."
+     },
+     {
+      "who": "kabira",
+      "sa": "भवान् कथम् अस्ति?",
+      "en": "How are you?",
+      "hi": "आप कैसे हैं?",
+      "words": [
+       {
+        "w": "भवान्",
+        "exception": "bhavan",
+        "hint": {
+         "en": "you (to a man, polite)",
+         "hi": "आप (पुरुष)"
+        },
+        "iast": "bhavān",
+        "distractors": []
+       },
+       {
+        "w": "कथम्",
+        "ind": true,
+        "hint": {
+         "en": "how?",
+         "hi": "कैसे?"
+        },
+        "iast": "katham",
+        "gloss": "how?",
+        "distractors": []
+       },
+       {
+        "w": "अस्ति",
+        "dhatu": "02.0060",
+        "lakara": "lat",
+        "person": 3,
+        "num": 1,
+        "hint": {
+         "en": "is (with भवान्: are)",
+         "hi": "है (भवान् के साथ: हैं)"
+        },
+        "iast": "asti",
+        "gloss": "be, exist; happen, take place; dwell, be found in",
+        "distractors": [
+         "असि",
+         "अस्मि",
+         "सन्ति",
+         "स्तः",
+         "स्थ",
+         "स्थः",
+         "स्मः",
+         "स्वः"
+        ]
+       }
+      ],
+      "sa_iast": "bhavān katham asti?"
+     },
+     {
+      "who": "ravi",
+      "sa": "अहं कुशली अस्मि। धन्यवादः।",
+      "en": "I am well. Thank you.",
+      "hi": "मैं कुशल हूँ। धन्यवाद।",
+      "words": [
+       {
+        "w": "अहम्",
+        "stem": "asmad",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "I",
+         "hi": "मैं"
+        },
+        "iast": "aham",
+        "gloss": "I; we",
+        "distractors": [
+         "अस्मत्",
+         "अस्मद्",
+         "अस्मभ्यम्",
+         "अस्माकम्",
+         "अस्मान्",
+         "अस्माभिः",
+         "अस्मासु",
+         "आवयोः",
+         "आवाभ्याम्",
+         "आवाम्",
+         "मत्",
+         "मद्",
+         "मम",
+         "मया",
+         "मयि",
+         "मह्यम्",
+         "माम्",
+         "वयम्"
+        ]
+       },
+       {
+        "w": "कुशली",
+        "stem": "kuSalin",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "well, fine (said by a man)",
+         "hi": "कुशल, ठीक (पुरुष)"
+        },
+        "iast": "kuśalī",
+        "gloss": "well, safe and sound; favourable, good",
+        "distractors": [
+         "कुशलिनः",
+         "कुशलिनम्",
+         "कुशलिना",
+         "कुशलिनाम्",
+         "कुशलिनि",
+         "कुशलिने",
+         "कुशलिनोः",
+         "कुशलिनौ",
+         "कुशलिभिः",
+         "कुशलिभ्यः",
+         "कुशलिभ्याम्",
+         "कुशलिषु"
+        ]
+       },
+       {
+        "w": "अस्मि",
+        "dhatu": "02.0060",
+        "lakara": "lat",
+        "person": 1,
+        "num": 1,
+        "hint": {
+         "en": "(I) am",
+         "hi": "हूँ"
+        },
+        "iast": "asmi",
+        "gloss": "be, exist; happen, take place; dwell, be found in",
+        "distractors": [
+         "असि",
+         "अस्ति",
+         "सन्ति",
+         "स्तः",
+         "स्थ",
+         "स्थः",
+         "स्मः",
+         "स्वः"
+        ]
+       },
+       {
+        "w": "धन्यवादः",
+        "stem": "DanyavAda",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "thanks",
+         "hi": "धन्यवाद"
+        },
+        "iast": "dhanyavādaḥ",
+        "gloss": "thanks, thank you",
+        "distractors": [
+         "धन्यवादम्",
+         "धन्यवादयोः",
+         "धन्यवादस्य",
+         "धन्यवादाः",
+         "धन्यवादात्",
+         "धन्यवादाद्",
+         "धन्यवादानाम्",
+         "धन्यवादान्",
+         "धन्यवादाभ्याम्",
+         "धन्यवादाय",
+         "धन्यवादे",
+         "धन्यवादेन",
+         "धन्यवादेभ्यः",
+         "धन्यवादेषु",
+         "धन्यवादैः",
+         "धन्यवादौ"
+        ]
+       }
+      ],
+      "sa_iast": "ahaṃ kuśalī asmi. dhanyavādaḥ."
+     },
+     {
+      "who": "kabira",
+      "sa": "तस्याः नाम किम्?",
+      "en": "What is her name?",
+      "hi": "उसका नाम क्या है?",
+      "words": [
+       {
+        "w": "तस्याः",
+        "stem": "tad",
+        "g": "f",
+        "case": 6,
+        "num": 1,
+        "hint": {
+         "en": "her",
+         "hi": "उसका (स्त्री का)"
+        },
+        "iast": "tasyāḥ",
+        "gloss": "this",
+        "distractors": [
+         "तया",
+         "तयोः",
+         "तस्याम्",
+         "तस्यै",
+         "ताः",
+         "ताभिः",
+         "ताभ्यः",
+         "ताभ्याम्",
+         "ताम्",
+         "तासाम्",
+         "तासु",
+         "ते",
+         "सा"
+        ]
+       },
+       {
+        "w": "नाम",
+        "stem": "nAman",
+        "g": "n",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "name",
+         "hi": "नाम"
+        },
+        "iast": "nāma",
+        "gloss": "mark, token; form, manner; name, application",
+        "distractors": [
+         "नामनि",
+         "नामनी",
+         "नामभिः",
+         "नामभ्यः",
+         "नामभ्याम्",
+         "नामसु",
+         "नामानि",
+         "नाम्नः",
+         "नाम्ना",
+         "नाम्नाम्",
+         "नाम्नि",
+         "नाम्नी",
+         "नाम्ने",
+         "नाम्नोः"
+        ]
+       },
+       {
+        "w": "किम्",
+        "stem": "kim",
+        "g": "n",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "what?",
+         "hi": "क्या?"
+        },
+        "iast": "kim",
+        "gloss": "who?; what?",
+        "distractors": [
+         "कयोः",
+         "कस्मात्",
+         "कस्माद्",
+         "कस्मिन्",
+         "कस्मै",
+         "कस्य",
+         "कानि",
+         "काभ्याम्",
+         "के",
+         "केन",
+         "केभ्यः",
+         "केषाम्",
+         "केषु",
+         "कैः"
+        ]
+       }
+      ],
+      "sa_iast": "tasyāḥ nāma kim?"
+     },
+     {
+      "who": "ravi",
+      "sa": "तस्याः नाम मीरा।",
+      "en": "Her name is Mīrā.",
+      "hi": "उसका नाम मीरा है।",
+      "words": [
+       {
+        "w": "तस्याः",
+        "stem": "tad",
+        "g": "f",
+        "case": 6,
+        "num": 1,
+        "hint": {
+         "en": "her",
+         "hi": "उसका (स्त्री का)"
+        },
+        "iast": "tasyāḥ",
+        "gloss": "this",
+        "distractors": [
+         "तया",
+         "तयोः",
+         "तस्याम्",
+         "तस्यै",
+         "ताः",
+         "ताभिः",
+         "ताभ्यः",
+         "ताभ्याम्",
+         "ताम्",
+         "तासाम्",
+         "तासु",
+         "ते",
+         "सा"
+        ]
+       },
+       {
+        "w": "नाम",
+        "stem": "nAman",
+        "g": "n",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "name",
+         "hi": "नाम"
+        },
+        "iast": "nāma",
+        "gloss": "mark, token; form, manner; name, application",
+        "distractors": [
+         "नामनि",
+         "नामनी",
+         "नामभिः",
+         "नामभ्यः",
+         "नामभ्याम्",
+         "नामसु",
+         "नामानि",
+         "नाम्नः",
+         "नाम्ना",
+         "नाम्नाम्",
+         "नाम्नि",
+         "नाम्नी",
+         "नाम्ने",
+         "नाम्नोः"
+        ]
+       },
+       {
+        "w": "मीरा",
+        "stem": "mIrA",
+        "g": "f",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "Mīrā (a name)",
+         "hi": "मीरा"
+        },
+        "iast": "mīrā",
+        "gloss": "Mīrā (a personal name)",
+        "distractors": [
+         "मीरया",
+         "मीरयोः",
+         "मीराः",
+         "मीराणाम्",
+         "मीराभिः",
+         "मीराभ्यः",
+         "मीराभ्याम्",
+         "मीराम्",
+         "मीरायाः",
+         "मीरायाम्",
+         "मीरायै",
+         "मीरासु",
+         "मीरे"
+        ]
+       }
+      ],
+      "sa_iast": "tasyāḥ nāma mīrā."
+     },
+     {
+      "who": "mira",
+      "sa": "नमस्ते। अहं छात्रा अस्मि।",
+      "en": "Hello. I am a student.",
+      "hi": "नमस्ते। मैं छात्रा हूँ।",
+      "words": [
+       {
+        "w": "नमस्ते",
+        "exception": "namaste",
+        "hint": {
+         "en": "hello (to you)",
+         "hi": "नमस्ते"
+        },
+        "iast": "namaste",
+        "distractors": []
+       },
+       {
+        "w": "अहम्",
+        "stem": "asmad",
+        "g": "m",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "I",
+         "hi": "मैं"
+        },
+        "iast": "aham",
+        "gloss": "I; we",
+        "distractors": [
+         "अस्मत्",
+         "अस्मद्",
+         "अस्मभ्यम्",
+         "अस्माकम्",
+         "अस्मान्",
+         "अस्माभिः",
+         "अस्मासु",
+         "आवयोः",
+         "आवाभ्याम्",
+         "आवाम्",
+         "मत्",
+         "मद्",
+         "मम",
+         "मया",
+         "मयि",
+         "मह्यम्",
+         "माम्",
+         "वयम्"
+        ]
+       },
+       {
+        "w": "छात्रा",
+        "stem": "CAtrA",
+        "g": "f",
+        "case": 1,
+        "num": 1,
+        "hint": {
+         "en": "student (woman)",
+         "hi": "छात्रा"
+        },
+        "iast": "chātrā",
+        "gloss": "(female) student",
+        "distractors": [
+         "छात्रया",
+         "छात्रयोः",
+         "छात्राः",
+         "छात्राणाम्",
+         "छात्राभिः",
+         "छात्राभ्यः",
+         "छात्राभ्याम्",
+         "छात्राम्",
+         "छात्रायाः",
+         "छात्रायाम्",
+         "छात्रायै",
+         "छात्रासु",
+         "छात्रे"
+        ]
+       },
+       {
+        "w": "अस्मि",
+        "dhatu": "02.0060",
+        "lakara": "lat",
+        "person": 1,
+        "num": 1,
+        "hint": {
+         "en": "(I) am",
+         "hi": "हूँ"
+        },
+        "iast": "asmi",
+        "gloss": "be, exist; happen, take place; dwell, be found in",
+        "distractors": [
+         "असि",
+         "अस्ति",
+         "सन्ति",
+         "स्तः",
+         "स्थ",
+         "स्थः",
+         "स्मः",
+         "स्वः"
+        ]
+       }
+      ],
+      "sa_iast": "namaste. ahaṃ chātrā asmi."
+     },
+     {
+      "who": "kabira",
+      "sa": "अस्तु। पुनः मिलामः।",
+      "en": "OK. See you again.",
+      "hi": "ठीक है। फिर मिलेंगे।",
+      "words": [
+       {
+        "w": "अस्तु",
+        "dhatu": "02.0060",
+        "lakara": "lot",
+        "person": 3,
+        "num": 1,
+        "hint": {
+         "en": "OK, all right (lit. 'let it be')",
+         "hi": "ठीक है (शब्दशः 'ऐसा हो')"
+        },
+        "iast": "astu",
+        "gloss": "be, exist; happen, take place; dwell, be found in",
+        "distractors": [
+         "असानि",
+         "असाम",
+         "असाव",
+         "एधि",
+         "सन्तु",
+         "स्त",
+         "स्तम्",
+         "स्तात्",
+         "स्ताद्",
+         "स्ताम्"
+        ]
+       },
+       {
+        "w": "पुनः",
+        "ind": true,
+        "hint": {
+         "en": "again",
+         "hi": "फिर"
+        },
+        "iast": "punaḥ",
+        "distractors": []
+       },
+       {
+        "w": "मिलामः",
+        "dhatu": "06.0091",
+        "lakara": "lat",
+        "person": 1,
+        "num": 3,
+        "hint": {
+         "en": "(we) meet",
+         "hi": "(हम) मिलते हैं"
+        },
+        "iast": "milāmaḥ",
+        "gloss": "associate oneself, join, meet, fall in with; turn up, appear; to be met with",
+        "distractors": [
+         "मिलतः",
+         "मिलति",
+         "मिलथ",
+         "मिलथः",
+         "मिलन्ति",
+         "मिलसि",
+         "मिलामि",
+         "मिलावः"
+        ]
+       }
+      ],
+      "sa_iast": "astu. punaḥ milāmaḥ."
+     }
+    ],
+    "questions": [
+     {
+      "q": {
+       "en": "What is the old man's name?",
+       "hi": "वृद्ध का नाम क्या है?"
+      },
+      "options": [
+       {
+        "en": "Ravi",
+        "hi": "रवि"
+       },
+       {
+        "en": "Kabīra",
+        "hi": "कबीर"
+       },
+       {
+        "en": "Arjuna",
+        "hi": "अर्जुन"
+       }
+      ],
+      "answer": 1
+     },
+     {
+      "q": {
+       "en": "Who is Ravi?",
+       "hi": "रवि कौन है?"
+      },
+      "options": [
+       {
+        "en": "A student",
+        "hi": "एक छात्र"
+       },
+       {
+        "en": "A teacher",
+        "hi": "एक शिक्षक"
+       },
+       {
+        "en": "A boatman",
+        "hi": "एक नाविक"
+       }
+      ],
+      "answer": 0
+     },
+     {
+      "q": {
+       "en": "Who else is a student?",
+       "hi": "और कौन छात्रा है?"
+      },
+      "options": [
+       {
+        "en": "Gītā",
+        "hi": "गीता"
+       },
+       {
+        "en": "Sītā",
+        "hi": "सीता"
+       },
+       {
+        "en": "Mīrā",
+        "hi": "मीरा"
+       }
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   "verse": {
+    "sa": "अतिथिदेवो भव।",
+    "source": {
+     "en": "Taittirīya Upaniṣad 1.11.2: a teacher's advice to students leaving school",
+     "hi": "तैत्तिरीय उपनिषद् 1.11.2: विदा होते छात्रों को गुरु की सीख"
+    },
+    "en": "Treat a guest as a god.",
+    "hi": "अतिथि को देवता मानो।",
+    "words": [
+     {
+      "w": "अतिथिदेवो",
+      "exception": "atithidevo",
+      "hint": {
+       "en": "one whose god is the guest",
+       "hi": "जिसके लिए अतिथि देवता है"
+      },
+      "iast": "atithidevo",
+      "distractors": []
+     },
+     {
+      "w": "भव",
+      "dhatu": "01.0001",
+      "lakara": "lot",
+      "person": 2,
+      "num": 1,
+      "hint": {
+       "en": "be!",
+       "hi": "बनो"
+      },
+      "iast": "bhava",
+      "gloss": "become, anything; arise, happen, occur; come forth, from",
+      "distractors": [
+       "भवत",
+       "भवतम्",
+       "भवतात्",
+       "भवताद्",
+       "भवताम्",
+       "भवतु",
+       "भवन्तु",
+       "भवानि",
+       "भवाम",
+       "भवाव"
+      ]
+     }
+    ],
+    "sa_iast": "atithidevo bhava."
+   }
   },
   {
    "unit": "adult-u02",
@@ -6213,8 +7284,8 @@
       "book"
      ],
      "hi": [
-      "किताब",
-      "पुस्तक"
+      "पुस्तक",
+      "किताब"
      ],
      "words": [
       {
@@ -6761,8 +7832,8 @@
       "This is the book."
      ],
      "hi": [
-      "यह किताब है।",
-      "यह पुस्तक है।"
+      "यह पुस्तक है।",
+      "यह किताब है।"
      ],
      "word_order": "free",
      "words": [
@@ -8565,8 +9636,8 @@
       "That's your book."
      ],
      "hi": [
-      "वह आपकी किताब है।",
-      "वह आपकी पुस्तक है।"
+      "वह आपकी पुस्तक है।",
+      "वह आपकी किताब है।"
      ],
      "word_order": "free",
      "words": [
@@ -9006,8 +10077,8 @@
       "Is this a book?"
      ],
      "hi": [
-      "क्या यह किताब है?",
-      "क्या यह पुस्तक है?"
+      "क्या यह पुस्तक है?",
+      "क्या यह किताब है?"
      ],
      "word_order": "free",
      "words": [
@@ -9096,8 +10167,8 @@
       "Yes, it's a book."
      ],
      "hi": [
-      "हाँ, यह किताब है।",
-      "हाँ, यह पुस्तक है।"
+      "हाँ, यह पुस्तक है।",
+      "हाँ, यह किताब है।"
      ],
      "word_order": "fixed",
      "words": [
@@ -10310,10 +11381,10 @@
      "type": "translate",
      "sa": "मीरा नृत्यति।",
      "en": [
+      "Mīrā dances.",
       "Meera dances.",
       "Meera is dancing.",
       "Mira dances.",
-      "Mīrā dances.",
       "Mira is dancing."
      ],
      "hi": [
@@ -10330,7 +11401,7 @@
        "case": 1,
        "num": 1,
        "hint": {
-        "en": "Meera (a name)",
+        "en": "Mīrā (a name)",
         "hi": "मीरा"
        },
        "iast": "mīrā",
@@ -11038,6 +12109,7 @@
       "Mother reads the book."
      ],
      "hi": [
+      "माँ पुस्तक पढ़ती हैं।",
       "माँ किताब पढ़ती है।",
       "माँ पुस्तक पढ़ती है।",
       "माता पुस्तक पढ़ती हैं।",
@@ -16442,11 +17514,11 @@
       "I am reading the book."
      ],
      "hi": [
+      "मैं पुस्तक पढ़ता हूँ।",
       "मैं किताब पढ़ता हूँ।",
       "मैं किताब पढ़ती हूँ।",
       "मैं किताब पढ़ रहा हूँ।",
       "मैं किताब पढ़ रही हूँ।",
-      "मैं पुस्तक पढ़ता हूँ।",
       "मैं पुस्तक पढ़ती हूँ।"
      ],
      "word_order": "free",
@@ -17471,12 +18543,12 @@
       "Mother cooks a vegetable."
      ],
      "hi": [
+      "माँ सब्ज़ी पकाती हैं।",
       "माँ सब्ज़ी पकाती है।",
       "माँ सब्जी पकाती है।",
       "माँ सब्ज़ी पका रही है।",
       "माँ सब्ज़ी बनाती है।",
-      "माता सब्ज़ी पकाती है।",
-      "माँ सब्ज़ी पकाती हैं।"
+      "माता सब्ज़ी पकाती है।"
      ],
      "word_order": "free",
      "words": [
@@ -17818,11 +18890,11 @@
       "I'm buying a book."
      ],
      "hi": [
+      "मैं पुस्तक खरीदता हूँ।",
       "मैं किताब खरीदता हूँ।",
       "मैं किताब खरीदती हूँ।",
       "मैं किताब खरीद रहा हूँ।",
       "मैं किताब खरीद रही हूँ।",
-      "मैं पुस्तक खरीदता हूँ।",
       "मैं पुस्तक खरीदती हूँ।"
      ],
      "word_order": "free",
@@ -19605,9 +20677,9 @@
       "The teacher reads the book."
      ],
      "hi": [
+      "शिक्षिका पुस्तक पढ़ती है।",
       "शिक्षिका किताब पढ़ती है।",
       "शिक्षिका किताब पढ़ रही है।",
-      "शिक्षिका पुस्तक पढ़ती है।",
       "अध्यापिका किताब पढ़ती है।"
      ],
      "word_order": "free",
@@ -20541,8 +21613,8 @@
       "A girl plays in the park."
      ],
      "hi": [
-      "लड़की बगीचे में खेलती है।",
       "लड़की उद्यान में खेलती है।",
+      "लड़की बगीचे में खेलती है।",
       "लड़की पार्क में खेलती है।",
       "लड़की बगीचे में खेल रही है।"
      ],
@@ -22043,6 +23115,7 @@
       "The mother goes to the office."
      ],
      "hi": [
+      "माँ कार्यालय जाती हैं।",
       "माँ कार्यालय जाती है।",
       "माताजी कार्यालय जाती हैं।",
       "माँ दफ़्तर जाती है।",
@@ -23227,8 +24300,8 @@
      "type": "translate",
      "sa": "मीरा नगरे वसति।",
      "en": [
-      "Meera lives in the city.",
       "Mīrā lives in the city.",
+      "Meera lives in the city.",
       "Meera lives in a city.",
       "Meera lives in the town."
      ],
@@ -23245,7 +24318,7 @@
        "case": 1,
        "num": 1,
        "hint": {
-        "en": "Meera (a name)",
+        "en": "Mīrā (a name)",
         "hi": "मीरा"
        },
        "iast": "mīrā",
@@ -26493,9 +27566,9 @@
      "type": "translate",
      "sa": "मीरा कदा पठति?",
      "en": [
+      "When does Mīrā study?",
       "When does Meera study?",
-      "When does Meera read?",
-      "When does Mīrā study?"
+      "When does Meera read?"
      ],
      "hi": [
       "मीरा कब पढ़ती है?"
@@ -26509,7 +27582,7 @@
        "case": 1,
        "num": 1,
        "hint": {
-        "en": "Meera (a name)",
+        "en": "Mīrā (a name)",
         "hi": "मीरा"
        },
        "iast": "mīrā",
@@ -28775,6 +29848,7 @@
       "The trees are in the garden."
      ],
      "hi": [
+      "उद्यान में पेड़ हैं।",
       "बगीचे में पेड़ हैं।",
       "उद्यान में वृक्ष हैं।",
       "पार्क में पेड़ हैं।"
@@ -28879,8 +29953,8 @@
       "The flowers are in the garden."
      ],
      "hi": [
-      "बगीचे में फूल हैं।",
       "उद्यान में फूल हैं।",
+      "बगीचे में फूल हैं।",
       "उद्यान में पुष्प हैं।"
      ],
      "word_order": "free",
@@ -30619,11 +31693,11 @@
      "type": "translate",
      "sa": "मीरा रविणा सह पठति।",
      "en": [
+      "Mīrā studies with Ravi.",
       "Meera studies with Ravi.",
       "Meera reads with Ravi.",
       "Meera is studying with Ravi.",
-      "Mira studies with Ravi.",
-      "Mīrā studies with Ravi."
+      "Mira studies with Ravi."
      ],
      "hi": [
       "मीरा रवि के साथ पढ़ती है।",
@@ -30638,7 +31712,7 @@
        "case": 1,
        "num": 1,
        "hint": {
-        "en": "Meera (a name)",
+        "en": "Mīrā (a name)",
         "hi": "मीरा"
        },
        "iast": "mīrā",
@@ -32579,6 +33653,7 @@
       "Mom goes by bus."
      ],
      "hi": [
+      "माँ बस से जाती हैं।",
       "माँ बस से जाती है।",
       "माता बस से जाती हैं।",
       "माँ बस से जा रही है।",
@@ -33655,6 +34730,7 @@
       "Mother gives me a ladoo."
      ],
      "hi": [
+      "माँ मुझे लड्डू देती हैं।",
       "माँ मुझे लड्डू देती है।",
       "माँ मुझे मिठाई देती है।",
       "माता मुझे मोदक देती हैं।",
@@ -34200,9 +35276,9 @@
      "type": "translate",
      "sa": "मीरायै दुग्धं रोचते।",
      "en": [
+      "Mīrā likes milk.",
       "Meera likes milk.",
-      "Mira likes milk.",
-      "Mīrā likes milk."
+      "Mira likes milk."
      ],
      "hi": [
       "मीरा को दूध अच्छा लगता है।",
@@ -34677,6 +35753,7 @@
      "type": "translate",
      "sa": "मीरा मात्रा सह लोकयानेन गच्छति।",
      "en": [
+      "Mīrā goes by bus with her mother.",
       "Meera goes by bus with her mother.",
       "Meera goes with her mother by bus.",
       "Meera is going by bus with her mother.",
@@ -34698,7 +35775,7 @@
        "case": 1,
        "num": 1,
        "hint": {
-        "en": "Meera (a name)",
+        "en": "Mīrā (a name)",
         "hi": "मीरा"
        },
        "iast": "mīrā",
@@ -36531,10 +37608,10 @@
      "type": "translate",
      "sa": "मीरा श्वः नर्तिष्यति।",
      "en": [
+      "Mīrā will dance tomorrow.",
       "Meera will dance tomorrow.",
       "Tomorrow Meera will dance.",
-      "Mira will dance tomorrow.",
-      "Mīrā will dance tomorrow."
+      "Mira will dance tomorrow."
      ],
      "hi": [
       "मीरा कल नाचेगी।",
@@ -36550,7 +37627,7 @@
        "case": 1,
        "num": 1,
        "hint": {
-        "en": "Meera (a name)",
+        "en": "Mīrā (a name)",
         "hi": "मीरा"
        },
        "iast": "mīrā",
@@ -37931,6 +39008,7 @@
       "Mom will buy fruit tomorrow."
      ],
      "hi": [
+      "माँ कल फल खरीदेंगी।",
       "माँ कल फल खरीदेगी।",
       "माँ कल फल ख़रीदेगी।",
       "माताजी कल फल खरीदेंगी।",
@@ -41312,6 +42390,7 @@
       "This is my dad."
      ],
      "hi": [
+      "ये मेरे पिता हैं।",
       "यह मेरे पिता हैं।",
       "ये मेरे पिताजी हैं।",
       "यह मेरे पापा हैं।",
@@ -44853,8 +45932,8 @@
       "book"
      ],
      "hi": [
-      "किताब",
-      "पुस्तक"
+      "पुस्तक",
+      "किताब"
      ],
      "words": [
       {

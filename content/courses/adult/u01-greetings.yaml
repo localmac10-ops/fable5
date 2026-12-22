@@ -454,3 +454,117 @@ items:
     source: drafted
     status: draft
     reviewers: []
+
+# Read after the unit is finished: only words the unit has taught, and names.
+story:
+  title: {en: "Morning by the river", hi: "नदी के किनारे सुबह"}
+  lines:
+    - who: kabira
+      sa: "नमस्ते। स्वागतम्।"
+      en: "Hello. Welcome."
+      hi: "नमस्ते। स्वागत है।"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+    - who: ravi
+      sa: "नमस्ते। भवतः नाम किम्?"
+      en: "Hello. What is your name?"
+      hi: "नमस्ते। आपका नाम क्या है?"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: भवतः, stem: Bavat, g: m, case: 6, num: 1, hint: {en: "your (to a man, polite)", hi: "आपका (पुरुष से)"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    - who: kabira
+      sa: "मम नाम कबीरः। भवान् कः?"
+      en: "My name is Kabīra. Who are you?"
+      hi: "मेरा नाम कबीर है। आप कौन हैं?"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: कबीरः, stem: kabIra, g: m, case: 1, num: 1, hint: {en: "Kabīra (a name)", hi: "कबीर"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (masculine)", hi: "कौन? (पुं.)"}}
+    - who: ravi
+      sa: "अहं रविः अस्मि। अहं छात्रः अस्मि।"
+      en: "I am Ravi. I am a student."
+      hi: "मैं रवि हूँ। मैं छात्र हूँ।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    - who: kabira
+      sa: "भवान् कथम् अस्ति?"
+      en: "How are you?"
+      hi: "आप कैसे हैं?"
+      words:
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is (with भवान्: are)", hi: "है (भवान् के साथ: हैं)"}}
+    - who: ravi
+      sa: "अहं कुशली अस्मि। धन्यवादः।"
+      en: "I am well. Thank you."
+      hi: "मैं कुशल हूँ। धन्यवाद।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: कुशली, stem: kuSalin, g: m, case: 1, num: 1, hint: {en: "well, fine (said by a man)", hi: "कुशल, ठीक (पुरुष)"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thanks", hi: "धन्यवाद"}}
+    - who: kabira
+      sa: "तस्याः नाम किम्?"
+      en: "What is her name?"
+      hi: "उसका नाम क्या है?"
+      words:
+        - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    - who: ravi
+      sa: "तस्याः नाम मीरा।"
+      en: "Her name is Mīrā."
+      hi: "उसका नाम मीरा है।"
+      words:
+        - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
+    - who: mira
+      sa: "नमस्ते। अहं छात्रा अस्मि।"
+      en: "Hello. I am a student."
+      hi: "नमस्ते। मैं छात्रा हूँ।"
+      words:
+        - {w: नमस्ते, exception: namaste, hint: {en: "hello (to you)", hi: "नमस्ते"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: छात्रा, stem: CAtrA, g: f, case: 1, num: 1, hint: {en: "student (woman)", hi: "छात्रा"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    - who: kabira
+      sa: "अस्तु। पुनः मिलामः।"
+      en: "OK. See you again."
+      hi: "ठीक है। फिर मिलेंगे।"
+      words:
+        - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+        - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+        - {w: मिलामः, dhatu: "06.0091", lakara: lat, person: 1, num: 3, hint: {en: "(we) meet", hi: "(हम) मिलते हैं"}}
+  questions:
+    - q: {en: "What is the old man's name?", hi: "वृद्ध का नाम क्या है?"}
+      options: [{en: "Ravi", hi: "रवि"}, {en: "Kabīra", hi: "कबीर"}, {en: "Arjuna", hi: "अर्जुन"}]
+      answer: 1
+    - q: {en: "Who is Ravi?", hi: "रवि कौन है?"}
+      options: [{en: "A student", hi: "एक छात्र"}, {en: "A teacher", hi: "एक शिक्षक"}, {en: "A boatman", hi: "एक नाविक"}]
+      answer: 0
+    - q: {en: "Who else is a student?", hi: "और कौन छात्रा है?"}
+      options: [{en: "Gītā", hi: "गीता"}, {en: "Sītā", hi: "सीता"}, {en: "Mīrā", hi: "मीरा"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अतिथिदेवो भव।"
+  source:
+    en: "Taittirīya Upaniṣad 1.11.2: a teacher's advice to students leaving school"
+    hi: "तैत्तिरीय उपनिषद् 1.11.2: विदा होते छात्रों को गुरु की सीख"
+  en: "Treat a guest as a god."
+  hi: "अतिथि को देवता मानो।"
+  words:
+    - {w: अतिथिदेवो, exception: atithidevo, hint: {en: "one whose god is the guest", hi: "जिसके लिए अतिथि देवता है"}}
+    - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "बनो"}}

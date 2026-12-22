@@ -1,5 +1,5 @@
-// Kids World home (PRD §8): the child's avatar and a parrot greeting, a playful path of the kids
-// units, a practice bubble, a "days I learned" strip (✓ marks, never a streak number), the
+// Kids World home (PRD §8): the child's avatar and a parrot greeting, the kids units with their
+// levels side by side, a practice bubble, a "days I learned" strip (✓ marks, never a streak number), the
 // sticker book, and a small Grown-ups button behind the parent gate. No settings, no links, no
 // free text for the child.
 
@@ -12,15 +12,13 @@ import { lockGrownUps } from '@/components/kids/grownups';
 import { Avatar, KID_TARGET, kidColors, KidButton, Page, Splash, T } from '@/components/kids/kit';
 import { BREAK_AFTER_SECONDS, learnedThisWeek, secondsToday, unitEmoji } from '@/components/kids/logic';
 import { kidsT, type KidsStrings } from '@/components/kids/strings';
-import { colors } from '@/components/ui';
+import { Shuka } from '@/components/art';
+import { colors, Icon, Pic, radius, size } from '@/components/ui';
 import { levelCount } from '@/lib/plan';
 import { isUnitUnlocked, levelState, practicedToday, wordsLearned } from '@/lib/progress/engine';
 import { useApp } from '@/lib/progress/store';
 
 type NodeState = 'done' | 'current' | 'locked';
-
-// Stepping-stone offsets for level nodes along the path.
-const OFFSETS = [0, 56, 0, -56];
 
 const startLevel = (unit: string, level: number) =>
   router.push({ pathname: '/session', params: { kind: 'level', unit, level: String(level) } });
@@ -47,17 +45,16 @@ export default function KidsHome() {
   const canPractice = wordsLearned(progress) > 0 || progress.mistakes.length > 0;
   const bubble =
     secondsToday(progress, now) >= BREAK_AFTER_SECONDS
-      ? `${t.parrotBreak} 🧃`
+      ? t.parrotBreak
       : practicedToday(progress, now)
-        ? `${t.parrotAgain} 🌟`
+        ? t.parrotAgain
         : t.parrotStart;
-  let stone = 0;
 
   return (
     <Page bg={kidColors.bg}>
       <View style={s.header}>
-        <Avatar emoji={profile.avatar} size={64} bg="#fff" />
-        <T bold style={{ fontSize: 24, flex: 1 }} numberOfLines={1} accessibilityRole="header">
+        <Avatar emoji={profile.avatar} size={64} bg={colors.bg} />
+        <T bold style={{ fontSize: size.xl, flex: 1 }} numberOfLines={1} accessibilityRole="header">
           {profile.name}
         </T>
         <Pressable
@@ -65,17 +62,16 @@ export default function KidsHome() {
           accessibilityLabel={t.grownUps}
           onPress={() => router.push('/parent')}
           style={({ pressed }) => [s.grownUps, pressed && { opacity: 0.6 }]}>
-          <T style={{ fontSize: 14, color: colors.muted }}>🔒 {t.grownUps}</T>
+          <Icon name="lock" size={16} color={colors.muted} />
+          <T style={{ fontSize: size.sm, color: colors.muted }}>{t.grownUps}</T>
         </Pressable>
       </View>
 
       <View style={s.parrotRow}>
-        <T style={{ fontSize: 52, lineHeight: 68 }} importantForAccessibility="no" accessibilityElementsHidden>
-          🦜
-        </T>
+        <Shuka pose={daysThisWeek > 0 ? 'cheer' : 'perch'} size={104} />
         <View style={s.bubble} accessible accessibilityLiveRegion="polite">
-          <T bold style={{ fontSize: 20 }}>{t.hello(profile.name)}</T>
-          <T style={{ fontSize: 17 }}>{bubble}</T>
+          <T bold style={{ fontSize: size.lg }}>{t.hello(profile.name)}</T>
+          <T style={{ fontSize: size.md }}>{bubble}</T>
         </View>
       </View>
 
@@ -84,8 +80,7 @@ export default function KidsHome() {
           emoji="📒"
           label={t.stickerBook}
           onPress={() => router.push('/kids/stickers')}
-          color="#FBBF24"
-          edge={kidColors.goldDark}
+          color={kidColors.gold}
           textColor={colors.ink}
           style={{ flex: 1, minWidth: 220 }}
         />
@@ -95,8 +90,6 @@ export default function KidsHome() {
             label={t.practiceTitle}
             sub={t.practiceSub}
             onPress={startReview}
-            color="#1D4ED8"
-            edge="#1E3A8A"
             style={{ flex: 1, minWidth: 220 }}
           />
         ) : null}
@@ -109,27 +102,26 @@ export default function KidsHome() {
         const count = levelCount(u);
         const up = progress.units[u.unit];
         const done = up?.completed ? count : Math.min(count, up?.levelsDone ?? 0);
-        const color = unlocked ? kidColors.units[ui % kidColors.units.length] : '#6B7280';
-        const status = up?.completed ? `🏆 ${t.unitDone}` : unlocked ? `⭐ ${t.unitStars(done, count)}` : '🔒';
-        const a11yStatus = unlocked ? status : t.unitLockedHint;
+        const color = unlocked ? kidColors.units[ui % kidColors.units.length] : colors.muted;
+        const status = up?.completed ? t.unitDone : unlocked ? t.unitStars(done, count) : t.unitLockedHint;
         return (
-          <View key={u.unit} style={{ gap: 18 }}>
+          <View key={u.unit} style={{ gap: 16 }}>
             <View
               style={[s.banner, { backgroundColor: color }]}
               accessible
               accessibilityRole="header"
-              accessibilityLabel={`${u.title[profile.lang]}. ${a11yStatus}`}>
+              accessibilityLabel={`${u.title[profile.lang]}. ${status}`}>
               <View style={s.bannerEmoji}>
-                <T style={{ fontSize: 36, lineHeight: 48, opacity: unlocked ? 1 : 0.6 }}>{unitEmoji(u)}</T>
+                <Pic of={unitEmoji(u)} size={44} />
               </View>
               <View style={{ flex: 1, gap: 2 }}>
-                <T bold style={{ color: '#fff', fontSize: 22 }}>{u.title[profile.lang]}</T>
-                <T style={{ color: '#fff', fontSize: 15 }}>{status}</T>
+                <T bold style={{ color: colors.bg, fontSize: size.lg }}>{u.title[profile.lang]}</T>
+                <T style={{ color: colors.bg, fontSize: size.sm }}>{status}</T>
               </View>
             </View>
+            <View style={s.levels}>
             {Array.from({ length: count }, (_, n) => {
               const st: NodeState = unlocked ? levelState(progress, u, n) : 'locked';
-              const offset = OFFSETS[stone++ % OFFSETS.length];
               const label = `${t.levelLabel(u.title[profile.lang], n + 1)}: ${
                 st === 'done' ? t.levelAgain : st === 'current' ? t.levelStart : t.levelLocked
               }`;
@@ -137,22 +129,21 @@ export default function KidsHome() {
                 <LevelNode
                   key={n}
                   state={st}
-                  offset={offset}
                   label={label}
                   startText={t.start}
+                  number={n + 1}
                   onPress={() => startLevel(u.unit, n)}
                 />
               );
             })}
+            </View>
           </View>
         );
       })}
 
       <View style={{ alignItems: 'center', gap: 4, paddingVertical: 12 }}>
-        <T style={{ fontSize: 36 }} importantForAccessibility="no" accessibilityElementsHidden>
-          🌱
-        </T>
-        <T bold style={{ color: colors.muted, fontSize: 17 }}>{t.comingSoon}</T>
+        <Pic of="🌱" size={44} />
+        <T bold style={{ color: colors.muted, fontSize: size.md }}>{t.comingSoon}</T>
       </View>
     </Page>
   );
@@ -161,7 +152,7 @@ export default function KidsHome() {
 function WeekStrip({ t, week, count }: { t: KidsStrings; week: ReturnType<typeof learnedThisWeek>; count: number }) {
   return (
     <View style={s.week}>
-      <T bold style={{ fontSize: 17 }} accessibilityRole="header">
+      <T bold style={{ fontSize: size.md }} accessibilityRole="header">
         {t.weekTitle}
       </T>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
@@ -172,50 +163,42 @@ function WeekStrip({ t, week, count }: { t: KidsStrings; week: ReturnType<typeof
             accessible
             accessibilityLabel={`${(d.learned ? t.dayLearned : t.dayNotYet)(t.dayLong[i])}${d.today ? `, ${t.today}` : ''}`}>
             <View style={[s.day, d.learned && s.dayOn, d.today && s.dayToday, d.future && { opacity: 0.45 }]}>
-              {d.learned ? <T bold style={{ color: '#fff', fontSize: 18 }}>✓</T> : null}
+              {d.learned ? <Icon name="check" size={20} color={colors.bg} stroke={3} /> : null}
             </View>
-            <T bold={d.today} style={{ fontSize: 12, color: d.today ? colors.ink : colors.muted }}>
+            <T bold={d.today} style={{ fontSize: size.xs, color: d.today ? colors.ink : colors.muted }}>
               {t.dayShort[i]}
             </T>
           </View>
         ))}
       </View>
-      <T style={{ fontSize: 16 }}>
-        {t.weekCount(count)}
-        {count > 0 ? ' 🌟' : ''}
-      </T>
+      <T>{t.weekCount(count)}</T>
     </View>
   );
 }
 
 function LevelNode({
   state,
-  offset,
   label,
   startText,
+  number,
   onPress,
 }: {
   state: NodeState;
-  offset: number;
   label: string;
   startText: string;
+  number: number;
   onPress: () => void;
 }) {
   const scale = usePulse(state === 'current');
   const locked = state === 'locked';
   const look =
     state === 'done'
-      ? { backgroundColor: kidColors.gold, borderColor: kidColors.goldDark }
+      ? { backgroundColor: kidColors.goldLight, borderColor: kidColors.gold }
       : state === 'current'
-        ? { backgroundColor: colors.green, borderColor: colors.greenDark }
-        : { backgroundColor: kidColors.locked, borderColor: kidColors.lockedDark };
+        ? { backgroundColor: colors.primary, borderColor: colors.primary }
+        : { backgroundColor: kidColors.locked, borderColor: kidColors.locked };
   return (
-    <View style={{ alignItems: 'center', transform: [{ translateX: offset }], gap: 6 }}>
-      {state === 'current' ? (
-        <View style={s.startTag} importantForAccessibility="no" accessibilityElementsHidden>
-          <T bold style={{ color: colors.greenDark, fontSize: 16 }}>{startText}</T>
-        </View>
-      ) : null}
+    <View style={{ alignItems: 'center', gap: 8 }}>
       <Animated.View style={{ transform: [{ scale }] }}>
         <Pressable
           accessibilityRole="button"
@@ -223,10 +206,13 @@ function LevelNode({
           accessibilityState={{ disabled: locked }}
           disabled={locked}
           onPress={onPress}
-          style={({ pressed }) => [s.node, look, { borderBottomWidth: pressed ? 3 : 8, marginTop: pressed ? 5 : 0 }]}>
-          <T style={{ fontSize: 36, lineHeight: 48, color: '#fff' }}>{state === 'done' ? '⭐' : state === 'current' ? '▶' : '🔒'}</T>
+          style={({ pressed }) => [s.node, look, pressed && { opacity: 0.7 }]}>
+          {state === 'done' ? <Pic of="⭐" size={48} /> : <Icon name={state === 'current' ? 'play' : 'lock'} size={36} color={state === 'current' ? colors.onPrimary : colors.muted} />}
         </Pressable>
       </Animated.View>
+      <T bold={state === 'current'} style={{ color: state === 'current' ? colors.primaryDark : colors.muted }} aria-hidden>
+        {state === 'current' ? startText : number}
+      </T>
     </View>
   );
 }
@@ -264,54 +250,49 @@ const s = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   grownUps: {
     minHeight: KID_TARGET,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
     paddingHorizontal: 12,
-    justifyContent: 'center',
-    borderRadius: 14,
-    borderWidth: 2,
+    borderRadius: radius.md,
+    borderWidth: 1,
     borderColor: colors.line,
-    backgroundColor: '#fff',
+    backgroundColor: colors.bg,
   },
   parrotRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   bubble: {
     flex: 1,
-    backgroundColor: '#fff',
-    borderRadius: 20,
-    borderWidth: 2,
+    backgroundColor: colors.bg,
+    borderRadius: radius.lg,
+    borderWidth: 1,
     borderColor: colors.line,
     paddingHorizontal: 16,
-    paddingVertical: 10,
+    paddingVertical: 12,
     gap: 2,
   },
   twoUp: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
-  week: { backgroundColor: '#fff', borderRadius: 20, borderWidth: 2, borderColor: colors.line, padding: 14, gap: 10 },
+  week: { backgroundColor: colors.bg, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, padding: 16, gap: 12 },
   day: {
     width: 36,
     height: 36,
-    borderRadius: 18,
+    borderRadius: radius.md,
     borderWidth: 2,
     borderColor: colors.line,
     backgroundColor: colors.card,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  dayOn: { backgroundColor: colors.green, borderColor: colors.greenDark },
-  dayToday: { borderWidth: 3, borderColor: kidColors.gold },
-  banner: { flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 20, padding: 14, marginTop: 8 },
+  dayOn: { backgroundColor: colors.leaf, borderColor: colors.leaf },
+  dayToday: { borderColor: kidColors.gold },
+  banner: { flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: radius.lg, padding: 16, marginTop: 8 },
   bannerEmoji: {
     width: 60,
     height: 60,
-    borderRadius: 30,
+    borderRadius: radius.lg,
     backgroundColor: 'rgba(255,255,255,0.25)',
     alignItems: 'center',
     justifyContent: 'center',
   },
-  node: { width: 84, height: 84, borderRadius: 42, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
-  startTag: {
-    backgroundColor: '#fff',
-    borderRadius: 12,
-    borderWidth: 2,
-    borderColor: colors.green,
-    paddingHorizontal: 12,
-    paddingVertical: 2,
-  },
+  levels: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', columnGap: 40, rowGap: 16 },
+  node: { width: 88, height: 88, borderRadius: radius.full, borderWidth: 3, alignItems: 'center', justifyContent: 'center' },
 });

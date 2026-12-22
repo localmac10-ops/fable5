@@ -17,3 +17,16 @@ kshamyatam:
     kzamyatAm).
   status: draft
   reviewers: []
+
+atithidevo:
+  form: अतिथिदेवो
+  analysis: >-
+    atithideva, bahuvrīhi compound (atithir devo yasya saḥ, "one whose god is the guest"),
+    masculine, nominative, singular, before a voiced consonant
+  rule: >-
+    2.2.24 anekam anyapadārthe (bahuvrīhi); su → visarga; before the voiced bh of bhava,
+    6.1.114 haśi ca turns ru after short a into u, and a + u → o (6.1.87): अतिथिदेवः + भव →
+    अतिथिदेवो भव.
+  reason: Quoted from Taittirīya Upaniṣad 1.11.2 as it is recited; the validator checks words before sandhi.
+  status: draft
+  reviewers: []

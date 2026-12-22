@@ -142,7 +142,7 @@ items:
     type: translate
     sa: "बालिका उद्याने क्रीडति।"
     en: ["The girl plays in the garden.", "The girl is playing in the garden.", "The girl plays in the park.", "The girl is playing in the park.", "A girl plays in the park."]
-    hi: ["लड़की बगीचे में खेलती है।", "लड़की उद्यान में खेलती है।", "लड़की पार्क में खेलती है।", "लड़की बगीचे में खेल रही है।"]
+    hi: ["लड़की उद्यान में खेलती है।", "लड़की बगीचे में खेलती है।", "लड़की पार्क में खेलती है।", "लड़की बगीचे में खेल रही है।"]
     word_order: free
     words:
       - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
@@ -356,7 +356,7 @@ items:
     type: translate
     sa: "माता कार्यालयं गच्छति।"
     en: ["Mother goes to the office.", "Mother is going to the office.", "Mom goes to the office.", "The mother goes to the office."]
-    hi: ["माँ कार्यालय जाती है।", "माताजी कार्यालय जाती हैं।", "माँ दफ़्तर जाती है।", "माँ कार्यालय जा रही है।"]
+    hi: ["माँ कार्यालय जाती हैं।", "माँ कार्यालय जाती है।", "माताजी कार्यालय जाती हैं।", "माँ दफ़्तर जाती है।", "माँ कार्यालय जा रही है।"]
     word_order: free
     words:
       - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माता, माँ"}}
@@ -523,11 +523,11 @@ items:
   - id: adult-u06-038
     type: translate
     sa: "मीरा नगरे वसति।"
-    en: ["Meera lives in the city.", "Mīrā lives in the city.", "Meera lives in a city.", "Meera lives in the town."]
+    en: ["Mīrā lives in the city.", "Meera lives in the city.", "Meera lives in a city.", "Meera lives in the town."]
     hi: ["मीरा नगर में रहती है।", "मीरा शहर में रहती है।"]
     word_order: free
     words:
-      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
       - {w: नगरे, stem: nagara, g: n, case: 7, num: 1, hint: {en: "in the city (place)", hi: "नगर में, शहर में (स्थान)"}}
       - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
     source: drafted

@@ -15,7 +15,7 @@ items:
     picture: "📖"
     sa: "पुस्तकम्"
     en: ["book"]
-    hi: ["किताब", "पुस्तक"]
+    hi: ["पुस्तक", "किताब"]
     words:
       - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book (neuter)", hi: "किताब, पुस्तक (नपुं.)"}}
     source: drafted
@@ -136,7 +136,7 @@ items:
     type: translate
     sa: "एतत् पुस्तकम्।"
     en: ["This is a book.", "This is the book."]
-    hi: ["यह किताब है।", "यह पुस्तक है।"]
+    hi: ["यह पुस्तक है।", "यह किताब है।"]
     word_order: free
     words:
       - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
@@ -403,7 +403,7 @@ items:
     type: translate
     sa: "तत् भवतः पुस्तकम्।"
     en: ["That is your book.", "That's your book."]
-    hi: ["वह आपकी किताब है।", "वह आपकी पुस्तक है।"]
+    hi: ["वह आपकी पुस्तक है।", "वह आपकी किताब है।"]
     word_order: free
     words:
       - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that (neuter)", hi: "वह (नपुं.)"}}
@@ -470,7 +470,7 @@ items:
     type: translate
     sa: "किम् एतत् पुस्तकम्?"
     en: ["Is this a book?"]
-    hi: ["क्या यह किताब है?", "क्या यह पुस्तक है?"]
+    hi: ["क्या यह पुस्तक है?", "क्या यह किताब है?"]
     word_order: free
     words:
       - {w: किम्, ind: true, hint: {en: "(question word: is…?)", hi: "क्या (प्रश्न)"}}
@@ -484,7 +484,7 @@ items:
     type: translate
     sa: "आम्, एतत् पुस्तकम्।"
     en: ["Yes, this is a book.", "Yes, it is a book.", "Yes, it's a book."]
-    hi: ["हाँ, यह किताब है।", "हाँ, यह पुस्तक है।"]
+    hi: ["हाँ, यह पुस्तक है।", "हाँ, यह किताब है।"]
     word_order: fixed
     words:
       - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}

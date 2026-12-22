@@ -131,11 +131,11 @@ items:
   - id: adult-u03-010
     type: translate
     sa: "मीरा नृत्यति।"
-    en: ["Meera dances.", "Meera is dancing.", "Mira dances.", "Mīrā dances.", "Mira is dancing."]
+    en: ["Mīrā dances.", "Meera dances.", "Meera is dancing.", "Mira dances.", "Mira is dancing."]
     hi: ["मीरा नाचती है।", "मीरा नाच रही है।", "मीरा नृत्य करती है।"]
     word_order: free
     words:
-      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
       - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
     source: drafted
     status: draft
@@ -250,7 +250,7 @@ items:
     type: translate
     sa: "माता पुस्तकं पठति।"
     en: ["Mother reads a book.", "Mother is reading a book.", "The mother reads a book.", "The mother is reading a book.", "Mom reads a book.", "Mother reads the book."]
-    hi: ["माँ किताब पढ़ती है।", "माँ पुस्तक पढ़ती है।", "माता पुस्तक पढ़ती हैं।", "माँ किताब पढ़ रही है।", "माताजी किताब पढ़ती हैं।"]
+    hi: ["माँ पुस्तक पढ़ती हैं।", "माँ किताब पढ़ती है।", "माँ पुस्तक पढ़ती है।", "माता पुस्तक पढ़ती हैं।", "माँ किताब पढ़ रही है।", "माताजी किताब पढ़ती हैं।"]
     word_order: free
     words:
       - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}

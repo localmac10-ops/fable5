@@ -89,7 +89,7 @@ export function explainSentence(item: SentenceItem, lang: Lang): WordNote[] {
 }
 
 /** The sentence split into displayable words, each with its analysis when known (tap a word). */
-export function sentenceWords(item: SentenceItem): { text: string; word?: Word }[] {
+export function sentenceWords(item: Pick<SentenceItem, 'sa' | 'words'>): { text: string; word?: Word }[] {
   const words = alignWords(item);
   return tokens(item.sa).map((text, i) => ({ text, word: words[i] }));
 }

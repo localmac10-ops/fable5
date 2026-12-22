@@ -2,7 +2,7 @@
 
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { colors } from '@/components/ui';
+import { colors, Icon, type IconName, radius, size } from '@/components/ui';
 
 import { T } from './kit';
 import type { KidsStrings } from './strings';
@@ -11,7 +11,7 @@ type Props = {
   t: KidsStrings;
   onDigit: (d: string) => void;
   onDelete: () => void;
-  /** Shows a ✓ key bottom-right (answers of any length); without it, that key is blank (PIN). */
+  /** Shows a check key bottom-right (answers of any length); without it, that key is blank (PIN). */
   onSubmit?: () => void;
   submitDisabled?: boolean;
 };
@@ -33,10 +33,10 @@ export function NumPad({ t, onDigit, onDelete, onSubmit, submitDisabled }: Props
         </View>
       ))}
       <View style={s.row}>
-        <Key label="⌫" a11y={t.delete} onPress={onDelete} tone="plain" />
+        <Key icon="delete" a11y={t.delete} onPress={onDelete} tone="plain" />
         <Key label="0" a11y={t.digit('0')} onPress={() => onDigit('0')} />
         {onSubmit ? (
-          <Key label="✓" a11y={t.check} onPress={onSubmit} tone="green" disabled={submitDisabled} />
+          <Key icon="check" a11y={t.check} onPress={onSubmit} tone="primary" disabled={submitDisabled} />
         ) : (
           <View style={[s.key, { borderColor: 'transparent', backgroundColor: 'transparent' }]} />
         )}
@@ -47,18 +47,21 @@ export function NumPad({ t, onDigit, onDelete, onSubmit, submitDisabled }: Props
 
 function Key({
   label,
+  icon,
   a11y,
   onPress,
   tone,
   disabled,
 }: {
-  label: string;
+  label?: string;
+  icon?: IconName;
   a11y: string;
   onPress: () => void;
-  tone?: 'plain' | 'green';
+  tone?: 'plain' | 'primary';
   disabled?: boolean;
 }) {
-  const green = tone === 'green' && !disabled;
+  const filled = tone === 'primary' && !disabled;
+  const color = filled ? colors.onPrimary : disabled ? colors.muted : colors.ink;
   return (
     <Pressable
       accessibilityRole="button"
@@ -68,23 +71,23 @@ function Key({
       onPress={onPress}
       style={({ pressed }) => [
         s.key,
-        green && { backgroundColor: colors.green, borderColor: colors.greenDark },
+        filled && { backgroundColor: colors.primary, borderColor: colors.primary },
         tone === 'plain' && { backgroundColor: colors.card },
         disabled && { backgroundColor: colors.line, borderColor: colors.line },
-        { borderBottomWidth: pressed ? 2 : 4, marginTop: pressed ? 2 : 0 },
+        pressed && { opacity: 0.6 },
       ]}>
-      <T bold style={{ fontSize: 26, color: green ? '#fff' : disabled ? colors.muted : colors.ink }}>{label}</T>
+      {icon ? <Icon name={icon} color={color} /> : <T bold style={{ fontSize: size.xl, color }}>{label}</T>}
     </Pressable>
   );
 }
 
 const s = StyleSheet.create({
-  pad: { gap: 10, alignSelf: 'center', width: '100%', maxWidth: 320 },
-  row: { flexDirection: 'row', gap: 10 },
+  pad: { gap: 12, alignSelf: 'center', width: '100%', maxWidth: 320 },
+  row: { flexDirection: 'row', gap: 12 },
   key: {
     flex: 1,
     height: 64,
-    borderRadius: 16,
+    borderRadius: radius.md,
     borderWidth: 2,
     borderColor: colors.line,
     backgroundColor: colors.bg,

@@ -8,7 +8,7 @@ import fs from 'node:fs';
 export const parrot = (mono = false) => {
   const c = mono
     ? { head: '#fff', neck: '#fff', ring: 'none', rose: 'none', beak: '#fff', beakLow: '#fff', eyeW: '#000', eye: '#fff', cheek: 'none', crest: '#fff' }
-    : { head: '#2BB673', neck: '#1F9D63', ring: '#1F2937', rose: '#F472B6', beak: '#E11D48', beakLow: '#9F1239', eyeW: '#FFFFFF', eye: '#1F2937', cheek: '#7DD3A8', crest: '#38C985' };
+    : { head: '#4DB46C', neck: '#2F8F58', ring: '#23213A', rose: '#EE8AA8', beak: '#D8402F', beakLow: '#A62C20', eyeW: '#FFFFFF', eye: '#23213A', cheek: '#A6DDA6', crest: '#1F7A4A' };
   return `
   <path d="M16 140 C10 100 14 56 30 40 L58 58 C60 80 56 110 56 140 Z" fill="${c.neck}"/>
   <circle cx="45" cy="44" r="27" fill="${c.head}"/>
@@ -23,7 +23,7 @@ export const parrot = (mono = false) => {
 };
 
 const svg = (w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${body}</svg>`;
-const bgGrad = `<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs>`;
+const bgGrad = `<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBD489"/><stop offset="1" stop-color="#F2A31B"/></linearGradient></defs>`;
 // place the 100-box parrot at (x,y) with size s
 const at = (x, y, s, mono) => `<g transform="translate(${x} ${y}) scale(${s / 100})">${parrot(mono)}</g>`;
 
@@ -51,15 +51,15 @@ await browser.close();
 
 // Play Store feature graphic, 1024×500 (no transparency).
 {
-  const F = new URL('../../app/node_modules/@expo-google-fonts/noto-sans-devanagari', import.meta.url).pathname;
+  const F = new URL('../../app/node_modules/@expo-google-fonts/mukta', import.meta.url).pathname;
   const html = `<html><head><style>
-    @font-face { font-family: N; unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF; font-weight: 700; src: url(file://${F}/700Bold/NotoSansDevanagari_700Bold.ttf); }
-    @font-face { font-family: N; unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF; font-weight: 400; src: url(file://${F}/400Regular/NotoSansDevanagari_400Regular.ttf); }
-    body { margin: 0; } .t { position: absolute; left: 470px; font-family: Inter, N; color: #1F2937; }
+    @font-face { font-family: Mukta; font-weight: 700; src: url(data:font/ttf;base64,${fs.readFileSync(`${F}/700Bold/Mukta_700Bold.ttf`, 'base64')}); }
+    @font-face { font-family: Mukta; font-weight: 400; src: url(data:font/ttf;base64,${fs.readFileSync(`${F}/400Regular/Mukta_400Regular.ttf`, 'base64')}); }
+    body { margin: 0; } .t { position: absolute; left: 470px; font-family: Mukta; color: #23213A; }
   </style></head><body>
   <div style="position:relative;width:1024px;height:500px;overflow:hidden">
     ${svg(1024, 500, `${bgGrad}<rect width="1024" height="500" fill="url(#g)"/>${at(40, 40, 400)}`)}
-    <div class="t" style="top:92px;font-size:76px;font-weight:700;color:#14532D">Shuka · शुकः</div>
+    <div class="t" style="top:92px;font-size:76px;font-weight:700;color:#1F2866">Shuka · शुकः</div>
     <div class="t" style="top:210px;font-size:38px;font-weight:700">Learn Sanskrit, free</div>
     <div class="t" style="top:262px;font-size:34px;font-weight:700">संस्कृत सीखें, निःशुल्क</div>
     <div class="t" style="top:340px;font-size:26px;font-weight:400">For grown-ups and kids · English & हिन्दी</div>

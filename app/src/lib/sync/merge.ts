@@ -18,6 +18,7 @@ function mergeUnit(a: UnitProgress, b: UnitProgress): UnitProgress {
   const u: UnitProgress = { levelsDone: Math.max(a.levelsDone, b.levelsDone), completed: a.completed || b.completed };
   if (a.testedOut || b.testedOut) u.testedOut = true;
   if (a.challengeDone || b.challengeDone) u.challengeDone = true;
+  if (a.storyDone || b.storyDone) u.storyDone = true;
   return u;
 }
 

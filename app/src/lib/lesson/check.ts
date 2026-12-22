@@ -34,6 +34,13 @@ const ok = (b: boolean): CheckResult => ({ verdict: b ? 'correct' : 'wrong' });
 
 export function checkAnswer(ex: Exercise, a: Answer, lang: Lang): Feedback {
   switch (ex.kind) {
+    case 'tip':
+    case 'teach':
+    case 'story':
+    case 'verse':
+      return { verdict: 'correct', answer: '' };
+    case 'question':
+      return { ...ok(choice(a) === ex.correct), answer: ex.correct };
     case 'letter_intro':
       return { verdict: 'correct', answer: ex.item.letter, answerRoman: ex.item.iast };
     case 'letter_pick':

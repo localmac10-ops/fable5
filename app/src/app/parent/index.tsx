@@ -12,7 +12,7 @@ import { GrownUpGate } from '@/components/kids/ParentGate';
 import { ReportStats, WeekBars } from '@/components/kids/Report';
 import { kidsT } from '@/components/kids/strings';
 import { SyncCard } from '@/components/screens/SyncCard';
-import { Button, colors, Pill } from '@/components/ui';
+import { Button, colors, IconText, Pill, size } from '@/components/ui';
 import { localDay, newProfileProgress } from '@/lib/progress/engine';
 import type { Profile } from '@/lib/progress/model';
 import { useApp } from '@/lib/progress/store';
@@ -42,11 +42,9 @@ function ParentDashboard() {
   };
 
   return (
-    <Page header={<TopBar title={`👪 ${t.parentTitle}`} backLabel={t.done} onBack={done} />}>
+    <Page header={<TopBar title={t.parentTitle} backLabel={t.done} onBack={done} />}>
       {profile ? (
-        <Muted>
-          {profile.avatar} {t.learning(profile.name)}
-        </Muted>
+        <Muted>{t.learning(profile.name)}</Muted>
       ) : null}
 
       <SectionTitle>{t.children}</SectionTitle>
@@ -59,24 +57,24 @@ function ParentDashboard() {
             <View style={s.kidHead}>
               <Avatar emoji={k.avatar} size={52} />
               <View style={{ flex: 1, gap: 2 }}>
-                <T bold style={{ fontSize: 18 }}>{k.name}</T>
-                {k.id === state.activeId ? <Pill label={`✓ ${t.active}`} color={colors.greenDark} bg={colors.greenLight} /> : null}
+                <T bold style={{ fontSize: size.lg }}>{k.name}</T>
+                {k.id === state.activeId ? <Pill icon="check" label={t.active} /> : null}
               </View>
               <View style={{ alignItems: 'flex-end' }}>
-                <T bold style={{ fontSize: 18 }}>{t.minutes(fmtMinutes(r.weekSeconds))}</T>
-                <Muted style={{ fontSize: 13 }}>{t.thisWeek}</Muted>
+                <T bold style={{ fontSize: size.lg }}>{t.minutes(fmtMinutes(r.weekSeconds))}</T>
+                <Muted style={{ fontSize: size.xs }}>{t.thisWeek}</Muted>
               </View>
             </View>
             <WeekBars week={r.week} lang={lang} today={today} />
             <ReportStats report={r} lang={lang} compact />
-            <RowButton label={t.details} emoji="📊" onPress={() => router.push({ pathname: '/parent/[id]', params: { id: k.id } })} a11y={`${k.name}: ${t.details}`} />
+            <RowButton label={t.details} icon="chart-no-axes-column" onPress={() => router.push({ pathname: '/parent/[id]', params: { id: k.id } })} a11y={`${k.name}: ${t.details}`} />
           </Card>
         );
       })}
-      <Button label={`＋ ${t.addChild}`} tone="plain" onPress={() => router.push('/parent/add')} />
+      <Button label={t.addChild} icon="plus" tone="plain" onPress={() => router.push('/parent/add')} />
 
       <SectionTitle>{t.profilesTitle}</SectionTitle>
-      <Card style={{ gap: 4, paddingVertical: 6 }}>
+      <Card style={{ gap: 4, paddingVertical: 8 }}>
         {state.profiles.map((p) => {
           const active = p.id === state.activeId;
           return (
@@ -84,31 +82,31 @@ function ParentDashboard() {
               <Avatar emoji={p.avatar} size={44} />
               <View style={{ flex: 1 }}>
                 <T bold>{p.name}</T>
-                <Muted style={{ fontSize: 13 }}>{p.kind === 'kid' ? t.kindKid : t.kindAdult}</Muted>
+                <Muted style={{ fontSize: size.xs }}>{p.kind === 'kid' ? t.kindKid : t.kindAdult}</Muted>
               </View>
               {active ? (
-                <Pill label={`✓ ${t.active}`} color={colors.greenDark} bg={colors.greenLight} />
+                <Pill icon="check" label={t.active} />
               ) : (
                 <Button label={t.switchTo(p.name)} tone="plain" onPress={() => switchTo(p)} style={{ minHeight: 48, paddingHorizontal: 12 }} />
               )}
             </View>
           );
         })}
-        <RowButton label={t.addProfile} emoji="👥" onPress={() => router.push('/profiles')} />
+        <RowButton label={t.addProfile} icon="users" onPress={() => router.push('/profiles')} />
       </Card>
 
       <SectionTitle>{t.pinTitle}</SectionTitle>
       <Card>
-        <T>{state.parentPin ? `🔐 ${t.pinOn}` : `🧮 ${t.pinOff}`}</T>
-        <RowButton label={state.parentPin ? t.pinChange : t.pinSet} emoji="🔢" onPress={() => router.push('/parent/pin')} />
+        <IconText icon={state.parentPin ? 'lock' : 'calculator'}>{state.parentPin ? t.pinOn : t.pinOff}</IconText>
+        <RowButton label={state.parentPin ? t.pinChange : t.pinSet} icon="key-round" onPress={() => router.push('/parent/pin')} />
       </Card>
 
       <SyncCard lang={lang} />
 
       <SectionTitle>{t.privacyTitle}</SectionTitle>
-      <Card style={{ backgroundColor: colors.greenLight, borderColor: colors.greenLight }}>
-        <T>🛡️ {t.privacy}</T>
-        <RowButton label={t.privacyPolicy} emoji="📄" onPress={() => router.push('/privacy')} />
+      <Card style={{ backgroundColor: colors.primaryLight, borderColor: colors.primaryLight }}>
+        <IconText icon="shield-check">{t.privacy}</IconText>
+        <RowButton label={t.privacyPolicy} icon="file-text" onPress={() => router.push('/privacy')} />
       </Card>
 
       <Button label={t.done} onPress={done} />

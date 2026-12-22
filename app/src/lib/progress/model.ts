@@ -1,6 +1,7 @@
 // Persisted learner state. Everything lives on the device (no account needed); optional cloud
 // sync (lib/sync) uploads it. Bump `version` and add a migration in progress/persist.ts (migrate) when the shape changes.
 
+import type { HelpScript } from '../translit.ts';
 import type { Course, Lang } from '../types.ts';
 
 export type ProfileKind = 'adult' | 'kid';
@@ -11,7 +12,8 @@ export type Profile = {
   kind: ProfileKind; // kid profiles: Kids World only, no streak pressure, parent gate on settings
   avatar: string; // an emoji
   lang: Lang; // instruction language
-  romanize: boolean; // show IAST (kids default false)
+  romanize: boolean; // show reading help under Sanskrit (kids default false)
+  helpScript: HelpScript; // the script of that help: 'iast' (Roman) or the learner's own
   readsDevanagari: boolean; // false → Akṣara path recommended first
   course: Course; // course shown on the Learn tab
   dailyGoalXp: number; // 10 | 20 | 30 | 50
@@ -37,6 +39,7 @@ export type UnitProgress = {
   completed: boolean;
   testedOut?: boolean;
   challengeDone?: boolean;
+  storyDone?: boolean;
 };
 
 export type Streak = {

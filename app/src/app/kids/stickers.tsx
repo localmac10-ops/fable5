@@ -9,7 +9,7 @@ import { backOr, UNITS } from '@/components/kids/content';
 import { kidColors, Muted, Page, Splash, T, TopBar } from '@/components/kids/kit';
 import { STICKERS_PER_PAGE, stickerSlots, stickerWord } from '@/components/kids/logic';
 import { kidsT } from '@/components/kids/strings';
-import { colors } from '@/components/ui';
+import { colors, Icon, Pic, radius, size } from '@/components/ui';
 import { badgesFor } from '@/lib/progress/engine';
 import { useApp } from '@/lib/progress/store';
 
@@ -32,26 +32,24 @@ export default function StickerBook() {
   const badges = badgesFor('kid').filter((b) => !ADULT_COURSE_BADGES.has(b.id));
 
   return (
-    <Page bg={kidColors.bg} header={<TopBar title={`📒 ${t.stickerTitle}`} backLabel={t.back} onBack={() => backOr('/kids')} />}>
+    <Page bg={kidColors.bg} header={<TopBar title={t.stickerTitle} backLabel={t.back} onBack={() => backOr('/kids')} />}>
       <View style={s.hero} accessibilityLiveRegion="polite">
         {picked ? (
           <>
-            <T style={{ fontSize: 80, lineHeight: 104 }} importantForAccessibility="no" accessibilityElementsHidden>
-              {picked}
-            </T>
+            <Pic of={picked} size={96} />
             {word ? (
               <View style={{ alignItems: 'center' }} accessible accessibilityLabel={`${word.sa}, ${word.meaning}`}>
-                <T bold style={{ fontSize: 40, lineHeight: 60 }}>{word.sa}</T>
-                {profile.romanize && word.iast ? <Muted style={{ fontSize: 16 }}>{word.iast}</Muted> : null}
-                <T style={{ fontSize: 18, color: colors.muted }}>{word.meaning}</T>
+                <T sa style={{ fontSize: size.xxxl }}>{word.sa}</T>
+                {profile.romanize && word.iast ? <Muted style={{ fontSize: size.md }}>{word.iast}</Muted> : null}
+                <T style={{ fontSize: size.lg, color: colors.muted }}>{word.meaning}</T>
               </View>
             ) : (
-              <T bold style={{ fontSize: 28 }}>{t.stickerYay}</T>
+              <T bold style={{ fontSize: size.xl }}>{t.stickerYay}</T>
             )}
           </>
         ) : (
           <>
-            <T bold style={{ fontSize: 22, textAlign: 'center' }}>{t.stickerCount(progress.stickers.length)}</T>
+            <T bold style={{ fontSize: size.lg, textAlign: 'center' }}>{t.stickerCount(progress.stickers.length)}</T>
             {progress.stickers.length > 0 ? <Muted style={{ textAlign: 'center' }}>{t.stickerTap}</Muted> : null}
           </>
         )}
@@ -59,7 +57,7 @@ export default function StickerBook() {
 
       {pages.map((page, pi) => (
         <View key={pi} style={s.page}>
-          {pages.length > 1 ? <Muted style={{ fontSize: 14 }}>{t.stickerPage(pi + 1)}</Muted> : null}
+          {pages.length > 1 ? <Muted style={{ fontSize: size.sm }}>{t.stickerPage(pi + 1)}</Muted> : null}
           <View style={s.grid}>
             {page.map((st, i) =>
               st ? (
@@ -71,7 +69,7 @@ export default function StickerBook() {
                   aria-pressed={picked === st}
                   onPress={() => setPicked(picked === st ? null : st)}
                   style={({ pressed }) => [s.cell, s.cellOn, picked === st && s.cellPicked, pressed && { transform: [{ scale: 0.94 }] }]}>
-                  <T style={{ fontSize: 36, lineHeight: 48 }}>{st}</T>
+                  <Pic of={st} size={48} />
                 </Pressable>
               ) : (
                 <View key={i} style={[s.cell, s.cellEmpty]} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden />
@@ -81,10 +79,10 @@ export default function StickerBook() {
         </View>
       ))}
 
-      <T bold style={{ fontSize: 20, marginTop: 8 }} accessibilityRole="header">
-        🏅 {t.badgesTitle}
+      <T bold style={{ fontSize: size.lg, marginTop: 8 }} accessibilityRole="header">
+        {t.badgesTitle}
       </T>
-      <View style={{ gap: 10 }}>
+      <View style={{ gap: 12 }}>
         {badges.map((b) => {
           const earned = progress.badges[b.id] !== undefined;
           return (
@@ -93,16 +91,14 @@ export default function StickerBook() {
               style={[s.badge, earned ? s.badgeOn : null]}
               accessible
               accessibilityLabel={`${b.name[lang]}. ${earned ? t.badgeEarned : `${t.badgeNotYet}. ${b.desc[lang]}`}`}>
-              <View style={[s.badgeIcon, !earned && { opacity: 0.35 }]}>
-                <T style={{ fontSize: 30, lineHeight: 40 }}>{b.icon}</T>
+              <View style={s.badgeIcon}>
+                <Pic of={b.icon} size={36} faded={!earned} />
               </View>
               <View style={{ flex: 1 }}>
-                <T bold style={{ fontSize: 17 }}>{b.name[lang]}</T>
-                <Muted style={{ fontSize: 14 }}>{b.desc[lang]}</Muted>
+                <T bold style={{ fontSize: size.md }}>{b.name[lang]}</T>
+                <Muted style={{ fontSize: size.sm }}>{b.desc[lang]}</Muted>
               </View>
-              <T bold style={{ color: earned ? colors.greenDark : colors.muted, fontSize: 14 }}>
-                {earned ? `✓ ${t.badgeEarned}` : t.badgeNotYet}
-              </T>
+              {earned ? <Icon name="check" color={colors.leaf} stroke={3} /> : <T style={{ color: colors.muted, fontSize: size.sm }}>{t.badgeNotYet}</T>}
             </View>
           );
         })}
@@ -121,41 +117,41 @@ const s = StyleSheet.create({
     minHeight: 160,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#fff',
-    borderRadius: 24,
-    borderWidth: 2,
+    backgroundColor: colors.bg,
+    borderRadius: radius.lg,
+    borderWidth: 1,
     borderColor: colors.line,
     padding: 16,
     gap: 4,
   },
-  page: { backgroundColor: kidColors.goldLight, borderRadius: 24, padding: 12, gap: 8 },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 10 },
+  page: { backgroundColor: kidColors.goldLight, borderRadius: radius.lg, padding: 12, gap: 8 },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 12 },
   cell: {
     width: '23%',
     aspectRatio: 1,
     minHeight: 64,
-    borderRadius: 18,
+    borderRadius: radius.md,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  cellOn: { backgroundColor: '#fff', borderWidth: 2, borderBottomWidth: 5, borderColor: '#FCD34D' },
-  cellPicked: { borderColor: colors.green, backgroundColor: colors.greenLight },
-  cellEmpty: { borderWidth: 2, borderStyle: 'dashed', borderColor: '#F5C451', backgroundColor: 'rgba(255,255,255,0.5)' },
+  cellOn: { backgroundColor: colors.bg, borderWidth: 2, borderColor: colors.marigold },
+  cellPicked: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
+  cellEmpty: { borderWidth: 2, borderStyle: 'dashed', borderColor: colors.marigold, opacity: 0.5 },
   badge: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 12,
     padding: 12,
-    borderRadius: 18,
+    borderRadius: radius.md,
     borderWidth: 2,
     borderColor: colors.line,
-    backgroundColor: '#fff',
+    backgroundColor: colors.bg,
   },
   badgeOn: { borderColor: kidColors.gold, backgroundColor: kidColors.goldLight },
   badgeIcon: {
     width: 52,
     height: 52,
-    borderRadius: 26,
+    borderRadius: radius.lg,
     backgroundColor: colors.card,
     alignItems: 'center',
     justifyContent: 'center',

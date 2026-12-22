@@ -21,4 +21,3 @@ items:
   - {id: akshara-u02-009, type: letter, letter: ङ, iast: ṅa, en: "ṅ: the 'ng' of 'sing', here with a vowel: ṅa; through the nose", hi: "ङ — नाक से बोला जाने वाला कण्ठ्य वर्ण; 'गङ्गा' (गंगा) का ङ्", source: drafted, status: draft, reviewers: []}
   - {id: akshara-u02-010, type: syllable, parts: ["ए", "क"], sa: एक, iast: eka, en: "e + ka = eka ('one'): say the final a, not 'ek'", hi: "ए + क = एक (eka) — अंतिम अ भी बोलें; हिंदी की तरह 'एक्' नहीं", source: drafted, status: draft, reviewers: []}
   - {id: akshara-u02-011, type: syllable, parts: ["ख", "ग"], sa: खग, iast: khaga, en: "kha + ga = khaga ('bird'): two full syllables", hi: "ख + ग = खग (पक्षी) — दोनों अक्षर पूरे बोलें", source: drafted, status: draft, reviewers: []}
-  - {id: akshara-u02-012, type: syllable, parts: ["ओ", "घ"], sa: ओघ, iast: ogha, en: "o + gha = ogha ('flood'): long o, then aspirated gha", hi: "ओ + घ = ओघ (बाढ़) — दीर्घ ओ, फिर महाप्राण घ", source: drafted, status: draft, reviewers: []}

@@ -38,6 +38,16 @@ export type SentenceItem = Common & {
 };
 export type Item = LetterItem | ContrastItem | SyllableItem | SentenceItem;
 
+/** One turn of a story. `who`: a traveller's id (components/art/people.ts), or `shuka`. */
+export type StoryLine = Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'> & Localized & { who: string };
+export type Story = {
+  title: Localized;
+  lines: StoryLine[];
+  questions: { q: Localized; options: Localized[]; answer: number }[];
+};
+/** A line from an old text, word by word. `source` names the text and place. */
+export type Verse = Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'> & Localized & { source: Localized };
+
 export type Unit = {
   unit: string;
   course: Course;
@@ -47,6 +57,8 @@ export type Unit = {
   goal: Localized;
   tip: Localized;
   items: Item[];
+  story?: Story;
+  verse?: Verse;
 };
 
 export type Pack = { units: Unit[] };

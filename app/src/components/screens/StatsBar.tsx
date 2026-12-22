@@ -1,15 +1,15 @@
-// The strip at the top of the tabs: course (optional, opens the course picker), streak 🔥,
-// Ratna 💎, and today's XP against the daily goal. Informational, never a nag.
+// The strip at the top of the tabs: course (optional, opens the course picker), streak, Ratna,
+// and today's XP against the daily goal. Informational, never a nag.
 
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { ProgressBar, MAX_W } from '@/components/screens/kit';
+import { MAX_W, ProgressBar } from '@/components/screens/kit';
 import { fmt, sT } from '@/components/screens/strings';
-import { colors, T } from '@/components/ui';
+import { colors, Icon, Pic, radius, size, T } from '@/components/ui';
 import { displayStreak, practicedToday, todayXp } from '@/lib/progress/engine';
 import { useApp } from '@/lib/progress/store';
 
-export function StatsBar({ onCourse }: { onCourse?: () => void }) {
+export function StatsBar({ onCourse, maxWidth = MAX_W }: { onCourse?: () => void; maxWidth?: number }) {
   const { profile, progress } = useApp();
   if (!profile || !progress) return null;
   const t = sT(profile.lang);
@@ -22,62 +22,58 @@ export function StatsBar({ onCourse }: { onCourse?: () => void }) {
 
   return (
     <View style={s.wrap}>
-      <View style={s.row}>
+      <View style={[s.row, { maxWidth }]}>
         {onCourse ? (
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={fmt(t.switchCourse, { c: course.title })}
             onPress={onCourse}
-            style={({ pressed }) => [s.course, pressed && { opacity: 0.7 }]}>
-            <T bold style={{ fontSize: 18 }}>
-              {course.icon}
+            style={({ pressed }) => [s.course, pressed && { backgroundColor: colors.primaryLight }]}>
+            <T bold numberOfLines={1} style={{ fontSize: size.sm }}>
+              {course.short}
             </T>
-            <T bold style={{ fontSize: 14 }}>
-              {course.short} ▾
-            </T>
+            <Icon name="chevron-down" size={18} color={colors.muted} />
           </Pressable>
-        ) : (
-          <View style={{ flex: 1 }} />
-        )}
+        ) : null}
         <View style={s.stats}>
-          <View style={s.stat} accessible accessibilityLabel={fmt(t.statStreak, { n: streak })}>
-            <T style={{ fontSize: 18, opacity: lit ? 1 : 0.45 }}>🔥</T>
-            <T bold style={{ color: lit ? '#C2410C' : colors.muted }}>{streak}</T>
-          </View>
-          <View style={s.stat} accessible accessibilityLabel={fmt(t.statGems, { n: progress.gems })}>
-            <T style={{ fontSize: 18 }}>💎</T>
-            <T bold style={{ color: '#1D4ED8' }}>{progress.gems}</T>
-          </View>
-          <View style={s.stat} accessible accessibilityLabel={fmt(t.statToday, { n: xp, g: goal })}>
-            <T style={{ fontSize: 18 }}>⚡</T>
-            <T bold style={{ color: xp >= goal ? colors.greenDark : colors.ink }}>
-              {xp}/{goal}
-            </T>
-          </View>
+          <StatPill icon="🔥" value={streak} label={fmt(t.statStreak, { n: streak })} faded={!lit} />
+          <StatPill icon="💎" value={progress.gems} label={fmt(t.statGems, { n: progress.gems })} />
+          <StatPill icon="⚡" value={`${xp}/${goal}`} label={fmt(t.statToday, { n: xp, g: goal })} />
         </View>
       </View>
-      <View style={s.row}>
-        <ProgressBar value={xp} max={goal} label={fmt(t.statToday, { n: xp, g: goal })} height={6} color={xp >= goal ? colors.green : colors.saffron} />
+      <View style={[s.row, { maxWidth }]}>
+        <ProgressBar value={xp} max={goal} label={fmt(t.statToday, { n: xp, g: goal })} height={4} color={xp >= goal ? colors.leaf : colors.marigold} />
       </View>
     </View>
   );
 }
 
+function StatPill({ icon, value, label, faded }: { icon: string; value: string | number; label: string; faded?: boolean }) {
+  return (
+    <View style={s.stat} accessible accessibilityLabel={label}>
+      <Pic of={icon} size={20} faded={faded} />
+      <T bold style={{ fontSize: size.sm, color: faded ? colors.muted : colors.ink }}>
+        {value}
+      </T>
+    </View>
+  );
+}
+
 const s = StyleSheet.create({
-  wrap: { borderBottomWidth: 2, borderColor: colors.line, backgroundColor: colors.bg, paddingHorizontal: 12, paddingTop: 6, paddingBottom: 8, gap: 6 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 8, maxWidth: MAX_W - 24, width: '100%', alignSelf: 'center' },
+  wrap: { backgroundColor: colors.bg, paddingHorizontal: 16, paddingVertical: 8, gap: 8, borderBottomWidth: 1, borderColor: colors.line },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, width: '100%', alignSelf: 'center' },
   course: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
+    gap: 4,
     minHeight: 44,
-    paddingHorizontal: 10,
-    borderRadius: 12,
-    borderWidth: 2,
-    borderBottomWidth: 3,
-    borderColor: colors.line,
-    marginRight: 'auto',
+    paddingLeft: 16,
+    paddingRight: 12,
+    borderRadius: radius.full,
+    borderWidth: 1,
+    borderColor: colors.lineDark,
+    flexShrink: 1,
   },
-  stats: { flexDirection: 'row', alignItems: 'center', gap: 14, marginLeft: 'auto' },
+  stats: { flexDirection: 'row', alignItems: 'center', gap: 16, marginLeft: 'auto' },
   stat: { flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 44 },
 });

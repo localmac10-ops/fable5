@@ -6,6 +6,13 @@ import type { Lang } from '../types.ts';
 const en = {
   // prompts
   newLetter: 'New letter',
+  newWords: 'New words',
+  newWord: 'New word',
+  tip: 'Good to know',
+  readStory: 'Read the conversation. Tap a word for its meaning.',
+  showMeaning: 'Show translation',
+  hideMeaning: 'Hide translation',
+  fromOldText: 'From an old text',
   whichLetter: 'Which letter is',
   sameLetter: 'Find the same letter',
   compare: 'Compare these sounds',
@@ -20,7 +27,6 @@ const en = {
   typeLetter: 'Type this letter in Devanagari',
   fillEnding: 'Choose the right form',
   matchPairs: 'Tap the matching pairs',
-  audioSoon: 'Audio coming soon (volunteer voices)',
   tapWord: 'Tap a word to see its meaning',
   tapTiles: 'Tap the words in order',
   answerArea: 'Your answer',
@@ -42,7 +48,6 @@ const en = {
   // top bar
   close: 'Leave lesson',
   progress: 'Lesson progress',
-  draft: 'Sample content · not yet reviewed',
   // quit
   quitTitle: 'Leave this lesson?',
   quitBody: "Your answers in this lesson won't be saved. You can start it again any time.",
@@ -90,6 +95,13 @@ type Shape = { [K in keyof typeof en]: (typeof en)[K] extends string ? string : 
 
 const hi: Shape = {
   newLetter: 'नया अक्षर',
+  newWords: 'नए शब्द',
+  newWord: 'नया शब्द',
+  tip: 'जानने योग्य',
+  readStory: 'बातचीत पढ़ें। अर्थ के लिए शब्द को छुएँ।',
+  showMeaning: 'अनुवाद दिखाएँ',
+  hideMeaning: 'अनुवाद छिपाएँ',
+  fromOldText: 'एक प्राचीन ग्रंथ से',
   whichLetter: 'कौन-सा अक्षर है',
   sameLetter: 'यही अक्षर ढूँढें',
   compare: 'इन ध्वनियों की तुलना करें',
@@ -104,7 +116,6 @@ const hi: Shape = {
   typeLetter: 'यह अक्षर देवनागरी में टाइप करें',
   fillEnding: 'सही रूप चुनें',
   matchPairs: 'सही जोड़े चुनें',
-  audioSoon: 'ऑडियो जल्द (स्वयंसेवी आवाज़ें)',
   tapWord: 'अर्थ देखने के लिए शब्द पर टैप करें',
   tapTiles: 'शब्दों को क्रम से चुनें',
   answerArea: 'आपका उत्तर',
@@ -124,7 +135,6 @@ const hi: Shape = {
   comesBack: 'यह प्रश्न अंत में फिर आएगा।',
   close: 'पाठ छोड़ें',
   progress: 'पाठ की प्रगति',
-  draft: 'नमूना सामग्री · समीक्षा बाकी',
   quitTitle: 'पाठ छोड़ना चाहते हैं?',
   quitBody: 'इस पाठ के उत्तर सहेजे नहीं जाएँगे। आप इसे कभी भी फिर शुरू कर सकते हैं।',
   keepGoing: 'सीखते रहें',

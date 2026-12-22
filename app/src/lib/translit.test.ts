@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+
+import rawPack from '../content/pack.json' with { type: 'json' };
+import { HELP_SCRIPTS, readingOf } from './translit.ts';
+import type { Pack } from './types.ts';
+
+test('reading help: the same word in each script', () => {
+  assert.equal(readingOf('नमस्ते', 'iast'), 'namaste');
+  assert.equal(readingOf('नमस्ते', 'telugu'), 'నమస్తే');
+  assert.equal(readingOf('नमस्ते', 'bengali'), 'নমস্তে');
+  assert.equal(readingOf('कृष्णः', 'gurmukhi').normalize('NFC'), 'ਕ੍ਰਿਸ਼੍ਣਃ'.normalize('NFC'));
+  assert.equal(readingOf('रामः', 'iast', 'rāmaḥ'), 'rāmaḥ');
+});
+
+test('reading help never leaves Devanagari letters in another script', () => {
+  const words = (rawPack as unknown as Pack).units.flatMap((u) => u.items.flatMap((i) => ('sa' in i ? [i.sa] : [])));
+  for (const script of HELP_SCRIPTS) {
+    for (const w of words) assert.doesNotMatch(readingOf(w, script), /[\u0900-\u097f]/, `${w} in ${script}`);
+  }
+});

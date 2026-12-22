@@ -9,10 +9,12 @@ import { learnedWords, startedUnits, type Strength } from '@/components/screens/
 import { Card, Muted, Page, Splash, TopBar } from '@/components/screens/kit';
 import { goBack, openSession } from '@/components/screens/nav';
 import { fmt, sT } from '@/components/screens/strings';
-import { Button, colors, T } from '@/components/ui';
+import { Shuka } from '@/components/art';
+import { Button, colors, radius, size, T } from '@/components/ui';
 import { useApp } from '@/lib/progress/store';
+import { readingOf } from '@/lib/translit';
 
-const STRENGTH_COLOR: Record<Strength, string> = { 1: colors.red, 2: colors.saffron, 3: '#65A30D', 4: colors.green };
+const STRENGTH_COLOR: Record<Strength, string> = { 1: colors.red, 2: colors.marigold, 3: colors.leaf, 4: colors.leafDark };
 
 export default function Words() {
   const { ready, profile, progress } = useApp();
@@ -25,20 +27,20 @@ export default function Words() {
   return (
     <Page header={<TopBar title={t.wordsHeader} backLabel={t.back} onBack={() => goBack('/practice')} />}>
       <View style={{ gap: 2 }}>
-        <T bold style={{ fontSize: 20 }}>
-          📚 {fmt(t.wordsLearnedN, { n: words.length })}
+        <T bold style={{ fontSize: size.lg }}>
+          {fmt(t.wordsLearnedN, { n: words.length })}
         </T>
         {words.length > 0 ? <Muted>{t.wordsSort}</Muted> : null}
       </View>
 
       {words.length === 0 ? (
         <Card style={{ alignItems: 'center' }}>
-          <T style={{ fontSize: 48 }}>🦜</T>
+          <Shuka pose="read" />
           <Muted style={{ textAlign: 'center' }}>{t.wordsEmpty}</Muted>
         </Card>
       ) : (
         <>
-          {startedUnits(progress, false).length > 0 ? <Button label={`🔁 ${t.practiseWords}`} onPress={() => openSession({ kind: 'review' })} /> : null}
+          {startedUnits(progress, false).length > 0 ? <Button label={t.practiseWords} icon="repeat" onPress={() => openSession({ kind: 'review' })} /> : null}
           <View style={st.list}>
             {words.map((w) => {
               const label = t.strength[w.strength];
@@ -49,18 +51,18 @@ export default function Words() {
                   accessible
                   accessibilityLabel={`${w.w}${profile.romanize ? `, ${w.iast}` : ''}: ${w.meaning}. ${fmt(t.strengthA11y, { s: label })}`}>
                   <View style={{ flex: 1, gap: 2 }}>
-                    <T style={{ fontSize: 22 }}>{w.w}</T>
-                    {profile.romanize ? <Muted style={{ fontSize: 14, fontStyle: 'italic' }}>{w.iast}</Muted> : null}
+                    <T sa style={{ fontSize: size.xl }}>{w.w}</T>
+                    {profile.romanize ? <Muted>{readingOf(w.w, profile.helpScript, w.iast)}</Muted> : null}
                   </View>
                   <View style={{ flex: 1.3, gap: 4, alignItems: 'flex-end' }}>
                     <T style={{ textAlign: 'right' }}>{w.meaning}</T>
-                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                       <View style={st.meter}>
                         {[1, 2, 3, 4].map((i) => (
                           <View key={i} style={[st.seg, i <= w.strength && { backgroundColor: STRENGTH_COLOR[w.strength] }]} />
                         ))}
                       </View>
-                      <T style={{ fontSize: 12, color: colors.muted }}>{label}</T>
+                      <T style={{ fontSize: size.xs, color: colors.muted }}>{label}</T>
                     </View>
                   </View>
                 </View>
@@ -74,8 +76,8 @@ export default function Words() {
 }
 
 const st = StyleSheet.create({
-  list: { borderWidth: 2, borderColor: colors.line, borderRadius: 16, overflow: 'hidden' },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 14, paddingVertical: 12, borderBottomWidth: 1, borderColor: colors.line },
-  meter: { flexDirection: 'row', gap: 3 },
-  seg: { width: 10, height: 10, borderRadius: 2, backgroundColor: colors.line },
+  list: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, overflow: 'hidden' },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 16, paddingVertical: 12, borderBottomWidth: 1, borderColor: colors.line },
+  meter: { flexDirection: 'row', gap: 4 },
+  seg: { width: 10, height: 10, borderRadius: radius.sm, backgroundColor: colors.line },
 });

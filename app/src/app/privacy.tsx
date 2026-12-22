@@ -5,7 +5,7 @@ import { useState } from 'react';
 
 import { Card, H, Muted, Page, Segmented, TopBar } from '@/components/screens/kit';
 import { goBack } from '@/components/screens/nav';
-import { T } from '@/components/ui';
+import { size, T } from '@/components/ui';
 import { useApp } from '@/lib/progress/store';
 import type { Lang } from '@/lib/types';
 
@@ -114,11 +114,11 @@ export default function Privacy() {
           { value: 'hi', label: 'हिन्दी' },
         ]}
       />
-      <Muted style={{ fontSize: 13 }}>{t.updated}</Muted>
+      <Muted style={{ fontSize: size.xs }}>{t.updated}</Muted>
       <T>{t.intro}</T>
       {t.sections.map((s) => (
         <Card key={s.h}>
-          <H size={18}>{s.h}</H>
+          <H size={size.lg}>{s.h}</H>
           {s.p.map((p) => (
             <T key={p}>{p}</T>
           ))}

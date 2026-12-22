@@ -3,16 +3,17 @@
 import { useState, type ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
-import { colors, font, T } from '@/components/ui';
+import { colors, font, Icon, leading, radius, size, T } from '@/components/ui';
 import { grammar, meaning, sentenceWords } from '@/lib/explain';
 import type { Answer, ExerciseKind, ExerciseOf, LessonStrings } from '@/lib/lesson';
+import { type HelpScript, readingOf } from '@/lib/translit';
 import type { Lang, SentenceItem } from '@/lib/types';
 
 export type ExerciseProps<K extends ExerciseKind> = {
   ex: ExerciseOf<K>;
   lang: Lang;
-  /** Show IAST under Sanskrit (already false for kids). */
-  romanize: boolean;
+  /** The script of the reading help under Sanskrit, or false for none (kids never get it). */
+  romanize: HelpScript | false;
   kid: boolean;
   t: LessonStrings;
   /** True once the answer is checked: inputs freeze. */
@@ -34,7 +35,7 @@ export function showSign(part: string): string {
 
 export function Prompt({ children, kid }: { children: ReactNode; kid?: boolean }) {
   return (
-    <Text accessibilityRole="header" style={[s.prompt, kid && { fontSize: 26 }]}>
+    <Text accessibilityRole="header" style={[s.prompt, kid && { textAlign: 'center' }]}>
       {children}
     </Text>
   );
@@ -42,10 +43,6 @@ export function Prompt({ children, kid }: { children: ReactNode; kid?: boolean }
 
 export function Muted({ children, style }: { children: ReactNode; style?: object }) {
   return <T style={[{ color: colors.muted }, style]}>{children}</T>;
-}
-
-export function AudioSoon({ t }: { t: LessonStrings }) {
-  return <Muted style={{ fontSize: 14 }}>🔈 {t.audioSoon}</Muted>;
 }
 
 export type ChoiceState = 'idle' | 'selected' | 'right' | 'wrong';
@@ -82,11 +79,13 @@ export function Choice({
         wide ? s.choiceWide : s.choiceHalf,
         { minHeight: kid ? 120 : 96 },
         st,
-        pressed && { borderBottomWidth: 2, marginTop: 3 },
+        pressed && s.selected,
       ]}>
       {children}
       {(state === 'right' || state === 'wrong') && (
-        <T bold style={[s.badge, { color: state === 'right' ? colors.greenDark : colors.red }]}>{state === 'right' ? '✓' : '✗'}</T>
+        <View style={s.badge}>
+          <Icon name={state === 'right' ? 'check' : 'x'} color={state === 'right' ? colors.leaf : colors.red} stroke={3} />
+        </View>
       )}
     </Pressable>
   );
@@ -132,10 +131,10 @@ export function LessonTile({
         s.tile,
         { minHeight: target(kid), minWidth: target(kid) },
         used && s.tileUsed,
-        pressed && { borderBottomWidth: 2, marginTop: 6 },
+        pressed && s.selected,
       ]}>
-      <T style={{ fontSize: sanskrit ? (kid ? 28 : 22) : kid ? 22 : 18, color: used ? colors.line : colors.ink }}>{label}</T>
-      {sub ? <T style={{ fontSize: 12, color: used ? colors.line : colors.muted }}>{sub}</T> : null}
+      <T sa={sanskrit} style={{ fontSize: sanskrit ? (kid ? size.xl : size.lg) : kid ? size.lg : size.lg, color: used ? colors.line : colors.ink }}>{label}</T>
+      {sub ? <T style={{ fontSize: size.xs, color: used ? colors.line : colors.muted }}>{sub}</T> : null}
     </Pressable>
   );
 }
@@ -164,7 +163,7 @@ export function TileBoard({
     onChange(next.map((i) => tiles[i]));
   };
   return (
-    <View style={{ gap: 18 }}>
+    <View style={{ gap: 16 }}>
       <View accessibilityLabel={t.answerArea} style={[s.answerLine, { minHeight: target(kid) + 18 }]}>
         {picked.map((i, n) => (
           <LessonTile
@@ -208,35 +207,39 @@ export function SanskritLine({
   blank,
   fill,
   fillState,
+  compact,
 }: {
-  item: SentenceItem;
+  item: Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'>;
   lang: Lang;
-  romanize: boolean;
+  romanize: HelpScript | false;
   kid: boolean;
   t: LessonStrings;
   blank?: number;
   fill?: string | null;
   fillState?: ChoiceState;
+  /** Smaller, without the "tap a word" line (many sentences on one screen). */
+  compact?: boolean;
 }) {
   const [tip, setTip] = useState<number | null>(null);
   const words = sentenceWords(item);
   const tipWord = tip !== null ? words[tip]?.word : undefined;
-  const size = kid ? 36 : 30;
+  const fontSize = compact ? size.xl : kid ? size.xxxl : size.xxl;
+  const big = { fontSize, lineHeight: leading(fontSize) };
   return (
     <View style={{ gap: 8 }}>
       <View style={s.sentence}>
         {words.map((w, i) => {
           if (i === blank) {
-            const color = fillState === 'right' ? colors.greenDark : fillState === 'wrong' ? colors.red : colors.ink;
+            const color = fillState === 'right' ? colors.leafDark : fillState === 'wrong' ? colors.red : colors.ink;
             return (
-              <View key={i} style={[s.blank, { minWidth: size * 2.6 }]} accessibilityLabel={fill ?? '_____'}>
-                <T style={{ fontSize: size, lineHeight: size * 1.5, color }}>{fill ?? ' '}</T>
+              <View key={i} style={[s.blank, { minWidth: fontSize * 2.6 }]} accessibilityLabel={fill ?? '_____'}>
+                <T sa style={[big, { color }]}>{fill ?? ' '}</T>
               </View>
             );
           }
           if (!w.word) {
             return (
-              <T key={i} style={{ fontSize: size, lineHeight: size * 1.5 }}>
+              <T key={i} sa style={big}>
                 {w.text}
               </T>
             );
@@ -250,75 +253,72 @@ export function SanskritLine({
               aria-expanded={tip === i}
               onPress={() => setTip(tip === i ? null : i)}
               style={{ minHeight: target(kid), minWidth: target(kid), justifyContent: 'center', alignItems: 'center' }}>
-              <T style={[s.saWord, { fontSize: size, lineHeight: size * 1.5 }, tip === i && { backgroundColor: colors.greenLight }]}>
+              <T sa style={[s.saWord, big, tip === i && { backgroundColor: colors.primaryLight }]}>
                 {w.text}
               </T>
             </Pressable>
           );
         })}
       </View>
-      {romanize && blank === undefined && <Muted style={{ fontSize: 16 }}>{item.sa_iast}</Muted>}
+      {romanize && blank === undefined && <Muted style={{ fontSize: compact ? size.sm : size.md }}>{readingOf(item.sa, romanize, item.sa_iast)}</Muted>}
       {tipWord ? (
         <View style={s.wordTip} accessibilityLiveRegion="polite">
           <T bold>
             {tipWord.w}
-            {romanize ? ` (${tipWord.iast})` : ''} · {meaning(tipWord, lang)}
+            {romanize ? ` (${readingOf(tipWord.w, romanize, tipWord.iast)})` : ''} · {meaning(tipWord, lang)}
           </T>
           {!kid && grammar(tipWord, lang) ? <Muted>{grammar(tipWord, lang)}</Muted> : null}
         </View>
-      ) : (
-        <Muted style={{ fontSize: 13 }}>{t.tapWord}</Muted>
+      ) : compact ? null : (
+        <Muted style={{ fontSize: size.xs }}>{t.tapWord}</Muted>
       )}
     </View>
   );
 }
 
 export const s = StyleSheet.create({
-  prompt: { fontFamily: font.bold, fontSize: 22, color: colors.ink },
+  prompt: { fontFamily: font.bold, fontSize: size.xl, lineHeight: leading(size.xl), color: colors.ink },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 12, justifyContent: 'center' },
   choice: {
-    borderRadius: 16,
+    borderRadius: radius.md,
     borderWidth: 2,
-    borderBottomWidth: 5,
     borderColor: colors.line,
     backgroundColor: colors.bg,
     alignItems: 'center',
     justifyContent: 'center',
     padding: 8,
   },
-  choiceHalf: { width: '46%' },
+  choiceHalf: { flexGrow: 1, flexBasis: '40%', maxWidth: '48.5%' },
   choiceWide: { width: '100%' },
-  selected: { borderColor: colors.green, backgroundColor: colors.greenLight },
-  right: { borderColor: colors.green, backgroundColor: colors.greenLight },
+  selected: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
+  right: { borderColor: colors.leaf, backgroundColor: colors.leafLight },
   wrong: { borderColor: colors.red, backgroundColor: colors.redLight },
-  badge: { position: 'absolute', top: 6, right: 10, fontSize: 18 },
+  badge: { position: 'absolute', top: 8, right: 8 },
   tile: {
-    paddingHorizontal: 14,
+    paddingHorizontal: 16,
     paddingVertical: 4,
-    borderRadius: 12,
+    borderRadius: radius.md,
     borderWidth: 2,
-    borderBottomWidth: 4,
     borderColor: colors.line,
     backgroundColor: colors.bg,
     alignItems: 'center',
     justifyContent: 'center',
-    margin: 4,
   },
   tileUsed: { backgroundColor: colors.line, borderColor: colors.line },
-  answerLine: { flexDirection: 'row', flexWrap: 'wrap', borderBottomWidth: 2, borderColor: colors.line, paddingBottom: 6 },
-  bank: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center' },
-  sentence: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 10 },
+  answerLine: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, borderBottomWidth: 2, borderColor: colors.lineDark, paddingBottom: 8 },
+  bank: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  sentence: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 12 },
   saWord: { borderBottomWidth: 2, borderColor: colors.muted, borderStyle: 'dashed', paddingHorizontal: 2 },
-  blank: { borderBottomWidth: 3, borderColor: colors.ink, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
-  wordTip: { backgroundColor: colors.card, borderRadius: 12, padding: 12, borderWidth: 1, borderColor: colors.line, gap: 2 },
-  card: { padding: 12, borderRadius: 16, borderWidth: 2, borderColor: colors.line, minWidth: 120, alignItems: 'center' },
+  blank: { borderBottomWidth: 3, borderColor: colors.ink, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8 },
+  wordTip: { backgroundColor: colors.card, borderRadius: radius.md, padding: 12, borderWidth: 1, borderColor: colors.line, gap: 2 },
+  card: { padding: 12, borderRadius: radius.md, borderWidth: 2, borderColor: colors.line, minWidth: 120, alignItems: 'center' },
   input: {
     borderWidth: 2,
     borderColor: colors.line,
-    borderRadius: 14,
-    padding: 14,
+    borderRadius: radius.md,
+    padding: 16,
     fontFamily: font.regular,
-    fontSize: 20,
+    fontSize: size.lg,
     color: colors.ink,
     backgroundColor: colors.card,
     minHeight: 56,

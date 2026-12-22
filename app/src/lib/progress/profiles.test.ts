@@ -26,6 +26,7 @@ test('makeProfile: kid defaults (no romanization, Kids course)', () => {
     avatar: '🐘',
     lang: 'hi',
     romanize: false,
+    helpScript: 'iast',
     readsDevanagari: false,
     course: 'kids',
     dailyGoalXp: 10,

@@ -27,7 +27,7 @@ function AddChildScreen() {
   const t = kidsT(lang);
   const back = () => backOr('/parent');
   return (
-    <Page header={<TopBar title={`🧒 ${t.addChild}`} backLabel={t.back} onBack={back} />}>
+    <Page header={<TopBar title={t.addChild} backLabel={t.back} onBack={back} />}>
       <AddChildForm
         lang={lang}
         onCancel={back}

@@ -42,6 +42,7 @@ export const XP = {
   checkpoint: 30,
   testout: 20,
   challenge: 15,
+  story: 15,
   attempt: 5, // a checkpoint/test-out that was not passed: 5 + 1 per first-try correct
 } as const;
 export const GEMS_PER_SESSION = 5;
@@ -102,6 +103,8 @@ export function sessionXp(r: SessionResult): number {
       return r.passed ? XP.testout : Math.min(XP.testout - 1, XP.attempt + firstTry);
     case 'challenge':
       return XP.challenge;
+    case 'story':
+      return XP.story;
   }
 }
 
@@ -233,6 +236,8 @@ export function applySession(
     }
   } else if (r.kind === 'challenge' && unit) {
     unitsP[unit.unit] = { ...unitProgress(p, unit.unit), challengeDone: true };
+  } else if (r.kind === 'story' && unit) {
+    unitsP[unit.unit] = { ...unitProgress(p, unit.unit), storyDone: true };
   } else if (r.kind === 'checkpoint' && r.passed && typeof r.section === 'number') {
     checkpoints = { ...checkpoints, [checkpointKey(r.course, r.section)]: true };
     sectionPassed = r.section;
@@ -267,7 +272,8 @@ export function applySession(
     // scheduled for review or listed as mistakes (review only covers introduced items).
     cards: probe ? p.cards : reviewOutcomes(p.cards, r.outcomes, now),
     quests: { day: today, list: quests.list },
-    mistakes: probe ? p.mistakes : updateMistakes(p.mistakes, r.outcomes),
+    // Story questions are about the story, not about items that can come back in review.
+    mistakes: probe || r.kind === 'story' ? p.mistakes : updateMistakes(p.mistakes, r.outcomes),
     stickers,
     sessions: p.sessions + 1,
     perfectSessions: p.perfectSessions + (perfect ? 1 : 0),

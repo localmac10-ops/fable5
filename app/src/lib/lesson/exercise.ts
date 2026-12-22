@@ -2,9 +2,11 @@
 // (components/lesson) shows them; check.ts grades the learner's answer.
 
 import type { SanskritTarget } from '../answer.ts';
-import type { ContrastItem, Item, LetterItem, SentenceItem, SyllableItem, Word } from '../types.ts';
+import type { ContrastItem, LetterItem, SentenceItem, Story, SyllableItem, Verse, Word } from '../types.ts';
 
 export type ExerciseKind =
+  | 'tip'
+  | 'teach'
   | 'letter_intro'
   | 'letter_pick'
   | 'contrast'
@@ -15,7 +17,10 @@ export type ExerciseKind =
   | 'type_lang'
   | 'type_sanskrit'
   | 'fill_ending'
-  | 'match_pairs';
+  | 'match_pairs'
+  | 'story'
+  | 'question'
+  | 'verse';
 
 type Base = {
   /** Unique within a session. */
@@ -30,8 +35,14 @@ export type PictureOption = { id: string; picture: string; label: string };
 
 export type MatchPair = { itemId: string; kcs: string[]; sa: string; iast: string; right: string };
 
+/** A new word: shown before it is asked. */
+export type TeachCard = { word: Word; picture?: string };
+
 export type Exercise = Base &
   (
+    /** The unit's idea in a few lines, before its first level. */
+    | { kind: 'tip'; title: string; goal: string; body: string }
+    | { kind: 'teach'; cards: TeachCard[] }
     | { kind: 'letter_intro'; item: LetterItem }
     /** 'sound': hear/read the sound (IAST), pick the letter. 'shape': find the same letter (kids). */
     | { kind: 'letter_pick'; item: LetterItem; mode: 'sound' | 'shape'; options: string[] }
@@ -55,6 +66,10 @@ export type Exercise = Base &
     | { kind: 'fill_ending'; item: SentenceItem; token: number; word: Word; options: string[] }
     /** Tap matching pairs. `order` is the display order of the right-hand column. */
     | { kind: 'match_pairs'; pairs: MatchPair[]; right: 'meaning' | 'picture' | 'roman'; order: number[] }
+    | { kind: 'story'; story: Story }
+    /** About the story just read. `correct` is one of `options`. */
+    | { kind: 'question'; question: string; options: string[]; correct: string }
+    | { kind: 'verse'; verse: Verse }
   );
 
 export type ExerciseOf<K extends ExerciseKind> = Extract<Exercise, { kind: K }>;
@@ -67,11 +82,13 @@ export type Answer =
   /** Match pairs: all matched; `missed` if any wrong pairing, `missedItemId` = the first item mismatched. */
   | { type: 'match'; missed: boolean; missedItemId?: string };
 
+const UNGRADED: ReadonlySet<ExerciseKind> = new Set(['tip', 'teach', 'letter_intro', 'story', 'verse']);
+
 export const TYPING_KINDS: ReadonlySet<ExerciseKind> = new Set(['type_lang', 'type_sanskrit']);
 
 /** Exercises with a right or wrong answer (the rest are introductions). */
 export function isGraded(ex: Exercise): boolean {
-  if (ex.kind === 'letter_intro') return false;
+  if (UNGRADED.has(ex.kind)) return false;
   if (ex.kind === 'contrast') return ex.target !== null;
   return true;
 }
@@ -82,8 +99,8 @@ export function isTyping(ex: Exercise): boolean {
 
 /** The sentence an exercise is about (for "Why?" and tap-a-word), if any. */
 export function sentenceOf(ex: Exercise): SentenceItem | null {
-  if (ex.kind === 'match_pairs') return null;
-  const item: Item = ex.item;
+  if (!('item' in ex)) return null;
+  const item = ex.item;
   return item.type === 'translate' || item.type === 'picture_choice' ? item : null;
 }
 

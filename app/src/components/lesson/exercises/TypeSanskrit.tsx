@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
-import { colors, T } from '@/components/ui';
+import { colors, radius, size, T } from '@/components/ui';
 import { detectScheme, type InputScheme, ROMAN_SCHEMES, SCHEME_NAMES, toDevanagari } from '@/lib/translit';
 
 import { SanskritKeyboard } from '../SanskritKeyboard';
@@ -47,17 +47,17 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
   };
 
   return (
-    <View style={{ gap: 14 }}>
+    <View style={{ gap: 16 }}>
       {item.type === 'letter' || item.type === 'syllable' ? (
         <>
           <Prompt>{t.typeLetter}</Prompt>
-          <T bold style={{ fontSize: 34 }}>{item.iast}</T>
+          <T bold style={{ fontSize: size.xxl }}>{item.iast}</T>
           {item.type === 'letter' && !item[lang].includes(item.letter) && <Muted>{item[lang]}</Muted>}
         </>
       ) : (
         <>
           <Prompt>{t.typeSanskrit}</Prompt>
-          <T style={{ fontSize: 22 }}>{item[lang][0]}</T>
+          <T style={{ fontSize: size.xl }}>{item[lang][0]}</T>
         </>
       )}
 
@@ -71,7 +71,7 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
               accessibilityLabel={m === 'deva' ? t.devaKeyboard : t.romanKeyboard}
               onPress={() => switchTo(m)}
               style={[s.toggleBtn, mode === m && s.toggleOn]}>
-              <T bold style={{ color: mode === m ? '#fff' : colors.ink, fontSize: 15 }}>
+              <T bold style={{ color: mode === m ? colors.bg : colors.ink, fontSize: size.sm }}>
                 {m === 'deva' ? t.devaKeyboard : t.romanKeyboard}
               </T>
             </Pressable>
@@ -82,9 +82,9 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
       {mode === 'deva' ? (
         <>
           <View style={[kit.input, s.devaBox]} accessibilityLabel={`${t.answerArea}: ${deva}`} accessibilityLiveRegion="polite">
-            <T style={{ fontSize: 26, lineHeight: 40 }}>
+            <T sa style={{ fontSize: size.xl }}>
               {deva}
-              <T style={{ color: colors.green, fontSize: 26 }}>|</T>
+              <T style={{ color: colors.primary, fontSize: size.xl }}>|</T>
             </T>
           </View>
           <SanskritKeyboard
@@ -119,14 +119,14 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
             onSubmitEditing={onSubmit}
             style={kit.input}
           />
-          <Muted style={{ fontSize: 13 }}>{t.romanHelp}</Muted>
+          <Muted style={{ fontSize: size.xs }}>{t.romanHelp}</Muted>
           {preview ? (
             <View style={s.preview} accessibilityLiveRegion="polite">
-              <T style={{ fontSize: 26, lineHeight: 40 }}>{preview}</T>
+              <T sa style={{ fontSize: size.xl }}>{preview}</T>
             </View>
           ) : null}
           <View style={s.schemes}>
-            <Muted style={{ fontSize: 13 }}>
+            <Muted style={{ fontSize: size.xs }}>
               {t.scheme}: {SCHEME_NAMES[reading]}
             </Muted>
             {(['auto', ...ROMAN_SCHEMES] as SchemeChoice[]).map((sc) => (
@@ -141,7 +141,7 @@ export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: Exerci
                   sendRoman(roman, sc);
                 }}
                 style={[s.chip, scheme === sc && s.chipOn]}>
-                <T style={{ fontSize: 13, color: scheme === sc ? colors.greenDark : colors.ink }}>
+                <T style={{ fontSize: size.xs, color: scheme === sc ? colors.primaryDark : colors.ink }}>
                   {sc === 'auto' ? t.auto : sc === 'hk' ? 'HK' : SCHEME_NAMES[sc]}
                 </T>
               </Pressable>
@@ -158,26 +158,26 @@ const s = StyleSheet.create({
   toggleBtn: {
     flex: 1,
     minHeight: 44,
-    borderRadius: 12,
+    borderRadius: radius.md,
     borderWidth: 2,
     borderColor: colors.line,
     alignItems: 'center',
     justifyContent: 'center',
     paddingHorizontal: 8,
   },
-  toggleOn: { backgroundColor: colors.green, borderColor: colors.greenDark },
+  toggleOn: { backgroundColor: colors.primary, borderColor: colors.primaryDark },
   devaBox: { justifyContent: 'center' },
-  preview: { backgroundColor: colors.greenLight, borderRadius: 12, padding: 10 },
-  schemes: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 6 },
+  preview: { backgroundColor: colors.primaryLight, borderRadius: radius.md, padding: 12 },
+  schemes: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 8 },
   chip: {
     minHeight: 44,
     minWidth: 44,
     paddingHorizontal: 12,
-    borderRadius: 999,
+    borderRadius: radius.full,
     borderWidth: 1,
     borderColor: colors.line,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  chipOn: { borderColor: colors.green, backgroundColor: colors.greenLight },
+  chipOn: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
 });

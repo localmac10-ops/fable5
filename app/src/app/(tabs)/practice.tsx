@@ -2,14 +2,14 @@
 // started), and the words list. Unlimited and free: practice is never locked behind anything.
 
 import { router } from 'expo-router';
-import { View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import { endOfToday, learnedWords, startedUnits } from '@/components/screens/content';
 import { Card, H, Muted, Page } from '@/components/screens/kit';
 import { openSession } from '@/components/screens/nav';
 import { StatsBar } from '@/components/screens/StatsBar';
 import { fmt, sT } from '@/components/screens/strings';
-import { Button, colors, T } from '@/components/ui';
+import { Button, colors, Icon, type IconName, radius, size, T } from '@/components/ui';
 import { dueKcs, lettersLearned } from '@/lib/progress/engine';
 import { useApp } from '@/lib/progress/store';
 
@@ -26,23 +26,20 @@ export default function Practice() {
 
   return (
     <Page header={<StatsBar />}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-        <T style={{ fontSize: 48 }}>🦜</T>
-        <View style={{ flex: 1, gap: 2 }}>
-          <H size={26}>{t.practiceTitle}</H>
-          <Muted>{t.practiceSub}</Muted>
-        </View>
+      <View style={{ gap: 4 }}>
+        <H>{t.practiceTitle}</H>
+        <Muted>{t.practiceSub}</Muted>
       </View>
 
       <Card>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-          <T style={{ fontSize: 34 }}>🔁</T>
+        <View style={s.head}>
+          <Badge icon="repeat" />
           <View style={{ flex: 1, gap: 2 }}>
-            <H size={20}>{t.reviewTitle}</H>
+            <H size={size.lg}>{t.reviewTitle}</H>
             {canReview ? (
               <>
-                <T>• {fmt(t.reviewDue, { n: due })}</T>
-                <T>• {fmt(t.reviewMistakes, { n: mistakes })}</T>
+                <T>{fmt(t.reviewDue, { n: due })}</T>
+                <T>{fmt(t.reviewMistakes, { n: mistakes })}</T>
               </>
             ) : (
               <Muted>{t.reviewEmpty}</Muted>
@@ -60,10 +57,10 @@ export default function Practice() {
       </Card>
 
       <Card>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-          <T style={{ fontSize: 34 }}>📚</T>
+        <View style={s.head}>
+          <Badge icon="book-open" />
           <View style={{ flex: 1, gap: 2 }}>
-            <H size={20}>{t.wordsTitle}</H>
+            <H size={size.lg}>{t.wordsTitle}</H>
             <T>{fmt(t.wordsLearnedN, { n: words })}</T>
             {letters > 0 ? <T style={{ color: colors.muted }}>{fmt(t.lettersLearnedN, { n: letters })}</T> : null}
           </View>
@@ -73,3 +70,16 @@ export default function Practice() {
     </Page>
   );
 }
+
+function Badge({ icon }: { icon: IconName }) {
+  return (
+    <View style={s.badge}>
+      <Icon name={icon} color={colors.primary} />
+    </View>
+  );
+}
+
+const s = StyleSheet.create({
+  head: { flexDirection: 'row', alignItems: 'flex-start', gap: 16 },
+  badge: { width: 48, height: 48, borderRadius: radius.md, backgroundColor: colors.primaryLight, alignItems: 'center', justifyContent: 'center' },
+});

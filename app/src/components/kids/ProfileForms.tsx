@@ -4,7 +4,7 @@
 import { useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
-import { Button, colors, font } from '@/components/ui';
+import { Button, colors, font, Pic, radius, size } from '@/components/ui';
 import { DAILY_GOALS } from '@/lib/progress/profiles';
 import { useApp, type NewProfile } from '@/lib/progress/store';
 import type { Profile } from '@/lib/progress/model';
@@ -37,7 +37,7 @@ export function goalOptions(lang: Lang) {
 
 function NameInput({ value, onChange, label, onSubmit }: { value: string; onChange: (v: string) => void; label: string; onSubmit?: () => void }) {
   return (
-    <View style={{ gap: 6 }}>
+    <View style={{ gap: 8 }}>
       <T bold>{label}</T>
       <TextInput
         value={value}
@@ -77,7 +77,7 @@ export function AddChildForm({
     <View style={{ gap: 16 }}>
       <View style={{ gap: 4 }}>
         <NameInput value={name} onChange={setName} label={t.childName} />
-        <Muted style={{ fontSize: 14 }}>{t.childNameHint}</Muted>
+        <Muted style={{ fontSize: size.sm }}>{t.childNameHint}</Muted>
       </View>
       <View style={{ gap: 8 }}>
         <T bold>{t.avatar}</T>
@@ -93,7 +93,7 @@ export function AddChildForm({
                 aria-checked={on}
                 onPress={() => setAvatar(a)}
                 style={({ pressed }) => [s.avatar, on && s.avatarOn, pressed && { opacity: 0.7 }]}>
-                <T style={{ fontSize: 30, lineHeight: 40 }}>{a}</T>
+                <Pic of={a} size={36} />
               </Pressable>
             );
           })}
@@ -141,13 +141,13 @@ export function AddAdultFlow({
       {step === 0 ? <NameInput value={name} onChange={setName} label={t.yourName} onSubmit={next} /> : null}
       {step === 1 ? (
         <View style={{ gap: 8 }}>
-          <T bold style={{ fontSize: 18 }}>{t.langQuestion}</T>
+          <T bold style={{ fontSize: size.lg }}>{t.langQuestion}</T>
           <Segmented options={langOptions} value={adultLang} onChange={setAdultLang} minHeight={56} />
         </View>
       ) : null}
       {step === 2 ? (
         <View style={{ gap: 8 }}>
-          <T bold style={{ fontSize: 18 }}>{t.readsQuestion}</T>
+          <T bold style={{ fontSize: size.lg }}>{t.readsQuestion}</T>
           <Segmented
             options={[
               { value: 'yes', label: t.yes, sub: 'अ आ इ' },
@@ -161,7 +161,7 @@ export function AddAdultFlow({
       ) : null}
       {step === 3 ? (
         <View style={{ gap: 8 }}>
-          <T bold style={{ fontSize: 18 }}>{t.goalQuestion}</T>
+          <T bold style={{ fontSize: size.lg }}>{t.goalQuestion}</T>
           <Segmented options={goalOptions(adultLang)} value={goal} onChange={setGoal} minHeight={64} />
         </View>
       ) : null}
@@ -176,9 +176,9 @@ const s = StyleSheet.create({
     minHeight: 52,
     borderWidth: 2,
     borderColor: colors.line,
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    fontSize: 18,
+    borderRadius: radius.md,
+    paddingHorizontal: 16,
+    fontSize: size.lg,
     fontFamily: font.regular,
     color: colors.ink,
     backgroundColor: colors.bg,
@@ -187,12 +187,12 @@ const s = StyleSheet.create({
   avatar: {
     width: 60,
     height: 60,
-    borderRadius: 30,
-    borderWidth: 3,
+    borderRadius: radius.lg,
+    borderWidth: 2,
     borderColor: colors.line,
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: colors.bg,
   },
-  avatarOn: { borderColor: colors.green, backgroundColor: colors.greenLight },
+  avatarOn: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
 });

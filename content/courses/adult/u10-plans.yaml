@@ -259,11 +259,11 @@ items:
   - id: adult-u10-018
     type: translate
     sa: "मीरा श्वः नर्तिष्यति।"
-    en: ["Meera will dance tomorrow.", "Tomorrow Meera will dance.", "Mira will dance tomorrow.", "Mīrā will dance tomorrow."]
+    en: ["Mīrā will dance tomorrow.", "Meera will dance tomorrow.", "Tomorrow Meera will dance.", "Mira will dance tomorrow."]
     hi: ["मीरा कल नाचेगी।", "कल मीरा नाचेगी।", "मीरा कल नृत्य करेगी।"]
     word_order: free
     words:
-      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Meera (a name)", hi: "मीरा"}}
+      - {w: मीरा, stem: mIrA, g: f, case: 1, num: 1, hint: {en: "Mīrā (a name)", hi: "मीरा"}}
       - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
       - {w: नर्तिष्यति, dhatu: "04.0010", lakara: lrt, person: 3, num: 1, hint: {en: "will dance", hi: "नाचेगी"}}
     source: drafted
@@ -469,7 +469,7 @@ items:
     type: translate
     sa: "माता श्वः फलानि क्रेष्यति।"
     en: ["Mother will buy fruits tomorrow.", "Mother will buy fruit tomorrow.", "Tomorrow mother will buy fruits.", "Mom will buy fruit tomorrow."]
-    hi: ["माँ कल फल खरीदेगी।", "माँ कल फल ख़रीदेगी।", "माताजी कल फल खरीदेंगी।", "कल माँ फल खरीदेगी।"]
+    hi: ["माँ कल फल खरीदेंगी।", "माँ कल फल खरीदेगी।", "माँ कल फल ख़रीदेगी।", "माताजी कल फल खरीदेंगी।", "कल माँ फल खरीदेगी।"]
     word_order: free
     words:
       - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}

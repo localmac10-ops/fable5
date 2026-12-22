@@ -1,5 +1,5 @@
-// Turns the web export (dist/) into one self-contained HTML page: all JS inlined, the two
-// Noto Sans Devanagari faces embedded as data URIs, no absolute paths. Used to share the
+// Turns the web export (dist/) into one self-contained HTML page: all JS inlined, the
+// app fonts embedded as data URIs, no absolute paths. Used to share the
 // prototype as a Claude Artifact or from any static host without path configuration.
 //
 // Usage: npm run build:preview   →   dist-preview/shuka.html
@@ -20,12 +20,12 @@ const scripts = [...html.matchAll(/<script src="\/([^"]+)"[^>]*><\/script>/g)].m
 );
 if (scripts.length === 0) throw new Error('no scripts found in dist/index.html');
 
-const fontDir = path.join(dist, 'assets/node_modules/@expo-google-fonts/noto-sans-devanagari');
-function fontFace(weight) {
-  const dir = path.join(fontDir, weight);
+const fontDir = path.join(dist, 'assets/node_modules/@expo-google-fonts');
+function fontFace(family, pkg, weight) {
+  const dir = path.join(fontDir, pkg, weight);
   const file = fs.readdirSync(dir).find((f) => f.endsWith('.ttf'));
   const data = fs.readFileSync(path.join(dir, file)).toString('base64');
-  return `@font-face{font-family:"NotoSansDevanagari_${weight}";src:url(data:font/ttf;base64,${data}) format("truetype")}`;
+  return `@font-face{font-family:"${family}_${weight}";src:url(data:font/ttf;base64,${data}) format("truetype")}`;
 }
 
 const reset = html.match(/<style id="expo-reset">([\s\S]*?)<\/style>/)[1];
@@ -34,7 +34,7 @@ const reset = html.match(/<style id="expo-reset">([\s\S]*?)<\/style>/)[1];
 // app starts immediately with the embedded faces instead of fetching them.
 const page = `<title>Shuka</title>
 <style>${reset} html { box-sizing: border-box; } body { background: #ffffff; color-scheme: light; }</style>
-<style id="expo-generated-fonts">${fontFace('400Regular')}${fontFace('700Bold')}</style>
+<style id="expo-generated-fonts">${fontFace('Mukta', 'mukta', '400Regular')}${fontFace('Mukta', 'mukta', '700Bold')}${fontFace('TiroDevanagariSanskrit', 'tiro-devanagari-sanskrit', '400Regular')}</style>
 <div id="root"></div>
 <script>try { history.replaceState(null, '', '/'); } catch (e) {}</script>
 ${scripts.map((s) => `<script>${s}</script>`).join('\n')}

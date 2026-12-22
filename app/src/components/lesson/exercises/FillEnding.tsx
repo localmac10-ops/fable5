@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 
-import { T } from '@/components/ui';
+import { size, T } from '@/components/ui';
 import { sameSanskrit } from '@/lib/answer';
 import { romanOf } from '@/lib/lesson';
 
@@ -17,9 +17,9 @@ export function FillEnding({ ex, lang, romanize, kid, t, locked, onAnswer }: Exe
     return picked === o ? 'wrong' : 'idle';
   };
   return (
-    <View style={{ gap: 16 }}>
+    <View style={{ gap: 24 }}>
       <Prompt>{t.fillEnding}</Prompt>
-      <Muted style={{ fontSize: 17 }}>{ex.item[lang][0]}</Muted>
+      <Muted style={{ fontSize: size.md }}>{ex.item[lang][0]}</Muted>
       <SanskritLine
         item={ex.item}
         lang={lang}
@@ -42,8 +42,8 @@ export function FillEnding({ ex, lang, romanize, kid, t, locked, onAnswer }: Exe
               setPicked(o);
               onAnswer({ type: 'choice', value: o });
             }}>
-            <T style={{ fontSize: 28, lineHeight: 44 }}>{o}</T>
-            {romanize ? <Muted style={{ fontSize: 14 }}>{romanOf(o, ex.item)}</Muted> : null}
+            <T sa style={{ fontSize: size.xl }}>{o}</T>
+            {romanize ? <Muted style={{ fontSize: size.sm }}>{romanOf(o, romanize, ex.item)}</Muted> : null}
           </Choice>
         ))}
       </Grid>

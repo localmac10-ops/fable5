@@ -1,42 +1,34 @@
-// The Learn path for one course: sections → units (banner, guidebook) → zig-zag level nodes
-// (done / current / locked), "Jump here?" on locked units, an optional unit challenge on
-// completed ones, and a checkpoint after each section. Scrolls to the current level.
+// The Learn path for one course: sections → one card per unit. A card shows the place on the
+// journey (or the unit's letters), the goal, a straight row of numbered levels, and the one thing
+// to do next. Completed units offer their story and a challenge; locked ones, a jump-ahead test.
 //
 // Renders a fragment of blocks that sit directly in the page's ScrollView, so each block's
 // onLayout `y` is its offset in the scroll content.
 
 import { Fragment, type RefObject, useCallback, useEffect, useRef, useState } from 'react';
-import { type LayoutChangeEvent, Pressable, type ScrollViewInstance, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { type LayoutChangeEvent, Pressable, type ScrollViewInstance, StyleSheet, View } from 'react-native';
 
+import { Person, Place, Shuka } from '@/components/art';
 import { UNITS, unitNumber } from '@/components/screens/content';
-import { Button, colors, T } from '@/components/ui';
-import { H, Muted, ProgressBar, Sheet, tone } from '@/components/screens/kit';
+import { stopOf } from '@/components/screens/journey';
+import { H, IconButton, Muted, ProgressBar, Sheet } from '@/components/screens/kit';
 import { openSession } from '@/components/screens/nav';
 import { fmt, type ScreenStrings } from '@/components/screens/strings';
+import { Button, colors, Icon, type IconName, IconText, Pill, radius, size, T } from '@/components/ui';
+import { levelCount, sections, sectionUnits } from '@/lib/plan';
 import { checkpointKey, checkpointUnlocked, courseUnits, isUnitUnlocked, levelState } from '@/lib/progress/engine';
 import type { ProfileProgress } from '@/lib/progress/model';
-import { levelCount, sections, sectionUnits } from '@/lib/plan';
-import type { Course, Lang, Unit } from '@/lib/types';
+import type { Course, Lang, LetterItem, Unit } from '@/lib/types';
 
-// Zig-zag offsets for the level nodes, like stepping stones.
-const OFFSETS = [0, 46, 70, 46, 0, -46, -70, -46];
-const NODE = 72;
-
-type Target = { block: string; node: string } | null;
-
-/** Where the learner is: the first open, unfinished unit's current level, else an open checkpoint. */
-function findTarget(p: ProfileProgress, course: Course): Target {
-  const list = courseUnits(UNITS, course);
-  for (const u of list) {
-    const up = p.units[u.unit];
-    if (up?.completed) continue;
+/** Where the learner is: the first open, unfinished unit, else an open checkpoint. */
+function findTarget(p: ProfileProgress, course: Course): string | null {
+  for (const u of courseUnits(UNITS, course)) {
+    if (p.units[u.unit]?.completed) continue;
     if (!isUnitUnlocked(p, UNITS, u.unit)) break;
-    return { block: u.unit, node: `${u.unit}:${up?.levelsDone ?? 0}` };
+    return u.unit;
   }
   for (const sec of sections(UNITS, course)) {
-    if (!p.checkpoints[checkpointKey(course, sec)] && checkpointUnlocked(p, UNITS, course, sec)) {
-      return { block: `cp:${sec}`, node: `cp:${sec}` };
-    }
+    if (!p.checkpoints[checkpointKey(course, sec)] && checkpointUnlocked(p, UNITS, course, sec)) return `cp:${sec}`;
   }
   return null;
 }
@@ -57,38 +49,28 @@ type PathProps = {
 
 export function CoursePath(props: PathProps) {
   // On the web, onLayout fires only when a view changes size, not when it moves, so the offsets
-  // cached below go stale when blocks above grow or shrink (a unit completed or tested out, a
-  // challenge appearing). When the current level moves (usually while a session covers this
-  // screen), remount so every block measures afresh once shown, and scroll to the new level.
+  // cached below go stale when blocks above grow or shrink. When the current unit moves (usually
+  // while a session covers this screen), remount so every block measures afresh once shown.
   const target = findTarget(props.progress, props.course);
   const seen = useRef(false);
   const animate = seen.current;
   seen.current = true;
-  return <PathBlocks key={target?.node ?? 'end'} {...props} animate={animate} />;
+  return <PathBlocks key={target ?? 'end'} {...props} target={target} animate={animate} />;
 }
 
-function PathBlocks({ course, progress: p, lang, t, scrollRef, animate }: PathProps & { animate: boolean }) {
+function PathBlocks({ course, progress: p, lang, t, scrollRef, target, animate }: PathProps & { target: string | null; animate: boolean }) {
   const [sheet, setSheet] = useState<SheetState>(null);
-  const { height } = useWindowDimensions();
   const blockY = useRef<Record<string, number>>({});
-  const nodeY = useRef<Record<string, number>>({});
-  const scrolledTo = useRef<string | null>(null);
-  const target = findTarget(p, course);
-  const targetKey = target ? `${course}|${target.node}` : null;
+  const scrolled = useRef(false);
 
   const tryScroll = useCallback(() => {
-    if (!target || !targetKey || scrolledTo.current === targetKey) return;
-    const base = blockY.current[target.block];
-    const off = target.block === target.node ? 0 : nodeY.current[target.node];
-    if (base === undefined || off === undefined) return;
-    const animated = animate || scrolledTo.current !== null;
-    scrolledTo.current = targetKey;
-    // Put the current node about a third of the way down; stay at the top when it is already in view there.
-    const y = base + off - height * 0.35;
-    scrollRef.current?.scrollTo({ y: y < 120 ? 0 : y, animated });
-  }, [target, targetKey, scrollRef, height, animate]);
+    if (!target || scrolled.current) return;
+    const y = blockY.current[target];
+    if (y === undefined) return;
+    scrolled.current = true;
+    scrollRef.current?.scrollTo({ y: y < 160 ? 0 : y - 16, animated: animate });
+  }, [target, scrollRef, animate]);
 
-  // After a session the current level moves on: scroll to the new one.
   useEffect(() => {
     tryScroll();
   }, [tryScroll]);
@@ -100,114 +82,88 @@ function PathBlocks({ course, progress: p, lang, t, scrollRef, animate }: PathPr
     blockY.current[id] = e.nativeEvent.layout.y;
     tryScroll();
   };
-  const onNode = (id: string) => (e: LayoutChangeEvent) => {
-    if (e.nativeEvent.layout.height === 0) return;
-    nodeY.current[id] = e.nativeEvent.layout.y;
-    tryScroll();
-  };
 
   const close = () => setSheet(null);
-  const secs = sections(UNITS, course);
 
   return (
     <>
-      {secs.map((sec) => {
+      {sections(UNITS, course).map((sec) => {
         const units = sectionUnits(UNITS, course, sec);
         const done = units.filter((u) => p.units[u.unit]?.completed).length;
         const cpOpen = checkpointUnlocked(p, UNITS, course, sec);
         const cpPassed = !!p.checkpoints[checkpointKey(course, sec)];
+        const count = fmt(t.unitsDone, { n: done, m: units.length });
         return (
           <Fragment key={sec}>
-            <View style={st.sectionHead}>
-              <H size={20}>
-                {fmt(t.section, { n: sec })} · {t.courses[course].title}
-              </H>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-                <View style={{ flex: 1 }}>
-                  <ProgressBar value={done} max={units.length} label={fmt(t.unitsDone, { n: done, m: units.length })} height={10} />
-                </View>
-                <Muted style={{ fontSize: 13 }}>{fmt(t.unitsDone, { n: done, m: units.length })}</Muted>
-              </View>
+            <View style={{ gap: 8 }}>
+              <H>{t.courses[course].title}</H>
+              <Muted>
+                {fmt(t.section, { n: sec })} · {count}
+              </Muted>
+              <ProgressBar value={done} max={units.length} label={count} height={8} />
             </View>
 
             {units.map((u) => (
-              <UnitBlock
+              <UnitCard
                 key={u.unit}
                 unit={u}
                 p={p}
                 lang={lang}
                 t={t}
                 onLayout={onBlock(u.unit)}
-                onNodeLayout={onNode}
                 onGuide={() => setSheet({ kind: 'guide', unit: u })}
                 onJump={() => setSheet({ kind: 'jump', unit: u })}
                 onLockedLevel={() => setSheet({ kind: 'info', title: t.lockedTitle, body: t.lockedLevel })}
               />
             ))}
 
-            <View style={st.checkpoint} onLayout={onBlock(`cp:${sec}`)}>
-              <View style={st.divider}>
-                <View style={st.rule} />
-                <T bold style={{ color: colors.muted, fontSize: 13 }}>
-                  {t.checkpoint.toUpperCase()}
-                </T>
-                <View style={st.rule} />
+            <View style={[st.card, st.body, { alignItems: 'center' }]} onLayout={onBlock(`cp:${sec}`)}>
+              <View style={[st.bigRound, cpPassed ? { backgroundColor: colors.leaf } : cpOpen ? { backgroundColor: colors.marigold } : null]}>
+                <Icon name={cpPassed ? 'check' : cpOpen ? 'flag' : 'lock'} size={28} color={cpPassed ? colors.bg : cpOpen ? colors.ink : colors.muted} />
               </View>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={`${fmt(t.checkpointA11y, { n: sec })}. ${cpPassed ? fmt(t.checkpointPassed, { n: sec }) : cpOpen ? t.start : t.checkpointLocked}`}
-                onPress={() =>
-                  cpOpen || cpPassed
-                    ? openSession({ kind: 'checkpoint', course, section: sec })
-                    : setSheet({ kind: 'info', title: t.lockedTitle, body: t.checkpointLocked })
-                }
-                style={({ pressed }) => [
-                  st.node,
-                  { width: 88, height: 88, borderRadius: 44 },
-                  cpPassed ? st.nodeDone : cpOpen ? st.nodeCheckpoint : st.nodeLocked,
-                  pressed && st.pressed,
-                ]}>
-                <T style={{ fontSize: 38, color: '#fff' }}>{cpPassed ? '✓' : cpOpen ? '🏰' : '🔒'}</T>
-              </Pressable>
-              <T bold style={{ textAlign: 'center' }}>
+              <H size={size.lg} style={{ textAlign: 'center' }}>
                 {cpPassed ? fmt(t.checkpointPassed, { n: sec }) : `${t.checkpoint} · ${fmt(t.checkpointSub, { n: sec })}`}
-              </T>
-              {!cpOpen && !cpPassed ? <Muted style={{ textAlign: 'center', fontSize: 13 }}>{t.checkpointLocked}</Muted> : null}
+              </H>
+              {cpOpen || cpPassed ? (
+                <Button
+                  label={cpPassed ? t.practiseAgain : t.start}
+                  tone={cpPassed ? 'plain' : 'primary'}
+                  accessibilityLabel={fmt(t.checkpointA11y, { n: sec })}
+                  onPress={() => openSession({ kind: 'checkpoint', course, section: sec })}
+                  style={{ alignSelf: 'stretch' }}
+                />
+              ) : (
+                <Muted style={{ textAlign: 'center' }}>{t.checkpointLocked}</Muted>
+              )}
             </View>
           </Fragment>
         );
       })}
 
-      <View style={st.soon}>
-        <T style={{ fontSize: 40 }}>🦜</T>
+      <View style={{ alignItems: 'center', gap: 8, paddingVertical: 16 }}>
+        <Shuka pose="read" size={104} />
         <Muted style={{ textAlign: 'center' }}>{t.moreSoon}</Muted>
       </View>
 
       <Sheet visible={sheet !== null} onClose={close} closeLabel={t.close}>
         {sheet?.kind === 'guide' ? (
           <>
-            <Muted style={{ fontSize: 13 }}>
-              📖 {t.guidebook.toUpperCase()} · {fmt(t.unitN, { n: unitNumber(sheet.unit) })}
+            <Muted>
+              {t.guidebook} · {fmt(t.unitN, { n: unitNumber(sheet.unit) })}
             </Muted>
-            <H size={24}>{sheet.unit.title[lang]}</H>
-            <View style={st.guideBox}>
-              <T bold style={{ color: colors.greenDark }}>
-                {t.inThisUnit}
-              </T>
-              <T>{sheet.unit.goal[lang]}</T>
-            </View>
-            <View style={[st.guideBox, { backgroundColor: colors.saffronLight }]}>
-              <T bold style={{ color: tone.saffronText }}>
-                💡 {t.tip}
-              </T>
-              <T style={{ fontSize: 17, lineHeight: 28 }}>{sheet.unit.tip[lang]}</T>
+            <H>{sheet.unit.title[lang]}</H>
+            <T>{sheet.unit.goal[lang]}</T>
+            <View style={st.tip}>
+              <IconText icon="lightbulb" bold color={colors.marigoldDark}>
+                {t.tip}
+              </IconText>
+              <T>{sheet.unit.tip[lang]}</T>
             </View>
             <Button label={t.ok} onPress={close} />
           </>
         ) : sheet?.kind === 'jump' ? (
           <>
-            <T style={{ fontSize: 40, textAlign: 'center' }}>🦘</T>
-            <H size={22}>{fmt(t.jumpTitle, { u: sheet.unit.title[lang] })}</H>
+            <H size={size.lg}>{fmt(t.jumpTitle, { u: sheet.unit.title[lang] })}</H>
             <T>{t.jumpBody}</T>
             <Button
               label={t.jumpStart}
@@ -221,7 +177,7 @@ function PathBlocks({ course, progress: p, lang, t, scrollRef, animate }: PathPr
           </>
         ) : sheet?.kind === 'info' ? (
           <>
-            <H size={22}>🔒 {sheet.title}</H>
+            <H size={size.lg}>{sheet.title}</H>
             <T>{sheet.body}</T>
             <Button label={t.ok} onPress={close} />
           </>
@@ -231,13 +187,12 @@ function PathBlocks({ course, progress: p, lang, t, scrollRef, animate }: PathPr
   );
 }
 
-function UnitBlock({
+function UnitCard({
   unit,
   p,
   lang,
   t,
   onLayout,
-  onNodeLayout,
   onGuide,
   onJump,
   onLockedLevel,
@@ -247,7 +202,6 @@ function UnitBlock({
   lang: Lang;
   t: ScreenStrings;
   onLayout(e: LayoutChangeEvent): void;
-  onNodeLayout(id: string): (e: LayoutChangeEvent) => void;
   onGuide(): void;
   onJump(): void;
   onLockedLevel(): void;
@@ -256,172 +210,158 @@ function UnitBlock({
   const up = p.units[unit.unit];
   const completed = !!up?.completed;
   const count = levelCount(unit);
-  const n = unitNumber(unit);
   const title = unit.title[lang];
+  const stop = stopOf(unit);
+  const current = Array.from({ length: count }, (_, k) => k).find((k) => unlocked && levelState(p, unit, k) === 'current');
 
   return (
-    <View style={st.unit} onLayout={onLayout}>
-      <View style={[st.banner, !unlocked && st.bannerLocked]}>
-        <View style={{ flex: 1, gap: 2 }}>
-          <T bold style={[st.bannerKicker, !unlocked && { color: colors.muted }]}>
-            {fmt(t.unitN, { n }).toUpperCase()}
-            {completed ? ` · ✓ ${up?.testedOut ? t.testedOut : t.unitDone}` : ''}
-            {!unlocked ? ' · 🔒' : ''}
-          </T>
-          <H size={20} style={{ color: unlocked ? '#fff' : colors.ink }}>
-            {title}
-          </H>
-          <T style={{ color: unlocked ? '#F0FDF4' : colors.muted, fontSize: 14 }}>{unit.goal[lang]}</T>
-        </View>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={fmt(t.guidebookFor, { u: title })}
-          onPress={onGuide}
-          style={({ pressed }) => [st.guideBtn, !unlocked && { borderColor: colors.line, backgroundColor: colors.bg }, pressed && { opacity: 0.7 }]}>
-          <T style={{ fontSize: 20 }}>📖</T>
-          <T bold style={{ fontSize: 11, color: unlocked ? '#fff' : colors.muted }}>
-            {t.guidebook}
-          </T>
-        </Pressable>
+    <View style={[st.card, current !== undefined && { borderColor: colors.primary, borderWidth: 2 }]} onLayout={onLayout}>
+      <View style={!unlocked && { opacity: 0.45 }}>
+        {stop ? <Place id={stop.place} height={148} /> : <Letters unit={unit} />}
+        {stop?.host ? (
+          <View style={st.host}>
+            <Person id={stop.host} size={52} />
+          </View>
+        ) : null}
       </View>
 
-      {!unlocked ? (
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={fmt(t.jumpA11y, { u: title })}
-          onPress={onJump}
-          style={({ pressed }) => [st.jump, pressed && st.pressed]}>
-          <T bold style={{ color: tone.saffronText }}>🦘 {t.jumpHere}</T>
-        </Pressable>
-      ) : null}
+      <View style={st.body}>
+        <View style={st.head}>
+          <View style={{ flex: 1, gap: 4 }}>
+            <Muted>
+              {fmt(t.unitN, { n: unitNumber(unit) })}
+              {stop ? ` · ${stop.name[lang]}` : ''}
+            </Muted>
+            <H size={size.lg}>{title}</H>
+          </View>
+          <IconButton icon="book-open" label={fmt(t.guidebookFor, { u: title })} onPress={onGuide} color={colors.primary} />
+        </View>
+        <T style={{ color: colors.muted, fontSize: size.sm }}>{unit.goal[lang]}</T>
+        {completed ? <Pill icon="check" label={up?.testedOut ? t.testedOut : t.unitDone} color={colors.leafDark} bg={colors.leafLight} /> : null}
 
-      {Array.from({ length: count }, (_, k) => {
-        const state = unlocked ? levelState(p, unit, k) : 'locked';
-        const id = `${unit.unit}:${k}`;
-        const label = fmt(state === 'done' ? t.levelDoneA11y : state === 'current' ? t.levelCurrentA11y : t.levelLockedA11y, {
-          n: k + 1,
-          m: count,
-        });
-        return (
-          <View key={id} style={[st.nodeWrap, { transform: [{ translateX: OFFSETS[k % OFFSETS.length] }] }]} onLayout={onNodeLayout(id)}>
-            {state === 'current' ? (
-              <View style={st.bubble}>
-                <T bold style={{ color: colors.greenDark, fontSize: 13 }}>
-                  {t.start.toUpperCase()} · {fmt(t.levelN, { n: k + 1 })}
-                </T>
-              </View>
+        {unlocked ? (
+          <View style={st.steps}>
+            {Array.from({ length: count }, (_, k) => {
+              const state = levelState(p, unit, k);
+              const label = fmt(state === 'done' ? t.levelDoneA11y : state === 'current' ? t.levelCurrentA11y : t.levelLockedA11y, { n: k + 1, m: count });
+              return (
+                <Pressable
+                  key={k}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${title}, ${label}`}
+                  onPress={() => (state === 'locked' ? onLockedLevel() : openSession({ kind: 'level', unit: unit.unit, level: k }))}
+                  style={({ pressed }) => [st.step, pressed && { opacity: 0.6 }]}>
+                  <View style={[st.link, { left: 0, right: '50%' }, state !== 'locked' && st.linkDone, k === 0 && st.noLink]} />
+                  <View style={[st.link, { left: '50%', right: 0 }, state === 'done' && st.linkDone, k === count - 1 && st.noLink]} />
+                  <View style={[st.dot, state === 'done' && st.dotDone, state === 'current' && st.dotCurrent]}>
+                    {state === 'done' ? (
+                      <Icon name="check" size={18} color={colors.bg} stroke={3} />
+                    ) : (
+                      <T bold style={{ fontSize: size.sm, color: state === 'current' ? colors.onPrimary : colors.muted }}>
+                        {k + 1}
+                      </T>
+                    )}
+                  </View>
+                </Pressable>
+              );
+            })}
+          </View>
+        ) : null}
+
+        {!unlocked ? (
+          <Button label={t.jumpHere} tone="plain" icon="fast-forward" accessibilityLabel={fmt(t.jumpA11y, { u: title })} onPress={onJump} />
+        ) : current !== undefined ? (
+          <Button label={`${t.start} · ${fmt(t.levelN, { n: current + 1 })}`} onPress={() => openSession({ kind: 'level', unit: unit.unit, level: current })} />
+        ) : null}
+
+        {completed ? (
+          <View style={st.extras}>
+            {unit.story ? (
+              <Extra icon="book-open-text" done={up?.storyDone} title={t.story} sub={up?.storyDone ? t.storyAgain : unit.story.title[lang]} onPress={() => openSession({ kind: 'story', unit: unit.unit })} />
             ) : null}
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel={`${title}, ${label}`}
-              onPress={() => {
-                if (state === 'locked') return unlocked ? onLockedLevel() : onJump();
-                openSession({ kind: 'level', unit: unit.unit, level: k });
-              }}
-              style={({ pressed }) => [
-                st.node,
-                state === 'done' ? st.nodeDone : state === 'current' ? st.nodeCurrent : st.nodeLocked,
-                pressed && st.pressed,
-              ]}>
-              <T bold style={{ fontSize: state === 'locked' ? 24 : 30, color: '#fff', opacity: state === 'locked' ? 0.7 : 1 }}>
-                {state === 'done' ? '✓' : state === 'current' ? '★' : '🔒'}
-              </T>
-            </Pressable>
+            <Extra
+              icon="trophy"
+              done={up?.challengeDone}
+              title={t.challenge}
+              sub={up?.challengeDone ? t.challengeDone : t.challengeSub}
+              onPress={() => openSession({ kind: 'challenge', unit: unit.unit })}
+            />
           </View>
-        );
-      })}
-
-      {completed ? (
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={`${fmt(t.challengeA11y, { u: title })} ${up?.challengeDone ? t.challengeDone : t.challengeSub}`}
-          onPress={() => openSession({ kind: 'challenge', unit: unit.unit })}
-          style={({ pressed }) => [st.challenge, up?.challengeDone && { borderColor: colors.saffron }, pressed && st.pressed]}>
-          <T style={{ fontSize: 26 }}>{up?.challengeDone ? '🏅' : '🏆'}</T>
-          <View>
-            <T bold>{t.challenge}</T>
-            <Muted style={{ fontSize: 13 }}>{up?.challengeDone ? t.challengeDone : t.challengeSub}</Muted>
-          </View>
-        </Pressable>
-      ) : null}
+        ) : null}
+      </View>
     </View>
   );
 }
 
+function Extra({ icon, title, sub, done, onPress }: { icon: IconName; title: string; sub: string; done?: boolean; onPress(): void }) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`${title}. ${sub}`}
+      onPress={onPress}
+      style={({ pressed }) => [st.extra, pressed && { backgroundColor: colors.primaryLight }]}>
+      <Icon name={done ? 'check' : icon} color={done ? colors.leaf : colors.marigoldDark} />
+      <View style={{ flex: 1 }}>
+        <T bold>{title}</T>
+        <Muted>{sub}</Muted>
+      </View>
+      <Icon name="chevron-right" size={20} color={colors.muted} />
+    </Pressable>
+  );
+}
+
+/** The script course shows what it teaches: the unit's first letters. */
+function Letters({ unit }: { unit: Unit }) {
+  const letters = unit.items.filter((i): i is LetterItem => i.type === 'letter').slice(0, 5);
+  const shown = letters.length ? letters.map((l) => l.letter) : unit.items.flatMap((i) => (i.type === 'syllable' ? [i.sa] : [])).slice(0, 5);
+  return (
+    <View style={st.letters} aria-hidden>
+      {shown.map((l) => (
+        <T key={l} sa style={{ fontSize: size.xxxl, color: colors.primary, flex: 1, textAlign: 'center' }}>
+          {l}
+        </T>
+      ))}
+    </View>
+  );
+}
+
+const DOT = 36;
+
 const st = StyleSheet.create({
-  sectionHead: { gap: 8, paddingTop: 4 },
-  unit: { gap: 14, alignItems: 'center' },
-  banner: {
-    alignSelf: 'stretch',
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
-    backgroundColor: colors.green,
-    borderRadius: 16,
-    borderBottomWidth: 4,
-    borderColor: colors.greenDark,
-    padding: 16,
-  },
-  bannerLocked: { backgroundColor: colors.card, borderWidth: 2, borderBottomWidth: 4, borderColor: colors.line },
-  bannerKicker: { color: '#D1FAE5', fontSize: 12, letterSpacing: 0.5 },
-  guideBtn: {
-    minWidth: 64,
-    minHeight: 56,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderRadius: 12,
+  card: { borderRadius: radius.lg, borderWidth: 1, borderColor: colors.lineDark, backgroundColor: colors.bg, overflow: 'hidden' },
+  body: { padding: 16, gap: 16 },
+  head: { flexDirection: 'row', alignItems: 'flex-start', gap: 8 },
+  host: { position: 'absolute', right: 16, bottom: 12, borderRadius: radius.full, borderWidth: 3, borderColor: colors.bg },
+  letters: { height: 104, backgroundColor: colors.primaryLight, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16 },
+  steps: { flexDirection: 'row' },
+  step: { flex: 1, height: 44, alignItems: 'center', justifyContent: 'center' },
+  link: { position: 'absolute', top: 20, height: 4, backgroundColor: colors.line },
+  linkDone: { backgroundColor: colors.leaf },
+  noLink: { backgroundColor: 'transparent' },
+  dot: {
+    width: DOT,
+    height: DOT,
+    borderRadius: radius.full,
     borderWidth: 2,
-    borderColor: 'rgba(255,255,255,0.6)',
-    paddingHorizontal: 6,
-  },
-  jump: {
-    minHeight: 44,
-    paddingHorizontal: 16,
-    justifyContent: 'center',
-    borderRadius: 999,
-    borderWidth: 2,
-    borderBottomWidth: 4,
-    borderColor: colors.saffron,
-    backgroundColor: colors.saffronLight,
-  },
-  nodeWrap: { alignItems: 'center', gap: 6 },
-  node: {
-    width: NODE,
-    height: NODE,
-    borderRadius: NODE / 2,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderBottomWidth: 6,
-  },
-  nodeDone: { backgroundColor: colors.saffron, borderColor: tone.saffronDark },
-  nodeCurrent: { backgroundColor: colors.green, borderColor: colors.greenDark, outlineColor: '#A7F3D0', outlineWidth: 5, outlineStyle: 'solid' },
-  nodeLocked: { backgroundColor: tone.lockedBg, borderColor: tone.lockedEdge },
-  nodeCheckpoint: { backgroundColor: '#7C3AED', borderColor: '#5B21B6' },
-  pressed: { borderBottomWidth: 2, marginTop: 4 },
-  bubble: {
-    paddingHorizontal: 12,
-    paddingVertical: 4,
-    borderRadius: 10,
-    borderWidth: 2,
-    borderColor: colors.line,
+    borderColor: colors.lineDark,
     backgroundColor: colors.bg,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
-  challenge: {
+  dotDone: { backgroundColor: colors.leaf, borderColor: colors.leaf },
+  dotCurrent: { backgroundColor: colors.primary, borderColor: colors.primary, outlineColor: colors.primaryLight, outlineWidth: 4, outlineStyle: 'solid' },
+  extras: { gap: 8 },
+  extra: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 12,
-    minHeight: 56,
+    minHeight: 64,
     paddingHorizontal: 16,
     paddingVertical: 8,
-    borderRadius: 16,
-    borderWidth: 2,
-    borderBottomWidth: 4,
-    borderColor: colors.line,
-    backgroundColor: colors.bg,
+    borderRadius: radius.md,
+    borderWidth: 1,
+    borderColor: colors.lineDark,
   },
-  checkpoint: { alignItems: 'center', gap: 10, paddingVertical: 8 },
-  divider: { flexDirection: 'row', alignItems: 'center', gap: 10, alignSelf: 'stretch' },
-  rule: { flex: 1, height: 2, backgroundColor: colors.line },
-  guideBox: { backgroundColor: colors.greenLight, borderRadius: 14, padding: 14, gap: 6 },
-  soon: { alignItems: 'center', gap: 6, paddingVertical: 16 },
+  bigRound: { width: 64, height: 64, borderRadius: radius.full, backgroundColor: colors.line, alignItems: 'center', justifyContent: 'center' },
+  tip: { backgroundColor: colors.marigoldLight, borderRadius: radius.md, padding: 16, gap: 8 },
 });

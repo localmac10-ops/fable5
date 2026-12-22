@@ -8,6 +8,7 @@
 //
 // When the AppState shape changes: bump `version` in model.ts and add a step to `migrate`.
 
+import { HELP_SCRIPTS } from '../translit.ts';
 import type { Course, Lang } from '../types.ts';
 import { isDay } from './dates.ts';
 import { MISTAKES_CAP, newAppState, newProfileProgress, REPORTS_CAP } from './engine.ts';
@@ -66,6 +67,7 @@ function normProfile(v: unknown): Profile | null {
     avatar: str(v.avatar, kind === 'kid' ? '🐘' : '🦜'),
     lang: oneOf(v.lang, LANGS, 'en'),
     romanize: bool(v.romanize, kind !== 'kid'),
+    helpScript: oneOf(v.helpScript, HELP_SCRIPTS, 'iast'),
     readsDevanagari: bool(v.readsDevanagari, false),
     course: kind === 'kid' ? 'kids' : oneOf(v.course, COURSES, 'adult'),
     dailyGoalXp: num(v.dailyGoalXp, kind === 'kid' ? 10 : 20, 1),
@@ -99,6 +101,7 @@ function normUnit(v: unknown): UnitProgress | undefined {
   const u: UnitProgress = { levelsDone: Math.floor(num(v.levelsDone, 0, 0)), completed: bool(v.completed, false) };
   if (v.testedOut === true) u.testedOut = true;
   if (v.challengeDone === true) u.challengeDone = true;
+  if (v.storyDone === true) u.storyDone = true;
   return u;
 }
 

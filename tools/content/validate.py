@@ -55,6 +55,8 @@ LEXICON_ALIASES = {"asmad": "mad", "yuzmad": "tvad", "kim": "ka"}
 # Bavantam), and numerals 2-10, whose forms outside their own number are non-words (*dvasya).
 # No distractors are exported for them, so learners never see a non-word.
 NO_DISTRACTORS = {"Bavat", "dvi", "tri", "catur", "paYcan", "zaz", "saptan", "azwan", "navan", "daSan"}
+# Who can speak in a story: the drawings in app/src/components/art/people.ts, and the parrot.
+SPEAKERS = ("ravi", "mira", "lata", "arjuna", "kabira", "shuka")
 PUNCT = "?!.,।॥"
 
 
@@ -253,6 +255,49 @@ class Validator:
                 if item.get("sa"):
                     self.check_sentence(at, item["sa"], item["words"])
 
+        self.check_story(where, unit)
+
+    def check_localized(self, at, value, what):
+        for lang in ("en", "hi"):
+            if not isinstance((value or {}).get(lang), str) or not value[lang]:
+                self.error(at, f"{what}{lang} missing")
+
+    def check_line(self, at, line):
+        """A sentence shown to read (story turn or verse): analysed like an item, with one translation."""
+        self.check_localized(at, line, "")
+        for word in line.get("words") or []:
+            self.check_word(at, word)
+        self.check_sentence(at, line.get("sa") or "", line.get("words") or [])
+
+    def check_story(self, where, unit):
+        story, verse = unit.get("story"), unit.get("verse")
+        if story:
+            self.check_localized(f"{where} story", story.get("title"), "title.")
+            if not story.get("lines"):
+                self.error(f"{where} story", "no lines")
+            for n, line in enumerate(story.get("lines") or [], 1):
+                at = f"{where} story line {n}"
+                if line.get("who") not in SPEAKERS:
+                    self.error(at, f"who must be one of {SPEAKERS}")
+                self.check_line(at, line)
+            for n, q in enumerate(story.get("questions") or [], 1):
+                at = f"{where} story question {n}"
+                self.check_localized(at, q.get("q"), "q.")
+                options = q.get("options") or []
+                for o in options:
+                    self.check_localized(at, o, "option ")
+                for lang in ("en", "hi"):
+                    if len({o.get(lang) for o in options}) != len(options):
+                        self.error(at, f"two options are the same in {lang}")
+                if len(options) < 2 or not isinstance(q.get("answer"), int) or not 0 <= q["answer"] < len(options):
+                    self.error(at, "answer must be the position (from 0) of one of at least 2 options")
+        if verse:
+            at = f"{where} verse"
+            if not story:
+                self.error(at, "a verse needs a story: the app shows it after one")
+            self.check_localized(at, verse.get("source"), "source.")
+            self.check_line(at, verse)
+
     def run(self):
         units, seen = [], set()
         for path in sorted(glob.glob(os.path.join(self.root, "content/courses/*/*.yaml"))):
@@ -283,7 +328,8 @@ class Validator:
     def export(self, units, out):
         """Write the app content pack: units plus IAST, lexicon glosses and distractor forms."""
         for unit in units:
-            for item in unit["items"]:
+            lines = (unit.get("story") or {}).get("lines", []) + ([unit["verse"]] if unit.get("verse") else [])
+            for item in unit["items"] + lines:
                 if item.get("sa"):
                     item["sa_iast"] = transliterate(item["sa"], Scheme.Devanagari, Scheme.Iast)
                 for word in item.get("words") or []:

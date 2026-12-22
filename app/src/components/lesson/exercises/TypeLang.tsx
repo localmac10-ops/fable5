@@ -9,7 +9,7 @@ import { type ExerciseProps, Prompt, s, SanskritLine } from '../kit';
 export function TypeLang({ ex, lang, romanize, kid, t, locked, onAnswer, onSubmit }: ExerciseProps<'type_lang'>) {
   const [text, setText] = useState('');
   return (
-    <View style={{ gap: 14 }}>
+    <View style={{ gap: 24 }}>
       <Prompt>{t.typeLang}</Prompt>
       <SanskritLine item={ex.item} lang={lang} romanize={romanize} kid={kid} t={t} />
       <TextInput

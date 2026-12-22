@@ -11,7 +11,7 @@ import { Avatar, Muted, Page, RowButton, Segmented, Splash, T, TopBar } from '@/
 import { GrownUpGate } from '@/components/kids/ParentGate';
 import { AddAdultFlow, AddChildForm } from '@/components/kids/ProfileForms';
 import { kidsT } from '@/components/kids/strings';
-import { Button, colors, Pill } from '@/components/ui';
+import { Button, colors, Icon, Pill, radius, size } from '@/components/ui';
 import type { Profile, ProfileKind } from '@/lib/progress/model';
 import { useApp, type NewProfile } from '@/lib/progress/store';
 
@@ -46,7 +46,7 @@ function ProfileList() {
     resetTo(homeFor(input));
   };
 
-  const title = adding === 'kid' ? `🧒 ${t.addChild}` : adding ? t.addProfile : t.profilesHeading;
+  const title = adding === 'kid' ? t.addChild : adding ? t.addProfile : t.profilesHeading;
 
   return (
     <Page
@@ -59,7 +59,7 @@ function ProfileList() {
       }>
       {adding === null ? (
         <>
-          <View style={{ gap: 10 }}>
+          <View style={{ gap: 12 }}>
             {state.profiles.map((p) => {
               const active = p.id === state.activeId;
               const kindLabel = p.kind === 'kid' ? t.kindKid : t.kindAdult;
@@ -70,29 +70,29 @@ function ProfileList() {
                   accessibilityLabel={`${p.name}, ${kindLabel}${active ? `, ${t.active}` : ''}`}
                   accessibilityState={{ selected: active }}
                   onPress={() => choose(p)}
-                  style={({ pressed }) => [s.card, active && s.cardActive, pressed && { borderBottomWidth: 2, marginTop: 2 }]}>
-                  <Avatar emoji={p.avatar} size={56} bg={p.kind === 'kid' ? '#FEF3C7' : colors.greenLight} />
+                  style={({ pressed }) => [s.card, active && s.cardActive, pressed && { opacity: 0.7 }]}>
+                  <Avatar emoji={p.avatar} size={56} bg={p.kind === 'kid' ? colors.marigoldLight : colors.primaryLight} />
                   <View style={{ flex: 1, gap: 2 }}>
-                    <T bold style={{ fontSize: 18 }}>{p.name}</T>
-                    <Muted style={{ fontSize: 14 }}>{kindLabel}</Muted>
+                    <T bold style={{ fontSize: size.lg }}>{p.name}</T>
+                    <Muted style={{ fontSize: size.sm }}>{kindLabel}</Muted>
                   </View>
-                  {active ? <Pill label={`✓ ${t.active}`} color={colors.greenDark} bg={colors.greenLight} /> : <T style={{ color: colors.muted, fontSize: 22 }}>›</T>}
+                  {active ? <Pill icon="check" label={t.active} /> : <Icon name="chevron-right" size={20} color={colors.muted} />}
                 </Pressable>
               );
             })}
           </View>
-          <Button label={`＋ ${t.addProfile}`} tone="plain" onPress={() => setAdding('choose')} />
-          {state.profiles.length > 0 ? <RowButton label={t.parentArea} emoji="👪" onPress={() => router.push('/parent')} /> : null}
+          <Button label={t.addProfile} icon="plus" tone="plain" onPress={() => setAdding('choose')} />
+          {state.profiles.length > 0 ? <RowButton label={t.parentArea} icon="users" onPress={() => router.push('/parent')} /> : null}
         </>
       ) : null}
 
       {adding === 'choose' ? (
-        <View style={{ gap: 14 }}>
-          <T bold style={{ fontSize: 18 }}>{t.whoFor}</T>
+        <View style={{ gap: 16 }}>
+          <T bold style={{ fontSize: size.lg }}>{t.whoFor}</T>
           <Segmented
             options={[
-              { value: 'adult', label: `🧑 ${t.forAdult}` },
-              { value: 'kid', label: `🧒 ${t.forKid}` },
+              { value: 'adult', icon: '🧑', label: t.forAdult },
+              { value: 'kid', icon: '🧒', label: t.forKid },
             ]}
             value={kind}
             onChange={setKind}
@@ -113,14 +113,13 @@ const s = StyleSheet.create({
   card: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 14,
+    gap: 16,
     minHeight: 76,
     padding: 12,
-    borderRadius: 16,
+    borderRadius: radius.md,
     borderWidth: 2,
-    borderBottomWidth: 4,
     borderColor: colors.line,
     backgroundColor: colors.bg,
   },
-  cardActive: { borderColor: colors.green },
+  cardActive: { borderColor: colors.primary },
 });
