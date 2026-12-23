@@ -7,8 +7,8 @@ goal:
   en: "Know the śloka: four quarters of eight syllables. Read whole verses."
   hi: "श्लोक को पहचानें: आठ-आठ अक्षरों के चार पाद। पूरे श्लोक पढ़ें।"
 tip:
-  en: "Most Sanskrit stories and much of its wisdom are told in the श्लोक. It has four quarters, called पाद 'foot', and each quarter has eight अक्षर, syllables: thirty-two in all. The sign । marks the half and ॥ the end. A syllable is लघु 'light' if its vowel is short, and गुरु 'heavy' if the vowel is long or two consonants follow. In the second and fourth quarters the sixth syllable is heavy and the fifth and seventh are light, which gives the verse its swing. Say one aloud, slowly, and count."
-  hi: "संस्कृत की अधिकतर कथाएँ और बहुत-सी सूक्तियाँ श्लोक में कही गई हैं। श्लोक के चार पाद होते हैं और हर पाद में आठ अक्षर: कुल बत्तीस। चिह्न । आधे को और ॥ अंत को दिखाता है। ह्रस्व स्वर वाला अक्षर लघु होता है; दीर्घ स्वर हो या आगे दो व्यंजन हों तो अक्षर गुरु होता है। दूसरे और चौथे पाद में छठा अक्षर गुरु, और पाँचवाँ व सातवाँ लघु होता है, इसी से श्लोक की लय बनती है। एक श्लोक धीरे-धीरे बोलें और गिनें।"
+  en: "Most Sanskrit stories and much of its wisdom are told in the श्लोक. It has four quarters, called पाद 'foot', and each quarter has eight अक्षर, syllables: thirty-two in all. The sign । marks the half and ॥ the end. A syllable is लघु 'light' if its vowel is short, and गुरु 'heavy' if the vowel is long, or if ं, ः or two consonants follow. In the second and fourth quarters the sixth syllable is heavy and the fifth and seventh are light, which gives the verse its swing. Say one aloud, slowly, and count."
+  hi: "संस्कृत की अधिकतर कथाएँ और बहुत-सी सूक्तियाँ श्लोक में कही गई हैं। श्लोक के चार पाद होते हैं और हर पाद में आठ अक्षर: कुल बत्तीस। चिह्न । आधे को और ॥ अंत को दिखाता है। ह्रस्व स्वर वाला अक्षर लघु होता है; दीर्घ स्वर हो, या आगे ं, ः या दो व्यंजन हों तो अक्षर गुरु होता है। दूसरे और चौथे पाद में छठा अक्षर गुरु, और पाँचवाँ व सातवाँ लघु होता है, इसी से श्लोक की लय बनती है। एक श्लोक धीरे-धीरे बोलें और गिनें।"
 items:
   - id: adult-u49-001
     type: translate

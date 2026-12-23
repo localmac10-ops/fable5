@@ -1,14 +1,14 @@
 # v1 build status
 
-**Date:** 2026-12-23. Everything up to Section 3 came in with PR #1; Section 4 follows it. The app is feature-complete for v1 (except the items marked not built below). All course content is AI-drafted and engine-checked, and waits for human review.
+**Date:** 2026-12-23. Sections 1 to 3 came in with PR #1, Section 4 with PR #2 and Section 5 with PR #3. The app is feature-complete for v1 (except the items marked not built below). All course content is AI-drafted and engine-checked, and waits for human review.
 
 ## What exists
 
 | Area | State |
 |---|---|
-| Content | **62 units, 1,765 items, about 710 different words**: Akṣara script path 10 units (165 items); Sanskrit for Everyone 40 units in four sections (1,424 items); Kids World 12 units (176 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
+| Content | **72 units, 2,045 items, about 820 different words**: Akṣara script path 10 units (165 items); Sanskrit for Everyone 50 units in five sections (1,704 items); Kids World 12 units (176 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
 | Base lexicon | 50,000 lemmas from the Digital Corpus of Sanskrit plus the Cologne dictionaries; small reviewed supplements for modern words |
-| App | Onboarding, Learn path (levels, test-out, unit challenge, checkpoint), lesson player (11 exercise kinds), FSRS review, Words list, quests and badges, profile stats, settings, Kids World with stickers, parent gate and dashboard, multiple profiles, local persistence. English and Hindi UI. |
+| App | Onboarding, Learn path (levels, test-out, unit challenge, checkpoint), lesson player (13 exercise kinds), FSRS review, Words list, quests and badges, profile stats, settings, Kids World with stickers, parent gate and dashboard, multiple profiles, local persistence. English and Hindi UI. |
 | Quality | Unit tests for engines, answer checking and builders; content validator tests; browser end-to-end runs of every flow (see the PR) |
 
 ## Built by parallel agents
@@ -48,6 +48,10 @@
 
 - **Section 4 of the main course (units 31–40)** follows Section 3; nothing in the older units changed. It covers childhood ("used to", "I was"), middle-voice verbs like यते and लभते, causatives (teach, show, play an instrument), "someone / something / somewhere", "when the sun has set", "if I could, I would", compounds, vowel sandhi inside words, good wishes, and ends with the tale of the tortoise and the two geese. Ten new places are drawn for it, from Santiniketan to Chilika.
 - **Section 4's old lines:** Bhagavad Gītā 2.13, 4.39, 7.3 and 6.5; Nītiśataka (no verse number, because editions differ); Cāṇakya Nīti 3.18; Hitopadeśa 1.1; Ṛgveda 10.191.2 and 7.66.16; Pañcatantra 1.344. As before, the wording was checked against online editions, not printed ones.
+- **Section 5 of the main course (units 41–50): reading real Sanskrit.** Units 41 to 45 teach how neighbouring words join in print; unit 46 rereads the lion and the hare with every word joined; units 47 to 50 cover the old story past (उवाच, जगाम), long compounds, how a śloka is built, and Bhagavad Gītā 2.47 in full, with the tale of the blue jackal. Ten new places are drawn for it, from Sanchi to Kurukshetra.
+- **Two new exercises:** take a joined line apart into its words, and choose how two words are joined. Tapping a joined word shows the words inside it, and "Why?" names the rule.
+- **A joining engine** (`tools/content/sandhi.py`) writes every joined line from the separate words by rule. It is tested against printed lines of the Gītā, Raghuvaṃśa and others. A lesson may use only the joining rules taught by then.
+- **Section 5's old lines:** Manusmṛti 8.15 and 3.56; Pañcatantra 4.1; Bhagavad Gītā 2.23, 2.10 and 2.47; Cāṇakya Nīti 16.17 (the number differs by edition); Hitopadeśa, introduction 6, now in full; Rāmāyaṇa 1.2.15; and परोपकाराय फलन्ति वृक्षाः and काकः कृष्णः पिकः कृष्णः, whose first authors are unknown. The wording was checked against online editions, not printed ones.
 - **The grammar checker now derives causatives** (पाठयति) and किम् + चित् (कश्चित्), and the "Why?" button explains both.
 
 ## Not built (needs a decision, money or volunteers)
@@ -78,7 +82,7 @@ These come from the AI review passes. All items stay `draft` until a human appro
 3. **Genders:** ओदनः/ओदनम्, चायम्/चायः, नारिकेलम्/नारिकेलः.
 4. **Script path:** units 3–7 picture words carry ः/म् before unit 9 teaches the signs; reading drills use bare stems (गज, नगर). Some spellings use anusvāra (संतोष) where सन्तोष is the classical spelling.
 5. **Kids pictures:** brother/sister share the boy/girl pictures; is the river picture clear enough?
-6. **The forty stories:** are the conversations natural Sanskrit, and are the forms of address right (an old man and a student; friends among themselves)? The old lines are shown word by word, before sandhi; is that right for the Ṛgveda line in unit 7?
+6. **The fifty stories:** are the conversations natural Sanskrit, and are the forms of address right (an old man and a student; friends among themselves)? The old lines are shown word by word, before sandhi; is that right for the Ṛgveda line in unit 7?
 7. **Section 2:**
    - modern words: रेलस्थानकम्, चलचित्रम्, कार्यालयः, युतकम्, ऊरुकम्, उपनेत्रम्, कारयानम्, त्रिचक्रिका;
    - usage: मम ज्वरः अस्ति, दूरे + ablative, चिन्तां मा करोतु, लेखितुम् beside लिखितुम्, कथाम् अवदत्;
@@ -92,4 +96,9 @@ These come from the AI review passes. All items stay `draft` until a human appro
    - usage: सेवते without an object, नीडम् for a nest, संस्कृतं भाषामहे, अस्तं गते for "when it has set", विवाहे आगच्छन्ति, जन्मदिनं शुभं भवतु;
    - units 37 and 38 teach a compound with a sentence such as सूर्यस्य उदयः सूर्योदयः. Is that a good first explanation, or should the traditional विग्रह wording be used?
    - is the optative (गच्छेयम्) right for "I would go", or should conditional लृङ् come first?
-10. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो, जयते, निन्द्यात्, विद्वान्, पूज्यते, बलवान्, श्रद्धावान्, यतति, मित्रवत्, महान्. Each needs a reviewer to confirm its derivation.
+10. **Section 5:**
+   - is the order of the joining rules right for beginners: -अः first, then the vanishing visarga, र्/श्/स्, vowels, and consonants last?
+   - the printed style: we write गृहं गच्छति with ं, keep a space after a vanished visarga (सूर्य उदेति), and join तदेव and कूपेऽपतत् without one. Is that what learners will meet most often?
+   - the perfect (लिट्) is taught for reading only. Is that the right limit?
+   - usage: क्रौञ्च as सारस, पादुके ददौ, नीलीपात्रम्, मधुरफलखादकः.
+11. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो, जयते, निन्द्यात्, विद्वान्, पूज्यते, बलवान्, श्रद्धावान्, यतति, मित्रवत्, महान्, ते (dative and genitive), एनम्, मा … अगमः / अवधीः / भूः. Each needs a reviewer to confirm its derivation.

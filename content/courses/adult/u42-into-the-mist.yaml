@@ -520,7 +520,7 @@ story:
     - who: arjuna
       sa: "अहं पर्वतं पश्यामि! सः एव सुन्दरः पर्वतः!"
       joined: "अहं पर्वतं पश्यामि! स एव सुन्दरः पर्वतः!"
-      en: "I see the mountain! That very mountain, beautiful!"
+      en: "I see the mountain! That same beautiful mountain!"
       hi: "मैं पर्वत देखता हूँ! वही सुंदर पर्वत!"
       words:
         - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}

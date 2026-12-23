@@ -25,7 +25,7 @@ items: [...]
 
 | type | required fields |
 |---|---|
-| `translate` | `sa`, `en` (list of accepted answers), `hi` (list), `words`, `word_order` (`free`/`fixed`) |
+| `translate` | `sa`, `en` (list of accepted answers), `hi` (list), `words`, `word_order` (`free`/`fixed`); from Section 5 also `joined` |
 | `picture_choice` | `sa`, `en`, `hi`, `words`, `picture` |
 | `letter` | `letter`, `iast` (checked against the letter), `en`, `hi` (pronunciation hints) |
 | `sound_contrast` | `pair` (two letters), `en`, `hi` |
@@ -68,7 +68,8 @@ Every word in `sa` needs an analysis in `words`, in order. The validator re-deri
 More rules:
 
 - Each stem or root must be in the base lexicon (`data/lexicon/lexicon.tsv`) or a reviewed supplement (`data/lexicon/supplement/*.tsv`). Add modern words to a supplement file.
-- **Spacing and sandhi (Sections 1 to 4):** words are written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
+- **Spacing and sandhi:** in `sa`, words are always written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
+- **Joined text (Section 5):** `joined` is the same line as books print it: `sa: "कः अपि गच्छति।"`, `joined: "कोऽपि गच्छति।"`. The validator joins `sa` by the rules in `tools/content/sandhi.py` and refuses a `joined` that differs. The unit lists the rules it teaches under `joins:`; its sentences and story may use only rules taught by then, and its verse may use any.
 - Every word needs `hint.en` and `hint.hi`: the word-tap meaning in the app, in both instruction languages.
 - The export adds `distractors` to each word: other forms of the same stem/root from the grammar engine, used for "pick the right ending" exercises.
 

@@ -56,7 +56,7 @@ items:
     type: translate
     sa: "कर्मणि एव तव अधिकारः।"
     joined: "कर्मण्येव तवाधिकारः।"
-    en: ["Your right is only in the work alone.", "Your right is only in the work only.", "Your right is only in work alone.", "Your right is only in work only.", "Your right is only in action alone.", "Your right is only in action only.", "Your right is in the work alone.", "Your right is in the work only.", "Your right is in work alone.", "Your right is in work only.", "Your right is in action alone.", "Your right is in action only.", "Your right is only in the work.", "Your right is only in work.", "Your right is only in action.", "You have a right only to the work.", "You have a right only to work.", "You have a right only to action."]
+    en: ["Your right is only in the work.", "Your right is only in work.", "Your right is only in action.", "Your right is in the work alone.", "Your right is in the work only.", "Your right is in work alone.", "Your right is in work only.", "Your right is in action alone.", "Your right is in action only.", "You have a right only to the work.", "You have a right only to work.", "You have a right only to action.", "Your right is only to the work.", "Your right is only to work.", "Your right is only to action."]
     hi: ["कर्म में ही तुम्हारा अधिकार है।", "कर्म पर ही तुम्हारा अधिकार है।", "काम में ही तुम्हारा अधिकार है।", "काम पर ही तुम्हारा अधिकार है।", "तुम्हारा अधिकार कर्म में ही है।", "तुम्हारा अधिकार काम में ही है।"]
     word_order: free
     words:
@@ -121,7 +121,7 @@ items:
     type: translate
     sa: "यः कर्म करोति, सः एव वीरः।"
     joined: "यः कर्म करोति, स एव वीरः।"
-    en: ["He who does the work alone is a hero.", "He who does the work is the hero.", "He who works alone is a hero.", "He who works is the hero.", "He who acts alone is a hero.", "He who acts is the hero.", "One who does the work alone is a hero.", "One who does the work is the hero.", "One who works alone is a hero.", "One who works is the hero.", "One who acts alone is a hero.", "One who acts is the hero.", "Whoever does the work alone is a hero.", "Whoever does the work is the hero.", "Whoever works alone is a hero.", "Whoever works is the hero.", "Whoever acts alone is a hero.", "Whoever acts is the hero."]
+    en: ["He who does the work is the true hero.", "He who does the work is the hero.", "He who works is the true hero.", "He who works is the hero.", "He who acts is the true hero.", "He who acts is the hero.", "One who does the work is the true hero.", "One who does the work is the hero.", "One who works is the true hero.", "One who works is the hero.", "One who acts is the true hero.", "One who acts is the hero.", "Whoever does the work is the true hero.", "Whoever does the work is the hero.", "Whoever works is the true hero.", "Whoever works is the hero.", "Whoever acts is the true hero.", "Whoever acts is the hero.", "Only he who does the work is a hero.", "Only he who works is a hero.", "Only he who acts is a hero.", "Only one who does the work is a hero.", "Only one who works is a hero.", "Only one who acts is a hero."]
     hi: ["जो कर्म करता है, वही वीर है।", "जो काम करता है, वही वीर है।"]
     word_order: free
     words:
@@ -504,7 +504,7 @@ story:
     - q: {en: "How did the jackal turn blue?", hi: "सियार नीला कैसे हुआ?"}
       options: [{en: "He ate a fruit", hi: "उसने फल खाया"}, {en: "He fell into indigo dye", hi: "वह नील में गिर गया"}, {en: "It was cold", hi: "ठंड थी"}]
       answer: 1
-    - q: {en: "Why did the animals find out?", hi: "पशुओं को कैसे पता चला?"}
+    - q: {en: "How did the animals find out?", hi: "पशुओं को कैसे पता चला?"}
       options: [{en: "Rain washed him", hi: "वर्षा से रंग धुल गया"}, {en: "A dog told them", hi: "कुत्ते ने बताया"}, {en: "He howled like a jackal", hi: "वह सियार की तरह चिल्लाया"}]
       answer: 2
     - q: {en: "What is the tale about?", hi: "कथा किस बारे में है?"}

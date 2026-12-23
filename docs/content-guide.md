@@ -100,6 +100,23 @@ Follows Section 1 on the path. Its checkpoint and Section 1's are both optional.
 | 39 | u39-good-wishes | Udaipur | wishes with the imperative: अस्तु, सन्तु, भव, जीव; weddings and festivals |
 | 40 | u40-tortoise-and-geese | Chilika | dual past: अवदताम्, अनयताम्; a whole Pañcatantra tale |
 
+### Sanskrit for Everyone: course `adult`, section 5 (≈ A2, reading)
+
+20–35 items, a story and a verse per unit. Every line has `joined` text (see [content/README.md](../content/README.md)).
+
+| Unit | File | Place | Grammar and theme |
+|---|---|---|---|
+| 41 | u41-words-join-hands | Sanchi | -अः → -ओ and ऽ; final म् + vowel |
+| 42 | u42-into-the-mist | Gangtok | the visarga that vanishes: सूर्य उदेति, मेघा गच्छन्ति, स गच्छति |
+| 43 | u43-the-weavers-thread | Kanchipuram | visarga → र्, श्, स्: रविर्गच्छति, रामश्च, नमस्ते |
+| 44 | u44-where-rivers-meet | Prayagraj | vowels: नास्ति, नेच्छामि, अत्रैव, इत्यस्ति, जलेऽस्ति |
+| 45 | u45-leaves-of-palm | Pune | final consonants: तदेव, तन्न, तच्च, गायन्नागच्छति, वृक्षांश्च |
+| 46 | u46-the-lion-again | Gir | no new rule: the lion and the hare, all joined |
+| 47 | u47-long-long-ago | Chitrakoot | the old story past (लिट्), for reading: उवाच, जगाम, ददर्श |
+| 48 | u48-long-words | Rameswaram | long compounds, read from the end; compounds that describe someone (नीलकण्ठः) |
+| 49 | u49-how-a-verse-walks | Bithoor | the śloka: four quarters of eight syllables, light and heavy |
+| 50 | u50-your-right-is-the-work | Kurukshetra | Bhagavad Gītā 2.47 in full; the blue jackal |
+
 ### Kids World: course `kids`, section 1
 
 Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app shows the same picture from one set on every device, so a new emoji must also be added with `app/scripts/build-art.mjs`), plus 3–5 short `translate` sentences (एषः/एषा …) per unit. 10–16 items per unit. Words in nominative singular unless the unit is about numbers.

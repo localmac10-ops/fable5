@@ -24,7 +24,7 @@ One codebase (`app/`, Expo) makes the web app and the Android app. No iOS releas
 | Script | Sanskrit in Devanagari. Reading help in the learner's own script. |
 | Design | The maintainer has left style choices to the builder: pick one good way and go on. |
 | Voice | No audio yet. A computer voice may be added only after a Sanskrit speaker has approved it. |
-| Order of work | Section 5, then reading shelves, then Kids World, then Punjabi, Telugu, Bengali and Marathi. |
+| Order of work | Section 5 (built), then reading shelves, then Kids World, then Punjabi, Telugu, Bengali and Marathi. |
 
 ## Rules that must not be broken
 
@@ -66,7 +66,10 @@ Counts and what is unchecked: `docs/v1-status.md`.
 ## Old lines already used
 
 Do not repeat one as a unit's closing verse.
-Taittirīya 1.11.1, 1.11.2, 3.7 · Chāndogya 6.8.7 · Muṇḍaka 3.1.6 · Bṛhadāraṇyaka 1.3.28 · Kaṭha 1.3.14 ·
+Section 5: Manusmṛti 3.56, 8.15 · Gītā 2.10, 2.23, 2.47 · Rāmāyaṇa 1.2.15 · Pañcatantra 4.1 ·
+Cāṇakya Nīti 16.17 · परोपकाराय फलन्ति वृक्षाः · काकः कृष्णः पिकः कृष्णः (in a story).
+
+Earlier: Taittirīya 1.11.1, 1.11.2, 3.7 · Chāndogya 6.8.7 · Muṇḍaka 3.1.6 · Bṛhadāraṇyaka 1.3.28 · Kaṭha 1.3.14 ·
 Ṛgveda 1.164.46, 7.66.16, 10.191.2 · Atharvaveda 3.24.5, 12.1.12 · Gītā 2.13, 2.38, 2.50, 3.14, 4.1,
 4.39, 5.8, 6.5, 7.3, 18.73 · Mahābhārata 6.2.14, opening of Nala · Kirātārjunīya 1.4 ·
 Kumārasambhava 1.1, 5.33 · Hitopadeśa intro 6, book 1 (two), 1.1 · Pañcatantra 1.344, विद्वान् सर्वत्र ·
@@ -87,6 +90,8 @@ npm run build:preview                              # one-file web preview in dis
 npm run build:art                                  # after changing pictures
 ```
 
+- Do not repeat a word inside one sentence: the word tiles need different words. A sentence takes at
+  most 24 answers per language.
 - The YAML files are the lessons. Drafts for `author.py` are only a quick way to write new units;
   correct an existing unit in its YAML.
 - Always commit the new `pack.json` with a lesson change; the checks on GitHub compare them.
