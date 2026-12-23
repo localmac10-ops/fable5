@@ -1,0 +1,63 @@
+# Correct forms used in adult units 41 to 50 that the validator cannot derive. Each needs the
+# derivation and a reviewer before any item using it can be approved.
+
+te_dative:
+  form: ते
+  analysis: yuzmad "you", dative, singular, short form
+  rule: >-
+    8.1.22 temayāv ekavacanasya puts te for तुभ्यम् (and for तव) when the word follows another word
+    in the sentence: नमः ते, joined नमस्ते.
+  reason: The validator derives the full form तुभ्यम् only.
+  status: draft
+  reviewers: []
+
+te_genitive:
+  form: ते
+  analysis: yuzmad "you", genitive, singular, short form
+  rule: >-
+    8.1.22 temayāv ekavacanasya puts te for तव when the word follows another word in the sentence:
+    अधिकारः ते, joined अधिकारस्ते.
+  reason: The validator derives the full form तव only.
+  status: draft
+  reviewers: []
+
+agamah:
+  form: अगमः
+  analysis: gam (01.1137), luṅ, kartari, 2nd person, singular
+  rule: >-
+    3.1.55 puṣādidyutādyḷditaḥ parasmaipadeṣu gives aṅ for cli after gam; 6.4.71 adds the augment a;
+    s becomes visarga: अगमः. After mā the augment is normally dropped (6.4.74 na māṅyoge); the text
+    of Rāmāyaṇa 1.2.15 keeps it, which commentators explain as an old usage.
+  reason: The validator does not cover luṅ.
+  status: draft
+  reviewers: []
+
+avadhih:
+  form: अवधीः
+  analysis: han (02.0002), luṅ, kartari, 2nd person, singular
+  rule: >-
+    2.4.43 luṅi ca replaces han with vadha in luṅ; with sic, iṭ and īṭ (7.3.96, 8.2.28) and the
+    augment a (6.4.71) this gives अवधीः.
+  reason: The validator does not cover luṅ.
+  status: draft
+  reviewers: []
+
+bhuh:
+  form: भूः
+  analysis: BU (01.0001), luṅ, kartari, 2nd person, singular, after mā
+  rule: >-
+    3.3.175 māṅi luṅ gives luṅ with mā in a prohibition; 2.4.77 gātisthāghupābhūbhyaḥ drops sic;
+    6.4.74 na māṅyoge drops the augment a: मा भूः, "do not be".
+  reason: The validator does not cover luṅ.
+  status: draft
+  reviewers: []
+
+enam:
+  form: एनम्
+  analysis: idam or etad "this", masculine, accusative, singular, when mentioned again
+  rule: >-
+    2.4.34 dvitīyāṭaussvenaḥ replaces idam and etad with ena in the accusative when the same thing
+    is mentioned again (anvādeśa): ena + am, with 6.1.107 ami pūrvaḥ, gives एनम्.
+  reason: The validator derives only the form of the first mention, इमम् or एतम्.
+  status: draft
+  reviewers: []

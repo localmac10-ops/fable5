@@ -1,0 +1,530 @@
+unit: adult-u47
+course: adult
+section: 5
+order: 7
+title: {en: "Thus it was told", hi: "कथा ऐसे कही गई"}
+goal:
+  en: "Read the past tense of the old stories: उवाच, बभूव, जगाम."
+  hi: "पुरानी कथाओं का भूतकाल पढ़ें: उवाच, बभूव, जगाम।"
+tip:
+  en: "The epics tell of things long ago with a special past tense. Its sign is that the start of the root is said twice: गम् gives ज-गाम 'went', दृश् gives द-दर्श 'saw', कृ gives च-कार 'made, did', भू gives ब-भूव 'was, became', दा gives द-दौ 'gave'. वच् 'speak' gives उवाच 'said'. The meaning is the same as अगच्छत्, अपश्यत् and अवदत्. You only need to recognise these; for speaking, the past you know is enough."
+  hi: "महाकाव्यों में बहुत पुरानी बातें एक विशेष भूतकाल में कही जाती हैं। इसकी पहचान यह है कि धातु का आरंभ दो बार बोला जाता है: गम् से ज-गाम 'गया', दृश् से द-दर्श 'देखा', कृ से च-कार 'किया', भू से ब-भूव 'हुआ', दा से द-दौ 'दिया'। वच् 'बोलना' से उवाच 'बोला'। अर्थ वही है जो अगच्छत्, अपश्यत् और अवदत् का है। इन्हें बस पहचानना है; बोलने के लिए आपका सीखा हुआ भूतकाल काफ़ी है।"
+items:
+  - id: adult-u47-001
+    type: picture_choice
+    picture: "👡"
+    sa: "पादुके"
+    en: ["two sandals", "the sandals", "the two sandals", "sandals"]
+    hi: ["पादुकाएँ", "दो पादुकाएँ", "खड़ाऊँ"]
+    words:
+      - {w: पादुके, stem: pAdukA, g: f, case: 1, num: 2, hint: {en: "two sandals", hi: "दो पादुकाएँ, खड़ाऊँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-002
+    type: translate
+    sa: "सिंहासनम्"
+    en: ["a throne", "the throne", "throne"]
+    hi: ["सिंहासन"]
+    word_order: free
+    words:
+      - {w: सिंहासनम्, stem: siMhAsana, g: n, case: 1, num: 1, hint: {en: "throne", hi: "सिंहासन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-003
+    type: translate
+    sa: "सेना"
+    en: ["an army", "the army", "army"]
+    hi: ["सेना", "फ़ौज"]
+    word_order: free
+    words:
+      - {w: सेना, stem: senA, g: f, case: 1, num: 1, hint: {en: "army", hi: "सेना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-004
+    type: translate
+    sa: "रामः उवाच।"
+    joined: "राम उवाच।"
+    en: ["Rama said.", "Rama spoke.", "Ram said.", "Ram spoke."]
+    hi: ["राम बोले।", "राम बोला।", "राम ने कहा।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke (long ago)", hi: "बोला, कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-005
+    type: translate
+    sa: "सीता वनं जगाम।"
+    joined: "सीता वनं जगाम।"
+    en: ["Sita went to the forest."]
+    hi: ["सीता वन गई।", "सीता वन गईं।", "सीता वन को गई।", "सीता जंगल गई।", "सीता जंगल गईं।", "सीता जंगल को गई।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: वनम्, stem: vana, g: n, case: 2, num: 1, hint: {en: "(to) the forest (goal)", hi: "वन (की ओर)"}}
+      - {w: जगाम, dhatu: "01.1137", lakara: lit, person: 3, num: 1, hint: {en: "went (long ago)", hi: "गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-006
+    type: translate
+    sa: "भरतः रामं ददर्श।"
+    joined: "भरतो रामं ददर्श।"
+    en: ["Bharata saw Rama.", "Bharata saw Ram."]
+    hi: ["भरत ने राम को देखा।"]
+    word_order: free
+    words:
+      - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+      - {w: रामम्, stem: rAma, g: m, case: 2, num: 1, hint: {en: "Rāma (object)", hi: "राम को (कर्म)"}}
+      - {w: ददर्श, dhatu: "01.1143", lakara: lit, person: 3, num: 1, hint: {en: "saw (long ago)", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-007
+    type: translate
+    sa: "पुरा एकः नृपः बभूव।"
+    joined: "पुरैको नृपो बभूव।"
+    en: ["Long ago there was a king.", "Long ago there was one king.", "Once there was a king.", "Once there was one king.", "There was a king long ago.", "There was one king long ago."]
+    hi: ["पहले एक राजा था।", "पहले एक राजा हुआ।", "पहले एक राजा थे।", "बहुत पहले एक राजा था।", "बहुत पहले एक राजा हुआ।", "बहुत पहले एक राजा थे।", "प्राचीन काल में एक राजा था।", "प्राचीन काल में एक राजा हुआ।", "प्राचीन काल में एक राजा थे।"]
+    word_order: free
+    words:
+      - {w: पुरा, ind: true, hint: {en: "long ago", hi: "बहुत पहले"}}
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: बभूव, dhatu: "01.0001", lakara: lit, person: 3, num: 1, hint: {en: "was, became (long ago)", hi: "हुआ, था"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-008
+    type: translate
+    sa: "सः एवम् उवाच।"
+    joined: "स एवमुवाच।"
+    en: ["He spoke thus.", "Thus he spoke.", "He said so.", "So he said.", "He said thus.", "So he spoke."]
+    hi: ["उसने ऐसा कहा।", "उसने इस प्रकार कहा।", "उसने ऐसे कहा।", "वह ऐसा बोला।", "वह इस प्रकार बोला।", "वह ऐसे बोला।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: एवम्, ind: true, hint: {en: "thus, so", hi: "ऐसा, इस प्रकार"}}
+      - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke (long ago)", hi: "बोला, कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-009
+    type: translate
+    sa: "मुनिः आह।"
+    joined: "मुनिराह।"
+    en: ["The sage says.", "The sage said."]
+    hi: ["मुनि कहते हैं।", "मुनि कहता है।", "मुनि बोले।", "मुनि ने कहा।"]
+    word_order: free
+    words:
+      - {w: मुनिः, stem: muni, g: m, case: 1, num: 1, hint: {en: "sage", hi: "मुनि"}}
+      - {w: आह, dhatu: "02.0039", lakara: lat, person: 3, num: 1, hint: {en: "says; said", hi: "कहता है; कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-010
+    type: translate
+    sa: "रामः प्रतिज्ञां चकार।"
+    joined: "रामः प्रतिज्ञां चकार।"
+    en: ["Rama made a promise.", "Rama made a vow.", "Ram made a promise.", "Ram made a vow."]
+    hi: ["राम ने प्रतिज्ञा की।", "राम ने प्रतिज्ञा दिया।", "राम ने वचन की।", "राम ने वचन दिया।", "राम ने एक प्रतिज्ञा की।", "राम ने एक प्रतिज्ञा दिया।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: प्रतिज्ञाम्, stem: pratijYA, g: f, case: 2, num: 1, hint: {en: "promise (object)", hi: "प्रतिज्ञा, वचन (कर्म)"}}
+      - {w: चकार, dhatu: "08.0010", lakara: lit, person: 3, num: 1, hint: {en: "made, did (long ago)", hi: "किया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-011
+    type: translate
+    sa: "रामः चतुर्दश वर्षाणि वने अवसत्।"
+    joined: "रामश्चतुर्दश वर्षाणि वनेऽवसत्।"
+    en: ["Rama lived in the forest for fourteen years.", "Rama lived in the forest for 14 years.", "Ram lived in the forest for fourteen years.", "Ram lived in the forest for 14 years.", "For fourteen years Rama lived in the forest.", "For fourteen years Ram lived in the forest.", "For 14 years Rama lived in the forest.", "For 14 years Ram lived in the forest."]
+    hi: ["राम चौदह वर्ष वन में रहे।", "राम चौदह वर्ष वन में रहा।", "राम चौदह वर्ष जंगल में रहे।", "राम चौदह वर्ष जंगल में रहा।", "राम चौदह साल वन में रहे।", "राम चौदह साल वन में रहा।", "राम चौदह साल जंगल में रहे।", "राम चौदह साल जंगल में रहा।", "राम 14 वर्ष वन में रहे।", "राम 14 वर्ष वन में रहा।", "राम 14 वर्ष जंगल में रहे।", "राम 14 वर्ष जंगल में रहा।", "राम 14 साल वन में रहे।", "राम 14 साल वन में रहा।", "राम 14 साल जंगल में रहे।", "राम 14 साल जंगल में रहा।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: चतुर्दश, stem: caturdaSan, g: n, case: 2, num: 3, hint: {en: "fourteen", hi: "चौदह"}}
+      - {w: वर्षाणि, stem: varza, g: n, case: 2, num: 3, hint: {en: "years (for years)", hi: "वर्ष (अनेक)"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: अवसत्, dhatu: "01.1160", lakara: lan, person: 3, num: 1, hint: {en: "lived", hi: "रहता था"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-012
+    type: translate
+    sa: "भरतः भ्रातरं प्रति जगाम।"
+    joined: "भरतो भ्रातरं प्रति जगाम।"
+    en: ["Bharata went to his brother.", "Bharata went to the brother.", "Bharata went towards his brother.", "Bharata went towards the brother."]
+    hi: ["भरत भाई की ओर गए।", "भरत भाई की ओर गया।", "भरत भाई के पास गए।", "भरत भाई के पास गया।", "भरत अपने भाई की ओर गए।", "भरत अपने भाई की ओर गया।", "भरत अपने भाई के पास गए।", "भरत अपने भाई के पास गया।"]
+    word_order: free
+    words:
+      - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+      - {w: भ्रातरम्, stem: BrAtf, g: m, case: 2, num: 1, hint: {en: "brother (object)", hi: "भाई को"}}
+      - {w: प्रति, ind: true, hint: {en: "towards", hi: "की ओर"}}
+      - {w: जगाम, dhatu: "01.1137", lakara: lit, person: 3, num: 1, hint: {en: "went (long ago)", hi: "गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-013
+    type: translate
+    sa: "राज्यं तव अस्ति।"
+    joined: "राज्यं तवास्ति।"
+    en: ["The kingdom is yours.", "It is your kingdom.", "It's your kingdom."]
+    hi: ["राज्य तुम्हारा है।", "राज्य आपका है।"]
+    word_order: free
+    words:
+      - {w: राज्यम्, stem: rAjya, g: n, case: 1, num: 1, hint: {en: "kingdom", hi: "राज्य"}}
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-014
+    type: translate
+    sa: "त्वम् एव नृपः भव।"
+    joined: "त्वमेव नृपो भव।"
+    en: ["You yourself be king.", "You alone be king.", "Be king yourself.", "You yourself be the king.", "You alone be the king."]
+    hi: ["तुम ही राजा बनो।", "तुम ही राजा हो।", "तुम्हीं राजा बनो।", "तुम्हीं राजा हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-015
+    type: translate
+    sa: "अहं राज्यं न इच्छामि।"
+    joined: "अहं राज्यं नेच्छामि।"
+    en: ["I do not want the kingdom.", "I do not want a kingdom.", "I don't want the kingdom.", "I don't want a kingdom."]
+    hi: ["मैं राज्य नहीं चाहता।", "मैं राज्य नहीं चाहती।", "मैं राज्य नहीं चाहता हूँ।", "मैं राज्य नहीं चाहिए।", "मुझे राज्य नहीं चाहता हूँ।", "मुझे राज्य नहीं चाहिए।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: राज्यम्, stem: rAjya, g: n, case: 2, num: 1, hint: {en: "kingdom (object)", hi: "राज्य को"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-016
+    type: translate
+    sa: "रामः न इति उवाच।"
+    joined: "रामो नेत्युवाच।"
+    en: ["Rama said, no.", "Rama said no.", "Ram said, no.", "Ram said no.", "No, said Rama.", "No, said Ram.", "No said Rama.", "No said Ram."]
+    hi: ["राम ने कहा नहीं।", "राम ने कहा, नहीं।", "राम ने ना कहा।", "राम बोले, नहीं।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+      - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke (long ago)", hi: "बोला, कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-017
+    type: translate
+    sa: "भरतः दुःखितः बभूव।"
+    joined: "भरतो दुःखितो बभूव।"
+    en: ["Bharata was sad.", "Bharata was unhappy.", "Bharata became sad.", "Bharata became unhappy."]
+    hi: ["भरत दुखी हुए।", "भरत दुखी हुआ।", "भरत दुखी हो गए।", "भरत दुःखी हुए।", "भरत दुःखी हुआ।", "भरत दुःखी हो गए।"]
+    word_order: free
+    words:
+      - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+      - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad", hi: "दुखी"}}
+      - {w: बभूव, dhatu: "01.0001", lakara: lit, person: 3, num: 1, hint: {en: "was, became (long ago)", hi: "हुआ, था"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-018
+    type: translate
+    sa: "रामः भरताय पादुके ददौ।"
+    joined: "रामो भरताय पादुके ददौ।"
+    en: ["Rama gave the sandals to Bharata.", "Rama gave his sandals to Bharata.", "Rama gave two sandals to Bharata.", "Ram gave the sandals to Bharata.", "Ram gave his sandals to Bharata.", "Ram gave two sandals to Bharata.", "Rama gave Bharata the sandals.", "Rama gave Bharata his sandals.", "Rama gave Bharata two sandals.", "Ram gave Bharata the sandals.", "Ram gave Bharata his sandals.", "Ram gave Bharata two sandals."]
+    hi: ["राम ने भरत को पादुकाएँ दीं।", "राम ने भरत को पादुकाएँ दी।", "राम ने भरत को अपनी पादुकाएँ दीं।", "राम ने भरत को अपनी पादुकाएँ दी।", "राम ने भरत को दो पादुकाएँ दीं।", "राम ने भरत को दो पादुकाएँ दी।", "राम ने भरत को खड़ाऊँ दीं।", "राम ने भरत को खड़ाऊँ दी।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: भरताय, stem: Barata, g: m, case: 4, num: 1, hint: {en: "to Bharata", hi: "भरत को"}}
+      - {w: पादुके, stem: pAdukA, g: f, case: 2, num: 2, hint: {en: "two sandals (object)", hi: "दो पादुकाओं को"}}
+      - {w: ददौ, dhatu: "03.0010", lakara: lit, person: 3, num: 1, hint: {en: "gave (long ago)", hi: "दिया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-019
+    type: translate
+    sa: "भरतः पादुके सिंहासने अस्थापयत्।"
+    joined: "भरतः पादुके सिंहासनेऽस्थापयत्।"
+    en: ["Bharata placed the sandals on the throne.", "Bharata put the sandals on the throne.", "Bharata set the sandals on the throne."]
+    hi: ["भरत ने पादुकाएँ सिंहासन पर रखीं।", "भरत ने पादुकाएँ सिंहासन पर रखी।", "भरत ने पादुकाएँ सिंहासन पर स्थापित कीं।", "भरत ने खड़ाऊँ सिंहासन पर रखीं।", "भरत ने खड़ाऊँ सिंहासन पर रखी।", "भरत ने खड़ाऊँ सिंहासन पर स्थापित कीं।", "भरत ने पादुकाओं को सिंहासन पर रखा।"]
+    word_order: free
+    words:
+      - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+      - {w: पादुके, stem: pAdukA, g: f, case: 2, num: 2, hint: {en: "two sandals (object)", hi: "दो पादुकाओं को"}}
+      - {w: सिंहासने, stem: siMhAsana, g: n, case: 7, num: 1, hint: {en: "on the throne", hi: "सिंहासन पर"}}
+      - {w: अस्थापयत्, dhatu: "01.1077", causative: true, lakara: lan, person: 3, num: 1, hint: {en: "placed, set", hi: "रखा, स्थापित किया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-020
+    type: translate
+    sa: "शिष्याः गुरुम् ऊचुः।"
+    joined: "शिष्या गुरुमूचुः।"
+    en: ["The students said to the teacher.", "The students said to the guru.", "The pupils said to the teacher.", "The pupils said to the guru.", "The disciples said to the teacher.", "The disciples said to the guru.", "The students spoke to the teacher.", "The students spoke to the guru.", "The pupils spoke to the teacher.", "The pupils spoke to the guru.", "The disciples spoke to the teacher.", "The disciples spoke to the guru."]
+    hi: ["शिष्यों ने गुरु से कहा।", "शिष्यों ने गुरु को कहा।", "छात्रों ने गुरु से कहा।", "छात्रों ने गुरु को कहा।", "शिष्य गुरु से बोले।", "छात्र गुरु से बोले।"]
+    word_order: free
+    words:
+      - {w: शिष्याः, stem: Sizya, g: m, case: 1, num: 3, hint: {en: "pupils", hi: "शिष्य (बहुत)"}}
+      - {w: गुरुम्, stem: guru, g: m, case: 2, num: 1, hint: {en: "teacher, guru (object)", hi: "गुरु (कर्म)"}}
+      - {w: ऊचुः, dhatu: "02.0058", lakara: lit, person: 3, num: 3, hint: {en: "said (they, long ago)", hi: "बोले, कहा (उन्होंने)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-021
+    type: translate
+    sa: "ते वनं जग्मुः।"
+    joined: "ते वनं जग्मुः।"
+    en: ["They went to the forest."]
+    hi: ["वे वन गए।", "वे वन को गए।", "वे जंगल गए।", "वे जंगल को गए।"]
+    word_order: free
+    words:
+      - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+      - {w: वनम्, stem: vana, g: n, case: 2, num: 1, hint: {en: "(to) the forest (goal)", hi: "वन (की ओर)"}}
+      - {w: जग्मुः, dhatu: "01.1137", lakara: lit, person: 3, num: 3, hint: {en: "went (they, long ago)", hi: "गए (वे)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-022
+    type: translate
+    sa: "किं बभूव?"
+    joined: "किं बभूव?"
+    en: ["What happened?", "What was it?"]
+    hi: ["क्या हुआ?", "क्या हुआ था?"]
+    word_order: free
+    words:
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: बभूव, dhatu: "01.0001", lakara: lit, person: 3, num: 1, hint: {en: "was, became (long ago)", hi: "हुआ, था"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-023
+    type: translate
+    sa: "अर्जुनः कृष्णम् उवाच।"
+    joined: "अर्जुनः कृष्णमुवाच।"
+    en: ["Arjuna said to Krishna.", "Arjuna spoke to Krishna."]
+    hi: ["अर्जुन ने कृष्ण से कहा।", "अर्जुन ने कृष्ण को कहा।", "अर्जुन कृष्ण से बोले।"]
+    word_order: free
+    words:
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: कृष्णम्, stem: kfzRa, g: n, case: 1, num: 1, hint: {en: "black", hi: "काला"}}
+      - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke (long ago)", hi: "बोला, कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-024
+    type: translate
+    sa: "सेनयोः मध्ये रथः आसीत्।"
+    joined: "सेनयोर्मध्ये रथ आसीत्।"
+    en: ["The chariot was between the two armies.", "The chariot was in the middle of the two armies.", "A chariot was between the two armies.", "A chariot was in the middle of the two armies.", "There was a chariot between the two armies."]
+    hi: ["दो सेनाओं के बीच रथ था।", "दो सेनाओं के बीच में रथ था।", "दोनों सेनाओं के बीच रथ था।", "दोनों सेनाओं के बीच में रथ था।"]
+    word_order: free
+    words:
+      - {w: सेनयोः, stem: senA, g: f, case: 6, num: 2, hint: {en: "of the two armies", hi: "दो सेनाओं के"}}
+      - {w: मध्ये, stem: maDya, g: n, case: 7, num: 1, hint: {en: "in the middle", hi: "बीच में"}}
+      - {w: रथः, stem: raTa, g: m, case: 1, num: 1, hint: {en: "chariot", hi: "रथ"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u47-025
+    type: translate
+    sa: "सिंहः कूपं जगाम।"
+    joined: "सिंहः कूपं जगाम।"
+    en: ["The lion went to the well."]
+    hi: ["सिंह कुएँ के पास गया।", "सिंह कुएँ के पास गए।", "सिंह कुएँ पर गया।", "सिंह कुएँ पर गए।", "शेर कुएँ के पास गया।", "शेर कुएँ के पास गए।", "शेर कुएँ पर गया।", "शेर कुएँ पर गए।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: कूपम्, stem: kUpa, g: m, case: 2, num: 1, hint: {en: "(to) the well (goal)", hi: "कुएँ (की ओर)"}}
+      - {w: जगाम, dhatu: "01.1137", lakara: lit, person: 3, num: 1, hint: {en: "went (long ago)", hi: "गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The sandals on the throne", hi: "सिंहासन पर पादुकाएँ"}
+  lines:
+    - who: ravi
+      sa: "रामः सीतया सह वनं जगाम। चतुर्दश वर्षाणि तत्र अवसत्।"
+      joined: "रामः सीतया सह वनं जगाम। चतुर्दश वर्षाणि तत्रावसत्।"
+      en: "Rama went to the forest with Sita. He lived there for fourteen years."
+      hi: "राम सीता के साथ वन गए। वे चौदह वर्ष वहाँ रहे।"
+      words:
+        - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+        - {w: सीतया, stem: sItA, g: f, case: 3, num: 1, hint: {en: "Sītā (instrumental, with सह)", hi: "सीता (तृतीया)"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: वनम्, stem: vana, g: n, case: 2, num: 1, hint: {en: "(to) the forest (goal)", hi: "वन (की ओर)"}}
+        - {w: जगाम, dhatu: "01.1137", lakara: lit, person: 3, num: 1, hint: {en: "went (long ago)", hi: "गया"}}
+        - {w: चतुर्दश, stem: caturdaSan, g: n, case: 2, num: 3, hint: {en: "fourteen", hi: "चौदह"}}
+        - {w: वर्षाणि, stem: varza, g: n, case: 2, num: 3, hint: {en: "years (for years)", hi: "वर्ष (अनेक)"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: अवसत्, dhatu: "01.1160", lakara: lan, person: 3, num: 1, hint: {en: "lived", hi: "रहता था"}}
+    - who: mira
+      sa: "भरतः भ्रातरं प्रति जगाम। सः रामं ददर्श।"
+      joined: "भरतो भ्रातरं प्रति जगाम। स रामं ददर्श।"
+      en: "Bharata went to his brother. He saw Rama."
+      hi: "भरत भाई के पास गए। उन्होंने राम को देखा।"
+      words:
+        - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+        - {w: भ्रातरम्, stem: BrAtf, g: m, case: 2, num: 1, hint: {en: "brother (object)", hi: "भाई को"}}
+        - {w: प्रति, ind: true, hint: {en: "towards", hi: "की ओर"}}
+        - {w: जगाम, dhatu: "01.1137", lakara: lit, person: 3, num: 1, hint: {en: "went (long ago)", hi: "गया"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: रामम्, stem: rAma, g: m, case: 2, num: 1, hint: {en: "Rāma (object)", hi: "राम को (कर्म)"}}
+        - {w: ददर्श, dhatu: "01.1143", lakara: lit, person: 3, num: 1, hint: {en: "saw (long ago)", hi: "देखा"}}
+    - who: ravi
+      sa: "भरतः उवाच। राज्यं तव अस्ति। त्वम् एव नृपः भव।"
+      joined: "भरत उवाच। राज्यं तवास्ति। त्वमेव नृपो भव।"
+      en: "Bharata said, “The kingdom is yours. You be king.”"
+      hi: "भरत बोले, “राज्य आपका है। आप ही राजा बनें।”"
+      words:
+        - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+        - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke (long ago)", hi: "बोला, कहा"}}
+        - {w: राज्यम्, stem: rAjya, g: n, case: 1, num: 1, hint: {en: "kingdom", hi: "राज्य"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+    - who: mira
+      sa: "रामः उवाच। न, अहं राज्यं न इच्छामि। पिता प्रतिज्ञां चकार।"
+      joined: "राम उवाच। न, अहं राज्यं नेच्छामि। पिता प्रतिज्ञां चकार।"
+      en: "Rama said, “No, I do not want the kingdom. Father made a promise.”"
+      hi: "राम बोले, “नहीं, मैं राज्य नहीं चाहता। पिता ने वचन दिया था।”"
+      words:
+        - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+        - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke (long ago)", hi: "बोला, कहा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: राज्यम्, stem: rAjya, g: n, case: 2, num: 1, hint: {en: "kingdom (object)", hi: "राज्य को"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: प्रतिज्ञाम्, stem: pratijYA, g: f, case: 2, num: 1, hint: {en: "promise (object)", hi: "प्रतिज्ञा, वचन (कर्म)"}}
+        - {w: चकार, dhatu: "08.0010", lakara: lit, person: 3, num: 1, hint: {en: "made, did (long ago)", hi: "किया"}}
+    - who: ravi
+      sa: "भरतः दुःखितः बभूव। रामः भरताय पादुके ददौ।"
+      joined: "भरतो दुःखितो बभूव। रामो भरताय पादुके ददौ।"
+      en: "Bharata became sad. Rama gave his sandals to Bharata."
+      hi: "भरत दुखी हुए। राम ने भरत को अपनी पादुकाएँ दीं।"
+      words:
+        - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+        - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad", hi: "दुखी"}}
+        - {w: बभूव, dhatu: "01.0001", lakara: lit, person: 3, num: 1, hint: {en: "was, became (long ago)", hi: "हुआ, था"}}
+        - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+        - {w: भरताय, stem: Barata, g: m, case: 4, num: 1, hint: {en: "to Bharata", hi: "भरत को"}}
+        - {w: पादुके, stem: pAdukA, g: f, case: 2, num: 2, hint: {en: "two sandals (object)", hi: "दो पादुकाओं को"}}
+        - {w: ददौ, dhatu: "03.0010", lakara: lit, person: 3, num: 1, hint: {en: "gave (long ago)", hi: "दिया"}}
+    - who: mira
+      sa: "भरतः पादुके सिंहासने अस्थापयत्।"
+      joined: "भरतः पादुके सिंहासनेऽस्थापयत्।"
+      en: "Bharata placed the sandals on the throne."
+      hi: "भरत ने पादुकाएँ सिंहासन पर रखीं।"
+      words:
+        - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+        - {w: पादुके, stem: pAdukA, g: f, case: 2, num: 2, hint: {en: "two sandals (object)", hi: "दो पादुकाओं को"}}
+        - {w: सिंहासने, stem: siMhAsana, g: n, case: 7, num: 1, hint: {en: "on the throne", hi: "सिंहासन पर"}}
+        - {w: अस्थापयत्, dhatu: "01.1077", causative: true, lakara: lan, person: 3, num: 1, hint: {en: "placed, set", hi: "रखा, स्थापित किया"}}
+    - who: shuka
+      sa: "सिंहासने केवलं पादुके आस्ताम्? नृपः कुत्र आसीत्?"
+      joined: "सिंहासने केवलं पादुके आस्ताम्? नृपः कुत्रासीत्?"
+      en: "Only two sandals on the throne? Where was the king?"
+      hi: "सिंहासन पर केवल पादुकाएँ थीं? राजा कहाँ थे?"
+      words:
+        - {w: सिंहासने, stem: siMhAsana, g: n, case: 7, num: 1, hint: {en: "on the throne", hi: "सिंहासन पर"}}
+        - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+        - {w: पादुके, stem: pAdukA, g: f, case: 1, num: 2, hint: {en: "two sandals", hi: "दो पादुकाएँ, खड़ाऊँ"}}
+        - {w: आस्ताम्, dhatu: "02.0060", lakara: lan, person: 3, num: 2, hint: {en: "(the two) were", hi: "थे (दो)"}}
+        - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: ravi
+      sa: "नृपः वने आसीत्। भरतः तु राज्यम् अरक्षत्।"
+      joined: "नृपो वन आसीत्। भरतस्तु राज्यमरक्षत्।"
+      en: "The king was in the forest. But Bharata looked after the kingdom."
+      hi: "राजा वन में थे। भरत ने राज्य की रक्षा की।"
+      words:
+        - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+        - {w: तु, ind: true, hint: {en: "but, however", hi: "तो, लेकिन"}}
+        - {w: राज्यम्, stem: rAjya, g: n, case: 2, num: 1, hint: {en: "kingdom (object)", hi: "राज्य को"}}
+        - {w: अरक्षत्, dhatu: "01.0746", lakara: lan, person: 3, num: 1, hint: {en: "protected", hi: "रक्षा की"}}
+  questions:
+    - q: {en: "What did Bharata want?", hi: "भरत क्या चाहते थे?"}
+      options: [{en: "Rama to be king", hi: "राम राजा बनें"}, {en: "To be king", hi: "स्वयं राजा बनना"}, {en: "To live in the forest", hi: "वन में रहना"}]
+      answer: 0
+    - q: {en: "Why did Rama say no?", hi: "राम ने मना क्यों किया?"}
+      options: [{en: "He was ill", hi: "वे बीमार थे"}, {en: "Because of his father's promise", hi: "पिता के वचन के कारण"}, {en: "He was angry", hi: "वे क्रोधित थे"}]
+      answer: 1
+    - q: {en: "What stood on the throne?", hi: "सिंहासन पर क्या रखा गया?"}
+      options: [{en: "A crown", hi: "मुकुट"}, {en: "A flag", hi: "झंडा"}, {en: "Rama's sandals", hi: "राम की पादुकाएँ"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "तम् उवाच हृषीकेशः प्रहसन् इव भारत। सेनयोः उभयोः मध्ये विषीदन्तम् इदं वचः॥"
+  joined: "तमुवाच हृषीकेशः प्रहसन्निव भारत। सेनयोरुभयोर्मध्ये विषीदन्तमिदं वचः॥"
+  source:
+    en: "Bhagavad Gītā 2.10"
+    hi: "भगवद्गीता 2.10"
+  en: "To him, sorrowing between the two armies, Hṛṣīkeśa (Kṛṣṇa), as if smiling, spoke these words, O Bhārata."
+  hi: "हे भारत! दोनों सेनाओं के बीच शोक करते हुए उस (अर्जुन) से हृषीकेश (कृष्ण) ने मानो हँसते हुए यह वचन कहा।"
+  words:
+    - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "to him", hi: "उससे"}}
+    - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke", hi: "कहा"}}
+    - {w: हृषीकेशः, stem: hfzIkeSa, g: m, case: 1, num: 1, hint: {en: "Hṛṣīkeśa, a name of Kṛṣṇa", hi: "हृषीकेश, कृष्ण का नाम"}}
+    - {w: प्रहसन्, pre: [pra], dhatu: "01.0822", krt: Satf, g: m, case: 1, num: 1, hint: {en: "smiling, laughing", hi: "हँसते हुए"}}
+    - {w: इव, ind: true, hint: {en: "as if", hi: "मानो"}}
+    - {w: भारत, stem: BArata, g: m, case: 8, num: 1, hint: {en: "O Bhārata! (the king who hears the story)", hi: "हे भारत! (कथा सुनने वाले राजा)"}}
+    - {w: सेनयोः, stem: senA, g: f, case: 6, num: 2, hint: {en: "of the armies", hi: "सेनाओं के"}}
+    - {w: उभयोः, stem: uBa, g: f, case: 6, num: 2, hint: {en: "of both", hi: "दोनों के"}}
+    - {w: मध्ये, stem: maDya, g: n, case: 7, num: 1, hint: {en: "in the middle", hi: "बीच में"}}
+    - {w: विषीदन्तम्, pre: [vi], dhatu: "01.0990", krt: Satf, g: m, case: 2, num: 1, hint: {en: "sorrowing (him)", hi: "शोक करते हुए को"}}
+    - {w: इदम्, stem: idam, g: n, case: 2, num: 1, hint: {en: "this", hi: "यह"}}
+    - {w: वचः, stem: vacas, g: n, case: 2, num: 1, hint: {en: "speech, words", hi: "वचन"}}

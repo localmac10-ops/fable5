@@ -1,0 +1,527 @@
+unit: adult-u48
+course: adult
+section: 5
+order: 8
+title: {en: "Long words, long bridges", hi: "लंबे शब्द, लंबे पुल"}
+goal:
+  en: "Take long joined words apart from the end: समुद्रतीरवायुः."
+  hi: "लंबे समासों को अंत से खोलना सीखें: समुद्रतीरवायुः।"
+tip:
+  en: "Sanskrit loves to build one long word from several. Read it from the end: the last part tells you what the thing is, and only the last part takes an ending. समुद्र-तीर-वायुः is a वायुः, a wind; of which तीर, shore; of which समुद्र, sea: the sea-shore wind. Some long words describe someone else: नील-कण्ठः is not a throat but 'he whose throat is blue'. The word before or the sense of the sentence tells you which is meant."
+  hi: "संस्कृत में कई शब्द जोड़कर एक लंबा शब्द बनता है। उसे अंत से पढ़ें: आखिरी भाग बताता है कि वस्तु क्या है, और विभक्ति भी केवल उसी में लगती है। समुद्र-तीर-वायुः एक वायु है; किसकी? तीर की; किसका तीर? समुद्र का। कुछ लंबे शब्द किसी और का वर्णन करते हैं: नील-कण्ठः कंठ नहीं है, बल्कि 'वह जिसका कंठ नीला है'। वाक्य के अर्थ से पता चलता है कि कौन-सा अर्थ है।"
+items:
+  - id: adult-u48-001
+    type: translate
+    sa: "समुद्रस्य तीरं समुद्रतीरम् अस्ति।"
+    joined: "समुद्रस्य तीरं समुद्रतीरमस्ति।"
+    en: ["The shore of the sea is the seashore.", "The shore of the sea is the seaside.", "The shore of the sea is a seashore.", "The shore of the ocean is the seashore.", "The shore of the ocean is the seaside.", "The shore of the ocean is a seashore.", "The edge of the sea is the seashore.", "The edge of the sea is the seaside.", "The edge of the sea is a seashore.", "The edge of the ocean is the seashore.", "The edge of the ocean is the seaside.", "The edge of the ocean is a seashore."]
+    hi: ["समुद्र का तीर समुद्रतीर है।", "समुद्र का तीर समुद्रतट है।", "समुद्र का तीर समुद्र तट है।", "समुद्र का किनारा समुद्रतीर है।", "समुद्र का किनारा समुद्रतट है।", "समुद्र का किनारा समुद्र तट है।", "समुद्र का तट समुद्रतीर है।", "समुद्र का तट समुद्रतट है।", "समुद्र का तट समुद्र तट है।"]
+    word_order: free
+    words:
+      - {w: समुद्रस्य, stem: samudra, g: m, case: 6, num: 1, hint: {en: "of the sea", hi: "समुद्र का"}}
+      - {w: तीरम्, stem: tIra, g: n, case: 1, num: 1, hint: {en: "shore, bank", hi: "तट, किनारा"}}
+      - {w: समुद्रतीरम्, stem: samudratIra, g: n, case: 1, num: 1, hint: {en: "seashore", hi: "समुद्र का किनारा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-002
+    type: translate
+    sa: "समुद्रतीरे जनाः सन्ति।"
+    joined: "समुद्रतीरे जनाः सन्ति।"
+    en: ["There are people on the seashore.", "There are people on the shore.", "There are people on the beach.", "The people are on the seashore.", "The people are on the beach."]
+    hi: ["समुद्र के किनारे लोग हैं।", "समुद्र तट पर लोग हैं।", "समुद्रतीर पर लोग हैं।", "लोग समुद्र के किनारे हैं।"]
+    word_order: free
+    words:
+      - {w: समुद्रतीरे, stem: samudratIra, g: n, case: 7, num: 1, hint: {en: "on the seashore", hi: "समुद्र के किनारे"}}
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-003
+    type: translate
+    sa: "समुद्रतीरवायुः शीतलः अस्ति।"
+    joined: "समुद्रतीरवायुः शीतलोऽस्ति।"
+    en: ["The seashore wind is cool.", "The seashore wind is cold.", "The wind of the seashore is cool.", "The wind of the seashore is cold.", "The sea breeze is cool.", "The sea breeze is cold.", "The wind on the seashore is cool.", "The wind on the seashore is cold."]
+    hi: ["समुद्र तट की हवा ठंडी है।", "समुद्र तट की हवा शीतल है।", "समुद्र के किनारे की हवा ठंडी है।", "समुद्र के किनारे की हवा शीतल है।", "समुद्रतीर की हवा ठंडी है।", "समुद्रतीर की हवा शीतल है।"]
+    word_order: free
+    words:
+      - {w: समुद्रतीरवायुः, stem: samudratIravAyu, g: m, case: 1, num: 1, hint: {en: "the wind of the seashore", hi: "समुद्र तट की हवा"}}
+      - {w: शीतलः, stem: SItala, g: m, case: 1, num: 1, hint: {en: "cool, cold", hi: "ठंडा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-004
+    type: translate
+    sa: "यस्य कण्ठः नीलः अस्ति, सः नीलकण्ठः।"
+    joined: "यस्य कण्ठो नीलोऽस्ति, स नीलकण्ठः।"
+    en: ["He whose throat is blue is Nilakantha.", "He whose throat is blue is the blue-throated one.", "He whose throat is blue is blue-throated.", "He whose neck is blue is Nilakantha.", "He whose neck is blue is the blue-throated one.", "He whose neck is blue is blue-throated.", "One whose throat is blue is Nilakantha.", "One whose throat is blue is the blue-throated one.", "One whose throat is blue is blue-throated.", "One whose neck is blue is Nilakantha.", "One whose neck is blue is the blue-throated one.", "One whose neck is blue is blue-throated."]
+    hi: ["जिसका कंठ नीला है, वह नीलकंठ है।", "जिसका कंठ नीला है, वह नीलकण्ठ है।", "जिसका गला नीला है, वह नीलकंठ है।", "जिसका गला नीला है, वह नीलकण्ठ है।", "जिसका कंठ नीला है, वह नीलकंठ।", "जिसका कंठ नीला है, वह नीलकण्ठ।", "जिसका गला नीला है, वह नीलकंठ।", "जिसका गला नीला है, वह नीलकण्ठ।"]
+    word_order: free
+    words:
+      - {w: यस्य, stem: yad, g: m, case: 6, num: 1, hint: {en: "whose, the one who has", hi: "जिसका, जिसके पास"}}
+      - {w: कण्ठः, stem: kaRWa, g: m, case: 1, num: 1, hint: {en: "throat, neck", hi: "कंठ, गला"}}
+      - {w: नीलः, stem: nIla, g: m, case: 1, num: 1, hint: {en: "blue", hi: "नीला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: नीलकण्ठः, stem: nIlakaRWa, g: m, case: 1, num: 1, hint: {en: "blue-throated; the peacock; Śiva", hi: "नीले कंठ वाला; मोर; शिव"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-005
+    type: translate
+    sa: "मयूरः नीलकण्ठः अस्ति।"
+    joined: "मयूरो नीलकण्ठोऽस्ति।"
+    en: ["The peacock is blue-throated.", "The peacock has a blue throat.", "The peacock is blue-necked.", "The peacock has a blue neck."]
+    hi: ["मोर नीलकंठ है।", "मोर नीले कंठ वाला है।", "मोर नीले गले वाला है।"]
+    word_order: free
+    words:
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+      - {w: नीलकण्ठः, stem: nIlakaRWa, g: m, case: 1, num: 1, hint: {en: "blue-throated; the peacock; Śiva", hi: "नीले कंठ वाला; मोर; शिव"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-006
+    type: translate
+    sa: "शशकः दीर्घकर्णः अस्ति।"
+    joined: "शशको दीर्घकर्णोऽस्ति।"
+    en: ["The hare is long-eared.", "The hare has long ears."]
+    hi: ["खरगोश लंबे कानों वाला है।", "खरगोश लंबे कान वाला है।", "खरगोश के कान लंबे हैं।"]
+    word_order: free
+    words:
+      - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "hare", hi: "खरगोश"}}
+      - {w: दीर्घकर्णः, stem: dIrGakarRa, g: m, case: 1, num: 1, hint: {en: "long-eared", hi: "लंबे कानों वाला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-007
+    type: translate
+    sa: "वानरः दीर्घपुच्छः अस्ति।"
+    joined: "वानरो दीर्घपुच्छोऽस्ति।"
+    en: ["The monkey is long-tailed.", "The monkey has a long tail."]
+    hi: ["बंदर लंबी पूँछ वाला है।", "बंदर की पूँछ लंबी है।"]
+    word_order: free
+    words:
+      - {w: वानरः, stem: vAnara, g: m, case: 1, num: 1, hint: {en: "monkey", hi: "बंदर"}}
+      - {w: दीर्घपुच्छः, stem: dIrGapucCa, g: m, case: 1, num: 1, hint: {en: "long-tailed", hi: "लंबी पूँछ वाला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-008
+    type: translate
+    sa: "महाबाहुः अर्जुनः अपि दुःखितः आसीत्।"
+    joined: "महाबाहुरर्जुनोऽपि दुःखित आसीत्।"
+    en: ["Even strong-armed Arjuna was sad.", "Even strong-armed Arjuna was unhappy.", "Strong-armed Arjuna too was sad.", "Strong-armed Arjuna too was unhappy."]
+    hi: ["महाबाहु अर्जुन भी दुखी था।", "महाबाहु अर्जुन भी दुखी थे।", "महाबाहु अर्जुन भी दुःखी था।", "महाबाहु अर्जुन भी दुःखी थे।", "बलवान अर्जुन भी दुखी था।", "बलवान अर्जुन भी दुखी थे।", "बलवान अर्जुन भी दुःखी था।", "बलवान अर्जुन भी दुःखी थे।", "बड़ी भुजाओं वाला अर्जुन भी दुखी था।", "बड़ी भुजाओं वाला अर्जुन भी दुखी थे।", "बड़ी भुजाओं वाला अर्जुन भी दुःखी था।", "बड़ी भुजाओं वाला अर्जुन भी दुःखी थे।", "बड़ी भुजाओं वाले अर्जुन भी दुखी था।", "बड़ी भुजाओं वाले अर्जुन भी दुखी थे।", "बड़ी भुजाओं वाले अर्जुन भी दुःखी था।", "बड़ी भुजाओं वाले अर्जुन भी दुःखी थे।"]
+    word_order: free
+    words:
+      - {w: महाबाहुः, stem: mahAbAhu, g: m, case: 1, num: 1, hint: {en: "strong-armed", hi: "बड़ी भुजाओं वाला, बलवान"}}
+      - {w: अर्जुनः, stem: arjuna, g: m, case: 1, num: 1, hint: {en: "Arjuna (a name)", hi: "अर्जुन"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad", hi: "दुखी"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-009
+    type: translate
+    sa: "घटः जलपूर्णः अस्ति।"
+    joined: "घटो जलपूर्णोऽस्ति।"
+    en: ["The pot is full of water.", "The pot is filled with water.", "The pitcher is full of water.", "The pitcher is filled with water."]
+    hi: ["घड़ा पानी से भरा है।", "घड़ा जल से भरा है।", "घट पानी से भरा है।", "घट जल से भरा है।", "घड़ा पानी से भरा हुआ है।", "घड़ा जल से भरा हुआ है।", "घट पानी से भरा हुआ है।", "घट जल से भरा हुआ है।"]
+    word_order: free
+    words:
+      - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot", hi: "घड़ा"}}
+      - {w: जलपूर्णः, stem: jalapUrRa, g: m, case: 1, num: 1, hint: {en: "full of water", hi: "पानी से भरा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-010
+    type: translate
+    sa: "सूर्यचन्द्रौ आकाशे स्तः।"
+    joined: "सूर्यचन्द्रावाकाशे स्तः।"
+    en: ["The sun and the moon are in the sky.", "The sun and moon are in the sky."]
+    hi: ["सूर्य और चंद्रमा आकाश में हैं।", "सूर्य और चाँद आकाश में हैं।", "सूर्य और चंद्र आकाश में हैं।", "सूरज और चंद्रमा आकाश में हैं।", "सूरज और चाँद आकाश में हैं।", "सूरज और चंद्र आकाश में हैं।"]
+    word_order: free
+    words:
+      - {w: सूर्यचन्द्रौ, stem: sUryacandra, g: m, case: 1, num: 2, hint: {en: "the sun and the moon", hi: "सूर्य और चंद्रमा"}}
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-011
+    type: translate
+    sa: "राजपुत्रमित्रम् अत्र अस्ति।"
+    joined: "राजपुत्रमित्रमत्रास्ति।"
+    en: ["The prince's friend is here.", "The friend of the prince is here."]
+    hi: ["राजकुमार का मित्र यहाँ है।", "राजकुमार का दोस्त यहाँ है।", "राजपुत्र का मित्र यहाँ है।", "राजपुत्र का दोस्त यहाँ है।"]
+    word_order: free
+    words:
+      - {w: राजपुत्रमित्रम्, stem: rAjaputramitra, g: n, case: 1, num: 1, hint: {en: "the prince's friend", hi: "राजकुमार का मित्र"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-012
+    type: translate
+    sa: "अहं शीतलजलं पातुम् इच्छामि।"
+    joined: "अहं शीतलजलं पातुमिच्छामि।"
+    en: ["I want to drink cold water.", "I want to drink cool water."]
+    hi: ["मैं ठंडा पानी पीना चाहता हूँ।", "मैं ठंडा पानी पीना चाहती हूँ।", "मैं ठंडा जल पीना चाहता हूँ।", "मैं ठंडा जल पीना चाहती हूँ।", "मैं शीतल पानी पीना चाहता हूँ।", "मैं शीतल पानी पीना चाहती हूँ।", "मैं शीतल जल पीना चाहता हूँ।", "मैं शीतल जल पीना चाहती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: शीतलजलम्, stem: SItalajala, g: n, case: 2, num: 1, hint: {en: "cold water (object)", hi: "ठंडा पानी (कर्म)"}}
+      - {w: पातुम्, dhatu: "01.1074", krt: tumun, hint: {en: "to drink", hi: "पीना"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-013
+    type: translate
+    sa: "बालिका नीलसमुद्रं पश्यति।"
+    joined: "बालिका नीलसमुद्रं पश्यति।"
+    en: ["The girl sees the blue sea.", "The girl sees the blue ocean.", "The girl looks at the blue sea.", "The girl looks at the blue ocean.", "The girl is looking at the blue sea.", "The girl is looking at the blue ocean."]
+    hi: ["लड़की नीला समुद्र देखती है।", "लड़की नीला समुद्र देख रही है।", "लड़की नीले समुद्र को देखती है।", "लड़की नीले समुद्र को देख रही है।", "बालिका नीला समुद्र देखती है।", "बालिका नीला समुद्र देख रही है।", "बालिका नीले समुद्र को देखती है।", "बालिका नीले समुद्र को देख रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: नीलसमुद्रम्, stem: nIlasamudra, g: m, case: 2, num: 1, hint: {en: "the blue sea (object)", hi: "नीला समुद्र (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-014
+    type: translate
+    sa: "कर्म"
+    en: ["action", "work", "deed", "an action"]
+    hi: ["कर्म", "काम"]
+    word_order: free
+    words:
+      - {w: कर्म, stem: karman, g: n, case: 1, num: 1, hint: {en: "action, work", hi: "कर्म, काम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-015
+    type: translate
+    sa: "फलस्य हेतुः कर्म अस्ति।"
+    joined: "फलस्य हेतुः कर्मास्ति।"
+    en: ["The cause of the fruit is action.", "The cause of the fruit is work.", "The cause of the result is action.", "The cause of the result is work.", "Action is the cause of the fruit.", "Action is the cause of the result.", "Work is the cause of the fruit.", "Work is the cause of the result."]
+    hi: ["फल का कारण कर्म है।", "फल का कारण काम है।", "फल का हेतु कर्म है।", "फल का हेतु काम है।"]
+    word_order: free
+    words:
+      - {w: फलस्य, stem: Pala, g: n, case: 6, num: 1, hint: {en: "of the fruit, of the result", hi: "फल का"}}
+      - {w: हेतुः, stem: hetu, g: m, case: 1, num: 1, hint: {en: "reason, cause", hi: "कारण"}}
+      - {w: कर्म, stem: karman, g: n, case: 1, num: 1, hint: {en: "action, work", hi: "कर्म, काम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-016
+    type: translate
+    sa: "सः कर्मफलं न इच्छति।"
+    joined: "स कर्मफलं नेच्छति।"
+    en: ["He does not want the fruit of action.", "He does not want the fruit of his action.", "He does not want the fruit of work.", "He does not want the fruit of his work.", "He does not want the result of action.", "He does not want the result of his action.", "He does not want the result of work.", "He does not want the result of his work.", "He does not want the fruits of action.", "He does not want the fruits of his action.", "He does not want the fruits of work.", "He does not want the fruits of his work."]
+    hi: ["वह कर्म का फल नहीं चाहता।", "वह काम का फल नहीं चाहता।", "वह कर्म का फल नहीं चाहता है।", "वह कर्मफल नहीं चाहता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कर्मफलम्, stem: karmaPala, g: n, case: 2, num: 1, hint: {en: "the fruit of action (object)", hi: "कर्म का फल"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: इच्छति, dhatu: "06.0078", lakara: lat, person: 3, num: 1, hint: {en: "wants", hi: "चाहता है, चाहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-017
+    type: translate
+    sa: "सा लोकहितं करोति।"
+    joined: "सा लोकहितं करोति।"
+    en: ["She does good to the world.", "She works for the good of the world.", "She does the world good.", "She does good for the world."]
+    hi: ["वह संसार का भला करती है।", "वह संसार का हित करती है।", "वह दुनिया का भला करती है।", "वह दुनिया का हित करती है।", "वह लोक का भला करती है।", "वह लोक का हित करती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: लोकहितम्, stem: lokahita, g: n, case: 2, num: 1, hint: {en: "the good of the world (object)", hi: "संसार का भला"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-018
+    type: translate
+    sa: "दीर्घशब्दः कठिनः न अस्ति।"
+    joined: "दीर्घशब्दः कठिनो नास्ति।"
+    en: ["A long word is not hard.", "A long word is not difficult.", "The long word is not hard.", "The long word is not difficult."]
+    hi: ["लंबा शब्द कठिन नहीं है।"]
+    word_order: free
+    words:
+      - {w: दीर्घशब्दः, stem: dIrGaSabda, g: m, case: 1, num: 1, hint: {en: "a long word", hi: "लंबा शब्द"}}
+      - {w: कठिनः, stem: kaWina, g: m, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-019
+    type: translate
+    sa: "अन्तात् पठ।"
+    joined: "अन्तात् पठ।"
+    en: ["Read from the end."]
+    hi: ["अंत से पढ़ो।"]
+    word_order: free
+    words:
+      - {w: अन्तात्, stem: anta, g: m, case: 5, num: 1, hint: {en: "from the end", hi: "अंत से"}}
+      - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-020
+    type: translate
+    sa: "अत्र त्रयः शब्दाः सन्ति।"
+    joined: "अत्र त्रयः शब्दाः सन्ति।"
+    en: ["There are three words here.", "There are 3 words here.", "Here are three words.", "Here are 3 words."]
+    hi: ["यहाँ तीन शब्द हैं।", "यहाँ 3 शब्द हैं।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+      - {w: शब्दाः, stem: Sabda, g: m, case: 1, num: 3, hint: {en: "words", hi: "शब्द (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-021
+    type: translate
+    sa: "गावः तृणं खादन्ति।"
+    joined: "गावस्तृणं खादन्ति।"
+    en: ["Cows eat grass.", "Cows are eating grass.", "The cows eat grass.", "The cows are eating grass."]
+    hi: ["गायें घास खाती हैं।", "गायें घास खा रही हैं।", "गाएँ घास खाती हैं।", "गाएँ घास खा रही हैं।"]
+    word_order: free
+    words:
+      - {w: गावः, stem: go, g: f, case: 1, num: 3, hint: {en: "cows", hi: "गायें"}}
+      - {w: तृणम्, stem: tfRa, g: n, case: 2, num: 1, hint: {en: "grass (object)", hi: "घास (कर्म)"}}
+      - {w: खादन्ति, dhatu: "01.0051", lakara: lat, person: 3, num: 3, hint: {en: "eat (they)", hi: "खाते हैं, खाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-022
+    type: translate
+    sa: "नद्यः समुद्रं गच्छन्ति।"
+    joined: "नद्यः समुद्रं गच्छन्ति।"
+    en: ["Rivers go to the sea.", "Rivers go to the ocean.", "Rivers flow to the sea.", "Rivers flow to the ocean.", "Rivers are going to the sea.", "Rivers are going to the ocean.", "The rivers go to the sea.", "The rivers go to the ocean.", "The rivers flow to the sea.", "The rivers flow to the ocean.", "The rivers are going to the sea.", "The rivers are going to the ocean."]
+    hi: ["नदियाँ समुद्र में जाती हैं।", "नदियाँ समुद्र में जा रही हैं।", "नदियाँ समुद्र को जाती हैं।", "नदियाँ समुद्र को जा रही हैं।", "नदियाँ समुद्र की ओर जाती हैं।", "नदियाँ समुद्र की ओर जा रही हैं।"]
+    word_order: free
+    words:
+      - {w: नद्यः, stem: nadI, g: f, case: 1, num: 3, hint: {en: "rivers", hi: "नदियाँ"}}
+      - {w: समुद्रम्, stem: samudra, g: m, case: 2, num: 1, hint: {en: "sea (object)", hi: "समुद्र (कर्म)"}}
+      - {w: गच्छन्ति, dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) go", hi: "जाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-023
+    type: translate
+    sa: "वृक्षाः फलन्ति।"
+    joined: "वृक्षाः फलन्ति।"
+    en: ["Trees bear fruit.", "Trees give fruit.", "Trees are bearing fruit.", "The trees bear fruit.", "The trees give fruit.", "The trees are bearing fruit."]
+    hi: ["पेड़ फलते हैं।", "पेड़ फल देते हैं।", "वृक्ष फलते हैं।", "वृक्ष फल देते हैं।"]
+    word_order: free
+    words:
+      - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+      - {w: फलन्ति, dhatu: "01.0608", lakara: lat, person: 3, num: 3, hint: {en: "bear fruit (they)", hi: "फलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-024
+    type: translate
+    sa: "शुकः मधुरफलखादकः अस्ति।"
+    joined: "शुको मधुरफलखादकोऽस्ति।"
+    en: ["The parrot is an eater of sweet fruit.", "The parrot is a sweet-fruit-eater.", "The parrot is an eater of sweet fruits.", "Shuka is an eater of sweet fruit.", "Shuka is a sweet-fruit-eater.", "Shuka is an eater of sweet fruits."]
+    hi: ["तोता मीठे फल खाने वाला है।", "शुक मीठे फल खाने वाला है।"]
+    word_order: free
+    words:
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+      - {w: मधुरफलखादकः, stem: maDuraPalaKAdaka, g: m, case: 1, num: 1, hint: {en: "eater of sweet fruit", hi: "मीठे फल खाने वाला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u48-025
+    type: translate
+    sa: "परोपकारः एव धर्मः।"
+    joined: "परोपकार एव धर्मः।"
+    en: ["Helping others is dharma.", "Helping others alone is dharma.", "Helping others itself is dharma."]
+    hi: ["परोपकार ही धर्म है।", "दूसरों की सहायता ही धर्म है।"]
+    word_order: free
+    words:
+      - {w: परोपकारः, stem: paropakAra, g: m, case: 1, num: 1, hint: {en: "helping others (पर + उपकार)", hi: "परोपकार (पर + उपकार)"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: धर्मः, stem: Darma, g: m, case: 1, num: 1, hint: {en: "dharma: what is right, duty", hi: "धर्म: जो उचित है, कर्तव्य"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The word like a bridge", hi: "पुल जैसा शब्द"}
+  lines:
+    - who: arjuna
+      sa: "अयं दीर्घः सेतुः अस्ति। रेलयानं समुद्रस्य उपरि गच्छति।"
+      joined: "अयं दीर्घः सेतुरस्ति। रेलयानं समुद्रस्योपरि गच्छति।"
+      en: "This is a long bridge. The train goes over the sea."
+      hi: "यह लंबा पुल है। रेलगाड़ी समुद्र के ऊपर जाती है।"
+      words:
+        - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+        - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+        - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+        - {w: समुद्रस्य, stem: samudra, g: m, case: 6, num: 1, hint: {en: "of the sea", hi: "समुद्र का"}}
+        - {w: उपरि, ind: true, hint: {en: "above, on top (of)", hi: "ऊपर"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    - who: lata
+      sa: "शब्दः अपि सेतुः इव दीर्घः भवति।"
+      joined: "शब्दोऽपि सेतुरिव दीर्घो भवति।"
+      en: "A word, too, can be long like a bridge."
+      hi: "शब्द भी पुल की तरह लंबा होता है।"
+      words:
+        - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सेतुः, stem: setu, g: m, case: 1, num: 1, hint: {en: "bridge", hi: "पुल"}}
+        - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+        - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+        - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    - who: arjuna
+      sa: "आम्! समुद्रतीरवायुः इति पठ। अत्र त्रयः शब्दाः सन्ति।"
+      joined: "आम्! समुद्रतीरवायुरिति पठ। अत्र त्रयः शब्दाः सन्ति।"
+      en: "Yes! Read “samudratīravāyuḥ”. There are three words here."
+      hi: "हाँ! “समुद्रतीरवायुः” पढ़ो। इसमें तीन शब्द हैं।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: समुद्रतीरवायुः, stem: samudratIravAyu, g: m, case: 1, num: 1, hint: {en: "the wind of the seashore", hi: "समुद्र तट की हवा"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+        - {w: शब्दाः, stem: Sabda, g: m, case: 1, num: 3, hint: {en: "words", hi: "शब्द (अनेक)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: lata
+      sa: "अहम् अन्तात् पठामि। वायुः कुत्र अस्ति? तीरे। तीरं कस्य? समुद्रस्य।"
+      joined: "अहमन्तात् पठामि। वायुः कुत्रास्ति? तीरे। तीरं कस्य? समुद्रस्य।"
+      en: "I read from the end. Where is the wind? On the shore. Whose shore? The sea's."
+      hi: "मैं अंत से पढ़ती हूँ। हवा कहाँ है? तीर पर। किसका तीर? समुद्र का।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अन्तात्, stem: anta, g: m, case: 5, num: 1, hint: {en: "from the end", hi: "अंत से"}}
+        - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+        - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+        - {w: तीरम्, stem: tIra, g: n, case: 1, num: 1, hint: {en: "shore, bank", hi: "तट, किनारा"}}
+        - {w: कस्य, stem: kim, g: m, case: 6, num: 1, hint: {en: "whose? (a man's, or anyone's)", hi: "किसका?"}}
+        - {w: समुद्रस्य, stem: samudra, g: m, case: 6, num: 1, hint: {en: "of the sea", hi: "समुद्र का"}}
+    - who: arjuna
+      sa: "उत्तमम्! दीर्घशब्दः कठिनः न अस्ति।"
+      joined: "उत्तमम्! दीर्घशब्दः कठिनो नास्ति।"
+      en: "Excellent! A long word is not hard."
+      hi: "बहुत अच्छा! लंबा शब्द कठिन नहीं है।"
+      words:
+        - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+        - {w: दीर्घशब्दः, stem: dIrGaSabda, g: m, case: 1, num: 1, hint: {en: "a long word", hi: "लंबा शब्द"}}
+        - {w: कठिनः, stem: kaWina, g: m, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "अहं मधुरफलखादकः अस्मि!"
+      joined: "अहं मधुरफलखादकोऽस्मि!"
+      en: "I am an eater-of-sweet-fruit!"
+      hi: "मैं मीठे-फल-खाने-वाला हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मधुरफलखादकः, stem: maDuraPalaKAdaka, g: m, case: 1, num: 1, hint: {en: "eater of sweet fruit", hi: "मीठे फल खाने वाला"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    - who: lata
+      sa: "त्वं दीर्घपुच्छः अपि असि!"
+      joined: "त्वं दीर्घपुच्छोऽप्यसि!"
+      en: "You are long-tailed, too!"
+      hi: "तुम लंबी-पूँछ-वाले भी हो!"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: दीर्घपुच्छः, stem: dIrGapucCa, g: m, case: 1, num: 1, hint: {en: "long-tailed", hi: "लंबी पूँछ वाला"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    - who: shuka
+      sa: "एषः दीर्घशब्दः मम नाम भवतु!"
+      joined: "एष दीर्घशब्दो मम नाम भवतु!"
+      en: "Let this long word be my name!"
+      hi: "यह लंबा शब्द मेरा नाम हो!"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: दीर्घशब्दः, stem: dIrGaSabda, g: m, case: 1, num: 1, hint: {en: "a long word", hi: "लंबा शब्द"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+  questions:
+    - q: {en: "Where do you start reading a long word?", hi: "लंबा शब्द कहाँ से पढ़ना शुरू करें?"}
+      options: [{en: "From the middle", hi: "बीच से"}, {en: "From the end", hi: "अंत से"}, {en: "Anywhere", hi: "कहीं से भी"}]
+      answer: 1
+    - q: {en: "What is a समुद्रतीरवायुः?", hi: "समुद्रतीरवायुः क्या है?"}
+      options: [{en: "A sea", hi: "एक समुद्र"}, {en: "A shore", hi: "एक किनारा"}, {en: "A wind", hi: "एक हवा"}]
+      answer: 2
+    - q: {en: "What does Shuka call himself?", hi: "शुक अपने को क्या कहता है?"}
+      options: [{en: "Eater of sweet fruit", hi: "मीठे फल खाने वाला"}, {en: "Strong-armed", hi: "बलवान"}, {en: "Blue-throated", hi: "नीले कंठ वाला"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "परोपकाराय फलन्ति वृक्षाः परोपकाराय वहन्ति नद्यः। परोपकाराय दुहन्ति गावः परोपकारार्थम् इदं शरीरम्॥"
+  joined: "परोपकाराय फलन्ति वृक्षाः परोपकाराय वहन्ति नद्यः। परोपकाराय दुहन्ति गावः परोपकारार्थमिदं शरीरम्॥"
+  source:
+    en: "An old verse (subhāṣita); its first author is not known"
+    hi: "एक प्राचीन सुभाषित; मूल रचयिता अज्ञात"
+  en: "Trees bear fruit to help others, rivers flow to help others, cows give milk to help others: this body, too, is for helping others."
+  hi: "वृक्ष परोपकार के लिए फलते हैं, नदियाँ परोपकार के लिए बहती हैं, गायें परोपकार के लिए दूध देती हैं: यह शरीर भी परोपकार के लिए है।"
+  words:
+    - {w: परोपकाराय, stem: paropakAra, g: m, case: 4, num: 1, hint: {en: "to help others", hi: "दूसरों की भलाई के लिए"}}
+    - {w: फलन्ति, dhatu: "01.0608", lakara: lat, person: 3, num: 3, hint: {en: "bear fruit", hi: "फलते हैं"}}
+    - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees", hi: "वृक्ष"}}
+    - {w: परोपकाराय, stem: paropakAra, g: m, case: 4, num: 1, hint: {en: "to help others", hi: "दूसरों की भलाई के लिए"}}
+    - {w: वहन्ति, dhatu: "01.1159", lakara: lat, person: 3, num: 3, hint: {en: "flow", hi: "बहती हैं"}}
+    - {w: नद्यः, stem: nadI, g: f, case: 1, num: 3, hint: {en: "rivers", hi: "नदियाँ"}}
+    - {w: परोपकाराय, stem: paropakAra, g: m, case: 4, num: 1, hint: {en: "to help others", hi: "दूसरों की भलाई के लिए"}}
+    - {w: दुहन्ति, dhatu: "02.0004", lakara: lat, person: 3, num: 3, hint: {en: "give milk", hi: "दूध देती हैं"}}
+    - {w: गावः, stem: go, g: f, case: 1, num: 3, hint: {en: "cows", hi: "गायें"}}
+    - {w: परोपकारार्थम्, stem: paropakArArTa, g: n, case: 1, num: 1, hint: {en: "for helping others", hi: "परोपकार के लिए"}}
+    - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+    - {w: शरीरम्, stem: SarIra, g: n, case: 1, num: 1, hint: {en: "body", hi: "शरीर"}}

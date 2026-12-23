@@ -1,0 +1,629 @@
+unit: adult-u41
+course: adult
+section: 5
+order: 1
+title: {en: "Words join hands", hi: "शब्द हाथ मिलाते हैं"}
+goal:
+  en: "Read words that are written together: नृपो गच्छति, सोऽहम्, अहमस्मि."
+  hi: "साथ जुड़े हुए शब्द पढ़ें: नृपो गच्छति, सोऽहम्, अहमस्मि।"
+tip:
+  en: "In real Sanskrit, neighbouring words join, as they do in quick speech. You already know every word; now you will see how books print them. The ending -अः becomes -ओ before a soft sound (ग ज द ब न म य र ल व ह): नृपः गच्छति is written नृपो गच्छति. Before अ it also becomes -ओ and swallows that अ, leaving the mark ऽ: कः अपि is written कोऽपि. A final म् simply holds on to the next vowel: अहम् अस्मि is written अहमस्मि."
+  hi: "असली संस्कृत में पास-पास के शब्द जुड़ जाते हैं, जैसे तेज़ बोलने में जुड़ते हैं। शब्द आप जानते हैं; अब देखेंगे कि किताबों में वे कैसे छपते हैं। कोमल ध्वनि (ग ज द ब न म य र ल व ह) से पहले -अः का -ओ हो जाता है: नृपः गच्छति को नृपो गच्छति लिखते हैं। अ से पहले भी -ओ होता है और वह अ लुप्त हो जाता है, उसकी जगह ऽ चिह्न रहता है: कः अपि को कोऽपि लिखते हैं। अंत का म् अगले स्वर से जुड़ जाता है: अहम् अस्मि को अहमस्मि लिखते हैं।"
+# Joining rules taught here (tools/content/sandhi.py).
+joins: [m_vowel, visarga_o, visarga_avagraha]
+items:
+  - id: adult-u41-001
+    type: picture_choice
+    picture: "☸️"
+    sa: "चक्रम्"
+    en: ["a wheel", "the wheel", "wheel"]
+    hi: ["पहिया", "चक्र"]
+    words:
+      - {w: चक्रम्, stem: cakra, g: n, case: 1, num: 1, hint: {en: "wheel", hi: "पहिया, चक्र"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-002
+    type: picture_choice
+    picture: "📜"
+    sa: "लेखः"
+    en: ["an inscription", "an writing", "the inscription", "the writing", "inscription", "writing"]
+    hi: ["लेख", "शिलालेख"]
+    words:
+      - {w: लेखः, stem: leKa, g: m, case: 1, num: 1, hint: {en: "inscription, something written", hi: "लेख, शिलालेख"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-003
+    type: translate
+    sa: "नृपः गच्छति।"
+    joined: "नृपो गच्छति।"
+    en: ["The king goes.", "The king is going.", "A king goes.", "A king is going."]
+    hi: ["राजा जाता है।", "राजा जा रहा है।"]
+    word_order: free
+    words:
+      - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-004
+    type: translate
+    sa: "बालकः धावति।"
+    joined: "बालको धावति।"
+    en: ["The boy runs.", "The boy is running.", "A boy runs.", "A boy is running."]
+    hi: ["लड़का दौड़ता है।", "लड़का दौड़ रहा है।", "बालक दौड़ता है।", "बालक दौड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs", hi: "दौड़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-005
+    type: translate
+    sa: "सिंहः गर्जति।"
+    joined: "सिंहो गर्जति।"
+    en: ["The lion roars.", "The lion is roaring.", "A lion roars.", "A lion is roaring."]
+    hi: ["सिंह गरजता है।", "सिंह गरज रहा है।", "सिंह दहाड़ता है।", "शेर गरजता है।", "शेर गरज रहा है।", "शेर दहाड़ता है।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars", hi: "गरजता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-006
+    type: translate
+    sa: "गजः जलं पिबति।"
+    joined: "गजो जलं पिबति।"
+    en: ["The elephant drinks water.", "The elephant is drinking water.", "An elephant drinks water.", "An elephant is drinking water."]
+    hi: ["हाथी पानी पीता है।", "हाथी पानी पी रहा है।"]
+    word_order: free
+    words:
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-007
+    type: translate
+    sa: "अश्वः वने धावति।"
+    joined: "अश्वो वने धावति।"
+    en: ["The horse runs in the forest.", "The horse is running in the forest.", "A horse runs in the forest.", "A horse is running in the forest."]
+    hi: ["घोड़ा वन में दौड़ता है।", "घोड़ा वन में दौड़ रहा है।", "घोड़ा जंगल में दौड़ता है।", "घोड़ा जंगल में दौड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs", hi: "दौड़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-008
+    type: translate
+    sa: "नरः हसति।"
+    joined: "नरो हसति।"
+    en: ["The man laughs.", "The man is laughing.", "A man laughs.", "A man is laughing."]
+    hi: ["मनुष्य हँसता है।", "मनुष्य हँस रहा है।", "नर हँसता है।", "नर हँस रहा है।", "आदमी हँसता है।", "आदमी हँस रहा है।"]
+    word_order: free
+    words:
+      - {w: नरः, stem: nara, g: m, case: 1, num: 1, hint: {en: "man", hi: "मनुष्य, नर"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-009
+    type: translate
+    sa: "अहम् उद्यानं गच्छामि।"
+    joined: "अहमुद्यानं गच्छामि।"
+    en: ["I go to the garden.", "I go to the park.", "I am going to the garden.", "I am going to the park."]
+    hi: ["मैं बगीचे जाता हूँ।", "मैं बगीचे जा रहा हूँ।", "मैं बगीचे जाती हूँ।", "मैं बगीचे जा रही हूँ।", "मैं उद्यान जाता हूँ।", "मैं उद्यान जा रहा हूँ।", "मैं उद्यान जाती हूँ।", "मैं उद्यान जा रही हूँ।", "मैं बाग जाता हूँ।", "मैं बाग जा रहा हूँ।", "मैं बाग जाती हूँ।", "मैं बाग जा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: उद्यानम्, stem: udyAna, g: n, case: 2, num: 1, hint: {en: "(to) the park, garden", hi: "उद्यान, बगीचा (को)"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-010
+    type: translate
+    sa: "वृक्षे फलम् अस्ति।"
+    joined: "वृक्षे फलमस्ति।"
+    en: ["There is a fruit on the tree.", "There is a fruit in the tree.", "The fruit is on the tree.", "The fruit is in the tree."]
+    hi: ["पेड़ पर फल है।", "वृक्ष पर फल है।"]
+    word_order: free
+    words:
+      - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+      - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-011
+    type: translate
+    sa: "त्वम् अत्र पठ।"
+    joined: "त्वमत्र पठ।"
+    en: ["You read here.", "Read here.", "You study here.", "Study here."]
+    hi: ["तुम यहाँ पढ़ो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-012
+    type: translate
+    sa: "कः अयम्?"
+    joined: "कोऽयम्?"
+    en: ["Who is this?"]
+    hi: ["यह कौन है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-013
+    type: translate
+    sa: "त्वं कः असि?"
+    joined: "त्वं कोऽसि?"
+    en: ["Who are you?"]
+    hi: ["तुम कौन हो?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-014
+    type: translate
+    sa: "अहं शुकः अस्मि।"
+    joined: "अहं शुकोऽस्मि।"
+    en: ["I am a parrot.", "I am the parrot.", "I am Shuka."]
+    hi: ["मैं तोता हूँ।", "मैं शुक हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-015
+    type: translate
+    sa: "सः अहम् अस्मि।"
+    joined: "सोऽहमस्मि।"
+    en: ["I am he.", "That is me.", "It is me.", "It's me.", "I am that."]
+    hi: ["वह मैं हूँ।", "मैं वह हूँ।", "मैं वही हूँ।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-016
+    type: translate
+    sa: "सः अशोकः अस्ति।"
+    joined: "सोऽशोकोऽस्ति।"
+    en: ["He is Ashoka.", "He is Asoka."]
+    hi: ["वह अशोक है।", "वे अशोक हैं।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अशोकः, stem: aSoka, g: m, case: 1, num: 1, hint: {en: "Aśoka, an old king of India", hi: "अशोक, भारत के प्राचीन राजा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-017
+    type: translate
+    sa: "अशोकः देशम् अरक्षत्।"
+    joined: "अशोको देशमरक्षत्।"
+    en: ["Ashoka protected the country.", "Asoka protected the country."]
+    hi: ["अशोक ने देश की रक्षा की।"]
+    word_order: free
+    words:
+      - {w: अशोकः, stem: aSoka, g: m, case: 1, num: 1, hint: {en: "Aśoka, an old king of India", hi: "अशोक, भारत के प्राचीन राजा"}}
+      - {w: देशम्, stem: deSa, g: m, case: 2, num: 1, hint: {en: "country (object)", hi: "देश (कर्म)"}}
+      - {w: अरक्षत्, dhatu: "01.0746", lakara: lan, person: 3, num: 1, hint: {en: "protected", hi: "रक्षा की"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-018
+    type: translate
+    sa: "अयं पुरातनः स्तूपः अस्ति।"
+    joined: "अयं पुरातनः स्तूपोऽस्ति।"
+    en: ["This is an old stupa.", "This is an ancient stupa.", "This stupa is old.", "This stupa is ancient."]
+    hi: ["यह पुराना स्तूप है।", "यह प्राचीन स्तूप है।", "यह स्तूप पुराना है।", "यह स्तूप प्राचीन है।"]
+    word_order: free
+    words:
+      - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+      - {w: पुरातनः, stem: purAtana, g: m, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुराना"}}
+      - {w: स्तूपः, stem: stUpa, g: m, case: 1, num: 1, hint: {en: "stupa, a round Buddhist monument", hi: "स्तूप"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-019
+    type: translate
+    sa: "नृपः स्तूपम् अरचयत्।"
+    joined: "नृपः स्तूपमरचयत्।"
+    en: ["The king built a stupa.", "The king built the stupa.", "The king made a stupa.", "The king made the stupa."]
+    hi: ["राजा ने स्तूप बनाया।", "राजा ने स्तूप बनवाया।"]
+    word_order: free
+    words:
+      - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: स्तूपम्, stem: stUpa, g: m, case: 2, num: 1, hint: {en: "stupa (object)", hi: "स्तूप को"}}
+      - {w: अरचयत्, dhatu: "10.0403", lakara: lan, person: 3, num: 1, hint: {en: "made, built", hi: "बनाया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-020
+    type: translate
+    sa: "तोरणम् उन्नतम् अस्ति।"
+    joined: "तोरणमुन्नतमस्ति।"
+    en: ["The gateway is high.", "The gateway is tall."]
+    hi: ["तोरण ऊँचा है।", "द्वार ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: तोरणम्, stem: toraRa, g: n, case: 1, num: 1, hint: {en: "gateway", hi: "तोरण, द्वार"}}
+      - {w: उन्नतम्, stem: unnata, g: n, case: 1, num: 1, hint: {en: "tall, high", hi: "ऊँचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-021
+    type: translate
+    sa: "इदं चक्रम् अस्ति।"
+    joined: "इदं चक्रमस्ति।"
+    en: ["This is a wheel."]
+    hi: ["यह पहिया है।", "यह चक्र है।"]
+    word_order: free
+    words:
+      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this (thing)", hi: "यह"}}
+      - {w: चक्रम्, stem: cakra, g: n, case: 1, num: 1, hint: {en: "wheel", hi: "पहिया, चक्र"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-022
+    type: translate
+    sa: "शिल्पी चक्रं रचयति।"
+    joined: "शिल्पी चक्रं रचयति।"
+    en: ["The artisan makes a wheel.", "The artisan is making a wheel.", "The craftsman makes a wheel.", "The craftsman is making a wheel.", "The sculptor makes a wheel.", "The sculptor is making a wheel."]
+    hi: ["शिल्पी पहिया बनाता है।", "शिल्पी पहिया बना रहा है।", "शिल्पी चक्र बनाता है।", "शिल्पी चक्र बना रहा है।", "कारीगर पहिया बनाता है।", "कारीगर पहिया बना रहा है।", "कारीगर चक्र बनाता है।", "कारीगर चक्र बना रहा है।"]
+    word_order: free
+    words:
+      - {w: शिल्पी, stem: Silpin, g: m, case: 1, num: 1, hint: {en: "sculptor, craftsman", hi: "शिल्पी, मूर्तिकार"}}
+      - {w: चक्रम्, stem: cakra, g: n, case: 2, num: 1, hint: {en: "wheel (object)", hi: "चक्र को"}}
+      - {w: रचयति, dhatu: "10.0403", lakara: lat, person: 3, num: 1, hint: {en: "makes, creates", hi: "रचता है, बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-023
+    type: translate
+    sa: "लेखः दीर्घः अस्ति।"
+    joined: "लेखो दीर्घोऽस्ति।"
+    en: ["The inscription is long.", "The writing is long."]
+    hi: ["लेख लंबा है।", "शिलालेख लंबा है।"]
+    word_order: free
+    words:
+      - {w: लेखः, stem: leKa, g: m, case: 1, num: 1, hint: {en: "inscription, something written", hi: "लेख, शिलालेख"}}
+      - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-024
+    type: translate
+    sa: "शिष्यः लेखं पठति।"
+    joined: "शिष्यो लेखं पठति।"
+    en: ["The student reads the inscription.", "The student reads the writing.", "The student is reading the inscription.", "The student is reading the writing.", "The pupil reads the inscription.", "The pupil reads the writing.", "The pupil is reading the inscription.", "The pupil is reading the writing.", "The disciple reads the inscription.", "The disciple reads the writing.", "The disciple is reading the inscription.", "The disciple is reading the writing."]
+    hi: ["शिष्य लेख पढ़ता है।", "शिष्य लेख पढ़ रहा है।", "शिष्य शिलालेख पढ़ता है।", "शिष्य शिलालेख पढ़ रहा है।", "छात्र लेख पढ़ता है।", "छात्र लेख पढ़ रहा है।", "छात्र शिलालेख पढ़ता है।", "छात्र शिलालेख पढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: शिष्यः, stem: Sizya, g: m, case: 1, num: 1, hint: {en: "pupil", hi: "शिष्य"}}
+      - {w: लेखम्, stem: leKa, g: m, case: 2, num: 1, hint: {en: "inscription (object)", hi: "लेख को"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-025
+    type: translate
+    sa: "नरस्य नाम किम् अस्ति?"
+    joined: "नरस्य नाम किमस्ति?"
+    en: ["What is the man's name?", "What is the name of the man?"]
+    hi: ["मनुष्य का नाम क्या है?", "आदमी का नाम क्या है?", "नर का नाम क्या है?"]
+    word_order: free
+    words:
+      - {w: नरस्य, stem: nara, g: m, case: 6, num: 1, hint: {en: "man's, of the man", hi: "मनुष्य का"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-026
+    type: translate
+    sa: "बुद्धः मार्गं दर्शयति।"
+    joined: "बुद्धो मार्गं दर्शयति।"
+    en: ["The Buddha shows the way.", "The Buddha shows the path.", "The Buddha shows the road."]
+    hi: ["बुद्ध मार्ग दिखाते हैं।", "बुद्ध मार्ग दिखाता है।", "बुद्ध रास्ता दिखाते हैं।", "बुद्ध रास्ता दिखाता है।"]
+    word_order: free
+    words:
+      - {w: बुद्धः, stem: budDa, g: m, case: 1, num: 1, hint: {en: "the Buddha, the awakened one", hi: "बुद्ध, जागे हुए"}}
+      - {w: मार्गम्, stem: mArga, g: m, case: 2, num: 1, hint: {en: "way, road (object)", hi: "रास्ता (कर्म)"}}
+      - {w: दर्शयति, dhatu: "01.1143", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "shows (makes see)", hi: "दिखाता है, दिखाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-027
+    type: translate
+    sa: "लोकः विशालः अस्ति।"
+    joined: "लोको विशालोऽस्ति।"
+    en: ["The world is vast.", "The world is huge.", "The world is big."]
+    hi: ["संसार विशाल है।", "दुनिया विशाल है।", "लोक विशाल है।"]
+    word_order: free
+    words:
+      - {w: लोकः, stem: loka, g: m, case: 1, num: 1, hint: {en: "world; people", hi: "संसार; लोग"}}
+      - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, vast", hi: "विशाल, बड़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-028
+    type: translate
+    sa: "कः अपि मार्गं न जानाति।"
+    joined: "कोऽपि मार्गं न जानाति।"
+    en: ["No one knows the way.", "No one knows the path.", "No one knows the road.", "Nobody knows the way.", "Nobody knows the path.", "Nobody knows the road."]
+    hi: ["कोई भी मार्ग नहीं जानता।", "कोई भी रास्ता नहीं जानता।", "कोई मार्ग नहीं जानता।", "कोई रास्ता नहीं जानता।"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: मार्गम्, stem: mArga, g: m, case: 2, num: 1, hint: {en: "way, road (object)", hi: "रास्ता (कर्म)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: जानाति, dhatu: "09.0043", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-029
+    type: translate
+    sa: "नृपः धर्मं रक्षति।"
+    joined: "नृपो धर्मं रक्षति।"
+    en: ["The king protects dharma.", "The king protects what is right."]
+    hi: ["राजा धर्म की रक्षा करता है।", "राजा धर्म की रक्षा करते हैं।"]
+    word_order: free
+    words:
+      - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: धर्मम्, stem: Darma, g: m, case: 2, num: 1, hint: {en: "dharma (object)", hi: "धर्म को"}}
+      - {w: रक्षति, dhatu: "01.0746", lakara: lat, person: 3, num: 1, hint: {en: "protects", hi: "रक्षा करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-030
+    type: translate
+    sa: "धर्मः लोकं रक्षति।"
+    joined: "धर्मो लोकं रक्षति।"
+    en: ["Dharma protects the world.", "Duty protects the world.", "What is right protects the world."]
+    hi: ["धर्म संसार की रक्षा करता है।", "धर्म दुनिया की रक्षा करता है।", "धर्म लोक की रक्षा करता है।"]
+    word_order: free
+    words:
+      - {w: धर्मः, stem: Darma, g: m, case: 1, num: 1, hint: {en: "dharma: what is right, duty", hi: "धर्म: जो उचित है, कर्तव्य"}}
+      - {w: लोकम्, stem: loka, g: m, case: 2, num: 1, hint: {en: "world (object)", hi: "संसार को"}}
+      - {w: रक्षति, dhatu: "01.0746", lakara: lat, person: 3, num: 1, hint: {en: "protects", hi: "रक्षा करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-031
+    type: translate
+    sa: "विजयः अद्य ग्रामं गच्छति।"
+    joined: "विजयोऽद्य ग्रामं गच्छति।"
+    en: ["Vijaya goes to the village today.", "Vijaya is going to the village today.", "Today Vijaya goes to the village.", "Today Vijaya is going to the village."]
+    hi: ["विजय आज गाँव जाता है।", "विजय आज गाँव जा रहा है।", "आज विजय गाँव जाता है।", "आज विजय गाँव जा रहा है।"]
+    word_order: free
+    words:
+      - {w: विजयः, stem: vijaya, g: m, case: 1, num: 1, hint: {en: "Vijaya (a name)", hi: "विजय"}}
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: ग्रामम्, stem: grAma, g: m, case: 2, num: 1, hint: {en: "(to) the village", hi: "गाँव (को)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u41-032
+    type: translate
+    sa: "रामः अपि वदति।"
+    joined: "रामोऽपि वदति।"
+    en: ["Rama also speaks.", "Rama speaks too.", "Rama is speaking too.", "Rama speaks also.", "Ram also speaks.", "Ram speaks too.", "Ram is speaking too.", "Ram speaks also.", "Rama too speaks.", "Rama too is speaking.", "Ram too speaks.", "Ram too is speaking."]
+    hi: ["राम भी बोलता है।", "राम भी बोल रहा है।"]
+    word_order: free
+    words:
+      - {w: रामः, stem: rAma, g: m, case: 1, num: 1, hint: {en: "Rāma (a name)", hi: "राम"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The writing on the gate", hi: "तोरण पर लेख"}
+  lines:
+    - who: ravi
+      sa: "अयं पुरातनः स्तूपः अस्ति।"
+      joined: "अयं पुरातनः स्तूपोऽस्ति।"
+      en: "This is an old stupa."
+      hi: "यह पुराना स्तूप है।"
+      words:
+        - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+        - {w: पुरातनः, stem: purAtana, g: m, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुराना"}}
+        - {w: स्तूपः, stem: stUpa, g: m, case: 1, num: 1, hint: {en: "stupa, a round Buddhist monument", hi: "स्तूप"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "कः नृपः स्तूपम् अरचयत्?"
+      joined: "को नृपः स्तूपमरचयत्?"
+      en: "Which king built the stupa?"
+      hi: "किस राजा ने स्तूप बनवाया?"
+      words:
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: स्तूपम्, stem: stUpa, g: m, case: 2, num: 1, hint: {en: "stupa (object)", hi: "स्तूप को"}}
+        - {w: अरचयत्, dhatu: "10.0403", lakara: lan, person: 3, num: 1, hint: {en: "made, built", hi: "बनाया"}}
+    - who: ravi
+      sa: "नृपः अशोकः स्तूपम् अरचयत्।"
+      joined: "नृपोऽशोकः स्तूपमरचयत्।"
+      en: "King Ashoka built the stupa."
+      hi: "राजा अशोक ने स्तूप बनवाया।"
+      words:
+        - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: अशोकः, stem: aSoka, g: m, case: 1, num: 1, hint: {en: "Aśoka, an old king of India", hi: "अशोक, भारत के प्राचीन राजा"}}
+        - {w: स्तूपम्, stem: stUpa, g: m, case: 2, num: 1, hint: {en: "stupa (object)", hi: "स्तूप को"}}
+        - {w: अरचयत्, dhatu: "10.0403", lakara: lan, person: 3, num: 1, hint: {en: "made, built", hi: "बनाया"}}
+    - who: mira
+      sa: "तोरणम् उन्नतम् अस्ति। तत्र गजः अस्ति।"
+      joined: "तोरणमुन्नतमस्ति। तत्र गजोऽस्ति।"
+      en: "The gateway is high. There is an elephant there."
+      hi: "तोरण ऊँचा है। वहाँ हाथी है।"
+      words:
+        - {w: तोरणम्, stem: toraRa, g: n, case: 1, num: 1, hint: {en: "gateway", hi: "तोरण, द्वार"}}
+        - {w: उन्नतम्, stem: unnata, g: n, case: 1, num: 1, hint: {en: "tall, high", hi: "ऊँचा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: ravi
+      sa: "शिल्पी गजम् अरचयत्। पुरतः लेखः अस्ति।"
+      joined: "शिल्पी गजमरचयत्। पुरतो लेखोऽस्ति।"
+      en: "A craftsman made the elephant. In front there is an inscription."
+      hi: "कारीगर ने हाथी बनाया। सामने एक लेख है।"
+      words:
+        - {w: शिल्पी, stem: Silpin, g: m, case: 1, num: 1, hint: {en: "sculptor, craftsman", hi: "शिल्पी, मूर्तिकार"}}
+        - {w: गजम्, stem: gaja, g: m, case: 2, num: 1, hint: {en: "elephant (object)", hi: "हाथी (कर्म)"}}
+        - {w: अरचयत्, dhatu: "10.0403", lakara: lan, person: 3, num: 1, hint: {en: "made, built", hi: "बनाया"}}
+        - {w: पुरतः, ind: true, hint: {en: "in front, ahead", hi: "सामने, आगे"}}
+        - {w: लेखः, stem: leKa, g: m, case: 1, num: 1, hint: {en: "inscription, something written", hi: "लेख, शिलालेख"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "लेखः किं वदति?"
+      joined: "लेखः किं वदति?"
+      en: "What does the inscription say?"
+      hi: "लेख क्या कहता है?"
+      words:
+        - {w: लेखः, stem: leKa, g: m, case: 1, num: 1, hint: {en: "inscription, something written", hi: "लेख, शिलालेख"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    - who: ravi
+      sa: "नरः धनम् अददात्। लेखः नरस्य नाम वदति।"
+      joined: "नरो धनमददात्। लेखो नरस्य नाम वदति।"
+      en: "A man gave money. The inscription tells his name."
+      hi: "एक मनुष्य ने धन दिया। लेख उसका नाम बताता है।"
+      words:
+        - {w: नरः, stem: nara, g: m, case: 1, num: 1, hint: {en: "man", hi: "मनुष्य, नर"}}
+        - {w: धनम्, stem: Dana, g: n, case: 2, num: 1, hint: {en: "money (object)", hi: "पैसा (कर्म)"}}
+        - {w: अददात्, dhatu: "03.0010", lakara: lan, person: 3, num: 1, hint: {en: "gave", hi: "दिया"}}
+        - {w: लेखः, stem: leKa, g: m, case: 1, num: 1, hint: {en: "inscription, something written", hi: "लेख, शिलालेख"}}
+        - {w: नरस्य, stem: nara, g: m, case: 6, num: 1, hint: {en: "man's, of the man", hi: "मनुष्य का"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    - who: shuka
+      sa: "अहं फलं ददामि। मम नाम लिख!"
+      joined: "अहं फलं ददामि। मम नाम लिख!"
+      en: "I am giving a fruit. Write my name!"
+      hi: "मैं फल देता हूँ। मेरा नाम लिखो!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (object)", hi: "फल (कर्म)"}}
+        - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: लिख, dhatu: "06.0092", lakara: lot, person: 2, num: 1, hint: {en: "write (to a friend)", hi: "लिखो"}}
+    - who: mira
+      sa: "तत्र कः अस्ति? शुकः अस्ति!"
+      joined: "तत्र कोऽस्ति? शुकोऽस्ति!"
+      en: "Who is there? It is a parrot!"
+      hi: "वहाँ कौन है? तोता है!"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "न, न! अयं मयूरः अस्ति। शुकः अहम् अस्मि!"
+      joined: "न, न! अयं मयूरोऽस्ति। शुकोऽहमस्मि!"
+      en: "No, no! This one is a peacock. The parrot is me!"
+      hi: "नहीं, नहीं! यह तो मोर है। तोता मैं हूँ!"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+        - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+  questions:
+    - q: {en: "Who had the stupa built?", hi: "स्तूप किसने बनवाया?"}
+      options: [{en: "A merchant", hi: "एक व्यापारी ने"}, {en: "King Ashoka", hi: "राजा अशोक ने"}, {en: "Shuka", hi: "शुक ने"}]
+      answer: 1
+    - q: {en: "Whose name does the inscription tell?", hi: "लेख किसका नाम बताता है?"}
+      options: [{en: "A man who gave money", hi: "धन देने वाले मनुष्य का"}, {en: "The king's", hi: "राजा का"}, {en: "The elephant's", hi: "हाथी का"}]
+      answer: 0
+    - q: {en: "What does Shuka give?", hi: "शुक क्या देता है?"}
+      options: [{en: "Money", hi: "धन"}, {en: "A wheel", hi: "पहिया"}, {en: "A fruit", hi: "फल"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "धर्मः रक्षति रक्षितः।"
+  joined: "धर्मो रक्षति रक्षितः।"
+  source:
+    en: "Manusmṛti 8.15; also in the Mahābhārata, Vana Parva"
+    hi: "मनुस्मृति 8.15; महाभारत, वनपर्व में भी"
+  en: "Dharma, when protected, protects."
+  hi: "रक्षा किया हुआ धर्म रक्षा करता है।"
+  words:
+    - {w: धर्मः, stem: Darma, g: m, case: 1, num: 1, hint: {en: "dharma, what is right", hi: "धर्म"}}
+    - {w: रक्षति, dhatu: "01.0746", lakara: lat, person: 3, num: 1, hint: {en: "protects", hi: "रक्षा करता है"}}
+    - {w: रक्षितः, dhatu: "01.0746", krt: kta, g: m, case: 1, num: 1, hint: {en: "protected", hi: "रक्षा किया हुआ"}}

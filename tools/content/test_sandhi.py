@@ -116,6 +116,11 @@ class Rules(unittest.TestCase):
             self.assertGreaterEqual(len(wrong), 2, apart)
             self.assertEqual(len(set(wrong)), len(wrong))
 
+    def test_allowed_spellings_are_never_wrong_answers(self):
+        for a, b, allowed in (("tat", "SrutvA", "tacSrutvA"), ("tat", "na", "tadna"), ("saH", "asti", "so asti")):
+            j = joint(a, b, sa=a == "saH")
+            self.assertNotIn(allowed, wrong_joints(a, b, j))
+
 
 if __name__ == "__main__":
     unittest.main()

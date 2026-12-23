@@ -1,0 +1,586 @@
+unit: adult-u46
+course: adult
+section: 5
+order: 6
+title: {en: "The lion and the hare, as books print it", hi: "सिंह और खरगोश, किताब की लिखावट में"}
+goal:
+  en: "Read a tale you know, this time with all its words joined."
+  hi: "जानी-पहचानी कथा पढ़ें, इस बार सारे शब्द जुड़े हुए।"
+tip:
+  en: "You now know all the common joins. Reading joined Sanskrit takes two steps: first find where one word stops, then ask what each word was before it joined. एकदैकः hides एकदा and एकः; मार्गेऽन्यः hides मार्गे and अन्यः. Tap any word in a joined line to see the words inside it."
+  hi: "अब आप सारी आम सन्धियाँ जानते हैं। जुड़ी हुई संस्कृत दो कदमों में पढ़ें: पहले देखें कि एक शब्द कहाँ खत्म होता है, फिर सोचें कि जुड़ने से पहले वह शब्द क्या था। एकदैकः में एकदा और एकः छिपे हैं; मार्गेऽन्यः में मार्गे और अन्यः। जुड़ी पंक्ति के किसी भी शब्द को छूकर उसके भीतर के शब्द देखें।"
+items:
+  - id: adult-u46-001
+    type: translate
+    sa: "पशुः"
+    en: ["an animal", "the animal", "animal"]
+    hi: ["पशु", "जानवर"]
+    word_order: free
+    words:
+      - {w: पशुः, stem: paSu, g: m, case: 1, num: 1, hint: {en: "animal", hi: "पशु, जानवर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-002
+    type: translate
+    sa: "आहारः"
+    en: ["the food", "the meal", "food", "meal"]
+    hi: ["आहार", "भोजन", "खाना"]
+    word_order: free
+    words:
+      - {w: आहारः, stem: AhAra, g: m, case: 1, num: 1, hint: {en: "food", hi: "आहार, भोजन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-003
+    type: translate
+    sa: "एकदा एकः सिंहः वने आसीत्।"
+    joined: "एकदैकः सिंहो वन आसीत्।"
+    en: ["Once there was a lion in the forest.", "Once there was a lion in a forest.", "One day there was a lion in the forest.", "One day there was a lion in a forest.", "Once upon a time there was a lion in the forest.", "Once upon a time there was a lion in a forest."]
+    hi: ["एक बार वन में एक सिंह था।", "एक बार वन में एक शेर था।", "एक बार जंगल में एक सिंह था।", "एक बार जंगल में एक शेर था।", "एक बार एक सिंह वन में था।", "एक बार एक सिंह जंगल में था।", "एक बार एक शेर वन में था।", "एक बार एक शेर जंगल में था।"]
+    word_order: free
+    words:
+      - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-004
+    type: translate
+    sa: "सिंहस्य नखाः तीक्ष्णाः सन्ति।"
+    joined: "सिंहस्य नखास्तीक्ष्णाः सन्ति।"
+    en: ["The lion's claws are sharp.", "The claws of the lion are sharp."]
+    hi: ["सिंह के पंजे तीखे हैं।", "सिंह के पंजे तेज़ हैं।", "सिंह के पंजे नुकीले हैं।", "सिंह के नाखून तीखे हैं।", "सिंह के नाखून तेज़ हैं।", "सिंह के नाखून नुकीले हैं।", "शेर के पंजे तीखे हैं।", "शेर के पंजे तेज़ हैं।", "शेर के पंजे नुकीले हैं।", "शेर के नाखून तीखे हैं।", "शेर के नाखून तेज़ हैं।", "शेर के नाखून नुकीले हैं।"]
+    word_order: free
+    words:
+      - {w: सिंहस्य, stem: siMha, g: m, case: 6, num: 1, hint: {en: "the lion's", hi: "सिंह का"}}
+      - {w: नखाः, stem: naKa, g: m, case: 1, num: 3, hint: {en: "claws", hi: "पंजे, नाखून"}}
+      - {w: तीक्ष्णाः, stem: tIkzRa, g: m, case: 1, num: 3, hint: {en: "sharp (many)", hi: "तीखे, तेज़ (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-005
+    type: translate
+    sa: "सिंहस्य आहारः तृणं न अस्ति।"
+    joined: "सिंहस्याहारस्तृणं नास्ति।"
+    en: ["The lion's food is not grass.", "A lion's food is not grass.", "The food of a lion is not grass.", "The food of the lion is not grass."]
+    hi: ["सिंह का आहार घास नहीं है।", "सिंह का भोजन घास नहीं है।", "सिंह का खाना घास नहीं है।", "शेर का आहार घास नहीं है।", "शेर का भोजन घास नहीं है।", "शेर का खाना घास नहीं है।"]
+    word_order: free
+    words:
+      - {w: सिंहस्य, stem: siMha, g: m, case: 6, num: 1, hint: {en: "the lion's", hi: "सिंह का"}}
+      - {w: आहारः, stem: AhAra, g: m, case: 1, num: 1, hint: {en: "food", hi: "आहार, भोजन"}}
+      - {w: तृणम्, stem: tfRa, g: n, case: 1, num: 1, hint: {en: "grass", hi: "घास"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-006
+    type: translate
+    sa: "सर्वे पशवः भीताः आसन्।"
+    joined: "सर्वे पशवो भीता आसन्।"
+    en: ["All the animals were afraid.", "All the animals were scared.", "All animals were afraid.", "All animals were scared."]
+    hi: ["सब पशु डरे हुए थे।", "सब जानवर डरे हुए थे।", "सभी पशु डरे हुए थे।", "सभी जानवर डरे हुए थे।", "सारे पशु डरे हुए थे।", "सारे जानवर डरे हुए थे।"]
+    word_order: free
+    words:
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+      - {w: भीताः, stem: BIta, g: m, case: 1, num: 3, hint: {en: "afraid (many)", hi: "डरे हुए"}}
+      - {w: आसन्, dhatu: "02.0060", lakara: lan, person: 3, num: 3, hint: {en: "(they) were", hi: "थे, थीं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-007
+    type: translate
+    sa: "पशवः उपायम् अचिन्तयन्।"
+    joined: "पशव उपायमचिन्तयन्।"
+    en: ["The animals thought of a way.", "The animals thought of a plan."]
+    hi: ["पशुओं ने एक उपाय सोचा।", "पशुओं ने उपाय सोचा।", "जानवरों ने एक उपाय सोचा।", "जानवरों ने उपाय सोचा।"]
+    word_order: free
+    words:
+      - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+      - {w: उपायम्, stem: upAya, g: m, case: 2, num: 1, hint: {en: "way, plan (object)", hi: "उपाय (कर्म)"}}
+      - {w: अचिन्तयन्, dhatu: "10.0002", lakara: lan, person: 3, num: 3, hint: {en: "thought (they)", hi: "सोचा (उन्होंने)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-008
+    type: translate
+    sa: "अद्य शशकस्य वारः अस्ति।"
+    joined: "अद्य शशकस्य वारोऽस्ति।"
+    en: ["Today it is the hare's turn.", "It is the hare's turn today.", "Today is the hare's turn."]
+    hi: ["आज खरगोश की बारी है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: शशकस्य, stem: SaSaka, g: m, case: 6, num: 1, hint: {en: "the hare's", hi: "खरगोश का"}}
+      - {w: वारः, stem: vAra, g: m, case: 1, num: 1, hint: {en: "turn", hi: "बारी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-009
+    type: translate
+    sa: "सिंहः बुभुक्षितः आसीत्।"
+    joined: "सिंहो बुभुक्षित आसीत्।"
+    en: ["The lion was hungry."]
+    hi: ["सिंह भूखा था।", "शेर भूखा था।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: बुभुक्षितः, stem: buBukzita, g: m, case: 1, num: 1, hint: {en: "hungry", hi: "भूखा"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-010
+    type: translate
+    sa: "शशकः विलम्बेन आगच्छत्।"
+    joined: "शशको विलम्बेनागच्छत्।"
+    en: ["The hare came late.", "The hare arrived late."]
+    hi: ["खरगोश देर से आया।"]
+    word_order: free
+    words:
+      - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "hare", hi: "खरगोश"}}
+      - {w: विलम्बेन, stem: vilamba, g: m, case: 3, num: 1, hint: {en: "late, with a delay", hi: "देर से"}}
+      - {w: आगच्छत्, pre: [AN], dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "came", hi: "आया, आई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-011
+    type: translate
+    sa: "सिंहस्य कोपः महान् आसीत्।"
+    joined: "सिंहस्य कोपो महानासीत्।"
+    en: ["The lion's anger was great.", "Great was the lion's anger."]
+    hi: ["सिंह का क्रोध बड़ा था।", "सिंह का क्रोध महान था।", "सिंह का क्रोध बहुत था।", "सिंह का गुस्सा बड़ा था।", "सिंह का गुस्सा महान था।", "सिंह का गुस्सा बहुत था।", "सिंह का कोप बड़ा था।", "सिंह का कोप महान था।", "सिंह का कोप बहुत था।", "शेर का क्रोध बड़ा था।", "शेर का क्रोध महान था।", "शेर का क्रोध बहुत था।", "शेर का गुस्सा बड़ा था।", "शेर का गुस्सा महान था।", "शेर का गुस्सा बहुत था।", "शेर का कोप बड़ा था।", "शेर का कोप महान था।", "शेर का कोप बहुत था।"]
+    word_order: free
+    words:
+      - {w: सिंहस्य, stem: siMha, g: m, case: 6, num: 1, hint: {en: "the lion's", hi: "सिंह का"}}
+      - {w: कोपः, stem: kopa, g: m, case: 1, num: 1, hint: {en: "anger", hi: "क्रोध, गुस्सा"}}
+      - {w: महान्, exception: mahan, hint: {en: "great, big", hi: "महान, बड़ा"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-012
+    type: translate
+    sa: "त्वं किमर्थं विलम्बेन आगच्छः?"
+    joined: "त्वं किमर्थं विलम्बेनागच्छः?"
+    en: ["Why did you come late?", "Why did you arrive late?"]
+    hi: ["तुम देर से क्यों आए?", "तुम क्यों देर से आए?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: किमर्थम्, ind: true, hint: {en: "why? what for?", hi: "क्यों? किसलिए?"}}
+      - {w: विलम्बेन, stem: vilamba, g: m, case: 3, num: 1, hint: {en: "late, with a delay", hi: "देर से"}}
+      - {w: आगच्छः, pre: [AN], dhatu: "01.1137", lakara: lan, person: 2, num: 1, hint: {en: "you came", hi: "तुम आए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-013
+    type: translate
+    sa: "मार्गे अन्यः सिंहः आसीत्।"
+    joined: "मार्गेऽन्यः सिंह आसीत्।"
+    en: ["There was another lion on the way.", "There was another lion on the road.", "There was another lion on the path.", "Another lion was on the way.", "Another lion was on the road.", "Another lion was on the path."]
+    hi: ["रास्ते में दूसरा सिंह था।", "रास्ते में दूसरा शेर था।", "रास्ते में एक और सिंह था।", "रास्ते में एक और शेर था।", "मार्ग में दूसरा सिंह था।", "मार्ग में दूसरा शेर था।", "मार्ग में एक और सिंह था।", "मार्ग में एक और शेर था।"]
+    word_order: free
+    words:
+      - {w: मार्गे, stem: mArga, g: m, case: 7, num: 1, hint: {en: "on the road (place)", hi: "सड़क पर"}}
+      - {w: अन्यः, stem: anya, g: m, case: 1, num: 1, hint: {en: "another, other", hi: "दूसरा"}}
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-014
+    type: translate
+    sa: "सः कूपे वसति इति शशकः अवदत्।"
+    joined: "स कूपे वसतीति शशकोऽवदत्।"
+    en: ["The hare said, he lives in a well.", "The hare said, he lives in the well.", "The hare said he lives in a well.", "The hare said he lives in the well.", "He lives in a well, said the hare.", "He lives in a well said the hare.", "He lives in the well, said the hare.", "He lives in the well said the hare.", "The hare said that he lives in a well.", "The hare said that he lives in the well."]
+    hi: ["खरगोश ने कहा, वह कुएँ में रहता है।", "खरगोश ने कहा कि वह कुएँ में रहता है।", "खरगोश बोला, वह कुएँ में रहता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कूपे, stem: kUpa, g: m, case: 7, num: 1, hint: {en: "in the well (place)", hi: "कुएँ में"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+      - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+      - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "hare", hi: "खरगोश"}}
+      - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-015
+    type: translate
+    sa: "तं सिंहं दर्शय।"
+    joined: "तं सिंहं दर्शय।"
+    en: ["Show me that lion.", "Show that lion."]
+    hi: ["वह सिंह दिखाओ।", "वह सिंह को दिखाओ।", "वह शेर दिखाओ।", "वह शेर को दिखाओ।", "उस सिंह दिखाओ।", "उस सिंह को दिखाओ।", "उस शेर दिखाओ।", "उस शेर को दिखाओ।", "मुझे वह सिंह दिखाओ।", "मुझे वह शेर दिखाओ।"]
+    word_order: free
+    words:
+      - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+      - {w: सिंहम्, stem: siMha, g: m, case: 2, num: 1, hint: {en: "lion (object)", hi: "सिंह (कर्म)"}}
+      - {w: दर्शय, dhatu: "01.1143", causative: true, lakara: lot, person: 2, num: 1, hint: {en: "show!", hi: "दिखाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-016
+    type: translate
+    sa: "सिंहः जले आत्मानम् अपश्यत्।"
+    joined: "सिंहो जल आत्मानमपश्यत्।"
+    en: ["The lion saw himself in the water."]
+    hi: ["सिंह ने पानी में अपने आप को देखा।", "सिंह ने पानी में स्वयं को देखा।", "सिंह ने पानी में खुद को देखा।", "सिंह ने जल में अपने आप को देखा।", "सिंह ने जल में स्वयं को देखा।", "सिंह ने जल में खुद को देखा।", "शेर ने पानी में अपने आप को देखा।", "शेर ने पानी में स्वयं को देखा।", "शेर ने पानी में खुद को देखा।", "शेर ने जल में अपने आप को देखा।", "शेर ने जल में स्वयं को देखा।", "शेर ने जल में खुद को देखा।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water (place)", hi: "पानी में"}}
+      - {w: आत्मानम्, stem: Atman, g: m, case: 2, num: 1, hint: {en: "himself, oneself", hi: "अपने आप को"}}
+      - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-017
+    type: translate
+    sa: "सः उच्चैः अगर्जत्।"
+    joined: "स उच्चैरगर्जत्।"
+    en: ["He roared loudly."]
+    hi: ["वह ज़ोर से गरजा।", "वह ज़ोर से दहाड़ा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+      - {w: अगर्जत्, dhatu: "01.0258", lakara: lan, person: 3, num: 1, hint: {en: "roared", hi: "गरजा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-018
+    type: translate
+    sa: "कूपात् गर्जनम् आगच्छत्।"
+    joined: "कूपाद्गर्जनमागच्छत्।"
+    en: ["A roar came from the well.", "The roar came from the well.", "From the well came a roar.", "From the well came the roar."]
+    hi: ["कुएँ से दहाड़ आई।", "कुएँ से गरज आई।", "कुएँ से गर्जना आई।"]
+    word_order: free
+    words:
+      - {w: कूपात्, stem: kUpa, g: m, case: 5, num: 1, hint: {en: "from the well", hi: "कुएँ से"}}
+      - {w: गर्जनम्, stem: garjana, g: n, case: 1, num: 1, hint: {en: "roar", hi: "दहाड़, गरज"}}
+      - {w: आगच्छत्, pre: [AN], dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "came", hi: "आया, आई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-019
+    type: translate
+    sa: "सिंहः कूपे अपतत्।"
+    joined: "सिंहः कूपेऽपतत्।"
+    en: ["The lion fell into the well.", "The lion fell in the well."]
+    hi: ["सिंह कुएँ में गिरा।", "सिंह कुएँ में गिर गया।", "सिंह कुएँ में गिर पड़ा।", "शेर कुएँ में गिरा।", "शेर कुएँ में गिर गया।", "शेर कुएँ में गिर पड़ा।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: कूपे, stem: kUpa, g: m, case: 7, num: 1, hint: {en: "in the well (place)", hi: "कुएँ में"}}
+      - {w: अपतत्, dhatu: "01.0979", lakara: lan, person: 3, num: 1, hint: {en: "fell", hi: "गिरा, गिरी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-020
+    type: translate
+    sa: "पशवः प्रसन्नाः अभवन्।"
+    joined: "पशवः प्रसन्ना अभवन्।"
+    en: ["The animals became happy.", "The animals became glad.", "The animals were happy.", "The animals were glad."]
+    hi: ["पशु खुश हुए।", "पशु खुश हो गए।", "पशु प्रसन्न हुए।", "पशु प्रसन्न हो गए।", "जानवर खुश हुए।", "जानवर खुश हो गए।", "जानवर प्रसन्न हुए।", "जानवर प्रसन्न हो गए।"]
+    word_order: free
+    words:
+      - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+      - {w: प्रसन्नाः, stem: prasanna, g: m, case: 1, num: 3, hint: {en: "happy (many)", hi: "प्रसन्न, खुश"}}
+      - {w: अभवन्, dhatu: "01.0001", lakara: lan, person: 3, num: 3, hint: {en: "(they) became", hi: "हुए, हो गए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-021
+    type: translate
+    sa: "यस्य बुद्धिः अस्ति, तस्य बलम्।"
+    joined: "यस्य बुद्धिरस्ति, तस्य बलम्।"
+    en: ["Whoever has intelligence has strength.", "Whoever has sense has strength.", "Whoever has wisdom has strength.", "He who has intelligence has strength.", "He who has sense has strength.", "He who has wisdom has strength.", "One who has intelligence has strength.", "One who has sense has strength.", "One who has wisdom has strength.", "He who has intelligence, he has strength.", "He who has intelligence he has strength.", "He who has sense, he has strength.", "He who has sense he has strength.", "He who has wisdom, he has strength.", "He who has wisdom he has strength.", "One who has intelligence, he has strength.", "One who has intelligence he has strength.", "One who has sense, he has strength.", "One who has sense he has strength.", "One who has wisdom, he has strength.", "One who has wisdom he has strength."]
+    hi: ["जिसके पास बुद्धि है, उसके पास बल है।", "जिसके पास बुद्धि है, उसके पास शक्ति है।", "जिसके पास बुद्धि है, उसका बल है।", "जिसके पास बुद्धि है, उसका शक्ति है।", "जिसकी बुद्धि है, उसका बल है।"]
+    word_order: free
+    words:
+      - {w: यस्य, stem: yad, g: m, case: 6, num: 1, hint: {en: "whose, the one who has", hi: "जिसका, जिसके पास"}}
+      - {w: बुद्धिः, stem: budDi, g: f, case: 1, num: 1, hint: {en: "intelligence, mind", hi: "बुद्धि"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: बलम्, stem: bala, g: n, case: 1, num: 1, hint: {en: "strength", hi: "बल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-022
+    type: translate
+    sa: "विनयः"
+    en: ["humility", "modesty", "good conduct"]
+    hi: ["विनय", "नम्रता", "विनम्रता"]
+    word_order: free
+    words:
+      - {w: विनयः, stem: vinaya, g: m, case: 1, num: 1, hint: {en: "humility, good conduct", hi: "विनय, नम्रता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-023
+    type: translate
+    sa: "विद्या विनयं ददाति।"
+    joined: "विद्या विनयं ददाति।"
+    en: ["Knowledge gives humility.", "Knowledge gives modesty.", "Learning gives humility.", "Learning gives modesty."]
+    hi: ["विद्या विनय देती है।", "विद्या नम्रता देती है।", "विद्या विनम्रता देती है।"]
+    word_order: free
+    words:
+      - {w: विद्या, stem: vidyA, g: f, case: 1, num: 1, hint: {en: "knowledge, learning", hi: "विद्या"}}
+      - {w: विनयम्, stem: vinaya, g: m, case: 2, num: 1, hint: {en: "humility (object)", hi: "विनय को"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-024
+    type: translate
+    sa: "सः विनयेन सुखम् आप्नोति।"
+    joined: "स विनयेन सुखमाप्नोति।"
+    en: ["He gets happiness through humility.", "He gets happiness through modesty.", "He finds happiness through humility.", "He finds happiness through modesty.", "He gains happiness through humility.", "He gains happiness through modesty.", "He attains happiness through humility.", "He attains happiness through modesty.", "Through humility he gets happiness.", "Through humility he finds happiness.", "Through humility he gains happiness.", "Through modesty he gets happiness.", "Through modesty he finds happiness.", "Through modesty he gains happiness."]
+    hi: ["वह विनय से सुख पाता है।", "वह विनय से सुख प्राप्त करता है।", "वह नम्रता से सुख पाता है।", "वह नम्रता से सुख प्राप्त करता है।", "वह विनम्रता से सुख पाता है।", "वह विनम्रता से सुख प्राप्त करता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: विनयेन, stem: vinaya, g: m, case: 3, num: 1, hint: {en: "through humility", hi: "विनय से"}}
+      - {w: सुखम्, stem: suKa, g: n, case: 1, num: 1, hint: {en: "happiness", hi: "सुख"}}
+      - {w: आप्नोति, dhatu: "05.0016", lakara: lat, person: 3, num: 1, hint: {en: "gets, reaches", hi: "पाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-025
+    type: translate
+    sa: "यः पठति सः ज्ञानम् आप्नोति।"
+    joined: "यः पठति स ज्ञानमाप्नोति।"
+    en: ["He who reads gets knowledge.", "He who reads gains knowledge.", "He who reads attains knowledge.", "He who studies gets knowledge.", "He who studies gains knowledge.", "He who studies attains knowledge.", "Whoever reads gets knowledge.", "Whoever reads gains knowledge.", "Whoever reads attains knowledge.", "Whoever studies gets knowledge.", "Whoever studies gains knowledge.", "Whoever studies attains knowledge.", "One who reads gets knowledge.", "One who reads gains knowledge.", "One who reads attains knowledge.", "One who studies gets knowledge.", "One who studies gains knowledge.", "One who studies attains knowledge."]
+    hi: ["जो पढ़ता है वह ज्ञान पाता है।", "जो पढ़ता है वह ज्ञान प्राप्त करता है।"]
+    word_order: free
+    words:
+      - {w: यः, stem: yad, g: m, case: 1, num: 1, hint: {en: "who, the one who (man)", hi: "जो (पु.)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: ज्ञानम्, stem: jYAna, g: n, case: 2, num: 1, hint: {en: "knowledge (object)", hi: "ज्ञान (कर्म)"}}
+      - {w: आप्नोति, dhatu: "05.0016", lakara: lat, person: 3, num: 1, hint: {en: "gets, reaches", hi: "पाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u46-026
+    type: translate
+    sa: "सः नगरं याति।"
+    joined: "स नगरं याति।"
+    en: ["He goes to the city.", "He goes to the town.", "He is going to the city.", "He is going to the town."]
+    hi: ["वह नगर जाता है।", "वह नगर जा रहा है।", "वह शहर जाता है।", "वह शहर जा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: नगरम्, stem: nagara, g: n, case: 2, num: 1, hint: {en: "(to) the city (goal)", hi: "शहर (की ओर)"}}
+      - {w: याति, dhatu: "02.0044", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The lion and the hare", hi: "सिंह और खरगोश"}
+  lines:
+    - who: lata
+      sa: "एकदा वने एकः सिंहः आसीत्। सः प्रतिदिनम् एकं मृगम् अखादत्।"
+      joined: "एकदा वन एकः सिंह आसीत्। स प्रतिदिनमेकं मृगमखादत्।"
+      en: "Once there was a lion in a forest. He ate a deer every day."
+      hi: "एक बार वन में एक सिंह था। वह रोज़ एक हिरण खाता था।"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: मृगम्, stem: mfga, g: m, case: 2, num: 1, hint: {en: "deer, wild animal (object)", hi: "हिरण, पशु (कर्म)"}}
+        - {w: अखादत्, dhatu: "01.0051", lakara: lan, person: 3, num: 1, hint: {en: "ate", hi: "खाया"}}
+    - who: arjuna
+      sa: "सर्वे मृगाः भीताः आसन्। किन्तु शशकः चतुरः आसीत्।"
+      joined: "सर्वे मृगा भीता आसन्। किन्तु शशकश्चतुर आसीत्।"
+      en: "All the animals were afraid. But the hare was clever."
+      hi: "सब पशु डरे हुए थे। लेकिन खरगोश चतुर था।"
+      words:
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: मृगाः, stem: mfga, g: m, case: 1, num: 3, hint: {en: "deer, wild animals", hi: "हिरण, पशु (बहुत)"}}
+        - {w: भीताः, stem: BIta, g: m, case: 1, num: 3, hint: {en: "afraid (many)", hi: "डरे हुए"}}
+        - {w: आसन्, dhatu: "02.0060", lakara: lan, person: 3, num: 3, hint: {en: "(they) were", hi: "थे, थीं"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "hare", hi: "खरगोश"}}
+        - {w: चतुरः, stem: catura, g: m, case: 1, num: 1, hint: {en: "clever", hi: "चतुर"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: lata
+      sa: "शशकः शनैः अगच्छत्। सिंहः क्रुद्धः अभवत्।"
+      joined: "शशकः शनैरगच्छत्। सिंहः क्रुद्धोऽभवत्।"
+      en: "The hare went slowly. The lion became angry."
+      hi: "खरगोश धीरे-धीरे गया। सिंह क्रुद्ध हो गया।"
+      words:
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "hare", hi: "खरगोश"}}
+        - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: क्रुद्धः, stem: krudDa, g: m, case: 1, num: 1, hint: {en: "angry", hi: "क्रुद्ध, नाराज़"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    - who: arjuna
+      sa: "त्वं कुत्र आसीः इति सिंहः अपृच्छत्।"
+      joined: "त्वं कुत्रासीरिति सिंहोऽपृच्छत्।"
+      en: "The lion asked, where were you?"
+      hi: "सिंह ने पूछा, तुम कहाँ थे?"
+      words:
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: आसीः, dhatu: "02.0060", lakara: lan, person: 2, num: 1, hint: {en: "(you) were", hi: "(तुम) थे"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: अपृच्छत्, dhatu: "06.0149", lakara: lan, person: 3, num: 1, hint: {en: "asked", hi: "पूछा"}}
+    - who: lata
+      sa: "वने अन्यः सिंहः अस्ति इति शशकः अवदत्। सः कूपे वसति।"
+      joined: "वनेऽन्यः सिंहोऽस्तीति शशकोऽवदत्। स कूपे वसति।"
+      en: "The hare said, there is another lion in the forest. He lives in a well."
+      hi: "खरगोश ने कहा, वन में दूसरा सिंह है। वह कुएँ में रहता है।"
+      words:
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: अन्यः, stem: anya, g: m, case: 1, num: 1, hint: {en: "another, other", hi: "दूसरा"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "hare", hi: "खरगोश"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: कूपे, stem: kUpa, g: m, case: 7, num: 1, hint: {en: "in the well (place)", hi: "कुएँ में"}}
+        - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    - who: shuka
+      sa: "किं कूपे सिंहः अस्ति?"
+      joined: "किं कूपे सिंहोऽस्ति?"
+      en: "Is there a lion in the well?"
+      hi: "क्या कुएँ में सिंह है?"
+      words:
+        - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+        - {w: कूपे, stem: kUpa, g: m, case: 7, num: 1, hint: {en: "in the well (place)", hi: "कुएँ में"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "न! सिंहः जले प्रतिबिम्बम् अपश्यत्। तदा सः उच्चैः अगर्जत्।"
+      joined: "न! सिंहो जले प्रतिबिम्बमपश्यत्। तदा स उच्चैरगर्जत्।"
+      en: "No! The lion saw his reflection in the water. Then he roared loudly."
+      hi: "नहीं! सिंह ने पानी में परछाईं देखी। तब वह ज़ोर से गरजा।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water (place)", hi: "पानी में"}}
+        - {w: प्रतिबिम्बम्, stem: pratibimba, g: n, case: 2, num: 1, hint: {en: "reflection (object)", hi: "परछाईं (कर्म)"}}
+        - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+        - {w: तदा, ind: true, hint: {en: "then, at that time", hi: "तब"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+        - {w: अगर्जत्, dhatu: "01.0258", lakara: lan, person: 3, num: 1, hint: {en: "roared", hi: "गरजा"}}
+    - who: lata
+      sa: "सः कूपे अपतत्। सर्वे मृगाः प्रसन्नाः अभवन्।"
+      joined: "स कूपेऽपतत्। सर्वे मृगाः प्रसन्ना अभवन्।"
+      en: "He fell into the well. All the animals were happy."
+      hi: "वह कुएँ में गिर गया। सब पशु खुश हो गए।"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: कूपे, stem: kUpa, g: m, case: 7, num: 1, hint: {en: "in the well (place)", hi: "कुएँ में"}}
+        - {w: अपतत्, dhatu: "01.0979", lakara: lan, person: 3, num: 1, hint: {en: "fell", hi: "गिरा, गिरी"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: मृगाः, stem: mfga, g: m, case: 1, num: 3, hint: {en: "deer, wild animals", hi: "हिरण, पशु (बहुत)"}}
+        - {w: प्रसन्नाः, stem: prasanna, g: m, case: 1, num: 3, hint: {en: "happy (many)", hi: "प्रसन्न, खुश"}}
+        - {w: अभवन्, dhatu: "01.0001", lakara: lan, person: 3, num: 3, hint: {en: "(they) became", hi: "हुए, हो गए"}}
+    - who: arjuna
+      sa: "सिंहस्य बलम् अधिकम् आसीत्। किन्तु शशकस्य बुद्धिः उत्तमा आसीत्।"
+      joined: "सिंहस्य बलमधिकमासीत्। किन्तु शशकस्य बुद्धिरुत्तमासीत्।"
+      en: "The lion's strength was great. But the hare's intelligence was excellent."
+      hi: "सिंह का बल अधिक था। लेकिन खरगोश की बुद्धि उत्तम थी।"
+      words:
+        - {w: सिंहस्य, stem: siMha, g: m, case: 6, num: 1, hint: {en: "the lion's", hi: "सिंह का"}}
+        - {w: बलम्, stem: bala, g: n, case: 1, num: 1, hint: {en: "strength", hi: "बल"}}
+        - {w: अधिकम्, stem: aDika, g: n, case: 1, num: 1, hint: {en: "great, more", hi: "अधिक, ज़्यादा"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: शशकस्य, stem: SaSaka, g: m, case: 6, num: 1, hint: {en: "the hare's", hi: "खरगोश का"}}
+        - {w: बुद्धिः, stem: budDi, g: f, case: 1, num: 1, hint: {en: "intelligence, mind", hi: "बुद्धि"}}
+        - {w: उत्तमा, stem: uttamA, g: f, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छी"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: shuka
+      sa: "अहं कथां पठामि! अहम् अपि चतुरः अस्मि!"
+      joined: "अहं कथां पठामि! अहमपि चतुरोऽस्मि!"
+      en: "I am reading the tale! I am clever too!"
+      hi: "मैं कथा पढ़ता हूँ! मैं भी चतुर हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: कथाम्, stem: kaTA, g: f, case: 2, num: 1, hint: {en: "story (object)", hi: "कहानी (कर्म)"}}
+        - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: चतुरः, stem: catura, g: m, case: 1, num: 1, hint: {en: "clever", hi: "चतुर"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+  questions:
+    - q: {en: "What did the lion see in the well?", hi: "सिंह ने कुएँ में क्या देखा?"}
+      options: [{en: "Another lion", hi: "दूसरा सिंह"}, {en: "His own reflection", hi: "अपनी परछाईं"}, {en: "The hare", hi: "खरगोश"}]
+      answer: 1
+    - q: {en: "Which two words are inside वनेऽन्यः?", hi: "वनेऽन्यः के भीतर कौन-से दो शब्द हैं?"}
+      options: [{en: "वने + अन्यः", hi: "वने + अन्यः"}, {en: "वनम् + यः", hi: "वनम् + यः"}, {en: "वन + एन्यः", hi: "वन + एन्यः"}]
+      answer: 0
+    - q: {en: "Which two words are inside अस्तीति?", hi: "अस्तीति के भीतर कौन-से दो शब्द हैं?"}
+      options: [{en: "अस्मि + ति", hi: "अस्मि + ति"}, {en: "अस्तु + इति", hi: "अस्तु + इति"}, {en: "अस्ति + इति", hi: "अस्ति + इति"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "विद्या ददाति विनयं विनयात् याति पात्रताम्। पात्रत्वात् धनम् आप्नोति धनात् धर्मं ततः सुखम्॥"
+  joined: "विद्या ददाति विनयं विनयाद्याति पात्रताम्। पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम्॥"
+  source:
+    en: "Hitopadeśa, introduction 6 (you read its first words before; here is all of it)"
+    hi: "हितोपदेश, प्रस्तावना 6 (इसके पहले शब्द आप पढ़ चुके हैं; यह पूरा श्लोक है)"
+  en: "Learning gives humility; from humility one comes to worthiness; from worthiness one gains wealth, from wealth dharma, and from that, happiness."
+  hi: "विद्या विनय देती है; विनय से योग्यता आती है; योग्यता से धन मिलता है, धन से धर्म और उससे सुख।"
+  words:
+    - {w: विद्या, stem: vidyA, g: f, case: 1, num: 1, hint: {en: "learning, knowledge", hi: "विद्या"}}
+    - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    - {w: विनयम्, stem: vinaya, g: m, case: 2, num: 1, hint: {en: "humility (object)", hi: "विनय को"}}
+    - {w: विनयात्, stem: vinaya, g: m, case: 5, num: 1, hint: {en: "from humility", hi: "विनय से"}}
+    - {w: याति, dhatu: "02.0044", lakara: lat, person: 3, num: 1, hint: {en: "goes, comes to", hi: "जाता है, पाता है"}}
+    - {w: पात्रताम्, stem: pAtratA, g: f, case: 2, num: 1, hint: {en: "worthiness (object)", hi: "योग्यता को"}}
+    - {w: पात्रत्वात्, stem: pAtratva, g: n, case: 5, num: 1, hint: {en: "from worthiness", hi: "योग्यता से"}}
+    - {w: धनम्, stem: Dana, g: n, case: 2, num: 1, hint: {en: "wealth (object)", hi: "धन को"}}
+    - {w: आप्नोति, dhatu: "05.0016", lakara: lat, person: 3, num: 1, hint: {en: "gains", hi: "पाता है"}}
+    - {w: धनात्, stem: Dana, g: n, case: 5, num: 1, hint: {en: "from wealth", hi: "धन से"}}
+    - {w: धर्मम्, stem: Darma, g: m, case: 2, num: 1, hint: {en: "dharma, doing what is right (object)", hi: "धर्म को"}}
+    - {w: ततः, ind: true, hint: {en: "from that", hi: "उससे"}}
+    - {w: सुखम्, stem: suKa, g: n, case: 2, num: 1, hint: {en: "happiness (object)", hi: "सुख को"}}

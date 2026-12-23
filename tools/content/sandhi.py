@@ -148,6 +148,8 @@ def wrong_joints(a, b, right):
         out = [(base + c, b, True) for c in {"t": "ncjld", "k": "Ncnd", "w": "Rnjd"}[a[-1]]]
         if right.rule == "stop_nasal":  # 8.4.45 is optional: तद्न is allowed too
             out = [o for o in out if o[0][-1] not in "dgq"]
+        if start == "S":  # 8.4.63 is optional: तच्श्रुत्वा is allowed too
+            out = [o for o in out if o[0][-1] != "c"]
         out = [o for o in out if o[0][-1] != a[-1]]
     elif right.rule == "m_vowel":
         out = [(base + "n", b, True), (base + "y", b, True), (base + "v", b, True)]

@@ -97,7 +97,8 @@ function assertValid(ex: Exercise, lang: Lang, where: string) {
     case 'join':
       assert.ok(ex.options.length >= 3 && ex.options.length <= 4 && ex.options.includes(ex.pair.right), at);
       assert.equal(new Set(ex.options).size, ex.options.length, at);
-      assert.ok(tokens(ex.pair.right).every((t) => ex.item.joined!.includes(t.slice(1, -1))), `${at}: the pair is in the line`);
+      // Only the outer ends may differ: the words before and after can change them again.
+      assert.ok(ex.item.joined!.includes(ex.pair.right.slice(1, -2)), `${at}: the pair is in the line`);
       break;
     case 'match_pairs':
       assert.ok(ex.pairs.length >= 4 && ex.pairs.length <= 5, at);
