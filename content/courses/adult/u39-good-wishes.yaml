@@ -1,0 +1,563 @@
+unit: adult-u39
+course: adult
+section: 4
+order: 9
+title: {en: "Good wishes", hi: "शुभकामनाएँ"}
+goal:
+  en: "Wish people well: at a wedding, on a birthday, at new year, before a journey."
+  hi: "शुभकामनाएँ दें: विवाह में, जन्मदिन पर, नववर्ष पर, यात्रा से पहले।"
+tip:
+  en: "A wish uses the same form as a request. अस्तु or भवतु is 'may it be' for one thing, सन्तु for many: शुभं भवतु 'may all go well'. To one person you can say भव 'be!': सुखी भव 'be happy'. For someone younger, elders say चिरं जीव 'live long!'"
+  hi: "शुभकामना के लिए वही रूप आता है जो निवेदन में आता है। एक के लिए अस्तु या भवतु 'हो', अनेक के लिए सन्तु 'हों': शुभं भवतु 'शुभ हो'। एक व्यक्ति से भव 'हो, बनो' कह सकते हैं: सुखी भव 'सुखी रहो'। बड़े लोग छोटों से कहते हैं: चिरं जीव 'लंबी आयु पाओ'!"
+items:
+  - id: adult-u39-001
+    type: picture_choice
+    picture: "👰"
+    sa: "वधूः"
+    en: ["a bride", "the bride", "bride"]
+    hi: ["वधू", "दुल्हन"]
+    words:
+      - {w: वधूः, stem: vaDU, g: f, case: 1, num: 1, hint: {en: "bride", hi: "वधू, दुल्हन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-002
+    type: picture_choice
+    picture: "🍬"
+    sa: "मिष्टान्नम्"
+    en: ["a sweet", "a sweets", "a sweet dish", "the sweet", "the sweets", "the sweet dish", "sweet", "sweets", "sweet dish"]
+    hi: ["मिठाई", "मिष्टान्न"]
+    words:
+      - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 1, num: 1, hint: {en: "sweet dish, sweets", hi: "मिठाई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-003
+    type: picture_choice
+    picture: "💌"
+    sa: "निमन्त्रणम्"
+    en: ["an invitation", "the invitation", "invitation"]
+    hi: ["निमंत्रण", "न्योता"]
+    words:
+      - {w: निमन्त्रणम्, stem: nimantraRa, g: n, case: 1, num: 1, hint: {en: "invitation", hi: "निमंत्रण"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-004
+    type: picture_choice
+    picture: "🪔"
+    sa: "दीपावली"
+    en: ["Dīpāvalī", "Diwali", "Deepavali", "Dipavali"]
+    hi: ["दीपावली", "दिवाली"]
+    words:
+      - {w: दीपावली, stem: dIpAvalI, g: f, case: 1, num: 1, hint: {en: "Dīpāvalī, Diwali", hi: "दीपावली, दिवाली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-005
+    type: picture_choice
+    picture: "🕊️"
+    sa: "शान्तिः"
+    en: ["peace"]
+    hi: ["शांति", "अमन"]
+    words:
+      - {w: शान्तिः, stem: SAnti, g: f, case: 1, num: 1, hint: {en: "peace", hi: "शांति"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-006
+    type: translate
+    sa: "शुभं भवतु।"
+    en: ["May it be well.", "May it be good.", "May it be auspicious.", "May all go well.", "May all be well."]
+    hi: ["शुभ हो।", "भला हो।"]
+    word_order: free
+    words:
+      - {w: शुभम्, stem: SuBa, g: n, case: 1, num: 1, hint: {en: "good, well, auspicious", hi: "शुभ, भला"}}
+      - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-007
+    type: translate
+    sa: "सुखी भव।"
+    en: ["Be happy.", "May you be happy.", "Stay happy."]
+    hi: ["सुखी रहो।", "सुखी हो।", "सुखी होओ।", "खुश रहो।", "खुश हो।", "खुश होओ।"]
+    word_order: free
+    words:
+      - {w: सुखी, stem: suKin, g: m, case: 1, num: 1, hint: {en: "happy", hi: "सुखी"}}
+      - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-008
+    type: translate
+    sa: "सुखिनी भव, सीते।"
+    en: ["Be happy, Sītā.", "May you be happy, Sītā."]
+    hi: ["सुखी रहो, सीता।", "सुखी हो, सीता।", "खुश रहो, सीता।", "खुश हो, सीता।"]
+    word_order: free
+    words:
+      - {w: सुखिनी, stem: suKin, g: f, case: 1, num: 1, hint: {en: "happy (woman)", hi: "सुखी (स्त्री.)"}}
+      - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+      - {w: सीते, stem: sItA, g: f, case: 8, num: 1, hint: {en: "Sītā! (calling; a name)", hi: "हे सीता! (नाम, पुकारते हुए)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-009
+    type: translate
+    sa: "चिरं जीव।"
+    en: ["Live long.", "May you live long.", "Live for a long time."]
+    hi: ["चिरंजीव रहो।", "चिरकाल तक जियो।", "लंबे समय तक जियो।", "लंबी आयु पाओ।", "चिरंजीवी हो।"]
+    word_order: free
+    words:
+      - {w: चिरम्, ind: true, hint: {en: "for a long time", hi: "चिरकाल तक, लंबे समय तक"}}
+      - {w: जीव, dhatu: "01.0643", lakara: lot, person: 2, num: 1, hint: {en: "live!", hi: "जियो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-010
+    type: translate
+    sa: "दीर्घायुः भव।"
+    en: ["Be long-lived.", "May you live long.", "Live long.", "May you have a long life."]
+    hi: ["दीर्घायु हो।", "दीर्घायु बनो।", "दीर्घायु होओ।", "लंबी आयु वाले हो।", "लंबी आयु वाले बनो।", "लंबी आयु वाले होओ।", "लंबी आयु पाओ।"]
+    word_order: free
+    words:
+      - {w: दीर्घायुः, stem: dIrGAyus, g: m, case: 1, num: 1, hint: {en: "long-lived", hi: "दीर्घायु, लंबी आयु वाला"}}
+      - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-011
+    type: translate
+    sa: "यशस्वी भव।"
+    en: ["Be famous.", "Be successful.", "May you be famous.", "May you be successful."]
+    hi: ["यशस्वी हो।", "यशस्वी बनो।", "यशस्वी होओ।"]
+    word_order: free
+    words:
+      - {w: यशस्वी, stem: yaSasvin, g: m, case: 1, num: 1, hint: {en: "famous, successful", hi: "यशस्वी"}}
+      - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-012
+    type: translate
+    sa: "राजा चिरं जीवतु।"
+    en: ["May the king live long.", "Long live the king."]
+    hi: ["राजा चिरकाल तक जिए।", "राजा लंबे समय तक जिए।", "राजा चिरंजीवी हो।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: चिरम्, ind: true, hint: {en: "for a long time", hi: "चिरकाल तक, लंबे समय तक"}}
+      - {w: जीवतु, dhatu: "01.0643", lakara: lot, person: 3, num: 1, hint: {en: "may (he, she) live", hi: "जिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-013
+    type: translate
+    sa: "अद्य विवाहः अस्ति।"
+    en: ["There is a wedding today.", "The wedding is today.", "Today is the wedding.", "Today there is a wedding."]
+    hi: ["आज विवाह है।", "आज शादी है।", "आज ब्याह है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: विवाहः, stem: vivAha, g: m, case: 1, num: 1, hint: {en: "wedding", hi: "विवाह, शादी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-014
+    type: translate
+    sa: "विवाहे बन्धवः आगच्छन्ति।"
+    en: ["Relatives come to the wedding.", "Relatives are coming to the wedding.", "The relatives come to the wedding.", "The relatives are coming to the wedding."]
+    hi: ["विवाह में बंधु आते हैं।", "विवाह में बंधु आ रहे हैं।", "विवाह में संबंधी आते हैं।", "विवाह में संबंधी आ रहे हैं।", "विवाह में रिश्तेदार आते हैं।", "विवाह में रिश्तेदार आ रहे हैं।", "शादी में बंधु आते हैं।", "शादी में बंधु आ रहे हैं।", "शादी में संबंधी आते हैं।", "शादी में संबंधी आ रहे हैं।", "शादी में रिश्तेदार आते हैं।", "शादी में रिश्तेदार आ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: विवाहे, stem: vivAha, g: m, case: 7, num: 1, hint: {en: "at the wedding", hi: "विवाह में"}}
+      - {w: बन्धवः, stem: banDu, g: m, case: 1, num: 3, hint: {en: "relatives, dear ones", hi: "बन्धु, सम्बन्धी (अनेक)"}}
+      - {w: आगच्छन्ति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) come", hi: "आते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-015
+    type: translate
+    sa: "वरः अश्वम् आरोहति।"
+    en: ["The bridegroom mounts the horse.", "The bridegroom mounts a horse.", "The bridegroom climbs onto the horse.", "The bridegroom climbs onto a horse.", "The bridegroom gets on the horse.", "The bridegroom gets on a horse.", "The bridegroom is mounting the horse.", "The bridegroom is mounting a horse.", "The groom mounts the horse.", "The groom mounts a horse.", "The groom climbs onto the horse.", "The groom climbs onto a horse.", "The groom gets on the horse.", "The groom gets on a horse.", "The groom is mounting the horse.", "The groom is mounting a horse."]
+    hi: ["वर घोड़े पर चढ़ता है।", "वर घोड़े पर चढ़ रहा है।", "दूल्हा घोड़े पर चढ़ता है।", "दूल्हा घोड़े पर चढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: वरः, stem: vara, g: m, case: 1, num: 1, hint: {en: "bridegroom", hi: "वर, दूल्हा"}}
+      - {w: अश्वम्, stem: aSva, g: m, case: 2, num: 1, hint: {en: "horse (object)", hi: "घोड़ा (कर्म)"}}
+      - {w: आरोहति, pre: [AN], dhatu: "01.0995", lakara: lat, person: 3, num: 1, hint: {en: "climbs", hi: "चढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-016
+    type: translate
+    sa: "वधूः रक्तं वस्त्रं धारयति।"
+    en: ["The bride wears a red garment.", "The bride wears red clothes.", "The bride wears a red dress.", "The bride is wearing a red garment.", "The bride is wearing red clothes.", "The bride is wearing a red dress."]
+    hi: ["वधू लाल वस्त्र पहनती है।", "वधू लाल वस्त्र पहने है।", "वधू लाल वस्त्र पहन रही है।", "वधू लाल कपड़ा पहनती है।", "वधू लाल कपड़ा पहने है।", "वधू लाल कपड़ा पहन रही है।", "वधू लाल कपड़े पहनती है।", "वधू लाल कपड़े पहने है।", "वधू लाल कपड़े पहन रही है।", "दुल्हन लाल वस्त्र पहनती है।", "दुल्हन लाल वस्त्र पहने है।", "दुल्हन लाल वस्त्र पहन रही है।", "दुल्हन लाल कपड़ा पहनती है।", "दुल्हन लाल कपड़ा पहने है।", "दुल्हन लाल कपड़ा पहन रही है।", "दुल्हन लाल कपड़े पहनती है।", "दुल्हन लाल कपड़े पहने है।", "दुल्हन लाल कपड़े पहन रही है।"]
+    word_order: free
+    words:
+      - {w: वधूः, stem: vaDU, g: f, case: 1, num: 1, hint: {en: "bride", hi: "वधू, दुल्हन"}}
+      - {w: रक्तम्, stem: rakta, g: n, case: 1, num: 1, hint: {en: "red", hi: "लाल"}}
+      - {w: वस्त्रम्, stem: vastra, g: n, case: 2, num: 1, hint: {en: "garment, clothes (object)", hi: "वस्त्र (कर्म)"}}
+      - {w: धारयति, dhatu: "01.1047", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "wears, holds", hi: "पहनता है, पहनती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-017
+    type: translate
+    sa: "वरः वधूः च सुखिनौ स्तः।"
+    en: ["The bridegroom and the bride are happy.", "The groom and the bride are happy.", "The bride and the bridegroom are happy.", "The bride and the groom are happy."]
+    hi: ["वर और वधू सुखी हैं।", "वर-वधू सुखी हैं।", "दूल्हा और दुल्हन सुखी हैं।", "दूल्हा-दुल्हन सुखी हैं।"]
+    word_order: free
+    words:
+      - {w: वरः, stem: vara, g: m, case: 1, num: 1, hint: {en: "bridegroom", hi: "वर, दूल्हा"}}
+      - {w: वधूः, stem: vaDU, g: f, case: 1, num: 1, hint: {en: "bride", hi: "वधू, दुल्हन"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: सुखिनौ, stem: suKin, g: m, case: 1, num: 2, hint: {en: "happy (two)", hi: "सुखी (दो)"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-018
+    type: translate
+    sa: "सः मम बन्धुः अस्ति।"
+    en: ["He is my relative."]
+    hi: ["वह मेरा बंधु है।", "वह मेरा संबंधी है।", "वह मेरा रिश्तेदार है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: बन्धुः, stem: banDu, g: m, case: 1, num: 1, hint: {en: "relative, dear one", hi: "बन्धु, सम्बन्धी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-019
+    type: translate
+    sa: "जनाः मिष्टान्नं खादन्ति।"
+    en: ["People eat sweets.", "People eat the sweets.", "People are eating sweets.", "People are eating the sweets.", "The people eat sweets.", "The people eat the sweets.", "The people are eating sweets.", "The people are eating the sweets."]
+    hi: ["लोग मिठाई खाते हैं।", "लोग मिठाई खा रहे हैं।", "लोग मिष्टान्न खाते हैं।", "लोग मिष्टान्न खा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 2, num: 1, hint: {en: "sweets (object)", hi: "मिठाई (कर्म)"}}
+      - {w: खादन्ति, dhatu: "01.0051", lakara: lat, person: 3, num: 3, hint: {en: "eat (they)", hi: "खाते हैं, खाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-020
+    type: translate
+    sa: "अभिनन्दनम्!"
+    en: ["Congratulations!"]
+    hi: ["बधाई!", "अभिनंदन!", "बधाई हो!"]
+    word_order: free
+    words:
+      - {w: अभिनन्दनम्, stem: aBinandana, g: n, case: 1, num: 1, hint: {en: "congratulations", hi: "बधाई, अभिनंदन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-021
+    type: translate
+    sa: "जन्मदिनं शुभं भवतु।"
+    en: ["Happy birthday.", "May the birthday be happy.", "May your birthday be happy."]
+    hi: ["जन्मदिन शुभ हो।", "जन्मदिन मुबारक।", "जन्मदिन की शुभकामनाएँ।"]
+    word_order: free
+    words:
+      - {w: जन्मदिनम्, stem: janmadina, g: n, case: 1, num: 1, hint: {en: "birthday", hi: "जन्मदिन"}}
+      - {w: शुभम्, stem: SuBa, g: n, case: 1, num: 1, hint: {en: "good, well, auspicious", hi: "शुभ, भला"}}
+      - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-022
+    type: translate
+    sa: "नववर्षं शुभम् अस्तु।"
+    en: ["Happy new year.", "May the new year be good.", "May the new year be happy."]
+    hi: ["नववर्ष शुभ हो।", "नववर्ष मंगलमय हो।", "नववर्ष मुबारक हो।", "नया साल शुभ हो।", "नया साल मंगलमय हो।", "नया साल मुबारक हो।"]
+    word_order: free
+    words:
+      - {w: नववर्षम्, stem: navavarza, g: n, case: 1, num: 1, hint: {en: "new year", hi: "नववर्ष, नया साल"}}
+      - {w: शुभम्, stem: SuBa, g: n, case: 1, num: 1, hint: {en: "good, well, auspicious", hi: "शुभ, भला"}}
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-023
+    type: translate
+    sa: "शुभयात्रा!"
+    en: ["Bon voyage!", "Have a good journey!", "Have a good trip!", "Good journey!", "Happy journey!"]
+    hi: ["शुभ यात्रा!", "यात्रा शुभ हो!"]
+    word_order: free
+    words:
+      - {w: शुभयात्रा, stem: SuBayAtrA, g: f, case: 1, num: 1, hint: {en: "a good journey, bon voyage", hi: "शुभ यात्रा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-024
+    type: translate
+    sa: "तव यात्रा शुभा अस्तु।"
+    en: ["May your journey be good.", "May your journey be auspicious.", "May your journey be happy."]
+    hi: ["तुम्हारी यात्रा शुभ हो।"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: यात्रा, stem: yAtrA, g: f, case: 1, num: 1, hint: {en: "journey", hi: "यात्रा"}}
+      - {w: शुभा, stem: SuBA, g: f, case: 1, num: 1, hint: {en: "good, auspicious", hi: "शुभ (स्त्री.)"}}
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-025
+    type: translate
+    sa: "तव पन्थानः शुभाः सन्तु।"
+    en: ["May your paths be good.", "May your paths be auspicious.", "May your ways be good.", "May your ways be auspicious.", "May your roads be good.", "May your roads be auspicious."]
+    hi: ["तुम्हारे मार्ग शुभ हों।", "तुम्हारे रास्ते शुभ हों।", "तुम्हारे पथ शुभ हों।"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: पन्थानः, stem: paTin, g: m, case: 1, num: 3, hint: {en: "paths, ways", hi: "मार्ग, रास्ते"}}
+      - {w: शुभाः, stem: SuBa, g: m, case: 1, num: 3, hint: {en: "good, auspicious (many)", hi: "शुभ (अनेक)"}}
+      - {w: सन्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 3, hint: {en: "may (they) be", hi: "हों"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-026
+    type: translate
+    sa: "मम शुभकामनाः सन्ति।"
+    en: ["You have my good wishes.", "My good wishes are with you.", "These are my good wishes."]
+    hi: ["मेरी शुभकामनाएँ हैं।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: शुभकामनाः, stem: SuBakAmanA, g: f, case: 1, num: 3, hint: {en: "good wishes", hi: "शुभकामनाएँ"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-027
+    type: translate
+    sa: "शान्तिः अस्तु।"
+    en: ["May there be peace.", "Let there be peace.", "Peace be."]
+    hi: ["शांति हो।"]
+    word_order: free
+    words:
+      - {w: शान्तिः, stem: SAnti, g: f, case: 1, num: 1, hint: {en: "peace", hi: "शांति"}}
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-028
+    type: translate
+    sa: "सर्वत्र सुखम् अस्तु।"
+    en: ["May there be happiness everywhere."]
+    hi: ["सब जगह सुख हो।", "हर जगह सुख हो।", "सर्वत्र सुख हो।"]
+    word_order: free
+    words:
+      - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+      - {w: सुखम्, stem: suKa, g: n, case: 1, num: 1, hint: {en: "happiness", hi: "सुख"}}
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-029
+    type: translate
+    sa: "आरोग्यम् अस्तु।"
+    en: ["May there be good health.", "May you have good health.", "May there be health."]
+    hi: ["आरोग्य हो।", "आरोग्य रहे।", "अच्छा स्वास्थ्य हो।", "अच्छा स्वास्थ्य रहे।", "स्वस्थ रहो।"]
+    word_order: free
+    words:
+      - {w: आरोग्यम्, stem: Arogya, g: n, case: 1, num: 1, hint: {en: "good health", hi: "आरोग्य, अच्छा स्वास्थ्य"}}
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-030
+    type: translate
+    sa: "पितामही आशीर्वादं ददाति।"
+    en: ["Grandmother gives a blessing.", "Grandmother gives her blessing.", "Grandmother gives blessings.", "Grandmother is giving a blessing.", "Grandmother is giving her blessing.", "Grandmother is giving blessings.", "The grandmother gives a blessing.", "The grandmother gives her blessing.", "The grandmother gives blessings.", "The grandmother is giving a blessing.", "The grandmother is giving her blessing.", "The grandmother is giving blessings."]
+    hi: ["दादी आशीर्वाद देती हैं।", "दादी आशीर्वाद देती है।", "दादी आशीर्वाद दे रही हैं।", "दादीजी आशीर्वाद देती हैं।", "दादीजी आशीर्वाद देती है।", "दादीजी आशीर्वाद दे रही हैं।"]
+    word_order: free
+    words:
+      - {w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}
+      - {w: आशीर्वादम्, stem: ASIrvAda, g: m, case: 2, num: 1, hint: {en: "blessing (object)", hi: "आशीर्वाद (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-031
+    type: translate
+    sa: "दीपावली मह्यं रोचते।"
+    en: ["I like Dīpāvalī.", "I like Diwali."]
+    hi: ["मुझे दीपावली अच्छी लगती है।", "मुझे दीपावली पसंद है।", "मुझे दिवाली अच्छी लगती है।", "मुझे दिवाली पसंद है।"]
+    word_order: free
+    words:
+      - {w: दीपावली, stem: dIpAvalI, g: f, case: 1, num: 1, hint: {en: "Dīpāvalī, Diwali", hi: "दीपावली, दिवाली"}}
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u39-032
+    type: translate
+    sa: "तव आशीर्वादः मम बलम् अस्ति।"
+    en: ["Your blessing is my strength."]
+    hi: ["तुम्हारा आशीर्वाद मेरा बल है।", "आपका आशीर्वाद मेरा बल है।"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: आशीर्वादः, stem: ASIrvAda, g: m, case: 1, num: 1, hint: {en: "blessing", hi: "आशीर्वाद"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: बलम्, stem: bala, g: n, case: 1, num: 1, hint: {en: "strength", hi: "बल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A wedding in the lake palace", hi: "झील के महल में विवाह"}
+  lines:
+    - who: mira
+      sa: "अद्य विवाहः अस्ति! बन्धवः आगच्छन्ति।"
+      en: "There's a wedding today! The relatives are coming."
+      hi: "आज विवाह है! सम्बन्धी आ रहे हैं।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: विवाहः, stem: vivAha, g: m, case: 1, num: 1, hint: {en: "wedding", hi: "विवाह, शादी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: बन्धवः, stem: banDu, g: m, case: 1, num: 3, hint: {en: "relatives, dear ones", hi: "बन्धु, सम्बन्धी (अनेक)"}}
+        - {w: आगच्छन्ति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) come", hi: "आते हैं"}}
+    - who: kabira
+      sa: "वरः कुत्र अस्ति?"
+      en: "Where is the bridegroom?"
+      hi: "दूल्हा कहाँ है?"
+      words:
+        - {w: वरः, stem: vara, g: m, case: 1, num: 1, hint: {en: "bridegroom", hi: "वर, दूल्हा"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "पश्य, सः अश्वम् आरोहति। वधूः प्रासादे अस्ति।"
+      en: "Look, he is getting on a horse. The bride is in the palace."
+      hi: "देखो, वह घोड़े पर चढ़ रहा है। दुल्हन महल में है।"
+      words:
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अश्वम्, stem: aSva, g: m, case: 2, num: 1, hint: {en: "horse (object)", hi: "घोड़ा (कर्म)"}}
+        - {w: आरोहति, pre: [AN], dhatu: "01.0995", lakara: lat, person: 3, num: 1, hint: {en: "climbs", hi: "चढ़ता है"}}
+        - {w: वधूः, stem: vaDU, g: f, case: 1, num: 1, hint: {en: "bride", hi: "वधू, दुल्हन"}}
+        - {w: प्रासादे, stem: prAsAda, g: m, case: 7, num: 1, hint: {en: "in the palace (place)", hi: "महल में"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "शुभं भवतु! मम शुभकामनाः सन्ति।"
+      en: "May all go well! They have my good wishes."
+      hi: "शुभ हो! मेरी शुभकामनाएँ हैं।"
+      words:
+        - {w: शुभम्, stem: SuBa, g: n, case: 1, num: 1, hint: {en: "good, well, auspicious", hi: "शुभ, भला"}}
+        - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: शुभकामनाः, stem: SuBakAmanA, g: f, case: 1, num: 3, hint: {en: "good wishes", hi: "शुभकामनाएँ"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: shuka
+      sa: "चिरं जीव! यशस्वी भव!"
+      en: "Long life! May you be famous!"
+      hi: "लंबी आयु पाओ! यशस्वी बनो!"
+      words:
+        - {w: चिरम्, ind: true, hint: {en: "for a long time", hi: "चिरकाल तक, लंबे समय तक"}}
+        - {w: जीव, dhatu: "01.0643", lakara: lot, person: 2, num: 1, hint: {en: "live!", hi: "जियो"}}
+        - {w: यशस्वी, stem: yaSasvin, g: m, case: 1, num: 1, hint: {en: "famous, successful", hi: "यशस्वी"}}
+        - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+    - who: mira
+      sa: "शुक, सः वरः न अस्ति। सः अश्वः अस्ति!"
+      en: "Shuka, that is not the bridegroom. That is the horse!"
+      hi: "शुक, वह दूल्हा नहीं है। वह तो घोड़ा है!"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: वरः, stem: vara, g: m, case: 1, num: 1, hint: {en: "bridegroom", hi: "वर, दूल्हा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "अश्वः अपि चिरं जीवतु! मिष्टान्नं कुत्र अस्ति?"
+      en: "May the horse live long too! Where are the sweets?"
+      hi: "घोड़ा भी लंबी आयु पाए! मिठाई कहाँ है?"
+      words:
+        - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: चिरम्, ind: true, hint: {en: "for a long time", hi: "चिरकाल तक, लंबे समय तक"}}
+        - {w: जीवतु, dhatu: "01.0643", lakara: lot, person: 3, num: 1, hint: {en: "may (he, she) live", hi: "जिए"}}
+        - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 1, num: 1, hint: {en: "sweet dish, sweets", hi: "मिठाई"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "मिष्टान्नं तुभ्यम् अपि ददामि। सर्वत्र सुखम् अस्तु!"
+      en: "I'll give you sweets too. May there be happiness everywhere!"
+      hi: "तुम्हें भी मिठाई देता हूँ। सब जगह सुख हो!"
+      words:
+        - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 2, num: 1, hint: {en: "sweets (object)", hi: "मिठाई (कर्म)"}}
+        - {w: तुभ्यम्, stem: yuzmad, g: m, case: 4, num: 1, hint: {en: "to you (the one who likes)", hi: "तुम्हें"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: ददामि, dhatu: "03.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) give", hi: "देता/देती हूँ"}}
+        - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+        - {w: सुखम्, stem: suKa, g: n, case: 1, num: 1, hint: {en: "happiness", hi: "सुख"}}
+        - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+  questions:
+    - q: {en: "Where is the bride?", hi: "दुल्हन कहाँ है?"}
+      options: [{en: "On the horse", hi: "घोड़े पर"}, {en: "In the palace", hi: "महल में"}, {en: "In the garden", hi: "बगीचे में"}]
+      answer: 1
+    - q: {en: "Whom does Shuka bless by mistake?", hi: "शुक भूल से किसे आशीर्वाद देता है?"}
+      options: [{en: "The king", hi: "राजा को"}, {en: "The bride", hi: "दुल्हन को"}, {en: "The horse", hi: "घोड़े को"}]
+      answer: 2
+    - q: {en: "What does Shuka ask for?", hi: "शुक क्या माँगता है?"}
+      options: [{en: "Sweets", hi: "मिठाई"}, {en: "Water", hi: "पानी"}, {en: "A flute", hi: "बाँसुरी"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "पश्येम शरदः शतं जीवेम शरदः शतम्।"
+  source:
+    en: "Ṛgveda 7.66.16"
+    hi: "ऋग्वेद 7.66.16"
+  en: "May we see a hundred autumns, may we live a hundred autumns."
+  hi: "हम सौ शरद देखें, सौ शरद जिएँ।"
+  words:
+    - {w: पश्येम, dhatu: "01.1143", lakara: vidhilin, person: 1, num: 3, hint: {en: "may we see", hi: "हम देखें"}}
+    - {w: शरदः, stem: Sarad, g: f, case: 2, num: 3, hint: {en: "autumns (years)", hi: "शरद (वर्ष)"}}
+    - {w: शतम्, stem: Sata, g: n, case: 2, num: 1, hint: {en: "a hundred", hi: "सौ"}}
+    - {w: जीवेम, dhatu: "01.0643", lakara: vidhilin, person: 1, num: 3, hint: {en: "may we live", hi: "हम जिएँ"}}
+    - {w: शरदः, stem: Sarad, g: f, case: 2, num: 3, hint: {en: "autumns (years)", hi: "शरद (वर्ष)"}}
+    - {w: शतम्, stem: Sata, g: n, case: 2, num: 1, hint: {en: "a hundred", hi: "सौ"}}

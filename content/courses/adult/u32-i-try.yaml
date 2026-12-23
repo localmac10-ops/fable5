@@ -1,0 +1,581 @@
+unit: adult-u32
+course: adult
+section: 4
+order: 2
+title: {en: "I try, I serve", hi: "मैं प्रयत्न करता हूँ"}
+goal:
+  en: "Use a second family of verbs: I try, I serve, I get, I start."
+  hi: "क्रियाओं का दूसरा परिवार सीखें: प्रयत्न करना, सेवा करना, पाना, आरम्भ करना।"
+tip:
+  en: "Some verbs end in -ते where गच्छति ends in -ति: लभते 'gets', सेवते 'serves', यतते 'tries'. For 'I' they end in -ए (लभे, यते), for 'you' in -से (लभसे), and for 'they' in -न्ते (लभन्ते). You know one already: रोचते 'pleases'. The meaning is just as active; learn each verb with its ending."
+  hi: "कुछ क्रियाओं के अन्त में -ति की जगह -ते आता है: लभते 'पाता है', सेवते 'सेवा करता है', यतते 'प्रयत्न करता है'। 'मैं' के लिए -ए (लभे, यते), 'तुम' के लिए -से (लभसे) और 'वे' के लिए -न्ते (लभन्ते)। एक तो आप जानते ही हैं: रोचते 'अच्छा लगता है'। अर्थ में कोई अन्तर नहीं; हर क्रिया को उसके अन्त के साथ याद करें।"
+items:
+  - id: adult-u32-001
+    type: picture_choice
+    picture: "🏞️"
+    sa: "सरोवरम्"
+    en: ["a lake", "the lake", "lake"]
+    hi: ["सरोवर", "झील"]
+    words:
+      - {w: सरोवरम्, stem: sarovara, g: n, case: 1, num: 1, hint: {en: "lake, holy tank", hi: "सरोवर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-002
+    type: picture_choice
+    picture: "🪙"
+    sa: "सुवर्णम्"
+    en: ["gold"]
+    hi: ["सोना", "सुवर्ण", "स्वर्ण"]
+    words:
+      - {w: सुवर्णम्, stem: suvarRa, g: n, case: 1, num: 1, hint: {en: "gold", hi: "सोना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-003
+    type: translate
+    sa: "अहं यते।"
+    en: ["I try.", "I am trying."]
+    hi: ["मैं प्रयत्न करता हूँ।", "मैं प्रयत्न करती हूँ।", "मैं कोशिश करता हूँ।", "मैं कोशिश करती हूँ।", "मैं प्रयास करता हूँ।", "मैं प्रयास करती हूँ।", "मैं प्रयत्न कर रहा हूँ।", "मैं प्रयत्न कर रही हूँ।", "मैं कोशिश कर रहा हूँ।", "मैं कोशिश कर रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: यते, dhatu: "01.0030", lakara: lat, person: 1, num: 1, hint: {en: "try (I)", hi: "प्रयत्न करता हूँ, प्रयत्न करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-004
+    type: translate
+    sa: "सः प्रतिदिनं यतते।"
+    en: ["He tries every day."]
+    hi: ["वह रोज़ प्रयत्न करता है।", "वह रोज़ कोशिश करता है।", "वह रोज़ प्रयास करता है।", "वह प्रतिदिन प्रयत्न करता है।", "वह प्रतिदिन कोशिश करता है।", "वह प्रतिदिन प्रयास करता है।", "वह हर दिन प्रयत्न करता है।", "वह हर दिन कोशिश करता है।", "वह हर दिन प्रयास करता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+      - {w: यतते, dhatu: "01.0030", lakara: lat, person: 3, num: 1, hint: {en: "tries", hi: "प्रयत्न करता है, प्रयत्न करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-005
+    type: translate
+    sa: "अहं सेवे।"
+    en: ["I serve.", "I am serving."]
+    hi: ["मैं सेवा करता हूँ।", "मैं सेवा करती हूँ।", "मैं सेवा कर रहा हूँ।", "मैं सेवा कर रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: सेवे, dhatu: "01.0574", lakara: lat, person: 1, num: 1, hint: {en: "serve (I)", hi: "सेवा करता हूँ, सेवा करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-006
+    type: translate
+    sa: "पुत्रः मातरं सेवते।"
+    en: ["The son serves his mother.", "The son serves the mother.", "The son serves mother.", "The son looks after his mother.", "The son looks after the mother.", "The son looks after mother.", "The son takes care of his mother.", "The son takes care of the mother.", "The son takes care of mother."]
+    hi: ["पुत्र माता की सेवा करता है।", "पुत्र माता की सेवा कर रहा है।", "पुत्र माँ की सेवा करता है।", "पुत्र माँ की सेवा कर रहा है।", "बेटा माता की सेवा करता है।", "बेटा माता की सेवा कर रहा है।", "बेटा माँ की सेवा करता है।", "बेटा माँ की सेवा कर रहा है।"]
+    word_order: free
+    words:
+      - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+      - {w: मातरम्, stem: mAtf, g: f, case: 2, num: 1, hint: {en: "mother (object)", hi: "माता को"}}
+      - {w: सेवते, dhatu: "01.0574", lakara: lat, person: 3, num: 1, hint: {en: "serves", hi: "सेवा करता है, सेवा करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-007
+    type: translate
+    sa: "जनाः अत्र सेवन्ते।"
+    en: ["People serve here.", "Here people serve."]
+    hi: ["लोग यहाँ सेवा करते हैं।", "लोग यहाँ सेवा कर रहे हैं।", "यहाँ लोग सेवा करते हैं।", "यहाँ लोग सेवा कर रहे हैं।"]
+    word_order: free
+    words:
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: सेवन्ते, dhatu: "01.0574", lakara: lat, person: 3, num: 3, hint: {en: "serve (they)", hi: "सेवा करते हैं, सेवा करती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-008
+    type: translate
+    sa: "सेवा उत्तमा अस्ति।"
+    en: ["Service is excellent.", "Service is very good."]
+    hi: ["सेवा उत्तम है।", "सेवा बहुत अच्छी है।"]
+    word_order: free
+    words:
+      - {w: सेवा, stem: sevA, g: f, case: 1, num: 1, hint: {en: "service", hi: "सेवा"}}
+      - {w: उत्तमा, stem: uttamA, g: f, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-009
+    type: translate
+    sa: "अहं सेवां कर्तुम् इच्छामि।"
+    en: ["I want to serve.", "I want to do service."]
+    hi: ["मैं सेवा करना चाहता हूँ।", "मैं सेवा करना चाहती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: सेवाम्, stem: sevA, g: f, case: 2, num: 1, hint: {en: "service (object)", hi: "सेवा (कर्म)"}}
+      - {w: कर्तुम्, dhatu: "08.0010", krt: tumun, hint: {en: "to do", hi: "करना"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-010
+    type: translate
+    sa: "छात्रः ज्ञानं लभते।"
+    en: ["The student gets knowledge.", "The student gains knowledge.", "The student obtains knowledge."]
+    hi: ["छात्र ज्ञान पाता है।", "छात्र ज्ञान प्राप्त करता है।", "विद्यार्थी ज्ञान पाता है।", "विद्यार्थी ज्ञान प्राप्त करता है।"]
+    word_order: free
+    words:
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: ज्ञानम्, stem: jYAna, g: n, case: 2, num: 1, hint: {en: "knowledge (object)", hi: "ज्ञान (कर्म)"}}
+      - {w: लभते, dhatu: "01.1130", lakara: lat, person: 3, num: 1, hint: {en: "gets", hi: "पाता है, पाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-011
+    type: translate
+    sa: "वयं संस्कृतं भाषामहे।"
+    en: ["We speak Sanskrit.", "We are speaking Sanskrit."]
+    hi: ["हम संस्कृत बोलते हैं।", "हम संस्कृत बोल रहे हैं।", "हम संस्कृत बोलती हैं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: संस्कृतम्, stem: saMskfta, g: n, case: 2, num: 1, hint: {en: "Sanskrit (object)", hi: "संस्कृत (कर्म)"}}
+      - {w: भाषामहे, dhatu: "01.0696", lakara: lat, person: 1, num: 3, hint: {en: "speak (we)", hi: "बोलते हैं, बोलती हैं (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-012
+    type: translate
+    sa: "सा मधुरं भाषते।"
+    en: ["She speaks sweetly.", "She is speaking sweetly."]
+    hi: ["वह मीठा बोलती है।", "वह मीठा बोल रही है।", "वह मधुर बोलती है।", "वह मधुर बोल रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: मधुरम्, stem: maDura, g: n, case: 2, num: 1, hint: {en: "sweet (with the object)", hi: "मीठा (कर्म के साथ)"}}
+      - {w: भाषते, dhatu: "01.0696", lakara: lat, person: 3, num: 1, hint: {en: "speaks", hi: "बोलता है, बोलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-013
+    type: translate
+    sa: "जनाः भोजनं लभन्ते।"
+    en: ["People get food.", "People receive food.", "The people get food.", "The people receive food."]
+    hi: ["लोग भोजन पाते हैं।", "लोग भोजन प्राप्त करते हैं।", "लोग खाना पाते हैं।", "लोग खाना प्राप्त करते हैं।", "लोगों को भोजन मिलता है।", "लोगों को खाना मिलता है।"]
+    word_order: free
+    words:
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+      - {w: लभन्ते, dhatu: "01.1130", lakara: lat, person: 3, num: 3, hint: {en: "get (they)", hi: "पाते हैं, पाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-014
+    type: translate
+    sa: "त्वं किं लभसे?"
+    en: ["What do you get?", "What do you receive?"]
+    hi: ["तुम क्या पाते हो?", "तुम क्या पाती हो?", "तुम्हें क्या मिलता है?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: लभसे, dhatu: "01.1130", lakara: lat, person: 2, num: 1, hint: {en: "get (you)", hi: "पाते हो, पाती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-015
+    type: translate
+    sa: "अहम् आनन्दं लभे।"
+    en: ["I find joy.", "I get joy."]
+    hi: ["मैं आनंद पाता हूँ।", "मैं आनंद पाती हूँ।", "मैं आनन्द पाता हूँ।", "मैं आनन्द पाती हूँ।", "मुझे आनंद मिलता है।", "मुझे आनन्द मिलता है।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: आनन्दम्, stem: Ananda, g: m, case: 2, num: 1, hint: {en: "joy (object)", hi: "आनन्द (कर्म)"}}
+      - {w: लभे, dhatu: "01.1130", lakara: lat, person: 1, num: 1, hint: {en: "get (I)", hi: "पाता हूँ, पाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-016
+    type: translate
+    sa: "शिशुः मोदते।"
+    en: ["The baby rejoices.", "The baby is glad.", "The baby is happy.", "The baby is delighted.", "The child rejoices.", "The child is glad.", "The child is happy.", "The child is delighted."]
+    hi: ["शिशु प्रसन्न होता है।", "शिशु प्रसन्न हो रहा है।", "शिशु खुश होता है।", "शिशु खुश हो रहा है।", "बच्चा प्रसन्न होता है।", "बच्चा प्रसन्न हो रहा है।", "बच्चा खुश होता है।", "बच्चा खुश हो रहा है।"]
+    word_order: free
+    words:
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, बच्चा"}}
+      - {w: मोदते, dhatu: "01.0016", lakara: lat, person: 3, num: 1, hint: {en: "rejoices, is glad", hi: "प्रसन्न होता है, प्रसन्न होती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-017
+    type: translate
+    sa: "सुवर्णं शोभते।"
+    en: ["Gold shines.", "Gold looks beautiful.", "Gold is beautiful."]
+    hi: ["सोना चमकता है।", "सोना शोभा देता है।", "सोना सुंदर लगता है।", "सुवर्ण चमकता है।", "सुवर्ण शोभा देता है।", "सुवर्ण सुंदर लगता है।"]
+    word_order: free
+    words:
+      - {w: सुवर्णम्, stem: suvarRa, g: n, case: 1, num: 1, hint: {en: "gold", hi: "सोना"}}
+      - {w: शोभते, dhatu: "01.0853", lakara: lat, person: 3, num: 1, hint: {en: "shines, looks beautiful", hi: "शोभा देता है, सुंदर लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-018
+    type: translate
+    sa: "मन्दिरं सरोवरे शोभते।"
+    en: ["The temple shines in the lake.", "The temple looks beautiful in the lake."]
+    hi: ["मंदिर सरोवर में शोभा देता है।", "मंदिर सरोवर में सुंदर लगता है।", "मंदिर सरोवर में चमकता है।", "मंदिर झील में शोभा देता है।", "मंदिर झील में सुंदर लगता है।", "मंदिर झील में चमकता है।"]
+    word_order: free
+    words:
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+      - {w: सरोवरे, stem: sarovara, g: n, case: 7, num: 1, hint: {en: "in the lake", hi: "सरोवर में"}}
+      - {w: शोभते, dhatu: "01.0853", lakara: lat, person: 3, num: 1, hint: {en: "shines, looks beautiful", hi: "शोभा देता है, सुंदर लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-019
+    type: translate
+    sa: "सरोवरे जलं शीतलम् अस्ति।"
+    en: ["The water in the lake is cool.", "The water in the lake is cold.", "In the lake the water is cool.", "In the lake the water is cold."]
+    hi: ["सरोवर में पानी ठंडा है।", "सरोवर में पानी शीतल है।", "झील में पानी ठंडा है।", "झील में पानी शीतल है।", "सरोवर का पानी ठंडा है।", "सरोवर का पानी शीतल है।", "झील का पानी ठंडा है।", "झील का पानी शीतल है।"]
+    word_order: free
+    words:
+      - {w: सरोवरे, stem: sarovara, g: n, case: 7, num: 1, hint: {en: "in the lake", hi: "सरोवर में"}}
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: शीतलम्, stem: SItala, g: n, case: 1, num: 1, hint: {en: "cold, cool", hi: "ठंडा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-020
+    type: translate
+    sa: "सः कार्यम् आरभते।"
+    en: ["He begins the work.", "He begins work.", "He begins his work.", "He starts the work.", "He starts work.", "He starts his work.", "He is starting the work.", "He is starting work.", "He is starting his work."]
+    hi: ["वह काम आरंभ करता है।", "वह काम आरंभ कर रहा है।", "वह काम आरम्भ करता है।", "वह काम आरम्भ कर रहा है।", "वह काम शुरू करता है।", "वह काम शुरू कर रहा है।", "वह कार्य आरंभ करता है।", "वह कार्य आरंभ कर रहा है।", "वह कार्य आरम्भ करता है।", "वह कार्य आरम्भ कर रहा है।", "वह कार्य शुरू करता है।", "वह कार्य शुरू कर रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+      - {w: आरभते, pre: [AN], dhatu: "01.1129", lakara: lat, person: 3, num: 1, hint: {en: "begins, starts", hi: "आरम्भ करता है, आरम्भ करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-021
+    type: translate
+    sa: "वृक्षः शनैः वर्धते।"
+    en: ["The tree grows slowly.", "A tree grows slowly."]
+    hi: ["पेड़ धीरे-धीरे बढ़ता है।", "पेड़ धीरे-धीरे बढ़ रहा है।", "पेड़ धीरे बढ़ता है।", "पेड़ धीरे बढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: वर्धते, dhatu: "01.0863", lakara: lat, person: 3, num: 1, hint: {en: "grows", hi: "बढ़ता है, बढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-022
+    type: translate
+    sa: "प्रयत्नेन ज्ञानं वर्धते।"
+    en: ["Knowledge grows by effort.", "Knowledge grows through effort.", "Knowledge grows with effort.", "By effort knowledge grows.", "Through effort knowledge grows.", "With effort knowledge grows."]
+    hi: ["प्रयत्न से ज्ञान बढ़ता है।", "कोशिश से ज्ञान बढ़ता है।", "प्रयास से ज्ञान बढ़ता है।"]
+    word_order: free
+    words:
+      - {w: प्रयत्नेन, stem: prayatna, g: m, case: 3, num: 1, hint: {en: "by effort", hi: "प्रयत्न से"}}
+      - {w: ज्ञानम्, stem: jYAna, g: n, case: 1, num: 1, hint: {en: "knowledge", hi: "ज्ञान"}}
+      - {w: वर्धते, dhatu: "01.0863", lakara: lat, person: 3, num: 1, hint: {en: "grows", hi: "बढ़ता है, बढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-023
+    type: translate
+    sa: "अहं गुरुं वन्दे।"
+    en: ["I bow to the teacher.", "I bow to my teacher.", "I salute the teacher.", "I salute my teacher."]
+    hi: ["मैं गुरु को प्रणाम करता हूँ।", "मैं गुरु को प्रणाम करती हूँ।", "मैं गुरु की वंदना करता हूँ।", "मैं गुरु की वंदना करती हूँ।", "मैं गुरुजी को प्रणाम करता हूँ।", "मैं गुरुजी को प्रणाम करती हूँ।", "मैं गुरुजी की वंदना करता हूँ।", "मैं गुरुजी की वंदना करती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: गुरुम्, stem: guru, g: m, case: 2, num: 1, hint: {en: "teacher, guru (object)", hi: "गुरु (कर्म)"}}
+      - {w: वन्दे, dhatu: "01.0011", lakara: lat, person: 1, num: 1, hint: {en: "bow to, salute (I)", hi: "वन्दना करता हूँ, वन्दना करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-024
+    type: translate
+    sa: "वन्दे मातरम्।"
+    en: ["I bow to the mother.", "I bow to you mother.", "I bow to mother.", "I bow to thee mother.", "I salute the mother.", "I salute you mother.", "I salute mother.", "I salute thee mother."]
+    hi: ["माता को प्रणाम करता हूँ।", "माता को प्रणाम करती हूँ।", "माता की वंदना करता हूँ।", "माता की वंदना करती हूँ।", "माता तुझे प्रणाम।", "माँ को प्रणाम करता हूँ।", "माँ को प्रणाम करती हूँ।", "माँ की वंदना करता हूँ।", "माँ की वंदना करती हूँ।", "माँ तुझे प्रणाम।"]
+    word_order: free
+    words:
+      - {w: वन्दे, dhatu: "01.0011", lakara: lat, person: 1, num: 1, hint: {en: "bow to, salute (I)", hi: "वन्दना करता हूँ, वन्दना करती हूँ"}}
+      - {w: मातरम्, stem: mAtf, g: f, case: 2, num: 1, hint: {en: "mother (object)", hi: "माता को"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-025
+    type: translate
+    sa: "उष्ट्रः पिपासां सहते।"
+    en: ["The camel bears thirst.", "The camel puts up with thirst.", "The camel endures thirst.", "A camel bears thirst.", "A camel puts up with thirst.", "A camel endures thirst."]
+    hi: ["ऊँट प्यास सहता है।", "ऊँट प्यास सह लेता है।"]
+    word_order: free
+    words:
+      - {w: उष्ट्रः, stem: uzwra, g: m, case: 1, num: 1, hint: {en: "camel", hi: "ऊँट"}}
+      - {w: पिपासाम्, stem: pipAsA, g: f, case: 2, num: 1, hint: {en: "thirst (object)", hi: "प्यास (कर्म)"}}
+      - {w: सहते, dhatu: "01.0988", lakara: lat, person: 3, num: 1, hint: {en: "bears, puts up with", hi: "सहता है, सहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-026
+    type: translate
+    sa: "जनाः तण्डुलान् पचन्ति।"
+    en: ["People cook rice.", "People are cooking rice.", "The people cook rice.", "The people are cooking rice."]
+    hi: ["लोग चावल पकाते हैं।", "लोग चावल पका रहे हैं।"]
+    word_order: free
+    words:
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: तण्डुलान्, stem: taRqula, g: m, case: 2, num: 3, hint: {en: "rice (grains, object)", hi: "चावल (कर्म)"}}
+      - {w: पचन्ति, dhatu: "01.1151", lakara: lat, person: 3, num: 3, hint: {en: "cook (they)", hi: "पकाते हैं, पकाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-027
+    type: translate
+    sa: "अहं सूपं पचामि।"
+    en: ["I cook soup.", "I cook dal.", "I cook the soup.", "I cook the dal.", "I am cooking soup.", "I am cooking dal.", "I am cooking the soup.", "I am cooking the dal."]
+    hi: ["मैं दाल पकाता हूँ।", "मैं दाल पकाती हूँ।", "मैं सूप पकाता हूँ।", "मैं सूप पकाती हूँ।", "मैं दाल पका रहा हूँ।", "मैं दाल पका रही हूँ।", "मैं सूप पका रहा हूँ।", "मैं सूप पका रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: सूपम्, stem: sUpa, g: m, case: 2, num: 1, hint: {en: "dal, soup (object)", hi: "दाल (कर्म)"}}
+      - {w: पचामि, dhatu: "01.1151", lakara: lat, person: 1, num: 1, hint: {en: "cook (I)", hi: "पकाता हूँ, पकाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-028
+    type: translate
+    sa: "मह्यं सेवा रोचते।"
+    en: ["I like service.", "I like to serve."]
+    hi: ["मुझे सेवा अच्छी लगती है।", "मुझे सेवा पसंद है।", "मुझे सेवा करना अच्छा लगता है।", "मुझे सेवा करना पसंद है।"]
+    word_order: free
+    words:
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: सेवा, stem: sevA, g: f, case: 1, num: 1, hint: {en: "service", hi: "सेवा"}}
+      - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-029
+    type: translate
+    sa: "जनाः पङ्क्तौ उपविशन्ति।"
+    en: ["People sit in a row.", "People sit in rows.", "People sit in a line.", "People sit in the row.", "People are sitting in a row.", "People are sitting in rows.", "People are sitting in a line.", "People are sitting in the row.", "The people sit in a row.", "The people sit in rows.", "The people sit in a line.", "The people sit in the row.", "The people are sitting in a row.", "The people are sitting in rows.", "The people are sitting in a line.", "The people are sitting in the row."]
+    hi: ["लोग पंक्ति में बैठते हैं।", "लोग पंक्ति में बैठ रहे हैं।", "लोग पंक्ति में बैठे हैं।", "लोग कतार में बैठते हैं।", "लोग कतार में बैठ रहे हैं।", "लोग कतार में बैठे हैं।"]
+    word_order: free
+    words:
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: पङ्क्तौ, stem: paNkti, g: f, case: 7, num: 1, hint: {en: "in the row, in the line", hi: "पंक्ति में, कतार में"}}
+      - {w: उपविशन्ति, pre: [upa], dhatu: "06.0160", lakara: lat, person: 3, num: 3, hint: {en: "sit down (they)", hi: "बैठते हैं, बैठती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-030
+    type: translate
+    sa: "राजा अपि पङ्क्तौ उपविशति।"
+    en: ["The king too sits in the row.", "The king too sits in the line.", "Even the king sits in the row.", "Even the king sits in the line.", "The king also sits in the row.", "The king also sits in the line."]
+    hi: ["राजा भी पंक्ति में बैठता है।", "राजा भी पंक्ति में बैठता।", "राजा भी कतार में बैठता है।", "राजा भी कतार में बैठता।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: पङ्क्तौ, stem: paNkti, g: f, case: 7, num: 1, hint: {en: "in the row, in the line", hi: "पंक्ति में, कतार में"}}
+      - {w: उपविशति, pre: [upa], dhatu: "06.0160", lakara: lat, person: 3, num: 1, hint: {en: "sits down", hi: "बैठता है, बैठती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-031
+    type: translate
+    sa: "अत्र सर्वे सेवन्ते।"
+    en: ["Here everyone serves.", "Everyone serve here.", "All serve here.", "Everyone serves here."]
+    hi: ["यहाँ सब सेवा करते हैं।", "सब यहाँ सेवा करते हैं।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: सेवन्ते, dhatu: "01.0574", lakara: lat, person: 3, num: 3, hint: {en: "serve (they)", hi: "सेवा करते हैं, सेवा करती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-032
+    type: translate
+    sa: "सेवया आनन्दः भवति।"
+    en: ["Joy comes from service.", "Joy comes through service.", "Service brings joy.", "There is joy through service."]
+    hi: ["सेवा से आनंद होता है।", "सेवा से आनंद मिलता है।", "सेवा से आनन्द होता है।", "सेवा से आनन्द मिलता है।"]
+    word_order: free
+    words:
+      - {w: सेवया, stem: sevA, g: f, case: 3, num: 1, hint: {en: "through service", hi: "सेवा से"}}
+      - {w: आनन्दः, stem: Ananda, g: m, case: 1, num: 1, hint: {en: "joy", hi: "आनन्द"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u32-033
+    type: translate
+    sa: "यः यतते सः लभते।"
+    en: ["The one who tries gets.", "He who tries gets.", "Whoever tries gets.", "Who tries gets.", "The one who tries succeeds.", "The one who tries receives.", "The one who tries he gets.", "He who tries succeeds.", "He who tries receives.", "He who tries he gets.", "Whoever tries succeeds.", "Whoever tries receives.", "Whoever tries he gets."]
+    hi: ["जो प्रयत्न करता है वह पाता है।", "जो कोशिश करता है वह पाता है।", "जो प्रयास करता है वह पाता है।"]
+    word_order: free
+    words:
+      - {w: यः, stem: yad, g: m, case: 1, num: 1, hint: {en: "who, the one who (man)", hi: "जो (पु.)"}}
+      - {w: यतते, dhatu: "01.0030", lakara: lat, person: 3, num: 1, hint: {en: "tries", hi: "प्रयत्न करता है, प्रयत्न करती है"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: लभते, dhatu: "01.1130", lakara: lat, person: 3, num: 1, hint: {en: "gets", hi: "पाता है, पाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The kitchen that feeds everyone", hi: "सबकी रसोई"}
+  lines:
+    - who: ravi
+      sa: "अर्जुन, अत्र बहवः जनाः सन्ति!"
+      en: "Arjuna, there are so many people here!"
+      hi: "अर्जुन, यहाँ बहुत लोग हैं!"
+      words:
+        - {w: अर्जुन, stem: arjuna, g: m, case: 8, num: 1, hint: {en: "Arjuna! (calling; a name)", hi: "हे अर्जुन! (नाम, पुकारते हुए)"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+        - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: arjuna
+      sa: "आम्। सर्वे पङ्क्तौ उपविशन्ति। सर्वे भोजनं लभन्ते।"
+      en: "Yes. Everyone sits in the row. Everyone gets food."
+      hi: "हाँ। सब पंक्ति में बैठते हैं। सब भोजन पाते हैं।"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: पङ्क्तौ, stem: paNkti, g: f, case: 7, num: 1, hint: {en: "in the row, in the line", hi: "पंक्ति में, कतार में"}}
+        - {w: उपविशन्ति, pre: [upa], dhatu: "06.0160", lakara: lat, person: 3, num: 3, hint: {en: "sit down (they)", hi: "बैठते हैं, बैठती हैं"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+        - {w: लभन्ते, dhatu: "01.1130", lakara: lat, person: 3, num: 3, hint: {en: "get (they)", hi: "पाते हैं, पाती हैं"}}
+    - who: ravi
+      sa: "के पचन्ति?"
+      en: "Who does the cooking?"
+      hi: "कौन पकाते हैं?"
+      words:
+        - {w: के, stem: kim, g: m, case: 1, num: 3, hint: {en: "who? (three or more)", hi: "कौन? (बहुवचन)"}}
+        - {w: पचन्ति, dhatu: "01.1151", lakara: lat, person: 3, num: 3, hint: {en: "cook (they)", hi: "पकाते हैं, पकाती हैं"}}
+    - who: arjuna
+      sa: "सर्वे सेवन्ते। वैद्यः अपि सेवते, कृषकः अपि सेवते।"
+      en: "Everyone serves. The doctor serves, and so does the farmer."
+      hi: "सब सेवा करते हैं। वैद्य भी सेवा करता है, किसान भी।"
+      words:
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: सेवन्ते, dhatu: "01.0574", lakara: lat, person: 3, num: 3, hint: {en: "serve (they)", hi: "सेवा करते हैं, सेवा करती हैं"}}
+        - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सेवते, dhatu: "01.0574", lakara: lat, person: 3, num: 1, hint: {en: "serves", hi: "सेवा करता है, सेवा करती है"}}
+        - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सेवते, dhatu: "01.0574", lakara: lat, person: 3, num: 1, hint: {en: "serves", hi: "सेवा करता है, सेवा करती है"}}
+    - who: ravi
+      sa: "अहम् अपि सेवां कर्तुम् इच्छामि। अहं रोटिकां पचामि!"
+      en: "I want to serve too. I'll cook rotis!"
+      hi: "मैं भी सेवा करना चाहता हूँ। मैं रोटी पकाता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सेवाम्, stem: sevA, g: f, case: 2, num: 1, hint: {en: "service (object)", hi: "सेवा (कर्म)"}}
+        - {w: कर्तुम्, dhatu: "08.0010", krt: tumun, hint: {en: "to do", hi: "करना"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रोटिकाम्, stem: rowikA, g: f, case: 2, num: 1, hint: {en: "roti (object)", hi: "रोटी (कर्म)"}}
+        - {w: पचामि, dhatu: "01.1151", lakara: lat, person: 1, num: 1, hint: {en: "cook (I)", hi: "पकाता हूँ, पकाती हूँ"}}
+    - who: arjuna
+      sa: "रवे, तव रोटिका कीदृशी अस्ति?"
+      en: "Ravi, what is your roti like?"
+      hi: "रवि, तुम्हारी रोटी कैसी है?"
+      words:
+        - {w: रवे, stem: ravi, g: m, case: 8, num: 1, hint: {en: "Ravi! (calling; a name)", hi: "हे रवि! (नाम, पुकारते हुए)"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: रोटिका, stem: rowikA, g: f, case: 1, num: 1, hint: {en: "roti, flatbread", hi: "रोटी"}}
+        - {w: कीदृशी, stem: kIdfSI, g: f, case: 1, num: 1, hint: {en: "what is it like? what kind of?", hi: "कैसी?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: ravi
+      sa: "दीर्घा अस्ति। अहं यते!"
+      en: "It is long. I'm trying!"
+      hi: "लंबी है। मैं प्रयत्न कर रहा हूँ!"
+      words:
+        - {w: दीर्घा, stem: dIrGA, g: f, case: 1, num: 1, hint: {en: "long", hi: "लंबी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: यते, dhatu: "01.0030", lakara: lat, person: 1, num: 1, hint: {en: "try (I)", hi: "प्रयत्न करता हूँ, प्रयत्न करती हूँ"}}
+    - who: shuka
+      sa: "अहं न पचामि, किन्तु भोजनं लभे!"
+      en: "I do not cook, but I get food!"
+      hi: "मैं पकाता नहीं, लेकिन भोजन पाता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: पचामि, dhatu: "01.1151", lakara: lat, person: 1, num: 1, hint: {en: "cook (I)", hi: "पकाता हूँ, पकाती हूँ"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+        - {w: लभे, dhatu: "01.1130", lakara: lat, person: 1, num: 1, hint: {en: "get (I)", hi: "पाता हूँ, पाती हूँ"}}
+  questions:
+    - q: {en: "How do people sit to eat?", hi: "लोग खाने के लिए कैसे बैठते हैं?"}
+      options: [{en: "In a tree", hi: "पेड़ पर"}, {en: "In a row", hi: "पंक्ति में"}, {en: "On a swing", hi: "झूले पर"}]
+      answer: 1
+    - q: {en: "Who serves in the kitchen?", hi: "रसोई में सेवा कौन करता है?"}
+      options: [{en: "Everyone", hi: "सब"}, {en: "Only the king", hi: "केवल राजा"}, {en: "Only the doctor", hi: "केवल वैद्य"}]
+      answer: 0
+    - q: {en: "What is Ravi's roti like?", hi: "रवि की रोटी कैसी है?"}
+      options: [{en: "Sweet", hi: "मीठी"}, {en: "Cold", hi: "ठंडी"}, {en: "Long", hi: "लंबी"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "श्रद्धावान् लभते ज्ञानम्।"
+  source:
+    en: "Bhagavad Gītā 4.39"
+    hi: "भगवद्गीता 4.39"
+  en: "The one who has faith gains knowledge."
+  hi: "श्रद्धा रखने वाला ज्ञान पाता है।"
+  words:
+    - {w: श्रद्धावान्, exception: sraddhavan, hint: {en: "full of faith", hi: "श्रद्धा वाला"}}
+    - {w: लभते, dhatu: "01.1130", lakara: lat, person: 3, num: 1, hint: {en: "gains, gets", hi: "पाता है"}}
+    - {w: ज्ञानम्, stem: jYAna, g: n, case: 2, num: 1, hint: {en: "knowledge (object)", hi: "ज्ञान (कर्म)"}}

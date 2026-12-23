@@ -1,0 +1,653 @@
+unit: adult-u31
+course: adult
+section: 4
+order: 1
+title: {en: "When I was small", hi: "जब मैं छोटा था"}
+goal:
+  en: "Talk about childhood: I used to play, we studied, we were friends."
+  hi: "बचपन की बातें करें: मैं खेलता था, हम पढ़ते थे, हम मित्र थे।"
+tip:
+  en: "The little word स्म turns the present into 'used to': पितामहः वदति 'Grandfather speaks', पितामहः वदति स्म 'Grandfather used to speak'. The past form with अ- in front also has its own endings for 'I' and 'we': अक्रीडम् 'I played', अक्रीडाम 'we played'."
+  hi: "छोटा-सा शब्द स्म वर्तमान को बीते समय की आदत बना देता है: पितामहः वदति 'दादाजी बोलते हैं', पितामहः वदति स्म 'दादाजी बोलते थे'। आगे अ- वाले भूतकाल में 'मैं' और 'हम' के अपने रूप होते हैं: अक्रीडम् 'मैं खेला', अक्रीडाम 'हम खेले'।"
+items:
+  - id: adult-u31-001
+    type: picture_choice
+    picture: "🧸"
+    sa: "क्रीडनकम्"
+    en: ["a toy", "the toy", "toy"]
+    hi: ["खिलौना"]
+    words:
+      - {w: क्रीडनकम्, stem: krIqanaka, g: n, case: 1, num: 1, hint: {en: "toy", hi: "खिलौना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-002
+    type: picture_choice
+    picture: "🪺"
+    sa: "नीडम्"
+    en: ["a nest", "the nest", "nest"]
+    hi: ["घोंसला", "नीड़"]
+    words:
+      - {w: नीडम्, stem: nIqa, g: n, case: 1, num: 1, hint: {en: "nest", hi: "घोंसला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-003
+    type: picture_choice
+    picture: "🪆"
+    sa: "पुत्तलिका"
+    en: ["a doll", "the doll", "doll"]
+    hi: ["गुड़िया", "पुतली"]
+    words:
+      - {w: पुत्तलिका, stem: puttalikA, g: f, case: 1, num: 1, hint: {en: "doll", hi: "गुड़िया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-004
+    type: translate
+    sa: "बाल्ये अहं ग्रामे अवसम्।"
+    en: ["In childhood, I lived in a village.", "In childhood, I lived in the village.", "In my childhood, I lived in a village.", "In my childhood, I lived in the village.", "I lived in a village in childhood.", "I lived in a village in my childhood.", "I lived in the village in childhood.", "I lived in the village in my childhood."]
+    hi: ["बचपन में मैं गाँव में रहता था।", "बचपन में मैं गाँव में रहती थी।", "मैं बचपन में गाँव में रहता था।", "मैं बचपन में गाँव में रहती थी।"]
+    word_order: free
+    words:
+      - {w: बाल्ये, stem: bAlya, g: n, case: 7, num: 1, hint: {en: "in childhood", hi: "बचपन में"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+      - {w: अवसम्, dhatu: "01.1160", lakara: lan, person: 1, num: 1, hint: {en: "lived (I)", hi: "रहता था, रहती थी (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-005
+    type: translate
+    sa: "अहम् उद्याने अक्रीडम्।"
+    en: ["I played in the garden.", "I played in the park."]
+    hi: ["मैं बगीचे में खेला।", "मैं बगीचे में खेली।", "मैं बगीचे में खेलता था।", "मैं बगीचे में खेलती थी।", "मैं उद्यान में खेला।", "मैं उद्यान में खेली।", "मैं उद्यान में खेलता था।", "मैं उद्यान में खेलती थी।", "मैं बाग में खेला।", "मैं बाग में खेली।", "मैं बाग में खेलता था।", "मैं बाग में खेलती थी।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: अक्रीडम्, dhatu: "01.0405", lakara: lan, person: 1, num: 1, hint: {en: "played (I)", hi: "खेला, खेली (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-006
+    type: translate
+    sa: "वयम् अङ्गणे अक्रीडाम।"
+    en: ["We played in the courtyard."]
+    hi: ["हम आँगन में खेले।", "हम आँगन में खेलते थे।", "हम आँगन में खेलती थीं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: अङ्गणे, stem: aNgaRa, g: n, case: 7, num: 1, hint: {en: "in the courtyard", hi: "आँगन में"}}
+      - {w: अक्रीडाम, dhatu: "01.0405", lakara: lan, person: 1, num: 3, hint: {en: "played (we)", hi: "खेले (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-007
+    type: translate
+    sa: "वयं विद्यालये अपठाम।"
+    en: ["We studied at school.", "We studied in the school.", "We studied at the school.", "We read at school.", "We read in the school.", "We read at the school."]
+    hi: ["हम विद्यालय में पढ़ते थे।", "हम विद्यालय में पढ़े।", "हम विद्यालय में पढ़ती थीं।", "हम स्कूल में पढ़ते थे।", "हम स्कूल में पढ़े।", "हम स्कूल में पढ़ती थीं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: विद्यालये, stem: vidyAlaya, g: m, case: 7, num: 1, hint: {en: "at school (place)", hi: "विद्यालय में (स्थान)"}}
+      - {w: अपठाम, dhatu: "01.0381", lakara: lan, person: 1, num: 3, hint: {en: "read, studied (we)", hi: "पढ़े, पढ़ते थे (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-008
+    type: translate
+    sa: "वयं मित्राणि आस्म।"
+    en: ["We were friends."]
+    hi: ["हम मित्र थे।", "हम दोस्त थे।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: मित्राणि, stem: mitra, g: n, case: 1, num: 3, hint: {en: "friends", hi: "मित्र (अनेक)"}}
+      - {w: आस्म, dhatu: "02.0060", lakara: lan, person: 1, num: 3, hint: {en: "were (we)", hi: "थे (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-009
+    type: translate
+    sa: "पितामहः वृद्धः आसीत्।"
+    en: ["Grandfather was old.", "My grandfather was old.", "The grandfather was old."]
+    hi: ["दादा बूढ़े थे।", "दादा वृद्ध थे।", "दादाजी बूढ़े थे।", "दादाजी वृद्ध थे।", "दादा जी बूढ़े थे।", "दादा जी वृद्ध थे।"]
+    word_order: free
+    words:
+      - {w: पितामहः, stem: pitAmaha, g: m, case: 1, num: 1, hint: {en: "grandfather (father's father)", hi: "दादा"}}
+      - {w: वृद्धः, stem: vfdDa, g: m, case: 1, num: 1, hint: {en: "old (a person)", hi: "बूढ़ा"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-010
+    type: translate
+    sa: "पितामहः कथां वदति स्म।"
+    en: ["Grandfather used to tell a story.", "Grandfather used to tell stories.", "Grandfather used to tell the story.", "My grandfather used to tell a story.", "My grandfather used to tell stories.", "My grandfather used to tell the story.", "The grandfather used to tell a story.", "The grandfather used to tell stories.", "The grandfather used to tell the story."]
+    hi: ["दादा कहानी सुनाते थे।", "दादा कहानी कहते थे।", "दादा कथा सुनाते थे।", "दादा कथा कहते थे।", "दादा कहानियाँ सुनाते थे।", "दादा कहानियाँ कहते थे।", "दादाजी कहानी सुनाते थे।", "दादाजी कहानी कहते थे।", "दादाजी कथा सुनाते थे।", "दादाजी कथा कहते थे।", "दादाजी कहानियाँ सुनाते थे।", "दादाजी कहानियाँ कहते थे।", "दादा जी कहानी सुनाते थे।", "दादा जी कहानी कहते थे।", "दादा जी कथा सुनाते थे।", "दादा जी कथा कहते थे।", "दादा जी कहानियाँ सुनाते थे।", "दादा जी कहानियाँ कहते थे।"]
+    word_order: free
+    words:
+      - {w: पितामहः, stem: pitAmaha, g: m, case: 1, num: 1, hint: {en: "grandfather (father's father)", hi: "दादा"}}
+      - {w: कथाम्, stem: kaTA, g: f, case: 2, num: 1, hint: {en: "story (object)", hi: "कहानी (कर्म)"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-011
+    type: translate
+    sa: "पितामही गायति स्म।"
+    en: ["Grandmother used to sing.", "My grandmother used to sing.", "The grandmother used to sing."]
+    hi: ["दादी गाती थीं।", "दादी गाती थी।", "दादी गाया करती थीं।", "दादीजी गाती थीं।", "दादीजी गाती थी।", "दादीजी गाया करती थीं।", "दादी जी गाती थीं।", "दादी जी गाती थी।", "दादी जी गाया करती थीं।"]
+    word_order: free
+    words:
+      - {w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-012
+    type: translate
+    sa: "पितामही प्रातः मन्दिरं गच्छति स्म।"
+    en: ["Grandmother used to go to the temple in the morning.", "My grandmother used to go to the temple in the morning.", "In the morning, Grandmother used to go to the temple.", "In the morning, my grandmother used to go to the temple."]
+    hi: ["दादी सुबह मंदिर जाती थीं।", "दादी सुबह मंदिर जाती थी।", "दादी सुबह मंदिर जाया करती थीं।", "दादी सवेरे मंदिर जाती थीं।", "दादी सवेरे मंदिर जाती थी।", "दादी सवेरे मंदिर जाया करती थीं।", "दादीजी सुबह मंदिर जाती थीं।", "दादीजी सुबह मंदिर जाती थी।", "दादीजी सुबह मंदिर जाया करती थीं।", "दादीजी सवेरे मंदिर जाती थीं।", "दादीजी सवेरे मंदिर जाती थी।", "दादीजी सवेरे मंदिर जाया करती थीं।", "दादी जी सुबह मंदिर जाती थीं।", "दादी जी सुबह मंदिर जाती थी।", "दादी जी सुबह मंदिर जाया करती थीं।", "दादी जी सवेरे मंदिर जाती थीं।", "दादी जी सवेरे मंदिर जाती थी।", "दादी जी सवेरे मंदिर जाया करती थीं।"]
+    word_order: free
+    words:
+      - {w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}
+      - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह"}}
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 2, num: 1, hint: {en: "temple (object)", hi: "मंदिर (कर्म)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-013
+    type: translate
+    sa: "बालकाः नद्यां क्रीडन्ति स्म।"
+    en: ["The boys used to play in the river.", "Boys used to play in the river.", "The children used to play in the river."]
+    hi: ["लड़के नदी में खेलते थे।", "लड़के नदी में खेला करते थे।", "बालक नदी में खेलते थे।", "बालक नदी में खेला करते थे।", "बच्चे नदी में खेलते थे।", "बच्चे नदी में खेला करते थे।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+      - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलती हैं"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-014
+    type: translate
+    sa: "सा दोलायां गायति स्म।"
+    en: ["She used to sing on the swing."]
+    hi: ["वह झूले पर गाती थी।", "वह झूले पर गाया करती थी।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: दोलायाम्, stem: dolA, g: f, case: 7, num: 1, hint: {en: "on the swing", hi: "झूले पर"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-015
+    type: translate
+    sa: "दोला वृक्षे आसीत्।"
+    en: ["The swing was on the tree.", "The swing was in the tree.", "There was a swing on the tree.", "There was a swing in the tree."]
+    hi: ["झूला पेड़ पर था।", "एक झूला पेड़ पर था।", "पेड़ पर झूला था।", "पेड़ पर एक झूला था।"]
+    word_order: free
+    words:
+      - {w: दोला, stem: dolA, g: f, case: 1, num: 1, hint: {en: "swing", hi: "झूला"}}
+      - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-016
+    type: translate
+    sa: "अङ्गणे नीडम् आसीत्।"
+    en: ["There was a nest in the courtyard.", "The nest was in the courtyard."]
+    hi: ["आँगन में घोंसला था।", "आँगन में एक घोंसला था।", "घोंसला आँगन में था।"]
+    word_order: free
+    words:
+      - {w: अङ्गणे, stem: aNgaRa, g: n, case: 7, num: 1, hint: {en: "in the courtyard", hi: "आँगन में"}}
+      - {w: नीडम्, stem: nIqa, g: n, case: 1, num: 1, hint: {en: "nest", hi: "घोंसला"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-017
+    type: translate
+    sa: "मम क्रीडनकानि तत्र आसन्।"
+    en: ["My toys were there."]
+    hi: ["मेरे खिलौने वहाँ थे।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: क्रीडनकानि, stem: krIqanaka, g: n, case: 1, num: 3, hint: {en: "toys", hi: "खिलौने"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: आसन्, dhatu: "02.0060", lakara: lan, person: 3, num: 3, hint: {en: "(they) were", hi: "थे, थीं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-018
+    type: translate
+    sa: "लतायाः पुत्तलिका सुन्दरी आसीत्।"
+    en: ["Latā's doll was beautiful.", "Latā's doll was pretty."]
+    hi: ["लता की गुड़िया सुंदर थी।", "लता की गुड़िया सुन्दर थी।"]
+    word_order: free
+    words:
+      - {w: लतायाः, stem: latA, g: f, case: 6, num: 1, hint: {en: "Latā's", hi: "लता का"}}
+      - {w: पुत्तलिका, stem: puttalikA, g: f, case: 1, num: 1, hint: {en: "doll", hi: "गुड़िया"}}
+      - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-019
+    type: translate
+    sa: "कक्षायां वयम् अहसाम।"
+    en: ["We laughed in class.", "We laughed in the class.", "In class we laughed.", "In the class we laughed."]
+    hi: ["कक्षा में हम हँसे।", "कक्षा में हम हँसते थे।", "हम कक्षा में हँसे।", "हम कक्षा में हँसते थे।"]
+    word_order: free
+    words:
+      - {w: कक्षायाम्, stem: kakzA, g: f, case: 7, num: 1, hint: {en: "in the class", hi: "कक्षा में"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: अहसाम, dhatu: "01.0822", lakara: lan, person: 1, num: 3, hint: {en: "laughed (we)", hi: "हँसे (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-020
+    type: translate
+    sa: "वयं कक्षायां संस्कृतम् अपठाम।"
+    en: ["We studied Sanskrit in class.", "We studied Sanskrit in the class.", "We read Sanskrit in class.", "We read Sanskrit in the class.", "We learned Sanskrit in class.", "We learned Sanskrit in the class.", "We learnt Sanskrit in class.", "We learnt Sanskrit in the class."]
+    hi: ["हम कक्षा में संस्कृत पढ़ते थे।", "हम कक्षा में संस्कृत पढ़ती थीं।", "हमने कक्षा में संस्कृत पढ़ी।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: कक्षायाम्, stem: kakzA, g: f, case: 7, num: 1, hint: {en: "in the class", hi: "कक्षा में"}}
+      - {w: संस्कृतम्, stem: saMskfta, g: n, case: 2, num: 1, hint: {en: "Sanskrit (object)", hi: "संस्कृत (कर्म)"}}
+      - {w: अपठाम, dhatu: "01.0381", lakara: lan, person: 1, num: 3, hint: {en: "read, studied (we)", hi: "पढ़े, पढ़ते थे (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-021
+    type: translate
+    sa: "अहं पाठम् अपठम्।"
+    en: ["I read the lesson.", "I studied the lesson."]
+    hi: ["मैंने पाठ पढ़ा।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पाठम्, stem: pAWa, g: m, case: 2, num: 1, hint: {en: "lesson (object)", hi: "पाठ (कर्म)"}}
+      - {w: अपठम्, dhatu: "01.0381", lakara: lan, person: 1, num: 1, hint: {en: "(I) read, studied", hi: "(मैंने) पढ़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-022
+    type: translate
+    sa: "अहं पितामह्याः गीतं स्मरामि।"
+    en: ["I remember Grandmother's song.", "I remember my grandmother's song."]
+    hi: ["मैं दादी का गीत याद करता हूँ।", "मैं दादी का गीत याद करती हूँ।", "मैं दादी का गाना याद करता हूँ।", "मैं दादी का गाना याद करती हूँ।", "मैं दादीजी का गीत याद करता हूँ।", "मैं दादीजी का गीत याद करती हूँ।", "मैं दादीजी का गाना याद करता हूँ।", "मैं दादीजी का गाना याद करती हूँ।", "मुझे दादी का गीत याद है।", "मुझे दादी का गाना याद है।", "मुझे दादीजी का गीत याद है।", "मुझे दादीजी का गाना याद है।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पितामह्याः, stem: pitAmahI, g: f, case: 6, num: 1, hint: {en: "grandmother's", hi: "दादी का, दादी की"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: स्मरामि, dhatu: "01.1082", lakara: lat, person: 1, num: 1, hint: {en: "remember (I)", hi: "याद करता हूँ, याद करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-023
+    type: translate
+    sa: "अहं बाल्यं स्मरामि।"
+    en: ["I remember childhood.", "I remember my childhood.", "I am remembering childhood.", "I am remembering my childhood."]
+    hi: ["मैं बचपन याद करता हूँ।", "मैं बचपन याद करती हूँ।", "मुझे बचपन याद है।", "मुझे अपना बचपन याद है।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: बाल्यम्, stem: bAlya, g: n, case: 2, num: 1, hint: {en: "childhood (object)", hi: "बचपन (कर्म)"}}
+      - {w: स्मरामि, dhatu: "01.1082", lakara: lat, person: 1, num: 1, hint: {en: "remember (I)", hi: "याद करता हूँ, याद करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-024
+    type: translate
+    sa: "सा मित्राणि स्मरति।"
+    en: ["She remembers friends.", "She remembers her friends.", "She is remembering friends.", "She is remembering her friends."]
+    hi: ["वह मित्रों को याद करती है।", "वह दोस्तों को याद करती है।", "उसे मित्र याद हैं।", "उसे दोस्त याद हैं।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: मित्राणि, stem: mitra, g: n, case: 2, num: 3, hint: {en: "friends (object)", hi: "मित्रों को"}}
+      - {w: स्मरति, dhatu: "01.1082", lakara: lat, person: 3, num: 1, hint: {en: "remembers", hi: "याद करता है, याद करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-025
+    type: translate
+    sa: "यदा अहं शिशुः आसं तदा ग्रामे अवसम्।"
+    en: ["When I was a baby, I lived in a village.", "When I was a baby, I lived in the village.", "When I was a child, I lived in a village.", "When I was a child, I lived in the village.", "I lived in a village when I was a baby.", "I lived in a village when I was a child.", "I lived in the village when I was a baby.", "I lived in the village when I was a child."]
+    hi: ["जब मैं शिशु था तब गाँव में रहता था।", "जब मैं बच्चा था तब गाँव में रहता था।", "जब मैं शिशु थी तब गाँव में रहती थी।", "जब मैं बच्ची थी तब गाँव में रहती थी।"]
+    word_order: free
+    words:
+      - {w: यदा, ind: true, hint: {en: "when", hi: "जब"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, बच्चा"}}
+      - {w: आसम्, dhatu: "02.0060", lakara: lan, person: 1, num: 1, hint: {en: "(I) was", hi: "(मैं) था, थी"}}
+      - {w: तदा, ind: true, hint: {en: "then, at that time", hi: "तब"}}
+      - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+      - {w: अवसम्, dhatu: "01.1160", lakara: lan, person: 1, num: 1, hint: {en: "lived (I)", hi: "रहता था, रहती थी (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-026
+    type: translate
+    sa: "तदा आपणः दूरे आसीत्।"
+    en: ["Then, the shop was far away.", "At that time, the shop was far away.", "The shop was far away then."]
+    hi: ["तब दुकान दूर थी।", "उस समय दुकान दूर थी।"]
+    word_order: free
+    words:
+      - {w: तदा, ind: true, hint: {en: "then, at that time", hi: "तब"}}
+      - {w: आपणः, stem: ApaRa, g: m, case: 1, num: 1, hint: {en: "shop, market", hi: "दुकान, बाज़ार"}}
+      - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-027
+    type: translate
+    sa: "पुरा अत्र वनम् आसीत्।"
+    en: ["Long ago there was a forest here.", "Formerly there was a forest here.", "Earlier there was a forest here.", "In the past there was a forest here.", "There was a forest here long ago.", "There was a forest here in the past."]
+    hi: ["पहले यहाँ वन था।", "पहले यहाँ जंगल था।", "पुराने समय में यहाँ वन था।", "पुराने समय में यहाँ जंगल था।", "बहुत पहले यहाँ वन था।", "बहुत पहले यहाँ जंगल था।"]
+    word_order: free
+    words:
+      - {w: पुरा, ind: true, hint: {en: "long ago", hi: "बहुत पहले"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: वनम्, stem: vana, g: n, case: 1, num: 1, hint: {en: "forest", hi: "वन, जंगल"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-028
+    type: translate
+    sa: "सः बाल्यं स्मरति।"
+    en: ["He remembers childhood.", "He remembers his childhood.", "He is remembering childhood.", "He is remembering his childhood."]
+    hi: ["वह बचपन याद करता है।", "वह अपना बचपन याद करता है।", "उसे बचपन याद है।", "उसे अपना बचपन याद है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: बाल्यम्, stem: bAlya, g: n, case: 2, num: 1, hint: {en: "childhood (object)", hi: "बचपन (कर्म)"}}
+      - {w: स्मरति, dhatu: "01.1082", lakara: lat, person: 3, num: 1, hint: {en: "remembers", hi: "याद करता है, याद करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-029
+    type: translate
+    sa: "किं त्वं मां स्मरसि?"
+    en: ["Do you remember me?"]
+    hi: ["क्या तुम मुझे याद करते हो?", "क्या तुम मुझे याद करती हो?", "क्या तुम्हें मैं याद हूँ?", "क्या मैं तुम्हें याद हूँ?"]
+    word_order: free
+    words:
+      - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+      - {w: स्मरसि, dhatu: "01.1082", lakara: lat, person: 2, num: 1, hint: {en: "remember (you)", hi: "याद करते हो, याद करती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-030
+    type: translate
+    sa: "अहं गायामि स्म।"
+    en: ["I used to sing."]
+    hi: ["मैं गाता था।", "मैं गाती थी।", "मैं गाया करता था।", "मैं गाया करती थी।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: गायामि, dhatu: "01.1065", lakara: lat, person: 1, num: 1, hint: {en: "sing (I)", hi: "गाता हूँ, गाती हूँ"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-031
+    type: translate
+    sa: "सः नीडम् अपश्यत्।"
+    en: ["He saw a nest.", "He saw the nest."]
+    hi: ["उसने घोंसला देखा।", "उसने एक घोंसला देखा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: नीडम्, stem: nIqa, g: n, case: 2, num: 1, hint: {en: "nest (object)", hi: "घोंसला (कर्म)"}}
+      - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-032
+    type: translate
+    sa: "पितामहः बाल्यं स्मरति।"
+    en: ["Grandfather remembers his childhood.", "Grandfather remembers childhood.", "Grandfather is remembering his childhood.", "Grandfather is remembering childhood.", "The grandfather remembers his childhood.", "The grandfather remembers childhood.", "The grandfather is remembering his childhood.", "The grandfather is remembering childhood.", "My grandfather remembers his childhood.", "My grandfather remembers childhood.", "My grandfather is remembering his childhood.", "My grandfather is remembering childhood."]
+    hi: ["दादा अपना बचपन याद करते हैं।", "दादा अपना बचपन याद कर रहे हैं।", "दादा बचपन याद करते हैं।", "दादा बचपन याद कर रहे हैं।", "दादाजी अपना बचपन याद करते हैं।", "दादाजी अपना बचपन याद कर रहे हैं।", "दादाजी बचपन याद करते हैं।", "दादाजी बचपन याद कर रहे हैं।"]
+    word_order: free
+    words:
+      - {w: पितामहः, stem: pitAmaha, g: m, case: 1, num: 1, hint: {en: "grandfather (father's father)", hi: "दादा"}}
+      - {w: बाल्यम्, stem: bAlya, g: n, case: 2, num: 1, hint: {en: "childhood (object)", hi: "बचपन (कर्म)"}}
+      - {w: स्मरति, dhatu: "01.1082", lakara: lat, person: 3, num: 1, hint: {en: "remembers", hi: "याद करता है, याद करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-033
+    type: translate
+    sa: "पितामहः मया सह क्रीडति स्म।"
+    en: ["Grandfather used to play with me.", "My grandfather used to play with me."]
+    hi: ["दादा मेरे साथ खेलते थे।", "दादा मेरे साथ खेला करते थे।", "दादाजी मेरे साथ खेलते थे।", "दादाजी मेरे साथ खेला करते थे।", "दादा जी मेरे साथ खेलते थे।", "दादा जी मेरे साथ खेला करते थे।"]
+    word_order: free
+    words:
+      - {w: पितामहः, stem: pitAmaha, g: m, case: 1, num: 1, hint: {en: "grandfather (father's father)", hi: "दादा"}}
+      - {w: मया, stem: asmad, g: m, case: 3, num: 1, hint: {en: "me (instrumental, with सह)", hi: "मेरे (तृतीया)"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलता है"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-034
+    type: translate
+    sa: "पितामहः मह्यं मोदकं ददाति स्म।"
+    en: ["Grandfather used to give me a laddu.", "Grandfather used to give me a sweet.", "Grandfather used to give me a modak.", "Grandfather used to give me the laddu.", "Grandfather used to give me the sweet.", "Grandfather used to give me the modak.", "My grandfather used to give me a laddu.", "My grandfather used to give me a sweet.", "My grandfather used to give me a modak.", "My grandfather used to give me the laddu.", "My grandfather used to give me the sweet.", "My grandfather used to give me the modak."]
+    hi: ["दादा मुझे लड्डू देते थे।", "दादा मुझे लड्डू दिया करते थे।", "दादा मुझे मोदक देते थे।", "दादा मुझे मोदक दिया करते थे।", "दादाजी मुझे लड्डू देते थे।", "दादाजी मुझे लड्डू दिया करते थे।", "दादाजी मुझे मोदक देते थे।", "दादाजी मुझे मोदक दिया करते थे।", "दादा जी मुझे लड्डू देते थे।", "दादा जी मुझे लड्डू दिया करते थे।", "दादा जी मुझे मोदक देते थे।", "दादा जी मुझे मोदक दिया करते थे।"]
+    word_order: free
+    words:
+      - {w: पितामहः, stem: pitAmaha, g: m, case: 1, num: 1, hint: {en: "grandfather (father's father)", hi: "दादा"}}
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: मोदकम्, stem: modaka, g: m, case: 2, num: 1, hint: {en: "laddu, a round sweet (object)", hi: "लड्डू, मोदक (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+      - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-035
+    type: translate
+    sa: "बाल्यं मधुरम् आसीत्।"
+    en: ["Childhood was sweet."]
+    hi: ["बचपन मीठा था।", "बचपन मधुर था।"]
+    word_order: free
+    words:
+      - {w: बाल्यम्, stem: bAlya, g: n, case: 1, num: 1, hint: {en: "childhood", hi: "बचपन"}}
+      - {w: मधुरम्, stem: maDura, g: n, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u31-036
+    type: translate
+    sa: "वयं सर्वे प्रसन्नाः आस्म।"
+    en: ["We were all happy.", "All of us were happy."]
+    hi: ["हम सब खुश थे।", "हम सब प्रसन्न थे।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: प्रसन्नाः, stem: prasanna, g: m, case: 1, num: 3, hint: {en: "happy (many)", hi: "प्रसन्न, खुश"}}
+      - {w: आस्म, dhatu: "02.0060", lakara: lan, person: 1, num: 3, hint: {en: "were (we)", hi: "थे (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A class with no walls", hi: "बिना दीवारों की कक्षा"}
+  lines:
+    - who: arjuna
+      sa: "मीरे, किं बाल्ये त्वम् अत्र आसीः?"
+      en: "Mīrā, were you here as a child?"
+      hi: "मीरा, क्या बचपन में तुम यहाँ थीं?"
+      words:
+        - {w: मीरे, stem: mIrA, g: f, case: 8, num: 1, hint: {en: "Mīrā! (calling; a name)", hi: "हे मीरा! (नाम, पुकारते हुए)"}}
+        - {w: किम्, ind: true, hint: {en: "(yes/no question word)", hi: "क्या (प्रश्न)"}}
+        - {w: बाल्ये, stem: bAlya, g: n, case: 7, num: 1, hint: {en: "in childhood", hi: "बचपन में"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: आसीः, dhatu: "02.0060", lakara: lan, person: 2, num: 1, hint: {en: "(you) were", hi: "(तुम) थे"}}
+    - who: mira
+      sa: "आम्। अहम् अत्र अपठम्। कक्षायां भित्तिः न आसीत्!"
+      en: "Yes. I studied here. The class had no walls!"
+      hi: "हाँ। मैं यहाँ पढ़ी थी। कक्षा में दीवार नहीं थी!"
+      words:
+        - {w: आम्, ind: true, hint: {en: "yes", hi: "हाँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अपठम्, dhatu: "01.0381", lakara: lan, person: 1, num: 1, hint: {en: "(I) read, studied", hi: "(मैंने) पढ़ा"}}
+        - {w: कक्षायाम्, stem: kakzA, g: f, case: 7, num: 1, hint: {en: "in the class", hi: "कक्षा में"}}
+        - {w: भित्तिः, stem: Bitti, g: f, case: 1, num: 1, hint: {en: "wall", hi: "दीवार"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: arjuna
+      sa: "भित्तिः न आसीत्?"
+      en: "No walls?"
+      hi: "दीवार नहीं थी?"
+      words:
+        - {w: भित्तिः, stem: Bitti, g: f, case: 1, num: 1, hint: {en: "wall", hi: "दीवार"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: mira
+      sa: "वयम् अङ्गणे अपठाम। खगाः अपि कक्षायां गायन्ति स्म।"
+      en: "We studied in the courtyard. Even the birds used to sing in class."
+      hi: "हम आँगन में पढ़ते थे। पक्षी भी कक्षा में गाते थे।"
+      words:
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: अङ्गणे, stem: aNgaRa, g: n, case: 7, num: 1, hint: {en: "in the courtyard", hi: "आँगन में"}}
+        - {w: अपठाम, dhatu: "01.0381", lakara: lan, person: 1, num: 3, hint: {en: "read, studied (we)", hi: "पढ़े, पढ़ते थे (हम)"}}
+        - {w: खगाः, stem: Kaga, g: m, case: 1, num: 3, hint: {en: "birds", hi: "पक्षी (बहुत)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: कक्षायाम्, stem: kakzA, g: f, case: 7, num: 1, hint: {en: "in the class", hi: "कक्षा में"}}
+        - {w: गायन्ति, dhatu: "01.1065", lakara: lat, person: 3, num: 3, hint: {en: "(they) sing", hi: "गाते हैं"}}
+        - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    - who: arjuna
+      sa: "एषा दोला अपि पुरातनी अस्ति।"
+      en: "This swing is old too."
+      hi: "यह झूला भी पुराना है।"
+      words:
+        - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+        - {w: दोला, stem: dolA, g: f, case: 1, num: 1, hint: {en: "swing", hi: "झूला"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: पुरातनी, stem: purAtanI, g: f, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुरानी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: mira
+      sa: "दोलायाम् अहं गायामि स्म। सर्वे अहसन्!"
+      en: "I used to sing on the swing. Everyone laughed!"
+      hi: "झूले पर मैं गाती थी। सब हँसते थे!"
+      words:
+        - {w: दोलायाम्, stem: dolA, g: f, case: 7, num: 1, hint: {en: "on the swing", hi: "झूले पर"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गायामि, dhatu: "01.1065", lakara: lat, person: 1, num: 1, hint: {en: "sing (I)", hi: "गाता हूँ, गाती हूँ"}}
+        - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: अहसन्, dhatu: "01.0822", lakara: lan, person: 3, num: 3, hint: {en: "(they) laughed", hi: "हँसे"}}
+    - who: shuka
+      sa: "मम नीडम् अपि अत्र आसीत्। अहं स्मरामि!"
+      en: "My nest was here too. I remember!"
+      hi: "मेरा घोंसला भी यहीं था। मुझे याद है!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: नीडम्, stem: nIqa, g: n, case: 1, num: 1, hint: {en: "nest", hi: "घोंसला"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: स्मरामि, dhatu: "01.1082", lakara: lat, person: 1, num: 1, hint: {en: "remember (I)", hi: "याद करता हूँ, याद करती हूँ"}}
+    - who: mira
+      sa: "शुक, त्वं पाठं न स्मरसि, नीडं स्मरसि!"
+      en: "Shuka, you never remember the lesson, but you remember the nest!"
+      hi: "शुक, तुम्हें पाठ याद नहीं, घोंसला याद है!"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: पाठम्, stem: pAWa, g: m, case: 2, num: 1, hint: {en: "lesson (object)", hi: "पाठ (कर्म)"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: स्मरसि, dhatu: "01.1082", lakara: lat, person: 2, num: 1, hint: {en: "remember (you)", hi: "याद करते हो, याद करती हो"}}
+        - {w: नीडम्, stem: nIqa, g: n, case: 2, num: 1, hint: {en: "nest (object)", hi: "घोंसला (कर्म)"}}
+        - {w: स्मरसि, dhatu: "01.1082", lakara: lat, person: 2, num: 1, hint: {en: "remember (you)", hi: "याद करते हो, याद करती हो"}}
+  questions:
+    - q: {en: "Where did Mīrā's class study?", hi: "मीरा की कक्षा कहाँ पढ़ती थी?"}
+      options: [{en: "In a cave", hi: "गुफा में"}, {en: "In the courtyard", hi: "आँगन में"}, {en: "On a train", hi: "रेलगाड़ी में"}]
+      answer: 1
+    - q: {en: "What did Mīrā do on the swing?", hi: "मीरा झूले पर क्या करती थी?"}
+      options: [{en: "Slept", hi: "सोती थी"}, {en: "Ate", hi: "खाती थी"}, {en: "Sang", hi: "गाती थी"}]
+      answer: 2
+    - q: {en: "What does Shuka remember?", hi: "शुक को क्या याद है?"}
+      options: [{en: "His nest", hi: "अपना घोंसला"}, {en: "The lesson", hi: "पाठ"}, {en: "A toy", hi: "एक खिलौना"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "देहिनः अस्मिन् यथा देहे कौमारं यौवनं जरा।"
+  source:
+    en: "Bhagavad Gītā 2.13"
+    hi: "भगवद्गीता 2.13"
+  en: "Childhood, youth and old age come to us in this one body."
+  hi: "जैसे इस एक देह में हमें बचपन, जवानी और बुढ़ापा मिलते हैं।"
+  words:
+    - {w: देहिनः, stem: dehin, g: m, case: 6, num: 1, hint: {en: "of the one living in the body", hi: "देह में रहने वाले का"}}
+    - {w: अस्मिन्, stem: idam, g: m, case: 7, num: 1, hint: {en: "in this", hi: "इस"}}
+    - {w: यथा, ind: true, hint: {en: "just as", hi: "जैसे"}}
+    - {w: देहे, stem: deha, g: m, case: 7, num: 1, hint: {en: "in the body", hi: "देह में"}}
+    - {w: कौमारम्, stem: kOmAra, g: n, case: 1, num: 1, hint: {en: "childhood", hi: "बचपन"}}
+    - {w: यौवनम्, stem: yOvana, g: n, case: 1, num: 1, hint: {en: "youth", hi: "जवानी"}}
+    - {w: जरा, stem: jarA, g: f, case: 1, num: 1, hint: {en: "old age", hi: "बुढ़ापा"}}

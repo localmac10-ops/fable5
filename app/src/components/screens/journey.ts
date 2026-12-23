@@ -44,6 +44,18 @@ const STOPS: Stop[][] = [
     { place: 'meghalaya', name: { en: 'Meghalaya', hi: 'मेघालय' }, host: 'arjuna' },
     { place: 'narmada', name: { en: 'Narmada', hi: 'नर्मदा' }, host: 'ravi' },
   ],
+  [
+    { place: 'santiniketan', name: { en: 'Santiniketan', hi: 'शांतिनिकेतन' }, host: 'mira' },
+    { place: 'amritsar', name: { en: 'Amritsar', hi: 'अमृतसर' }, host: 'arjuna' },
+    { place: 'thanjavur', name: { en: 'Thanjavur', hi: 'तंजावुर' }, host: 'ravi' },
+    { place: 'lucknow', name: { en: 'Lucknow', hi: 'लखनऊ' }, host: 'kabira' },
+    { place: 'agra', name: { en: 'Agra', hi: 'आगरा' } },
+    { place: 'sriharikota', name: { en: 'Sriharikota', hi: 'श्रीहरिकोटा' }, host: 'lata' },
+    { place: 'flowervalley', name: { en: 'Valley of Flowers', hi: 'फूलों की घाटी' } },
+    { place: 'tawang', name: { en: 'Tawang', hi: 'तवांग' } },
+    { place: 'udaipur', name: { en: 'Udaipur', hi: 'उदयपुर' }, host: 'mira' },
+    { place: 'chilika', name: { en: 'Chilika', hi: 'चिलिका' } },
+  ],
 ];
 
 export function stopOf(unit: Unit): Stop | undefined {

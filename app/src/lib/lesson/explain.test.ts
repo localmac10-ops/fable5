@@ -64,6 +64,16 @@ test('participles and the passive are explained in both languages', () => {
   for (const w of [...forms, passive]) for (const lang of ['en', 'hi'] as const) assert.ok(grammar(w, lang) && role(w, lang) && whyForm(w, lang).endsWith(w.w));
 });
 
+test('causative verbs and "someone, something" are explained, and are words of their own', () => {
+  const base = { w: 'पाठयति', iast: '', dhatu: '01.0381', lakara: 'lat', person: 3, num: 1 } as const;
+  assert.equal(grammar({ ...base, causative: true }, 'en'), 'present, causative (has it done), 3rd person (he/she/it/they), singular');
+  assert.match(grammar({ ...base, causative: true }, 'hi'), /णिजन्त/);
+  assert.notEqual(lexeme({ ...base, causative: true }), lexeme(base));
+  const kah = { w: 'कः', iast: '', stem: 'kim', g: 'm', case: 1, num: 1 } as const;
+  assert.equal(grammar({ ...kah, cit: true }, 'en'), 'masculine, nominative (doer), singular, with चित् (some-)');
+  assert.notEqual(lexeme({ ...kah, cit: true }), lexeme(kah));
+});
+
 test('a prefixed verb is a word of its own: आगच्छति is not गच्छति', () => {
   const words = items.flatMap((i) => ('words' in i ? i.words : []));
   const lex = (form: string) => lexeme(words.find((w) => w.w === form)!);

@@ -7,7 +7,7 @@ Read with [content/README.md](../content/README.md) (file format) and [pronuncia
 1. **Correct first.** Every word must pass the grammar engine. If a correct form fails, don't bend the analysis: add a reviewed entry to your exceptions file with the Pāṇinian derivation.
 2. **Comprehensible.** A unit uses only words and grammar taught in it or earlier units of the same course (plus a few function words). New words per unit: about 10–20.
 3. **Frequency-guided.** Prefer words with a low `rank` in `data/lexicon/lexicon.tsv`, unless the theme needs a concrete everyday word.
-4. **Conversation-first, Samskrita Bharati style.** Short, natural spoken sentences. Sections 1 and 2 write words separately (pada style): the only sandhi is म् → ं before a consonant. No visarga sandhi in Sections 1 and 2 (रामः गच्छति, not रामो गच्छति).
+4. **Conversation-first, Samskrita Bharati style.** Short, natural spoken sentences. Sections 1 to 4 write words separately (pada style): the only sandhi is म् → ं before a consonant. Sandhi inside a word (सूर्योदयः) is explained in unit 38. No sandhi between words in Sections 1 to 4 (रामः गच्छति, not रामो गच्छति).
 5. **For everyone.** Everyday life, school, family, food, nature, travel. Use varied names: Rāma, Sītā, Gītā, Arjuna, Kṛṣṇa, Anu, Ravi, Meera, and so on, balanced by gender. Keep devotional/religious statements out of the core path.
 6. **Translations people actually type.** List every common correct English and Hindi rendering in `en`/`hi` ("The boy reads." / "The boy is reading." / "A boy reads."). The first entry is the one shown and used for tiles: keep it simple.
 7. **Hints in both languages** on every word: short meaning plus role, e.g. `{en: "fruit (object)", hi: "फल (कर्म)"}`.
@@ -65,6 +65,40 @@ Follows Section 1 on the path. Its checkpoint and Section 1's are both optional.
 | 18 | u18-want-and-can | Darjeeling | -तुम् with इच्छामि and शक्नोमि; किमर्थम् |
 | 19 | u19-after-doing | Kolkata | -त्वा and -य; प्रथमम्, ततः |
 | 20 | u20-lion-and-hare | Sundarbans | reported speech with इति; a whole Pañcatantra tale |
+
+### Sanskrit for Everyone: course `adult`, section 3 (≈ A1 to A2)
+
+30–40 items, a story and a verse per unit. The places are listed in `app/src/components/screens/journey.ts`.
+
+| Unit | File | Place | Grammar and theme |
+|---|---|---|---|
+| 21 | u21-have-done | Puri | past participle -तवत्: गतवान्, गतवती |
+| 22 | u22-professions | Mahabalipuram | work and professions |
+| 23 | u23-kitchen | Goa | cooking; what is in, what is missing, taste |
+| 24 | u24-is-done | Ajanta | passive: पठ्यते, दृश्यते; लिखितम्, कृतम् |
+| 25 | u25-whoever | Jaisalmer | यः … सः, यत्र … तत्र, यदि … तर्हि; यत् "that" |
+| 26 | u26-money | Delhi | twenty to a thousand, ordinals, money |
+| 27 | u27-comparing | Ladakh | comparing: ablative, अपेक्षया, -तर, -तम, इव |
+| 28 | u28-while-doing | Shimla | present participle: गच्छन्, हसन्ती |
+| 29 | u29-must-do | Meghalaya | must be done: कर्तव्यम्, रक्षणीयम् |
+| 30 | u30-monkey-crocodile | Narmada | a whole Pañcatantra tale |
+
+### Sanskrit for Everyone: course `adult`, section 4 (≈ A2)
+
+30–36 items, a story and a verse per unit.
+
+| Unit | File | Place | Grammar and theme |
+|---|---|---|---|
+| 31 | u31-when-i-was-small | Santiniketan | past tense with अहम्/वयम्, आसम्, आस्म; -ति स्म "used to"; childhood |
+| 32 | u32-i-try | Amritsar | middle-voice verbs in the present: यते, लभते, सेवते, वन्दे; serving and trying |
+| 33 | u33-teach-me | Thanjavur | causatives: पाठयति, दर्शयति, श्रावय, वादयति; music and dance |
+| 34 | u34-someone-something | Lucknow | किम् + चित्: कश्चित्, काचित्, किञ्चित्, कुत्रचित्; उपरि, अधः, अन्तः, बहिः |
+| 35 | u35-when-the-sun-rose | Agra | locative absolute: सूर्ये अस्तं गते, अतिथौ आगते; dusk and moonlight |
+| 36 | u36-i-would-fly | Sriharikota | optative for "could, would, may": यदि … स्यात् तर्हि … गच्छेयम्; space |
+| 37 | u37-two-words-in-one | Valley of Flowers | compounds: नीलकमलम्, राजपुत्रः, जलपात्रम्; महान् → महा- |
+| 38 | u38-joined-sounds | Tawang | vowel sandhi inside words: अ + उ → ओ, अ + ई → ए, अ + आ → आ |
+| 39 | u39-good-wishes | Udaipur | wishes with the imperative: अस्तु, सन्तु, भव, जीव; weddings and festivals |
+| 40 | u40-tortoise-and-geese | Chilika | dual past: अवदताम्, अनयताम्; a whole Pañcatantra tale |
 
 ### Kids World: course `kids`, section 1
 

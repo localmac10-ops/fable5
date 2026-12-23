@@ -4,7 +4,7 @@ For every unit file under content/courses/ it checks:
   - schema: required fields, allowed values, unique ids;
   - grammar: every Sanskrit word is derived by vidyut-prakriya from its stated analysis
     (stem + gender/case/number, or dhatu code + lakara/person/number, active or passive, or an
-    infinitive/absolutive/participle, with any prefixes), or is a listed exception;
+    infinitive/absolutive/participle, with any prefixes, plain or causative), or is a listed exception;
   - vocabulary: every stem/root is in the base lexicon or a reviewed supplement
     (data/lexicon/supplement/*.tsv);
   - spelling: the sentence equals its words, with म् written as ं before a consonant;
@@ -29,7 +29,7 @@ import sys
 import yaml
 from vidyut.lipi import Scheme, transliterate
 from vidyut.prakriya import (Dhatu, Gana, Krt, Lakara, Linga, Pada, Pratipadika, Prayoga, Purusha,
-                             Vacana, Vibhakti, Vyakarana)
+                             Sanadi, Vacana, Vibhakti, Vyakarana)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 COURSES = ("akshara", "adult", "kids")
@@ -59,10 +59,11 @@ GANAS = [Gana.Bhvadi, Gana.Adadi, Gana.Juhotyadi, Gana.Divadi, Gana.Svadi, Gana.
 # Grammar-engine stems whose DCS lemma is spelled differently.
 LEXICON_ALIASES = {"asmad": "mad", "yuzmad": "tvad", "kim": "ka"}
 # Stems whose full paradigm vidyut 0.4.0 derives wrongly from a simple analysis (e.g. *Bavatam for
-# Bavantam), and numerals 2-10, whose forms outside their own number are non-words (*dvasya).
+# Bavantam, *dIrGAyusam for dIrGAyuzam), and numerals 2-10 and the pair mAtApitf, whose forms outside
+# their own number are non-words (*dvasya).
 # No distractors are exported for them, so learners never see a non-word.
 NO_DISTRACTORS = {"Bavat", "dvi", "tri", "catur", "paYcan", "zaz", "saptan", "azwan", "navan", "daSan",
-                  "dvAdaSan"}
+                  "dvAdaSan", "dIrGAyus", "mAtApitf"}
 # Who can speak in a story: the drawings in app/src/components/art/people.ts, and the parrot.
 SPEAKERS = ("ravi", "mira", "lata", "arjuna", "kabira", "shuka")
 PUNCT = "?!.,।॥"
@@ -135,19 +136,26 @@ class Validator:
         row = self.lexicon.get(stem[:-1] + "a") if gender == "f" and stem[-1] in "AI" else None
         return bool(row and row["pos"] in ("adj", "pron"))
 
-    def dhatu(self, code, prefixes=()):
-        return Dhatu.mula(self.dhatupatha[code], GANAS[int(code[:2]) - 1], prefixes=list(prefixes))
+    def derive_some(self, case, gender, number):
+        """kim + cit, "someone, something": kaScit, kAcit, kiYcit, kasmiMScit (8.3.34, 8.4.40, 8.3.7, 8.4.59)."""
+        joined = {"H": "S", "m": "Y", "n": "MS", "t": "c", "d": "c"}
+        return {(f[:-1] + joined[f[-1]] if f[-1] in joined else f) + "cit"
+                for f in self.derive_nominal("kim", gender, case, number)}
 
-    def derive_krt(self, code, krt, prefixes=()):
-        return {p.text for p in self.v.derive(Pratipadika.krdanta(self.dhatu(code, prefixes), KRTS[krt]))}
+    def dhatu(self, code, prefixes=(), causative=False):
+        dhatu = Dhatu.mula(self.dhatupatha[code], GANAS[int(code[:2]) - 1], prefixes=list(prefixes))
+        return dhatu.with_sanadi([Sanadi.Ric]) if causative else dhatu
 
-    def derive_participle(self, code, krt, gender, case, number, prefixes=()):
-        prati = Pratipadika.krdanta(self.dhatu(code, prefixes), PARTICIPLES[krt])
+    def derive_krt(self, code, krt, prefixes=(), causative=False):
+        return {p.text for p in self.v.derive(Pratipadika.krdanta(self.dhatu(code, prefixes, causative), KRTS[krt]))}
+
+    def derive_participle(self, code, krt, gender, case, number, prefixes=(), causative=False):
+        prati = Pratipadika.krdanta(self.dhatu(code, prefixes, causative), PARTICIPLES[krt])
         pada = Pada.Subanta(prati, GENDERS[gender], CASES[case], NUMBERS[number])
         return {p.text for p in self.v.derive(pada)}
 
-    def derive_verb(self, code, lakara, person, number, prefixes=(), passive=False):
-        dhatu = self.dhatu(code, prefixes)
+    def derive_verb(self, code, lakara, person, number, prefixes=(), passive=False, causative=False):
+        dhatu = self.dhatu(code, prefixes, causative)
         prayoga = Prayoga.Karmani if passive else Prayoga.Kartari
         pada = Pada.Tinanta(dhatu=dhatu, prayoga=prayoga, lakara=LAKARAS[lakara],
                             purusha=PERSONS[person], vacana=NUMBERS[number])
@@ -155,15 +163,17 @@ class Validator:
 
     def own_forms(self, word):
         """Every correct form of the word's own analysis (paWatu also has paWatAt)."""
+        if word.get("cit"):
+            return self.derive_some(word["case"], word["g"], word["num"])
         if "stem" in word:
             return self.derive_nominal(word["stem"], word["g"], word["case"], word["num"])
-        pre = word.get("pre", [])
+        pre, causative = word.get("pre", []), word.get("causative", False)
         if word.get("krt") in PARTICIPLES:
-            return self.derive_participle(word["dhatu"], word["krt"], word["g"], word["case"], word["num"], pre)
+            return self.derive_participle(word["dhatu"], word["krt"], word["g"], word["case"], word["num"], pre, causative)
         if "krt" in word:
-            return self.derive_krt(word["dhatu"], word["krt"], pre)
+            return self.derive_krt(word["dhatu"], word["krt"], pre, causative)
         return self.derive_verb(word["dhatu"], word["lakara"], word["person"], word["num"], pre,
-                                word.get("passive", False))
+                                word.get("passive", False), causative)
 
     def check_word(self, where, word):
         w = word.get("w")
@@ -204,6 +214,8 @@ class Validator:
             return
         if "stem" in word:
             stem = word["stem"]
+            if word.get("cit") and stem != "kim":
+                self.error(where, f"{w}: cit goes with stem kim only")
             if not self.in_lexicon(stem, word.get("g")):
                 self.error(where, f"{w}: stem {stem} not in the lexicon")
             try:
@@ -352,32 +364,35 @@ class Validator:
         forms = set()
         if word.get("stem") in NO_DISTRACTORS:
             return []
+        pre, causative = word.get("pre", []), word.get("causative", False)
         if "stem" in word:
             for case in CASES:
                 if case == 8:  # vocative: not taught in Section 1, and pronouns have none (*aha)
                     continue
                 for num in NUMBERS:
-                    forms |= self.derive_nominal(word["stem"], word["g"], case, num)
+                    forms |= (self.derive_some(case, word["g"], num) if word.get("cit")
+                              else self.derive_nominal(word["stem"], word["g"], case, num))
         elif word.get("krt") in PARTICIPLES:  # other cases, and the other genders of the doer
             for num in NUMBERS:
                 for case in CASES:
                     if case != 8:
-                        forms |= self.derive_participle(word["dhatu"], word["krt"], word["g"], case, num, word.get("pre", []))
+                        forms |= self.derive_participle(word["dhatu"], word["krt"], word["g"], case, num, pre, causative)
             for g in GENDERS:
-                forms |= self.derive_participle(word["dhatu"], word["krt"], g, word["case"], word["num"], word.get("pre", []))
+                forms |= self.derive_participle(word["dhatu"], word["krt"], g, word["case"], word["num"], pre, causative)
         elif "krt" in word:  # "to read" against "having read", "reads", "will read"
-            pre = word.get("pre", [])
             for krt in KRTS:
-                forms |= self.derive_krt(word["dhatu"], krt, pre)
+                forms |= self.derive_krt(word["dhatu"], krt, pre, causative)
             for lakara in ("lat", "lrt"):
-                forms |= self.derive_verb(word["dhatu"], lakara, 3, 1, pre)
+                forms |= self.derive_verb(word["dhatu"], lakara, 3, 1, pre, causative=causative)
         elif "dhatu" in word:
             for person in PERSONS:
                 for num in NUMBERS:
-                    forms |= self.derive_verb(word["dhatu"], word["lakara"], person, num, word.get("pre", []),
-                                              word.get("passive", False))
+                    forms |= self.derive_verb(word["dhatu"], word["lakara"], person, num, pre,
+                                              word.get("passive", False), causative)
             if word.get("passive"):  # "is read" against "reads"
-                forms |= self.derive_verb(word["dhatu"], word["lakara"], 3, word["num"], word.get("pre", []))
+                forms |= self.derive_verb(word["dhatu"], word["lakara"], 3, word["num"], pre)
+            if causative:  # "teaches" against "reads"
+                forms |= self.derive_verb(word["dhatu"], word["lakara"], word["person"], word["num"], pre)
         if "stem" in word or "dhatu" in word:
             forms -= self.own_forms(word)  # an equally right form is not a wrong answer (etad for etat)
         forms.discard(slp1(word["w"]))
@@ -397,7 +412,7 @@ class Validator:
                         key = next((k for k, r in self.lexicon.items()
                                     if word["dhatu"] in r.get("dhatu", "").split(",")), key)
                     row = self.lexicon.get(LEXICON_ALIASES.get(key, key))
-                    if row and "gloss" not in word:
+                    if row and "gloss" not in word and not word.get("causative"):  # the gloss is of the plain verb
                         word["gloss"] = row["gloss"]
                     word["distractors"] = self.distractors(word)
         units.sort(key=lambda u: (COURSES.index(u["course"]), u["section"], u["order"]))

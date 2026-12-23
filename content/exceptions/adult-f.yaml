@@ -1,0 +1,44 @@
+# Correct forms used in adult units 31 to 40 that the validator cannot derive. Each needs the
+# derivation and a reviewer before any item using it can be approved.
+
+sraddhavan:
+  form: श्रद्धावान्
+  analysis: SradDAvat "having faith" (SradDA + matup), masculine, nominative, singular
+  rule: >-
+    5.2.94 adds matup, and 8.2.9 mād upadhāyāś ca turns its m into v: SradDAvat. In the nominative
+    singular 7.1.70 ugidacāṃ adds num, 6.4.14 atvasantasya cādhātoḥ makes the vowel long, and
+    8.2.23 saṃyogāntasya lopaḥ drops the final t: श्रद्धावान्, like भगवान् and बलवान्.
+  reason: The validator takes the stem as a plain word, without its matup ending, and gives श्रद्धावत्.
+  status: draft
+  reviewers: []
+
+yatati:
+  form: यतति
+  analysis: yat (01.0030, yatI~ prayatne), laṭ, kartari, 3rd person, singular, parasmaipada
+  rule: >-
+    1.3.12 anudāttaṅita ātmanepadam makes this root ātmanepada: यतते, as taught in unit 32. The
+    epic text of Bhagavad Gītā 7.3 has the parasmaipada ending -ति instead (ārṣa, a usage of the old text).
+  reason: The grammar derives only यतते; the old text is quoted as it stands.
+  status: draft
+  reviewers: []
+
+mitravat:
+  form: मित्रवत्
+  analysis: mitra "friend" + vati "like"; an indeclinable
+  rule: >-
+    5.1.116 tatra tasyeva adds vati (-वत्) in the sense "as towards a friend", and
+    1.1.38 taddhitaś cāsarvavibhaktiḥ makes the word an indeclinable.
+  reason: The lexicon lists the look-alike adjective mitravat "having friends", not this adverb.
+  status: draft
+  reviewers: []
+
+mahan:
+  form: महान्
+  analysis: mahat "great", masculine, nominative, singular
+  rule: >-
+    mahat is treated like a śatṛ form (Uṇādi 2.84 vartamāne pṛṣad-bṛhan-mahaj-jagac chatṛvac ca), so
+    7.1.70 ugidacāṃ adds num; 6.4.10 sāntamahataḥ saṃyogasya makes the vowel long, and
+    8.2.23 saṃyogāntasya lopaḥ drops the final t: महान्.
+  reason: The validator takes the stem as a plain word and gives महत्.
+  status: draft
+  reviewers: []

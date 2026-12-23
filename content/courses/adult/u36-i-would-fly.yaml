@@ -1,0 +1,561 @@
+unit: adult-u36
+course: adult
+section: 4
+order: 6
+title: {en: "If I could, I would", hi: "हो सके तो"}
+goal:
+  en: "Say what might happen and what you would do: it may rain, I would go to the moon."
+  hi: "जो हो सकता है और जो आप करते, वह कहें: वर्षा हो सकती है, मैं चाँद पर जाता।"
+tip:
+  en: "The form you know from खादेत् 'should eat' also says 'may' and 'would'. श्वः वर्षा भवेत् 'it may rain tomorrow'. In an 'if' sentence, use it on both sides: यदि मम यानं स्यात् तर्हि अहं चन्द्रं गच्छेयम् 'if I had a craft, I would go to the moon'. 'I' ends in -एयम्, 'we' in -एम."
+  hi: "खादेत् 'खाना चाहिए' वाला रूप 'हो सकता है' और 'तो करता' के लिए भी आता है। श्वः वर्षा भवेत् 'कल वर्षा हो सकती है'। 'यदि' वाले वाक्य में दोनों ओर यही रूप रखें: यदि मम यानं स्यात् तर्हि अहं चन्द्रं गच्छेयम् 'यदि मेरे पास यान होता तो मैं चाँद पर जाता'। 'मैं' के अन्त में -एयम्, 'हम' के अन्त में -एम।"
+items:
+  - id: adult-u36-001
+    type: picture_choice
+    picture: "🚀"
+    sa: "चन्द्रयानम्"
+    en: ["a moon craft", "a moon rocket", "a spacecraft", "a moon vehicle", "the moon craft", "the moon rocket", "the spacecraft", "the moon vehicle", "moon craft", "moon rocket", "spacecraft", "moon vehicle"]
+    hi: ["चंद्रयान"]
+    words:
+      - {w: चन्द्रयानम्, stem: candrayAna, g: n, case: 1, num: 1, hint: {en: "moon craft", hi: "चन्द्रयान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-002
+    type: picture_choice
+    picture: "🛰️"
+    sa: "उपग्रहः"
+    en: ["a satellite", "the satellite", "satellite"]
+    hi: ["उपग्रह"]
+    words:
+      - {w: उपग्रहः, stem: upagraha, g: m, case: 1, num: 1, hint: {en: "satellite", hi: "उपग्रह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-003
+    type: picture_choice
+    picture: "🤖"
+    sa: "यन्त्रम्"
+    en: ["a machine", "a robot", "the machine", "the robot", "machine", "robot"]
+    hi: ["यंत्र", "मशीन"]
+    words:
+      - {w: यन्त्रम्, stem: yantra, g: n, case: 1, num: 1, hint: {en: "machine", hi: "यंत्र, मशीन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-004
+    type: picture_choice
+    picture: "🪐"
+    sa: "ग्रहः"
+    en: ["a planet", "the planet", "planet"]
+    hi: ["ग्रह"]
+    words:
+      - {w: ग्रहः, stem: graha, g: m, case: 1, num: 1, hint: {en: "planet", hi: "ग्रह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-005
+    type: translate
+    sa: "श्वः वर्षा भवेत्।"
+    en: ["It may rain tomorrow.", "It might rain tomorrow.", "Tomorrow it may rain.", "Tomorrow it might rain.", "There may be rain tomorrow.", "There might be rain tomorrow."]
+    hi: ["कल वर्षा हो सकती है।", "कल बारिश हो सकती है।"]
+    word_order: free
+    words:
+      - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+      - {w: वर्षा, stem: varzA, g: f, case: 1, num: 1, hint: {en: "rain", hi: "बारिश, वर्षा"}}
+      - {w: भवेत्, dhatu: "01.0001", lakara: vidhilin, person: 3, num: 1, hint: {en: "should be", hi: "होना चाहिए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-006
+    type: translate
+    sa: "सः गृहे स्यात्।"
+    en: ["He may be at home.", "He may be in the house.", "He might be at home.", "He might be in the house."]
+    hi: ["वह घर पर हो सकता है।", "वह घर पर होगा।", "वह घर में हो सकता है।", "वह घर में होगा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home", hi: "घर पर, घर में"}}
+      - {w: स्यात्, dhatu: "02.0060", lakara: vidhilin, person: 3, num: 1, hint: {en: "may be, would be", hi: "हो, होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-007
+    type: translate
+    sa: "अहं चन्द्रं गच्छेयम्।"
+    en: ["I would go to the moon.", "I may go to the moon.", "I might go to the moon."]
+    hi: ["मैं चाँद पर जाता।", "मैं चाँद पर जाती।", "मैं चाँद पर जाऊँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: चन्द्रम्, stem: candra, g: m, case: 2, num: 1, hint: {en: "moon (object)", hi: "चाँद (कर्म)"}}
+      - {w: गच्छेयम्, dhatu: "01.1137", lakara: vidhilin, person: 1, num: 1, hint: {en: "would go (I)", hi: "जाऊँ, जाता, जाती (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-008
+    type: translate
+    sa: "वयम् अन्तरिक्षं गच्छेम।"
+    en: ["We would go to space.", "We may go to space.", "We might go to space.", "Let us go to space.", "Let's go to space."]
+    hi: ["हम अंतरिक्ष में जाएँ।", "हम अंतरिक्ष में जाते।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: अन्तरिक्षम्, stem: antarikza, g: n, case: 2, num: 1, hint: {en: "space (object)", hi: "अंतरिक्ष (कर्म)"}}
+      - {w: गच्छेम, dhatu: "01.1137", lakara: vidhilin, person: 1, num: 3, hint: {en: "would go, may go (we)", hi: "जाएँ, जाते (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-009
+    type: translate
+    sa: "यदि मम पक्षौ स्यातां तर्हि अहम् आकाशं गच्छेयम्।"
+    en: ["If I had wings, I would go to the sky.", "If I had wings I would go to the sky.", "If I had two wings, I would go to the sky.", "If I had two wings I would go to the sky.", "I would go to the sky if I had wings."]
+    hi: ["यदि मेरे पंख होते तो मैं आकाश में जाता।", "यदि मेरे पंख होते तो मैं आकाश में जाती।", "यदि मेरे दो पंख होते तो मैं आकाश में जाता।", "यदि मेरे दो पंख होते तो मैं आकाश में जाती।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: पक्षौ, stem: pakza, g: m, case: 1, num: 2, hint: {en: "two wings", hi: "दो पंख"}}
+      - {w: स्याताम्, dhatu: "02.0060", lakara: vidhilin, person: 3, num: 2, hint: {en: "would be (two)", hi: "होते (दो)"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: आकाशम्, stem: AkASa, g: m, case: 2, num: 1, hint: {en: "sky (object)", hi: "आकाश (कर्म)"}}
+      - {w: गच्छेयम्, dhatu: "01.1137", lakara: vidhilin, person: 1, num: 1, hint: {en: "would go (I)", hi: "जाऊँ, जाता, जाती (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-010
+    type: translate
+    sa: "यदि अहं पक्षी भवेयं तर्हि वृक्षे वसेयम्।"
+    en: ["If I were a bird, I would live in a tree.", "If I were a bird I would live in a tree.", "If I became a bird, I would live in a tree.", "If I became a bird I would live in a tree.", "I would live in a tree if I were a bird."]
+    hi: ["यदि मैं पक्षी होता तो पेड़ पर रहता।", "यदि मैं पक्षी होती तो पेड़ पर रहती।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पक्षी, stem: pakzin, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+      - {w: भवेयम्, dhatu: "01.0001", lakara: vidhilin, person: 1, num: 1, hint: {en: "would be, may become (I)", hi: "होऊँ, बनूँ (मैं)"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+      - {w: वसेयम्, dhatu: "01.1160", lakara: vidhilin, person: 1, num: 1, hint: {en: "would live (I)", hi: "रहूँ, रहता, रहती (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-011
+    type: translate
+    sa: "यदि यानं स्यात् तर्हि वयं गच्छेम।"
+    en: ["If there were a vehicle, we would go.", "If there were a vehicle we would go.", "If there were a craft, we would go.", "If there were a craft we would go.", "We would go if there were a vehicle.", "We would go if there were a craft."]
+    hi: ["यदि यान होता तो हम जाते।", "यदि वाहन होता तो हम जाते।", "यदि यान हो तो हम जाएँ।", "यदि वाहन हो तो हम जाएँ।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: यानम्, stem: yAna, g: n, case: 1, num: 1, hint: {en: "vehicle, craft", hi: "यान, वाहन"}}
+      - {w: स्यात्, dhatu: "02.0060", lakara: vidhilin, person: 3, num: 1, hint: {en: "may be, would be", hi: "हो, होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: गच्छेम, dhatu: "01.1137", lakara: vidhilin, person: 1, num: 3, hint: {en: "would go, may go (we)", hi: "जाएँ, जाते (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-012
+    type: translate
+    sa: "अहं पृथ्वीं पश्येयम्।"
+    en: ["I would see the earth.", "I would see the Earth."]
+    hi: ["मैं पृथ्वी देखता।", "मैं पृथ्वी देखती।", "मैं पृथ्वी देखूँ।", "मैं धरती देखता।", "मैं धरती देखती।", "मैं धरती देखूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पृथ्वीम्, stem: pfTvI, g: f, case: 2, num: 1, hint: {en: "the earth (object)", hi: "पृथ्वी को"}}
+      - {w: पश्येयम्, dhatu: "01.1143", lakara: vidhilin, person: 1, num: 1, hint: {en: "would see (I)", hi: "देखूँ, देखता, देखती (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-013
+    type: translate
+    sa: "वयं नक्षत्राणि पश्येम।"
+    en: ["We would see the stars.", "We may see the stars.", "We might see the stars.", "Let us see the stars.", "Let us look at the stars.", "Let's see the stars.", "Let's look at the stars."]
+    hi: ["हम तारे देखें।", "हम तारे देखते।", "हम नक्षत्र देखें।", "हम नक्षत्र देखते।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: नक्षत्राणि, stem: nakzatra, g: n, case: 2, num: 3, hint: {en: "stars (object)", hi: "तारे (कर्म)"}}
+      - {w: पश्येम, dhatu: "01.1143", lakara: vidhilin, person: 1, num: 3, hint: {en: "would see, may see (we)", hi: "देखें, देखते (हम)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-014
+    type: translate
+    sa: "अहं वैद्यः भवेयम्।"
+    en: ["I may become a doctor.", "I might become a doctor.", "I would be a doctor.", "I would become a doctor."]
+    hi: ["मैं वैद्य बनूँ।", "मैं वैद्य बनता।", "मैं डॉक्टर बनूँ।", "मैं डॉक्टर बनता।", "मैं वैद्य बन सकता हूँ।", "मैं डॉक्टर बन सकता हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+      - {w: भवेयम्, dhatu: "01.0001", lakara: vidhilin, person: 1, num: 1, hint: {en: "would be, may become (I)", hi: "होऊँ, बनूँ (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-015
+    type: translate
+    sa: "मानवः चन्द्रं गतवान्।"
+    en: ["Man has gone to the moon.", "Man went to the moon.", "A man has gone to the moon.", "A man went to the moon.", "A human has gone to the moon.", "A human went to the moon.", "Humans has gone to the moon.", "Humans went to the moon."]
+    hi: ["मनुष्य चाँद पर गया।", "मानव चाँद पर गया।", "इंसान चाँद पर गया।"]
+    word_order: free
+    words:
+      - {w: मानवः, stem: mAnava, g: m, case: 1, num: 1, hint: {en: "human being, a person", hi: "मनुष्य"}}
+      - {w: चन्द्रम्, stem: candra, g: m, case: 2, num: 1, hint: {en: "moon (object)", hi: "चाँद (कर्म)"}}
+      - {w: गतवान्, dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has gone (he)", hi: "गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-016
+    type: translate
+    sa: "मानवाः पृथ्व्यां वसन्ति।"
+    en: ["Humans live on earth.", "Humans live on the earth.", "People live on earth.", "People live on the earth.", "Human beings live on earth.", "Human beings live on the earth."]
+    hi: ["मनुष्य पृथ्वी पर रहते हैं।", "मनुष्य धरती पर रहते हैं।", "मानव पृथ्वी पर रहते हैं।", "मानव धरती पर रहते हैं।", "इंसान पृथ्वी पर रहते हैं।", "इंसान धरती पर रहते हैं।", "लोग पृथ्वी पर रहते हैं।", "लोग धरती पर रहते हैं।"]
+    word_order: free
+    words:
+      - {w: मानवाः, stem: mAnava, g: m, case: 1, num: 3, hint: {en: "human beings, people", hi: "मनुष्य (अनेक)"}}
+      - {w: पृथ्व्याम्, stem: pfTvI, g: f, case: 7, num: 1, hint: {en: "on the earth", hi: "पृथ्वी पर"}}
+      - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-017
+    type: translate
+    sa: "अन्तरिक्षे वायुः न अस्ति।"
+    en: ["There is no air in space.", "In space, there is no air.", "In space there is no air."]
+    hi: ["अंतरिक्ष में हवा नहीं है।", "अंतरिक्ष में वायु नहीं है।"]
+    word_order: free
+    words:
+      - {w: अन्तरिक्षे, stem: antarikza, g: n, case: 7, num: 1, hint: {en: "in space", hi: "अंतरिक्ष में"}}
+      - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-018
+    type: translate
+    sa: "अन्तरिक्षे ध्वनिः न श्रूयते।"
+    en: ["Sound is not heard in space.", "No sound is heard in space.", "Sound cannot be heard in space."]
+    hi: ["अंतरिक्ष में ध्वनि सुनाई नहीं देती।", "अंतरिक्ष में ध्वनि नहीं सुनाई देती।", "अंतरिक्ष में आवाज़ सुनाई नहीं देती।", "अंतरिक्ष में आवाज़ नहीं सुनाई देती।"]
+    word_order: free
+    words:
+      - {w: अन्तरिक्षे, stem: antarikza, g: n, case: 7, num: 1, hint: {en: "in space", hi: "अंतरिक्ष में"}}
+      - {w: ध्वनिः, stem: Dvani, g: m, case: 1, num: 1, hint: {en: "sound", hi: "ध्वनि, आवाज़"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-019
+    type: translate
+    sa: "अन्तरिक्षे बहवः ग्रहाः सन्ति।"
+    en: ["There are many planets in space.", "In space, there are many planets.", "In space there are many planets."]
+    hi: ["अंतरिक्ष में बहुत ग्रह हैं।", "अंतरिक्ष में कई ग्रह हैं।", "अंतरिक्ष में अनेक ग्रह हैं।"]
+    word_order: free
+    words:
+      - {w: अन्तरिक्षे, stem: antarikza, g: n, case: 7, num: 1, hint: {en: "in space", hi: "अंतरिक्ष में"}}
+      - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+      - {w: ग्रहाः, stem: graha, g: m, case: 1, num: 3, hint: {en: "planets", hi: "ग्रह (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-020
+    type: translate
+    sa: "यानात् धूमः निर्गच्छति।"
+    en: ["Smoke comes out of the craft.", "Smoke comes out of the vehicle.", "Smoke is coming out of the craft.", "Smoke is coming out of the vehicle.", "Smoke goes out of the craft.", "Smoke goes out of the vehicle.", "Smoke comes from the craft.", "Smoke comes from the vehicle.", "Smoke is coming from the craft.", "Smoke is coming from the vehicle."]
+    hi: ["यान से धुआँ निकलता है।", "यान से धुआँ निकल रहा है।", "वाहन से धुआँ निकलता है।", "वाहन से धुआँ निकल रहा है।"]
+    word_order: free
+    words:
+      - {w: यानात्, stem: yAna, g: n, case: 5, num: 1, hint: {en: "from the craft", hi: "यान से"}}
+      - {w: धूमः, stem: DUma, g: m, case: 1, num: 1, hint: {en: "smoke", hi: "धुआँ"}}
+      - {w: निर्गच्छति, pre: [nis], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "leaves, goes out", hi: "निकलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-021
+    type: translate
+    sa: "यन्त्रं नवीनम् अस्ति।"
+    en: ["The machine is new."]
+    hi: ["यंत्र नया है।", "यंत्र नई है।", "मशीन नया है।", "मशीन नई है।"]
+    word_order: free
+    words:
+      - {w: यन्त्रम्, stem: yantra, g: n, case: 1, num: 1, hint: {en: "machine", hi: "यंत्र, मशीन"}}
+      - {w: नवीनम्, stem: navIna, g: n, case: 1, num: 1, hint: {en: "new", hi: "नया"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-022
+    type: translate
+    sa: "प्रयोगः सफलः अभवत्।"
+    en: ["The experiment was successful.", "The experiment succeeded."]
+    hi: ["प्रयोग सफल हुआ।", "प्रयोग सफल रहा।"]
+    word_order: free
+    words:
+      - {w: प्रयोगः, stem: prayoga, g: m, case: 1, num: 1, hint: {en: "experiment", hi: "प्रयोग"}}
+      - {w: सफलः, stem: saPala, g: m, case: 1, num: 1, hint: {en: "successful", hi: "सफल"}}
+      - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-023
+    type: translate
+    sa: "विज्ञानं मह्यं रोचते।"
+    en: ["I like science."]
+    hi: ["मुझे विज्ञान अच्छा लगता है।", "मुझे विज्ञान पसंद है।"]
+    word_order: free
+    words:
+      - {w: विज्ञानम्, stem: vijYAna, g: n, case: 1, num: 1, hint: {en: "science", hi: "विज्ञान"}}
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-024
+    type: translate
+    sa: "एषः मम स्वप्नः अस्ति।"
+    en: ["This is my dream."]
+    hi: ["यह मेरा सपना है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: स्वप्नः, stem: svapna, g: m, case: 1, num: 1, hint: {en: "dream", hi: "सपना"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-025
+    type: translate
+    sa: "प्रायः सः अत्र पठति।"
+    en: ["Mostly he reads here.", "Mostly he studies here.", "Usually he reads here.", "Usually he studies here.", "He usually reads here.", "He usually studies here.", "He mostly reads here.", "He mostly studies here."]
+    hi: ["प्रायः वह यहाँ पढ़ता है।", "अक्सर वह यहाँ पढ़ता है।", "वह प्रायः यहाँ पढ़ता है।", "वह अक्सर यहाँ पढ़ता है।"]
+    word_order: free
+    words:
+      - {w: प्रायः, ind: true, hint: {en: "mostly, usually", hi: "प्रायः, अक्सर"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-026
+    type: translate
+    sa: "प्रायः रात्रौ नक्षत्राणि दृश्यन्ते।"
+    en: ["Mostly the stars are seen at night.", "Mostly the stars can be seen at night.", "Usually the stars are seen at night.", "Usually the stars can be seen at night.", "Stars are mostly seen at night.", "Stars are usually seen at night."]
+    hi: ["प्रायः रात में तारे दिखते हैं।", "प्रायः रात में नक्षत्र दिखते हैं।", "अक्सर रात में तारे दिखते हैं।", "अक्सर रात में नक्षत्र दिखते हैं।"]
+    word_order: free
+    words:
+      - {w: प्रायः, ind: true, hint: {en: "mostly, usually", hi: "प्रायः, अक्सर"}}
+      - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+      - {w: नक्षत्राणि, stem: nakzatra, g: n, case: 1, num: 3, hint: {en: "stars, constellations", hi: "नक्षत्र, तारे"}}
+      - {w: दृश्यन्ते, dhatu: "01.1143", lakara: lat, person: 3, num: 3, passive: true, hint: {en: "are seen", hi: "देखे जाते हैं, दिखते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-027
+    type: translate
+    sa: "पक्षी आकाशे अस्ति।"
+    en: ["The bird is in the sky."]
+    hi: ["पक्षी आकाश में है।", "चिड़िया आकाश में है।"]
+    word_order: free
+    words:
+      - {w: पक्षी, stem: pakzin, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-028
+    type: translate
+    sa: "चन्द्रात् पृथ्वी दृश्यते।"
+    en: ["The earth is seen from the moon.", "The earth can be seen from the moon.", "The Earth is seen from the moon.", "The Earth can be seen from the moon."]
+    hi: ["चाँद से पृथ्वी दिखती है।", "चाँद से पृथ्वी दिखाई देती है।", "चाँद से धरती दिखती है।", "चाँद से धरती दिखाई देती है।"]
+    word_order: free
+    words:
+      - {w: चन्द्रात्, stem: candra, g: m, case: 5, num: 1, hint: {en: "from the moon", hi: "चाँद से"}}
+      - {w: पृथ्वी, stem: pfTvI, g: f, case: 1, num: 1, hint: {en: "the earth", hi: "पृथ्वी"}}
+      - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-029
+    type: translate
+    sa: "अहं नवीनं यानम् इच्छामि।"
+    en: ["I want a new vehicle.", "I want a new craft."]
+    hi: ["मैं नया यान चाहता हूँ।", "मैं नया यान चाहती हूँ।", "मैं नया वाहन चाहता हूँ।", "मैं नया वाहन चाहती हूँ।", "मुझे नया यान चाहिए।", "मुझे नया वाहन चाहिए।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: नवीनम्, stem: navIna, g: n, case: 1, num: 1, hint: {en: "new", hi: "नया"}}
+      - {w: यानम्, stem: yAna, g: n, case: 2, num: 1, hint: {en: "vehicle, craft (object)", hi: "यान (कर्म)"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u36-030
+    type: translate
+    sa: "अहं तत्र गायेयम्।"
+    en: ["I would sing there.", "I may sing there.", "I might sing there."]
+    hi: ["मैं वहाँ गाता।", "मैं वहाँ गाती।", "मैं वहाँ गाऊँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: गायेयम्, dhatu: "01.1065", lakara: vidhilin, person: 1, num: 1, hint: {en: "would sing (I)", hi: "गाऊँ, गाता, गाती (मैं)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "If I had a moon craft", hi: "यदि मेरा चंद्रयान होता"}
+  lines:
+    - who: lata
+      sa: "अर्जुन, एतत् चन्द्रयानम् अस्ति। नवीनम् अस्ति।"
+      en: "Arjuna, this is a moon craft. It is new."
+      hi: "अर्जुन, यह चंद्रयान है। नया है।"
+      words:
+        - {w: अर्जुन, stem: arjuna, g: m, case: 8, num: 1, hint: {en: "Arjuna! (calling; a name)", hi: "हे अर्जुन! (नाम, पुकारते हुए)"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: चन्द्रयानम्, stem: candrayAna, g: n, case: 1, num: 1, hint: {en: "moon craft", hi: "चन्द्रयान"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: नवीनम्, stem: navIna, g: n, case: 1, num: 1, hint: {en: "new", hi: "नया"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "यदि मम यानं स्यात् तर्हि अहं चन्द्रं गच्छेयम्!"
+      en: "If I had a craft, I would go to the moon!"
+      hi: "यदि मेरा यान होता तो मैं चाँद पर जाता!"
+      words:
+        - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: यानम्, stem: yAna, g: n, case: 1, num: 1, hint: {en: "vehicle, craft", hi: "यान, वाहन"}}
+        - {w: स्यात्, dhatu: "02.0060", lakara: vidhilin, person: 3, num: 1, hint: {en: "may be, would be", hi: "हो, होता"}}
+        - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: चन्द्रम्, stem: candra, g: m, case: 2, num: 1, hint: {en: "moon (object)", hi: "चाँद (कर्म)"}}
+        - {w: गच्छेयम्, dhatu: "01.1137", lakara: vidhilin, person: 1, num: 1, hint: {en: "would go (I)", hi: "जाऊँ, जाता, जाती (मैं)"}}
+    - who: lata
+      sa: "तत्र किं कुर्याः?"
+      en: "What would you do there?"
+      hi: "वहाँ क्या करते?"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: कुर्याः, dhatu: "08.0010", lakara: vidhilin, person: 2, num: 1, hint: {en: "(you) should do", hi: "(तुम्हें) करना चाहिए"}}
+    - who: arjuna
+      sa: "अहं पृथ्वीं पश्येयम्। चन्द्रात् पृथ्वी दृश्यते।"
+      en: "I would look at the Earth. You can see it from the moon."
+      hi: "मैं पृथ्वी देखता। चाँद से पृथ्वी दिखती है।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: पृथ्वीम्, stem: pfTvI, g: f, case: 2, num: 1, hint: {en: "the earth (object)", hi: "पृथ्वी को"}}
+        - {w: पश्येयम्, dhatu: "01.1143", lakara: vidhilin, person: 1, num: 1, hint: {en: "would see (I)", hi: "देखूँ, देखता, देखती (मैं)"}}
+        - {w: चन्द्रात्, stem: candra, g: m, case: 5, num: 1, hint: {en: "from the moon", hi: "चाँद से"}}
+        - {w: पृथ्वी, stem: pfTvI, g: f, case: 1, num: 1, hint: {en: "the earth", hi: "पृथ्वी"}}
+        - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    - who: lata
+      sa: "तत्र वायुः न अस्ति। ध्वनिः अपि न श्रूयते।"
+      en: "There is no air there. You can't hear a sound either."
+      hi: "वहाँ हवा नहीं है। आवाज़ भी सुनाई नहीं देती।"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: ध्वनिः, stem: Dvani, g: m, case: 1, num: 1, hint: {en: "sound", hi: "ध्वनि, आवाज़"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+    - who: shuka
+      sa: "ध्वनिः न श्रूयते? तर्हि अहं कथं गायेयम्?"
+      en: "No sound? Then how would I sing?"
+      hi: "आवाज़ नहीं सुनाई देती? तो मैं कैसे गाऊँगा?"
+      words:
+        - {w: ध्वनिः, stem: Dvani, g: m, case: 1, num: 1, hint: {en: "sound", hi: "ध्वनि, आवाज़"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+        - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+        - {w: गायेयम्, dhatu: "01.1065", lakara: vidhilin, person: 1, num: 1, hint: {en: "would sing (I)", hi: "गाऊँ, गाता, गाती (मैं)"}}
+    - who: arjuna
+      sa: "शुक, तव पक्षौ स्तः। त्वं किमर्थं यानम् इच्छसि?"
+      en: "Shuka, you have wings. Why do you want a craft?"
+      hi: "शुक, तुम्हारे तो पंख हैं। तुम यान क्यों चाहते हो?"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (calling him; a name)", hi: "हे शुक! (नाम, पुकारते हुए)"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: पक्षौ, stem: pakza, g: m, case: 1, num: 2, hint: {en: "two wings", hi: "दो पंख"}}
+        - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: किमर्थम्, ind: true, hint: {en: "why? what for?", hi: "क्यों? किसलिए?"}}
+        - {w: यानम्, stem: yAna, g: n, case: 2, num: 1, hint: {en: "vehicle, craft (object)", hi: "यान (कर्म)"}}
+        - {w: इच्छसि, dhatu: "06.0078", lakara: lat, person: 2, num: 1, hint: {en: "(you) want", hi: "चाहते/चाहती हो"}}
+    - who: shuka
+      sa: "पश्य! धूमः निर्गच्छति! चन्द्रयानं गच्छति!"
+      en: "Look! Smoke is coming out! The moon craft is off!"
+      hi: "देखो! धुआँ निकल रहा है! चंद्रयान जा रहा है!"
+      words:
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: धूमः, stem: DUma, g: m, case: 1, num: 1, hint: {en: "smoke", hi: "धुआँ"}}
+        - {w: निर्गच्छति, pre: [nis], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "leaves, goes out", hi: "निकलता है"}}
+        - {w: चन्द्रयानम्, stem: candrayAna, g: n, case: 1, num: 1, hint: {en: "moon craft", hi: "चन्द्रयान"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+  questions:
+    - q: {en: "What would Arjuna look at from the moon?", hi: "अर्जुन चाँद से क्या देखता?"}
+      options: [{en: "The sea", hi: "समुद्र"}, {en: "The Earth", hi: "पृथ्वी"}, {en: "A temple", hi: "मंदिर"}]
+      answer: 1
+    - q: {en: "Why could Shuka not sing on the moon?", hi: "शुक चाँद पर क्यों नहीं गा सकता?"}
+      options: [{en: "No sound is heard there", hi: "वहाँ आवाज़ नहीं सुनाई देती"}, {en: "It is dark", hi: "वहाँ अँधेरा है"}, {en: "He is tired", hi: "वह थका है"}]
+      answer: 0
+    - q: {en: "What comes out at the end?", hi: "अन्त में क्या निकलता है?"}
+      options: [{en: "Water", hi: "पानी"}, {en: "A bird", hi: "पक्षी"}, {en: "Smoke", hi: "धुआँ"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "उद्धरेत् आत्मना आत्मानम्।"
+  source:
+    en: "Bhagavad Gītā 6.5"
+    hi: "भगवद्गीता 6.5"
+  en: "Lift yourself up by your own self."
+  hi: "मनुष्य अपने आप को स्वयं ऊपर उठाए।"
+  words:
+    - {w: उद्धरेत्, pre: [ud], dhatu: "01.1047", lakara: vidhilin, person: 3, num: 1, hint: {en: "one should lift up", hi: "ऊपर उठाए"}}
+    - {w: आत्मना, stem: Atman, g: m, case: 3, num: 1, hint: {en: "by oneself", hi: "अपने द्वारा"}}
+    - {w: आत्मानम्, stem: Atman, g: m, case: 2, num: 1, hint: {en: "oneself (object)", hi: "अपने आप को"}}

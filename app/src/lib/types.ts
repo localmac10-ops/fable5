@@ -22,6 +22,8 @@ export type Word = {
   lakara?: string;
   person?: number;
   passive?: boolean; // "is read", not "reads"
+  causative?: boolean; // "teaches" (makes someone read), not "reads"
+  cit?: boolean; // कः + चित्: "someone", not "who"
   ind?: boolean;
   exception?: string;
   distractors?: string[]; // other forms of the same stem/root (engine-generated), wrong in this sentence

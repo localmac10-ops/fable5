@@ -18,7 +18,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
   - a learner for me, or for my child;
   - can you read Devanagari? (if not, you start on the Akṣara script path);
   - daily goal.
-- **Learn:** courses are Sanskrit for Everyone (30 units in three sections) and Akṣara (10 units). Each unit has a guidebook, and its levels are zig-zag nodes (done / current / locked). You can also:
+- **Learn:** courses are Sanskrit for Everyone (40 units in four sections) and Akṣara (10 units). Each unit has a guidebook, and its levels are zig-zag nodes (done / current / locked). You can also:
   - **Jump here?** (test out) to skip ahead;
   - try an optional **unit challenge**;
   - take a **checkpoint** at the end of a section.
