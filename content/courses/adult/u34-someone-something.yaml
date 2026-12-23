@@ -1,0 +1,590 @@
+unit: adult-u34
+course: adult
+section: 4
+order: 4
+title: {en: "Someone, something", hi: "कोई, कुछ"}
+goal:
+  en: "Talk about what you do not know yet: someone, something, somewhere; above, below, inside."
+  hi: "जो अभी पता नहीं, उसकी बात करें: कोई, कुछ, कहीं; ऊपर, नीचे, अन्दर।"
+tip:
+  en: "Put चित् after a question word and it stops asking. कः 'who?' becomes कश्चित् 'someone', किम् 'what?' becomes किञ्चित् 'something', कुत्र 'where?' becomes कुत्रचित् 'somewhere'. The question word still changes for he, she and they, and the sounds join: कः + चित् = कश्चित्, का + चित् = काचित्, के + चित् = केचित्."
+  hi: "प्रश्न वाले शब्द के बाद चित् लगाने से वह प्रश्न नहीं रहता। कः 'कौन?' से कश्चित् 'कोई', किम् 'क्या?' से किञ्चित् 'कुछ', कुत्र 'कहाँ?' से कुत्रचित् 'कहीं'। प्रश्न वाला शब्द पहले की तरह बदलता है, और ध्वनियाँ जुड़ जाती हैं: कः + चित् = कश्चित्, का + चित् = काचित्, के + चित् = केचित्।"
+items:
+  - id: adult-u34-001
+    type: picture_choice
+    picture: "👓"
+    sa: "उपनेत्रम्"
+    en: ["spectacles", "glasses", "the glasses", "the spectacles", "a pair of glasses"]
+    hi: ["चश्मा", "ऐनक"]
+    words:
+      - {w: उपनेत्रम्, stem: upanetra, g: n, case: 1, num: 1, hint: {en: "spectacles, glasses", hi: "चश्मा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-002
+    type: translate
+    sa: "कश्चित् द्वारे अस्ति।"
+    en: ["Someone is at the door.", "Somebody is at the door.", "There is someone at the door."]
+    hi: ["दरवाज़े पर कोई है।", "द्वार पर कोई है।", "कोई दरवाज़े पर है।", "कोई द्वार पर है।"]
+    word_order: free
+    words:
+      - {w: कश्चित्, stem: kim, cit: true, g: m, case: 1, num: 1, hint: {en: "someone, a certain (man)", hi: "कोई (पु.)"}}
+      - {w: द्वारे, stem: dvAra, g: n, case: 7, num: 1, hint: {en: "at the door", hi: "दरवाज़े पर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-003
+    type: translate
+    sa: "काचित् गायति।"
+    en: ["Someone is singing.", "Someone sings.", "Some woman is singing.", "Some woman sings.", "A certain woman is singing.", "A certain woman sings.", "A woman is singing.", "A woman sings."]
+    hi: ["कोई गा रही है।", "कोई गाती है।"]
+    word_order: free
+    words:
+      - {w: काचित्, stem: kim, cit: true, g: f, case: 1, num: 1, hint: {en: "someone, a certain (woman)", hi: "कोई (स्त्री.)"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-004
+    type: translate
+    sa: "केचित् हसन्ति।"
+    en: ["Some laugh.", "Some are laughing.", "Some people laugh.", "Some people are laughing."]
+    hi: ["कुछ लोग हँसते हैं।", "कुछ लोग हँस रहे हैं।", "कुछ हँसते हैं।", "कुछ हँस रहे हैं।"]
+    word_order: free
+    words:
+      - {w: केचित्, stem: kim, cit: true, g: m, case: 1, num: 3, hint: {en: "some (people)", hi: "कुछ (लोग)"}}
+      - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-005
+    type: translate
+    sa: "कोणे किञ्चित् अस्ति।"
+    en: ["There is something in the corner.", "Something is in the corner."]
+    hi: ["कोने में कुछ है।"]
+    word_order: free
+    words:
+      - {w: कोणे, stem: koRa, g: m, case: 7, num: 1, hint: {en: "in the corner", hi: "कोने में"}}
+      - {w: किञ्चित्, stem: kim, cit: true, g: n, case: 1, num: 1, hint: {en: "something", hi: "कुछ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-006
+    type: translate
+    sa: "सः किञ्चित् पश्यति।"
+    en: ["He sees something.", "He is seeing something."]
+    hi: ["वह कुछ देखता है।", "वह कुछ देख रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: किञ्चित्, stem: kim, cit: true, g: n, case: 2, num: 1, hint: {en: "something (object)", hi: "कुछ (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-007
+    type: translate
+    sa: "तत् कस्यचित् पुस्तकम् अस्ति।"
+    en: ["That is someone's book."]
+    hi: ["वह किसी की पुस्तक है।", "वह किसी की किताब है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: कस्यचित्, stem: kim, cit: true, g: m, case: 6, num: 1, hint: {en: "someone's", hi: "किसी का"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-008
+    type: translate
+    sa: "उपनेत्रं कुत्रचित् अस्ति।"
+    en: ["The glasses are somewhere.", "The spectacles are somewhere."]
+    hi: ["चश्मा कहीं है।", "ऐनक कहीं है।"]
+    word_order: free
+    words:
+      - {w: उपनेत्रम्, stem: upanetra, g: n, case: 1, num: 1, hint: {en: "spectacles, glasses", hi: "चश्मा"}}
+      - {w: कुत्रचित्, ind: true, hint: {en: "somewhere", hi: "कहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-009
+    type: translate
+    sa: "अहम् उपनेत्रम् अन्विष्यामि।"
+    en: ["I am looking for the glasses.", "I am looking for my glasses.", "I am looking for the spectacles.", "I am looking for my spectacles.", "I look for the glasses.", "I look for my glasses.", "I am searching for the glasses.", "I am searching for my glasses.", "I search for the glasses.", "I search for my glasses."]
+    hi: ["मैं चश्मा खोज रहा हूँ।", "मैं चश्मा खोज रही हूँ।", "मैं चश्मा ढूँढ़ रहा हूँ।", "मैं चश्मा ढूँढ़ रही हूँ।", "मैं ऐनक खोज रहा हूँ।", "मैं ऐनक खोज रही हूँ।", "मैं ऐनक ढूँढ़ रहा हूँ।", "मैं ऐनक ढूँढ़ रही हूँ।", "मैं चश्मा खोजता हूँ।", "मैं चश्मा खोजती हूँ।", "मैं ऐनक खोजता हूँ।", "मैं ऐनक खोजती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: उपनेत्रम्, stem: upanetra, g: n, case: 2, num: 1, hint: {en: "glasses (object)", hi: "चश्मा (कर्म)"}}
+      - {w: अन्विष्यामि, pre: [anu], dhatu: "04.0022", lakara: lat, person: 1, num: 1, hint: {en: "look for (I)", hi: "खोजता हूँ, खोजती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-010
+    type: translate
+    sa: "सा सर्वत्र अन्विष्यति।"
+    en: ["She looks everywhere.", "She searches everywhere.", "She is looking everywhere.", "She is searching everywhere."]
+    hi: ["वह सब जगह खोजती है।", "वह सब जगह खोज रही है।", "वह सब जगह ढूँढ़ती है।", "वह सब जगह ढूँढ़ रही है।", "वह हर जगह खोजती है।", "वह हर जगह खोज रही है।", "वह हर जगह ढूँढ़ती है।", "वह हर जगह ढूँढ़ रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+      - {w: अन्विष्यति, pre: [anu], dhatu: "04.0022", lakara: lat, person: 3, num: 1, hint: {en: "looks for, searches", hi: "खोजता है, खोजती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-011
+    type: translate
+    sa: "सः अन्यत्र गच्छति।"
+    en: ["He goes elsewhere.", "He goes somewhere else.", "He is going elsewhere.", "He is going somewhere else."]
+    hi: ["वह दूसरी जगह जाता है।", "वह दूसरी जगह जा रहा है।", "वह कहीं और जाता है।", "वह कहीं और जा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अन्यत्र, ind: true, hint: {en: "elsewhere", hi: "दूसरी जगह"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-012
+    type: translate
+    sa: "प्रकोष्ठः शून्यः अस्ति।"
+    en: ["The room is empty."]
+    hi: ["कमरा खाली है।", "कमरा सूना है।"]
+    word_order: free
+    words:
+      - {w: प्रकोष्ठः, stem: prakozWa, g: m, case: 1, num: 1, hint: {en: "room", hi: "कमरा"}}
+      - {w: शून्यः, stem: SUnya, g: m, case: 1, num: 1, hint: {en: "empty", hi: "सूना, खाली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-013
+    type: translate
+    sa: "प्रकोष्ठे कः अस्ति?"
+    en: ["Who is in the room?"]
+    hi: ["कमरे में कौन है?"]
+    word_order: free
+    words:
+      - {w: प्रकोष्ठे, stem: prakozWa, g: m, case: 7, num: 1, hint: {en: "in the room", hi: "कमरे में"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-014
+    type: translate
+    sa: "मार्गः वक्रः अस्ति।"
+    en: ["The road is crooked.", "The road is winding.", "The way is crooked.", "The way is winding.", "The path is crooked.", "The path is winding."]
+    hi: ["रास्ता टेढ़ा है।", "मार्ग टेढ़ा है।"]
+    word_order: free
+    words:
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+      - {w: वक्रः, stem: vakra, g: m, case: 1, num: 1, hint: {en: "crooked, winding", hi: "टेढ़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-015
+    type: translate
+    sa: "मार्गाः बहवः सन्ति।"
+    en: ["There are many roads.", "There are many ways.", "There are many paths.", "The roads are many.", "The ways are many.", "The paths are many."]
+    hi: ["रास्ते बहुत हैं।", "बहुत रास्ते हैं।", "मार्ग बहुत हैं।"]
+    word_order: free
+    words:
+      - {w: मार्गाः, stem: mArga, g: m, case: 1, num: 3, hint: {en: "roads, ways", hi: "रास्ते"}}
+      - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-016
+    type: translate
+    sa: "वृक्षस्य उपरि खगाः सन्ति।"
+    en: ["There are birds on top of the tree.", "There are birds on the tree.", "There are birds above the tree.", "Birds are on top of the tree.", "Birds are on the tree.", "Birds are above the tree.", "The birds are on top of the tree.", "The birds are on the tree.", "The birds are above the tree."]
+    hi: ["पेड़ के ऊपर पक्षी हैं।", "पेड़ के ऊपर चिड़ियाँ हैं।"]
+    word_order: free
+    words:
+      - {w: वृक्षस्य, stem: vfkza, g: m, case: 6, num: 1, hint: {en: "of the tree", hi: "पेड़ का"}}
+      - {w: उपरि, ind: true, hint: {en: "above, on top (of)", hi: "ऊपर"}}
+      - {w: खगाः, stem: Kaga, g: m, case: 1, num: 3, hint: {en: "birds", hi: "पक्षी (बहुत)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-017
+    type: translate
+    sa: "आसन्दस्य अधः मार्जारः अस्ति।"
+    en: ["The cat is under the chair.", "There is a cat under the chair.", "A cat is under the chair."]
+    hi: ["कुर्सी के नीचे बिल्ली है।", "कुर्सी के नीचे एक बिल्ली है।", "बिल्ली कुर्सी के नीचे है।"]
+    word_order: free
+    words:
+      - {w: आसन्दस्य, stem: Asanda, g: m, case: 6, num: 1, hint: {en: "of the chair", hi: "कुर्सी का, कुर्सी के"}}
+      - {w: अधः, ind: true, hint: {en: "below, under", hi: "नीचे"}}
+      - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-018
+    type: translate
+    sa: "सः अन्तः गच्छति।"
+    en: ["He goes inside.", "He goes in.", "He is going inside.", "He is going in."]
+    hi: ["वह अंदर जाता है।", "वह अंदर जा रहा है।", "वह भीतर जाता है।", "वह भीतर जा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अन्तः, ind: true, hint: {en: "inside", hi: "अन्दर"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-019
+    type: translate
+    sa: "बालकाः बहिः क्रीडन्ति।"
+    en: ["The boys play outside.", "The boys are playing outside.", "Boys play outside.", "Boys are playing outside.", "The children play outside.", "The children are playing outside."]
+    hi: ["लड़के बाहर खेलते हैं।", "लड़के बाहर खेल रहे हैं।", "बालक बाहर खेलते हैं।", "बालक बाहर खेल रहे हैं।", "बच्चे बाहर खेलते हैं।", "बच्चे बाहर खेल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: बहिः, ind: true, hint: {en: "outside", hi: "बाहर"}}
+      - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-020
+    type: translate
+    sa: "सः एकाकी तिष्ठति।"
+    en: ["He stands alone.", "He is standing alone.", "He stays alone."]
+    hi: ["वह अकेला खड़ा है।", "वह अकेला खड़ा रहता है।", "वह अकेला ठहरता है।", "वह अकेला रहता है।", "वह अकेले खड़ा है।", "वह अकेले खड़ा रहता है।", "वह अकेले ठहरता है।", "वह अकेले रहता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: एकाकी, stem: ekAkin, g: m, case: 1, num: 1, hint: {en: "alone", hi: "अकेला"}}
+      - {w: तिष्ठति, dhatu: "01.1077", lakara: lat, person: 3, num: 1, hint: {en: "stands", hi: "खड़ा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-021
+    type: translate
+    sa: "भित्तौ चिह्नम् अस्ति।"
+    en: ["There is a mark on the wall.", "There is a sign on the wall.", "The mark is on the wall.", "The sign is on the wall."]
+    hi: ["दीवार पर निशान है।", "दीवार पर चिह्न है।"]
+    word_order: free
+    words:
+      - {w: भित्तौ, stem: Bitti, g: f, case: 7, num: 1, hint: {en: "on the wall", hi: "दीवार पर"}}
+      - {w: चिह्नम्, stem: cihna, g: n, case: 1, num: 1, hint: {en: "mark, sign", hi: "निशान, चिह्न"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-022
+    type: translate
+    sa: "अहं चिह्नं पश्यामि।"
+    en: ["I see a mark.", "I see a sign.", "I see the mark.", "I see the sign.", "I can see a mark.", "I can see a sign.", "I can see the mark.", "I can see the sign."]
+    hi: ["मैं निशान देखता हूँ।", "मैं निशान देखती हूँ।", "मैं चिह्न देखता हूँ।", "मैं चिह्न देखती हूँ।", "मुझे निशान दिखता है।", "मुझे चिह्न दिखता है।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: चिह्नम्, stem: cihna, g: n, case: 2, num: 1, hint: {en: "mark, sign (object)", hi: "निशान (कर्म)"}}
+      - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-023
+    type: translate
+    sa: "प्रतिध्वनिः श्रूयते।"
+    en: ["An echo is heard.", "An echo can be heard.", "The echo is heard.", "The echo can be heard."]
+    hi: ["गूँज सुनाई देती है।", "गूँज सुनी जाती है।", "प्रतिध्वनि सुनाई देती है।", "प्रतिध्वनि सुनी जाती है।"]
+    word_order: free
+    words:
+      - {w: प्रतिध्वनिः, stem: pratiDvani, g: m, case: 1, num: 1, hint: {en: "echo", hi: "गूँज"}}
+      - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-024
+    type: translate
+    sa: "तत्र भयं न अस्ति।"
+    en: ["There is no fear there."]
+    hi: ["वहाँ डर नहीं है।", "वहाँ भय नहीं है।"]
+    word_order: free
+    words:
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: भयम्, stem: Baya, g: n, case: 1, num: 1, hint: {en: "fear", hi: "डर, भय"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-025
+    type: translate
+    sa: "कश्चित् चोरः धनम् अनयत्।"
+    en: ["Some thief took the money.", "Some thief took the wealth.", "A thief took the money.", "A thief took the wealth.", "A certain thief took the money.", "A certain thief took the wealth.", "Some thief took money.", "Some thief took wealth.", "A thief took money.", "A thief took wealth."]
+    hi: ["कोई चोर धन ले गया।"]
+    word_order: free
+    words:
+      - {w: कश्चित्, stem: kim, cit: true, g: m, case: 1, num: 1, hint: {en: "someone, a certain (man)", hi: "कोई (पु.)"}}
+      - {w: चोरः, stem: cora, g: m, case: 1, num: 1, hint: {en: "thief", hi: "चोर"}}
+      - {w: धनम्, stem: Dana, g: n, case: 2, num: 1, hint: {en: "money (object)", hi: "पैसा (कर्म)"}}
+      - {w: अनयत्, dhatu: "01.1049", lakara: lan, person: 3, num: 1, hint: {en: "took, led", hi: "ले गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-026
+    type: translate
+    sa: "नूनं सः चोरः।"
+    en: ["Surely he is a thief.", "Surely he is the thief.", "He is surely a thief.", "He is surely the thief."]
+    hi: ["ज़रूर वह चोर है।", "अवश्य वह चोर है।", "वह ज़रूर चोर है।", "वह अवश्य चोर है।"]
+    word_order: free
+    words:
+      - {w: नूनम्, ind: true, hint: {en: "surely", hi: "अवश्य, ज़रूर"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: चोरः, stem: cora, g: m, case: 1, num: 1, hint: {en: "thief", hi: "चोर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-027
+    type: translate
+    sa: "नूनं श्वः वर्षा भविष्यति।"
+    en: ["Surely it will rain tomorrow.", "It will surely rain tomorrow."]
+    hi: ["ज़रूर कल बारिश होगी।", "ज़रूर कल वर्षा होगी।", "अवश्य कल बारिश होगी।", "अवश्य कल वर्षा होगी।", "कल ज़रूर बारिश होगी।", "कल ज़रूर वर्षा होगी।", "कल अवश्य बारिश होगी।", "कल अवश्य वर्षा होगी।"]
+    word_order: free
+    words:
+      - {w: नूनम्, ind: true, hint: {en: "surely", hi: "अवश्य, ज़रूर"}}
+      - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+      - {w: वर्षा, stem: varzA, g: f, case: 1, num: 1, hint: {en: "rain", hi: "बारिश, वर्षा"}}
+      - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-028
+    type: translate
+    sa: "किञ्चित् वद।"
+    en: ["Say something.", "Speak something.", "Tell me something."]
+    hi: ["कुछ बोलो।", "कुछ कहो।"]
+    word_order: free
+    words:
+      - {w: किञ्चित्, stem: kim, cit: true, g: n, case: 2, num: 1, hint: {en: "something (object)", hi: "कुछ (कर्म)"}}
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-029
+    type: translate
+    sa: "केचित् संस्कृतं वदन्ति।"
+    en: ["Some speak Sanskrit.", "Some people speak Sanskrit."]
+    hi: ["कुछ लोग संस्कृत बोलते हैं।", "कुछ संस्कृत बोलते हैं।"]
+    word_order: free
+    words:
+      - {w: केचित्, stem: kim, cit: true, g: m, case: 1, num: 3, hint: {en: "some (people)", hi: "कुछ (लोग)"}}
+      - {w: संस्कृतम्, stem: saMskfta, g: n, case: 2, num: 1, hint: {en: "Sanskrit (object)", hi: "संस्कृत (कर्म)"}}
+      - {w: वदन्ति, dhatu: "01.1164", lakara: lat, person: 3, num: 3, hint: {en: "speak, say (they)", hi: "बोलते हैं, कहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-030
+    type: translate
+    sa: "कश्चित् मम गृहम् आगच्छति।"
+    en: ["Someone is coming to my house.", "Someone is coming to my home.", "Someone comes to my house.", "Someone comes to my home.", "Somebody is coming to my house.", "Somebody is coming to my home.", "Somebody comes to my house.", "Somebody comes to my home."]
+    hi: ["कोई मेरे घर आता है।", "कोई मेरे घर आ रहा है।"]
+    word_order: free
+    words:
+      - {w: कश्चित्, stem: kim, cit: true, g: m, case: 1, num: 1, hint: {en: "someone, a certain (man)", hi: "कोई (पु.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-031
+    type: translate
+    sa: "त्वं किम् अन्विष्यसि?"
+    en: ["What are you looking for?", "What are you searching for?"]
+    hi: ["तुम क्या खोज रहे हो?", "तुम क्या खोज रही हो?", "तुम क्या ढूँढ़ रहे हो?", "तुम क्या ढूँढ़ रही हो?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: अन्विष्यसि, pre: [anu], dhatu: "04.0022", lakara: lat, person: 2, num: 1, hint: {en: "look for (you)", hi: "खोजते हो, खोजती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-032
+    type: translate
+    sa: "प्रासादे बहवः प्रकोष्ठाः सन्ति।"
+    en: ["There are many rooms in the palace."]
+    hi: ["महल में बहुत कमरे हैं।", "महल में कई कमरे हैं।", "महल में अनेक कमरे हैं।"]
+    word_order: free
+    words:
+      - {w: प्रासादे, stem: prAsAda, g: m, case: 7, num: 1, hint: {en: "in the palace (place)", hi: "महल में"}}
+      - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+      - {w: प्रकोष्ठाः, stem: prakozWa, g: m, case: 1, num: 3, hint: {en: "rooms", hi: "कमरे"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u34-033
+    type: translate
+    sa: "मार्गाः वक्राः सन्ति।"
+    en: ["The roads are crooked.", "The roads are winding.", "The ways are crooked.", "The ways are winding.", "The paths are crooked.", "The paths are winding."]
+    hi: ["रास्ते टेढ़े हैं।", "मार्ग टेढ़े हैं।"]
+    word_order: free
+    words:
+      - {w: मार्गाः, stem: mArga, g: m, case: 1, num: 3, hint: {en: "roads, ways", hi: "रास्ते"}}
+      - {w: वक्राः, stem: vakra, g: m, case: 1, num: 3, hint: {en: "crooked, winding (many)", hi: "टेढ़े (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The lost spectacles", hi: "खोया हुआ चश्मा"}
+  lines:
+    - who: lata
+      sa: "कबीर, त्वं किम् अन्विष्यसि?"
+      en: "Kabīra, what are you looking for?"
+      hi: "कबीर, तुम क्या खोज रहे हो?"
+      words:
+        - {w: कबीर, stem: kabIra, g: m, case: 8, num: 1, hint: {en: "Kabīra! (calling; a name)", hi: "हे कबीर! (नाम, पुकारते हुए)"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: अन्विष्यसि, pre: [anu], dhatu: "04.0022", lakara: lat, person: 2, num: 1, hint: {en: "look for (you)", hi: "खोजते हो, खोजती हो"}}
+    - who: kabira
+      sa: "मम उपनेत्रम् अन्विष्यामि। उपनेत्रं कुत्रचित् अस्ति!"
+      en: "I'm looking for my glasses. They are somewhere!"
+      hi: "मैं अपना चश्मा खोज रहा हूँ। कहीं तो है!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: उपनेत्रम्, stem: upanetra, g: n, case: 2, num: 1, hint: {en: "glasses (object)", hi: "चश्मा (कर्म)"}}
+        - {w: अन्विष्यामि, pre: [anu], dhatu: "04.0022", lakara: lat, person: 1, num: 1, hint: {en: "look for (I)", hi: "खोजता हूँ, खोजती हूँ"}}
+        - {w: उपनेत्रम्, stem: upanetra, g: n, case: 1, num: 1, hint: {en: "spectacles, glasses", hi: "चश्मा"}}
+        - {w: कुत्रचित्, ind: true, hint: {en: "somewhere", hi: "कहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "अत्र बहवः प्रकोष्ठाः सन्ति। मार्गाः अपि वक्राः सन्ति।"
+      en: "There are many rooms here. And the paths are winding."
+      hi: "यहाँ बहुत कमरे हैं। रास्ते भी टेढ़े हैं।"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+        - {w: प्रकोष्ठाः, stem: prakozWa, g: m, case: 1, num: 3, hint: {en: "rooms", hi: "कमरे"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+        - {w: मार्गाः, stem: mArga, g: m, case: 1, num: 3, hint: {en: "roads, ways", hi: "रास्ते"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: वक्राः, stem: vakra, g: m, case: 1, num: 3, hint: {en: "crooked, winding (many)", hi: "टेढ़े (अनेक)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: kabira
+      sa: "प्रकोष्ठे किञ्चित् न अस्ति। कोणे अपि न अस्ति।"
+      en: "There is nothing in the room. Nothing in the corner either."
+      hi: "कमरे में कुछ नहीं है। कोने में भी नहीं है।"
+      words:
+        - {w: प्रकोष्ठे, stem: prakozWa, g: m, case: 7, num: 1, hint: {en: "in the room", hi: "कमरे में"}}
+        - {w: किञ्चित्, stem: kim, cit: true, g: n, case: 1, num: 1, hint: {en: "something", hi: "कुछ"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: कोणे, stem: koRa, g: m, case: 7, num: 1, hint: {en: "in the corner", hi: "कोने में"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "नूनं कश्चित् चोरः अत्र अस्ति!"
+      en: "Surely there is a thief here!"
+      hi: "ज़रूर यहाँ कोई चोर है!"
+      words:
+        - {w: नूनम्, ind: true, hint: {en: "surely", hi: "अवश्य, ज़रूर"}}
+        - {w: कश्चित्, stem: kim, cit: true, g: m, case: 1, num: 1, hint: {en: "someone, a certain (man)", hi: "कोई (पु.)"}}
+        - {w: चोरः, stem: cora, g: m, case: 1, num: 1, hint: {en: "thief", hi: "चोर"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: shuka
+      sa: "चोरः अत्र अस्ति! अत्र अस्ति! प्रतिध्वनिः श्रूयते!"
+      en: "A thief is here! Is here! I hear an echo!"
+      hi: "चोर यहाँ है! यहाँ है! गूँज सुनाई देती है!"
+      words:
+        - {w: चोरः, stem: cora, g: m, case: 1, num: 1, hint: {en: "thief", hi: "चोर"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: प्रतिध्वनिः, stem: pratiDvani, g: m, case: 1, num: 1, hint: {en: "echo", hi: "गूँज"}}
+        - {w: श्रूयते, dhatu: "01.1092", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is heard", hi: "सुना जाता है, सुनाई देता है"}}
+    - who: lata
+      sa: "कबीर, तव शिरसि किञ्चित् अस्ति।"
+      en: "Kabīra, there is something on your head."
+      hi: "कबीर, तुम्हारे सिर पर कुछ है।"
+      words:
+        - {w: कबीर, stem: kabIra, g: m, case: 8, num: 1, hint: {en: "Kabīra! (calling; a name)", hi: "हे कबीर! (नाम, पुकारते हुए)"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: शिरसि, stem: Siras, g: n, case: 7, num: 1, hint: {en: "in the head (place)", hi: "सिर में"}}
+        - {w: किञ्चित्, stem: kim, cit: true, g: n, case: 1, num: 1, hint: {en: "something", hi: "कुछ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "मम उपनेत्रम्!"
+      en: "My glasses!"
+      hi: "मेरा चश्मा!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: उपनेत्रम्, stem: upanetra, g: n, case: 1, num: 1, hint: {en: "spectacles, glasses", hi: "चश्मा"}}
+  questions:
+    - q: {en: "What is Kabīra looking for?", hi: "कबीर क्या खोज रहा है?"}
+      options: [{en: "His book", hi: "अपनी किताब"}, {en: "His glasses", hi: "अपना चश्मा"}, {en: "A thief", hi: "चोर को"}]
+      answer: 1
+    - q: {en: "What are the paths like?", hi: "रास्ते कैसे हैं?"}
+      options: [{en: "Winding", hi: "टेढ़े"}, {en: "Short", hi: "छोटे"}, {en: "Clean", hi: "साफ़"}]
+      answer: 0
+    - q: {en: "Where were the glasses?", hi: "चश्मा कहाँ था?"}
+      options: [{en: "In a corner", hi: "कोने में"}, {en: "On a chair", hi: "कुर्सी पर"}, {en: "On his head", hi: "उसके सिर पर"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "मनुष्याणां सहस्रेषु कश्चित् यतति सिद्धये।"
+  source:
+    en: "Bhagavad Gītā 7.3"
+    hi: "भगवद्गीता 7.3"
+  en: "Among thousands of people, someone or other tries to reach the goal."
+  hi: "हज़ारों मनुष्यों में कोई एक सिद्धि के लिए प्रयत्न करता है।"
+  words:
+    - {w: मनुष्याणाम्, stem: manuzya, g: m, case: 6, num: 3, hint: {en: "of people", hi: "मनुष्यों के"}}
+    - {w: सहस्रेषु, stem: sahasra, g: n, case: 7, num: 3, hint: {en: "among thousands", hi: "हज़ारों में"}}
+    - {w: कश्चित्, stem: kim, cit: true, g: m, case: 1, num: 1, hint: {en: "someone", hi: "कोई एक"}}
+    - {w: यतति, exception: yatati, hint: {en: "tries", hi: "प्रयत्न करता है"}}
+    - {w: सिद्धये, stem: sidDi, g: f, case: 4, num: 1, hint: {en: "for success", hi: "सिद्धि के लिए"}}

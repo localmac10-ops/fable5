@@ -99,6 +99,27 @@ class ValidatorTest(unittest.TestCase):
         self.assertEqual(len(self.word(w="गतवती", g="m", **have_gone)), 1)
         self.assertIn("गतवती", self.v.distractors({"w": "गतवान्", "g": "m", **have_gone}))
 
+    def test_causative(self):
+        teaches = {"w": "पाठयति", "dhatu": "01.0381", "lakara": "lat", "person": 3, "num": 1}
+        self.assertEqual(self.word(**teaches, causative=True), [])
+        self.assertEqual(self.word(w="दर्शयितुम्", dhatu="01.1143", krt="tumun", causative=True), [])
+        self.assertEqual(self.word(w="पाठितवान्", dhatu="01.0381", krt="ktavatu", g="m", case=1, num=1, causative=True), [])
+        self.assertEqual(len(self.word(**teaches)), 1)  # पठति needs the flag to become पाठयति
+        wrong = self.v.distractors({**teaches, "causative": True})
+        self.assertIn("पठति", wrong)
+        self.assertIn("पाठयन्ति", wrong)
+        self.assertNotIn("पाठयते", wrong)  # equally right
+
+    def test_someone_something(self):
+        some = {"stem": "kim", "cit": True}
+        for w, g, case, num in (("कश्चित्", "m", 1, 1), ("काचित्", "f", 1, 1), ("किञ्चित्", "n", 1, 1),
+                                ("केचित्", "m", 1, 3), ("कञ्चित्", "m", 2, 1), ("कांश्चित्", "m", 2, 3),
+                                ("कस्मिंश्चित्", "m", 7, 1), ("कस्माच्चित्", "m", 5, 1), ("कैश्चित्", "m", 3, 3)):
+            self.assertEqual(self.word(w=w, g=g, case=case, num=num, **some), [])
+        self.assertEqual(len(self.word(w="कः", g="m", case=1, num=1, **some)), 1)
+        self.assertTrue(any("cit goes with" in e for e in self.word(w="रामः", stem="rAma", cit=True, g="m", case=1, num=1)))
+        self.assertIn("केचित्", self.v.distractors({"w": "कश्चित्", "g": "m", "case": 1, "num": 1, **some}))
+
     def test_passive_needs_the_passive_flag(self):
         self.assertEqual(len(self.word(w="पठ्यते", dhatu="01.0381", lakara="lat", person=3, num=1)), 1)
 

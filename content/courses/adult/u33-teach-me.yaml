@@ -1,0 +1,593 @@
+unit: adult-u33
+course: adult
+section: 4
+order: 3
+title: {en: "Teach me, show me", hi: "मुझे सिखाओ, दिखाओ"}
+goal:
+  en: "Say that someone makes something happen: teaches, shows, plays, feeds, makes people laugh."
+  hi: "किसी से कुछ करवाना कहें: पढ़ाना, दिखाना, बजाना, खिलाना, हँसाना।"
+tip:
+  en: "Add -अय- and a verb means 'makes it happen'. पठति 'reads', पाठयति 'makes read, teaches'. पश्यति 'sees', दर्शयति 'shows'. हसति 'laughs', हासयति 'makes laugh'. Hindi does the same: पढ़ना, पढ़ाना. The first vowel often gets longer on the way."
+  hi: "क्रिया में -अय- जुड़ने से अर्थ 'करवाना' हो जाता है। पठति 'पढ़ता है', पाठयति 'पढ़ाता है'। पश्यति 'देखता है', दर्शयति 'दिखाता है'। हसति 'हँसता है', हासयति 'हँसाता है'। हिंदी में भी ऐसा ही है: पढ़ना, पढ़ाना। पहला स्वर प्रायः लंबा हो जाता है।"
+items:
+  - id: adult-u33-001
+    type: picture_choice
+    picture: "🪈"
+    sa: "वेणुः"
+    en: ["a flute", "the flute", "flute"]
+    hi: ["बाँसुरी", "बंसी", "वेणु"]
+    words:
+      - {w: वेणुः, stem: veRu, g: m, case: 1, num: 1, hint: {en: "flute", hi: "बाँसुरी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-002
+    type: picture_choice
+    picture: "🪘"
+    sa: "मृदङ्गः"
+    en: ["a drum", "a mridangam", "the drum", "the mridangam", "drum", "mridangam"]
+    hi: ["मृदंग", "ढोल"]
+    words:
+      - {w: मृदङ्गः, stem: mfdaNga, g: m, case: 1, num: 1, hint: {en: "mridangam, two-headed drum", hi: "मृदंग"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-003
+    type: translate
+    sa: "शिक्षकः संस्कृतं पाठयति।"
+    en: ["The teacher teaches Sanskrit.", "The teacher is teaching Sanskrit.", "A teacher teaches Sanskrit.", "A teacher is teaching Sanskrit."]
+    hi: ["शिक्षक संस्कृत पढ़ाता है।", "शिक्षक संस्कृत पढ़ा रहा है।", "शिक्षक संस्कृत पढ़ाते हैं।", "अध्यापक संस्कृत पढ़ाता है।", "अध्यापक संस्कृत पढ़ा रहा है।", "अध्यापक संस्कृत पढ़ाते हैं।"]
+    word_order: free
+    words:
+      - {w: शिक्षकः, stem: Sikzaka, g: m, case: 1, num: 1, hint: {en: "teacher", hi: "शिक्षक"}}
+      - {w: संस्कृतम्, stem: saMskfta, g: n, case: 2, num: 1, hint: {en: "Sanskrit (object)", hi: "संस्कृत (कर्म)"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-004
+    type: translate
+    sa: "सा बालकान् पाठयति।"
+    en: ["She teaches the boys.", "She teaches boys.", "She teaches the children.", "She teaches children.", "She is teaching the boys.", "She is teaching boys.", "She is teaching the children.", "She is teaching children."]
+    hi: ["वह लड़कों को पढ़ाती है।", "वह लड़कों को पढ़ा रही है।", "वह बालकों को पढ़ाती है।", "वह बालकों को पढ़ा रही है।", "वह बच्चों को पढ़ाती है।", "वह बच्चों को पढ़ा रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: बालकान्, stem: bAlaka, g: m, case: 2, num: 3, hint: {en: "boys (object)", hi: "बालकों को"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-005
+    type: translate
+    sa: "गुरुः शिष्यं पाठयति।"
+    en: ["The teacher teaches the student.", "The teacher teaches the pupil.", "The teacher teaches the disciple.", "The teacher teaches a student.", "The teacher is teaching the student.", "The teacher is teaching the pupil.", "The teacher is teaching the disciple.", "The teacher is teaching a student.", "The guru teaches the student.", "The guru teaches the pupil.", "The guru teaches the disciple.", "The guru teaches a student.", "The guru is teaching the student.", "The guru is teaching the pupil.", "The guru is teaching the disciple.", "The guru is teaching a student."]
+    hi: ["गुरु शिष्य को पढ़ाते हैं।", "गुरु शिष्य को पढ़ाता है।", "गुरु शिष्य को पढ़ा रहे हैं।", "गुरुजी शिष्य को पढ़ाते हैं।", "गुरुजी शिष्य को पढ़ाता है।", "गुरुजी शिष्य को पढ़ा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "teacher, guru", hi: "गुरु"}}
+      - {w: शिष्यम्, stem: Sizya, g: m, case: 2, num: 1, hint: {en: "student, disciple (object)", hi: "शिष्य को"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-006
+    type: translate
+    sa: "माता चित्रं दर्शयति।"
+    en: ["Mother shows the picture.", "Mother shows a picture.", "Mother is showing the picture.", "Mother is showing a picture.", "The mother shows the picture.", "The mother shows a picture.", "The mother is showing the picture.", "The mother is showing a picture."]
+    hi: ["माँ चित्र दिखाती है।", "माँ चित्र दिखा रही है।", "माँ तस्वीर दिखाती है।", "माँ तस्वीर दिखा रही है।", "माता चित्र दिखाती है।", "माता चित्र दिखा रही है।", "माता तस्वीर दिखाती है।", "माता तस्वीर दिखा रही है।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 2, num: 1, hint: {en: "picture (object)", hi: "चित्र, तस्वीर (कर्म)"}}
+      - {w: दर्शयति, dhatu: "01.1143", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "shows (makes see)", hi: "दिखाता है, दिखाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-007
+    type: translate
+    sa: "मार्गं दर्शय।"
+    en: ["Show the way.", "Show the road.", "Show me the way.", "Show me the road."]
+    hi: ["रास्ता दिखाओ।", "मार्ग दिखाओ।", "मुझे रास्ता दिखाओ।", "मुझे मार्ग दिखाओ।"]
+    word_order: free
+    words:
+      - {w: मार्गम्, stem: mArga, g: m, case: 2, num: 1, hint: {en: "way, road (object)", hi: "रास्ता (कर्म)"}}
+      - {w: दर्शय, dhatu: "01.1143", causative: true, lakara: lot, person: 2, num: 1, hint: {en: "show!", hi: "दिखाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-008
+    type: translate
+    sa: "गीतं श्रावय।"
+    en: ["Sing a song.", "Sing the song.", "Sing me a song.", "Sing me the song."]
+    hi: ["गीत सुनाओ।", "गाना सुनाओ।", "मुझे गीत सुनाओ।", "मुझे गाना सुनाओ।"]
+    word_order: free
+    words:
+      - {w: गीतम्, stem: gIta, g: n, case: 2, num: 1, hint: {en: "song (object)", hi: "गाना, गीत (कर्म)"}}
+      - {w: श्रावय, dhatu: "01.1092", causative: true, lakara: lot, person: 2, num: 1, hint: {en: "sing or tell! (make hear)", hi: "सुनाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-009
+    type: translate
+    sa: "पितामही कथां श्रावयति।"
+    en: ["Grandmother tells a story.", "Grandmother tells the story.", "Grandmother is telling a story.", "Grandmother is telling the story.", "The grandmother tells a story.", "The grandmother tells the story.", "The grandmother is telling a story.", "The grandmother is telling the story.", "My grandmother tells a story.", "My grandmother tells the story.", "My grandmother is telling a story.", "My grandmother is telling the story."]
+    hi: ["दादी कहानी सुनाती हैं।", "दादी कहानी सुनाती है।", "दादी कहानी सुना रही हैं।", "दादी कथा सुनाती हैं।", "दादी कथा सुनाती है।", "दादी कथा सुना रही हैं।", "दादीजी कहानी सुनाती हैं।", "दादीजी कहानी सुनाती है।", "दादीजी कहानी सुना रही हैं।", "दादीजी कथा सुनाती हैं।", "दादीजी कथा सुनाती है।", "दादीजी कथा सुना रही हैं।"]
+    word_order: free
+    words:
+      - {w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}
+      - {w: कथाम्, stem: kaTA, g: f, case: 2, num: 1, hint: {en: "story (object)", hi: "कहानी (कर्म)"}}
+      - {w: श्रावयति, dhatu: "01.1092", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "tells, sings to (makes hear)", hi: "सुनाता है, सुनाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-010
+    type: translate
+    sa: "सा वीणां वादयति।"
+    en: ["She plays the veena.", "She is playing the veena."]
+    hi: ["वह वीणा बजाती है।", "वह वीणा बजा रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: वीणाम्, stem: vIRA, g: f, case: 2, num: 1, hint: {en: "veena (object)", hi: "वीणा (कर्म)"}}
+      - {w: वादयति, dhatu: "01.1164", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "plays (an instrument)", hi: "बजाता है, बजाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-011
+    type: translate
+    sa: "अहं वेणुं वादयामि।"
+    en: ["I play the flute.", "I am playing the flute."]
+    hi: ["मैं बाँसुरी बजाता हूँ।", "मैं बाँसुरी बजाती हूँ।", "मैं बंसी बजाता हूँ।", "मैं बंसी बजाती हूँ।", "मैं वेणु बजाता हूँ।", "मैं वेणु बजाती हूँ।", "मैं बाँसुरी बजा रहा हूँ।", "मैं बाँसुरी बजा रही हूँ।", "मैं बंसी बजा रहा हूँ।", "मैं बंसी बजा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: वेणुम्, stem: veRu, g: m, case: 2, num: 1, hint: {en: "flute (object)", hi: "बाँसुरी (कर्म)"}}
+      - {w: वादयामि, dhatu: "01.1164", causative: true, lakara: lat, person: 1, num: 1, hint: {en: "play (I, an instrument)", hi: "बजाता हूँ, बजाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-012
+    type: translate
+    sa: "सः मृदङ्गं वादयति।"
+    en: ["He plays the mridangam.", "He plays the drum.", "He is playing the mridangam.", "He is playing the drum."]
+    hi: ["वह मृदंग बजाता है।", "वह मृदंग बजा रहा है।", "वह ढोल बजाता है।", "वह ढोल बजा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मृदङ्गम्, stem: mfdaNga, g: m, case: 2, num: 1, hint: {en: "mridangam (object)", hi: "मृदंग (कर्म)"}}
+      - {w: वादयति, dhatu: "01.1164", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "plays (an instrument)", hi: "बजाता है, बजाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-013
+    type: translate
+    sa: "अहं वीणां वादयितुम् इच्छामि।"
+    en: ["I want to play the veena."]
+    hi: ["मैं वीणा बजाना चाहता हूँ।", "मैं वीणा बजाना चाहती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: वीणाम्, stem: vIRA, g: f, case: 2, num: 1, hint: {en: "veena (object)", hi: "वीणा (कर्म)"}}
+      - {w: वादयितुम्, dhatu: "01.1164", causative: true, krt: tumun, hint: {en: "to play (an instrument)", hi: "बजाना"}}
+      - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-014
+    type: translate
+    sa: "त्वं मृदङ्गं वादयितुं शक्नोषि।"
+    en: ["You can play the mridangam.", "You can play the drum."]
+    hi: ["तुम मृदंग बजा सकते हो।", "तुम मृदंग बजा सकती हो।", "तुम ढोल बजा सकते हो।", "तुम ढोल बजा सकती हो।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: मृदङ्गम्, stem: mfdaNga, g: m, case: 2, num: 1, hint: {en: "mridangam (object)", hi: "मृदंग (कर्म)"}}
+      - {w: वादयितुम्, dhatu: "01.1164", causative: true, krt: tumun, hint: {en: "to play (an instrument)", hi: "बजाना"}}
+      - {w: शक्नोषि, dhatu: "05.0017", lakara: lat, person: 2, num: 1, hint: {en: "(you) can", hi: "सकते/सकती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-015
+    type: translate
+    sa: "सः अङ्गुलिभिः तालं दर्शयति।"
+    en: ["He shows the beat with his fingers.", "He shows the rhythm with his fingers.", "He is showing the beat with his fingers.", "He is showing the rhythm with his fingers.", "He shows the beat with the fingers.", "He shows the rhythm with the fingers.", "He is showing the beat with the fingers.", "He is showing the rhythm with the fingers."]
+    hi: ["वह उँगलियों से ताल दिखाता है।", "वह उँगलियों से ताल दिखा रहा है।", "वह अँगुलियों से ताल दिखाता है।", "वह अँगुलियों से ताल दिखा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अङ्गुलिभिः, stem: aNguli, g: f, case: 3, num: 3, hint: {en: "with the fingers", hi: "उँगलियों से"}}
+      - {w: तालम्, stem: tAla, g: m, case: 2, num: 1, hint: {en: "beat, rhythm (object)", hi: "ताल (कर्म)"}}
+      - {w: दर्शयति, dhatu: "01.1143", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "shows (makes see)", hi: "दिखाता है, दिखाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-016
+    type: translate
+    sa: "नर्तकी नृत्यं दर्शयति।"
+    en: ["The dancer shows a dance.", "The dancer shows the dance.", "The dancer is showing a dance.", "The dancer is showing the dance.", "The dancer performs a dance.", "The dancer performs the dance."]
+    hi: ["नर्तकी नृत्य दिखाती है।", "नर्तकी नृत्य दिखा रही है।"]
+    word_order: free
+    words:
+      - {w: नर्तकी, stem: nartakI, g: f, case: 1, num: 1, hint: {en: "dancer", hi: "नर्तकी"}}
+      - {w: नृत्यम्, stem: nftya, g: n, case: 2, num: 1, hint: {en: "dance (object)", hi: "नृत्य (कर्म)"}}
+      - {w: दर्शयति, dhatu: "01.1143", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "shows (makes see)", hi: "दिखाता है, दिखाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-017
+    type: translate
+    sa: "स्वरः मधुरः अस्ति।"
+    en: ["The note is sweet.", "The tune is sweet."]
+    hi: ["स्वर मीठा है।", "स्वर मधुर है।"]
+    word_order: free
+    words:
+      - {w: स्वरः, stem: svara, g: m, case: 1, num: 1, hint: {en: "note, tune", hi: "स्वर"}}
+      - {w: मधुरः, stem: maDura, g: m, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-018
+    type: translate
+    sa: "कला मह्यं रोचते।"
+    en: ["I like art."]
+    hi: ["मुझे कला अच्छी लगती है।", "मुझे कला पसंद है।"]
+    word_order: free
+    words:
+      - {w: कला, stem: kalA, g: f, case: 1, num: 1, hint: {en: "art", hi: "कला"}}
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: रोचते, dhatu: "01.0847", lakara: lat, person: 3, num: 1, hint: {en: "is pleasing (→ like)", hi: "अच्छा लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-019
+    type: translate
+    sa: "गुरुः शिष्यान् नर्तयति।"
+    en: ["The teacher makes the students dance.", "The teacher makes the pupils dance.", "The teacher makes the disciples dance.", "The guru makes the students dance.", "The guru makes the pupils dance.", "The guru makes the disciples dance."]
+    hi: ["गुरु शिष्यों को नचाते हैं।", "गुरु शिष्यों को नचाता है।", "गुरु शिष्यों को नचा रहे हैं।", "गुरुजी शिष्यों को नचाते हैं।", "गुरुजी शिष्यों को नचाता है।", "गुरुजी शिष्यों को नचा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "teacher, guru", hi: "गुरु"}}
+      - {w: शिष्यान्, stem: Sizya, g: m, case: 2, num: 3, hint: {en: "students, disciples (object)", hi: "शिष्यों को"}}
+      - {w: नर्तयति, dhatu: "04.0010", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "makes dance", hi: "नचाता है, नचाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-020
+    type: translate
+    sa: "वानरः जनान् हासयति।"
+    en: ["The monkey makes people laugh.", "The monkey makes the people laugh."]
+    hi: ["बंदर लोगों को हँसाता है।", "बंदर लोगों को हँसा रहा है।", "बन्दर लोगों को हँसाता है।", "बन्दर लोगों को हँसा रहा है।", "वानर लोगों को हँसाता है।", "वानर लोगों को हँसा रहा है।"]
+    word_order: free
+    words:
+      - {w: वानरः, stem: vAnara, g: m, case: 1, num: 1, hint: {en: "monkey", hi: "बंदर"}}
+      - {w: जनान्, stem: jana, g: m, case: 2, num: 3, hint: {en: "people (object)", hi: "लोगों को"}}
+      - {w: हासयति, dhatu: "01.0822", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "makes laugh", hi: "हँसाता है, हँसाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-021
+    type: translate
+    sa: "माता शिशुं भोजयति।"
+    en: ["Mother feeds the baby.", "Mother feeds the child.", "Mother is feeding the baby.", "Mother is feeding the child.", "The mother feeds the baby.", "The mother feeds the child.", "The mother is feeding the baby.", "The mother is feeding the child."]
+    hi: ["माँ शिशु को खिलाती है।", "माँ शिशु को खाना खिलाती है।", "माँ शिशु को खिला रही है।", "माँ बच्चे को खिलाती है।", "माँ बच्चे को खाना खिलाती है।", "माँ बच्चे को खिला रही है।", "माता शिशु को खिलाती है।", "माता शिशु को खाना खिलाती है।", "माता शिशु को खिला रही है।", "माता बच्चे को खिलाती है।", "माता बच्चे को खाना खिलाती है।", "माता बच्चे को खिला रही है।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: शिशुम्, stem: SiSu, g: m, case: 2, num: 1, hint: {en: "baby (object)", hi: "शिशु (कर्म)"}}
+      - {w: भोजयति, dhatu: "07.0017", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "feeds (makes eat)", hi: "खिलाता है, खिलाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-022
+    type: translate
+    sa: "चालकः लोकयानं चालयति।"
+    en: ["The driver drives the bus.", "The driver drives a bus.", "The driver is driving the bus.", "The driver is driving a bus."]
+    hi: ["चालक बस चलाता है।", "चालक बस चला रहा है।", "ड्राइवर बस चलाता है।", "ड्राइवर बस चला रहा है।"]
+    word_order: free
+    words:
+      - {w: चालकः, stem: cAlaka, g: m, case: 1, num: 1, hint: {en: "driver", hi: "चालक, ड्राइवर"}}
+      - {w: लोकयानम्, stem: lokayAna, g: n, case: 2, num: 1, hint: {en: "bus (object)", hi: "बस (कर्म)"}}
+      - {w: चालयति, dhatu: "01.0966", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "drives (makes go)", hi: "चलाता है, चलाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-023
+    type: translate
+    sa: "सः घटम् अङ्गणे स्थापयति।"
+    en: ["He places the pot in the courtyard.", "He places the pitcher in the courtyard.", "He puts the pot in the courtyard.", "He puts the pitcher in the courtyard.", "He is placing the pot in the courtyard.", "He is placing the pitcher in the courtyard.", "He is putting the pot in the courtyard.", "He is putting the pitcher in the courtyard."]
+    hi: ["वह घड़ा आँगन में रखता है।", "वह घड़ा आँगन में रख रहा है।", "वह घड़े को आँगन में रखता है।", "वह घड़े को आँगन में रख रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: घटम्, stem: Gawa, g: m, case: 2, num: 1, hint: {en: "pot (object)", hi: "घड़ा (कर्म)"}}
+      - {w: अङ्गणे, stem: aNgaRa, g: n, case: 7, num: 1, hint: {en: "in the courtyard", hi: "आँगन में"}}
+      - {w: स्थापयति, dhatu: "01.1077", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "places, sets up (makes stand)", hi: "रखता है, रखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-024
+    type: translate
+    sa: "राजा मन्दिरं कारितवान्।"
+    en: ["The king had a temple built.", "The king had a temple made.", "The king had the temple built.", "The king had the temple made."]
+    hi: ["राजा ने मंदिर बनवाया।", "राजा ने मन्दिर बनवाया।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: मन्दिरम्, stem: mandira, g: n, case: 2, num: 1, hint: {en: "temple (object)", hi: "मंदिर (कर्म)"}}
+      - {w: कारितवान्, dhatu: "08.0010", causative: true, krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "had it made (he)", hi: "बनवाया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-025
+    type: translate
+    sa: "सः अभ्यासं करोति।"
+    en: ["He practises.", "He practices.", "He is practising.", "He is practicing."]
+    hi: ["वह अभ्यास करता है।", "वह अभ्यास कर रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अभ्यासम्, stem: aByAsa, g: m, case: 2, num: 1, hint: {en: "practice (object)", hi: "अभ्यास (कर्म)"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-026
+    type: translate
+    sa: "अभ्यासेन कला वर्धते।"
+    en: ["Art grows by practice.", "Art grows with practice.", "Art grows through practice.", "By practice, art grows.", "By practice art grows.", "With practice, art grows.", "With practice art grows.", "Through practice, art grows.", "Through practice art grows."]
+    hi: ["अभ्यास से कला बढ़ती है।"]
+    word_order: free
+    words:
+      - {w: अभ्यासेन, stem: aByAsa, g: m, case: 3, num: 1, hint: {en: "by practice", hi: "अभ्यास से"}}
+      - {w: कला, stem: kalA, g: f, case: 1, num: 1, hint: {en: "art", hi: "कला"}}
+      - {w: वर्धते, dhatu: "01.0863", lakara: lat, person: 3, num: 1, hint: {en: "grows", hi: "बढ़ता है, बढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-027
+    type: translate
+    sa: "प्रतिदिनम् अभ्यासं कुरु।"
+    en: ["Practise every day.", "Practice every day.", "Practise daily."]
+    hi: ["रोज़ अभ्यास करो।", "प्रतिदिन अभ्यास करो।", "हर दिन अभ्यास करो।"]
+    word_order: free
+    words:
+      - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+      - {w: अभ्यासम्, stem: aByAsa, g: m, case: 2, num: 1, hint: {en: "practice (object)", hi: "अभ्यास (कर्म)"}}
+      - {w: कुरु, dhatu: "08.0010", lakara: lot, person: 2, num: 1, hint: {en: "do, make (to a friend)", hi: "करो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-028
+    type: translate
+    sa: "कः त्वां पाठयति?"
+    en: ["Who teaches you?"]
+    hi: ["तुम्हें कौन पढ़ाता है?", "तुम्हें कौन पढ़ाते हैं?", "कौन तुम्हें पढ़ाता है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: त्वाम्, stem: yuzmad, g: m, case: 2, num: 1, hint: {en: "you (object)", hi: "तुम्हें (कर्म)"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-029
+    type: translate
+    sa: "उमा मां पाठयति।"
+    en: ["Umā teaches me.", "Umā is teaching me."]
+    hi: ["उमा मुझे पढ़ाती है।", "उमा मुझे पढ़ा रही है।"]
+    word_order: free
+    words:
+      - {w: उमा, stem: umA, g: f, case: 1, num: 1, hint: {en: "Umā (a name)", hi: "उमा"}}
+      - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-030
+    type: translate
+    sa: "सः पठति, सा पाठयति।"
+    en: ["He reads, she teaches.", "He learns, she teaches.", "He studies, she teaches."]
+    hi: ["वह पढ़ता है, वह पढ़ाती है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-031
+    type: translate
+    sa: "सीता वीणां वादयितुं जानाति।"
+    en: ["Sītā knows how to play the veena.", "Sītā can play the veena."]
+    hi: ["सीता वीणा बजाना जानती है।", "सीता को वीणा बजाना आता है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: वीणाम्, stem: vIRA, g: f, case: 2, num: 1, hint: {en: "veena (object)", hi: "वीणा (कर्म)"}}
+      - {w: वादयितुम्, dhatu: "01.1164", causative: true, krt: tumun, hint: {en: "to play (an instrument)", hi: "बजाना"}}
+      - {w: जानाति, dhatu: "09.0043", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-032
+    type: translate
+    sa: "पश्य, मयूरः नृत्यति।"
+    en: ["Look, the peacock is dancing.", "Look, a peacock is dancing.", "Look, a peacock dances.", "Look, the peacock dances."]
+    hi: ["देखो, मोर नाच रहा है।", "देखो, मोर नाचता है।", "देखो, मयूर नाच रहा है।", "देखो, मयूर नाचता है।"]
+    word_order: free
+    words:
+      - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-033
+    type: translate
+    sa: "बालकः शुकं पाठयति।"
+    en: ["The boy teaches the parrot.", "The boy is teaching the parrot."]
+    hi: ["लड़का तोते को पढ़ाता है।", "लड़का तोते को पढ़ा रहा है।", "लड़का शुक को पढ़ाता है।", "लड़का शुक को पढ़ा रहा है।", "बालक तोते को पढ़ाता है।", "बालक तोते को पढ़ा रहा है।", "बालक शुक को पढ़ाता है।", "बालक शुक को पढ़ा रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: शुकम्, stem: Suka, g: m, case: 2, num: 1, hint: {en: "Shuka, the parrot (object)", hi: "शुक, तोते को"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u33-034
+    type: translate
+    sa: "वीणा पुरातनी अस्ति।"
+    en: ["The veena is ancient.", "The veena is old."]
+    hi: ["वीणा पुरानी है।", "वीणा प्राचीन है।"]
+    word_order: free
+    words:
+      - {w: वीणा, stem: vIRA, g: f, case: 1, num: 1, hint: {en: "veena", hi: "वीणा"}}
+      - {w: पुरातनी, stem: purAtanI, g: f, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुरानी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Ravi's first drum", hi: "रवि का पहला मृदंग"}
+  lines:
+    - who: ravi
+      sa: "एतत् मन्दिरं पुरातनम् अस्ति। राजा एतत् कारितवान्।"
+      en: "This temple is ancient. A king had it built."
+      hi: "यह मंदिर बहुत पुराना है। इसे एक राजा ने बनवाया।"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: मन्दिरम्, stem: mandira, g: n, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर"}}
+        - {w: पुरातनम्, stem: purAtana, g: n, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुराना"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+        - {w: कारितवान्, dhatu: "08.0010", causative: true, krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "had it made (he)", hi: "बनवाया"}}
+    - who: mira
+      sa: "पश्य! नर्तकी नृत्यं दर्शयति।"
+      en: "Look! A dancer is showing a dance."
+      hi: "देखो! नर्तकी नृत्य दिखा रही है।"
+      words:
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: नर्तकी, stem: nartakI, g: f, case: 1, num: 1, hint: {en: "dancer", hi: "नर्तकी"}}
+        - {w: नृत्यम्, stem: nftya, g: n, case: 2, num: 1, hint: {en: "dance (object)", hi: "नृत्य (कर्म)"}}
+        - {w: दर्शयति, dhatu: "01.1143", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "shows (makes see)", hi: "दिखाता है, दिखाती है"}}
+    - who: ravi
+      sa: "अहं मृदङ्गं वादयितुम् इच्छामि। गुरुः मां पाठयति।"
+      en: "I want to play the mridangam. The guru is teaching me."
+      hi: "मैं मृदंग बजाना चाहता हूँ। गुरुजी मुझे सिखा रहे हैं।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मृदङ्गम्, stem: mfdaNga, g: m, case: 2, num: 1, hint: {en: "mridangam (object)", hi: "मृदंग (कर्म)"}}
+        - {w: वादयितुम्, dhatu: "01.1164", causative: true, krt: tumun, hint: {en: "to play (an instrument)", hi: "बजाना"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+        - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "teacher, guru", hi: "गुरु"}}
+        - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+        - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    - who: mira
+      sa: "रवे, तालं दर्शय।"
+      en: "Ravi, show me the beat."
+      hi: "रवि, ताल दिखाओ।"
+      words:
+        - {w: रवे, stem: ravi, g: m, case: 8, num: 1, hint: {en: "Ravi! (calling; a name)", hi: "हे रवि! (नाम, पुकारते हुए)"}}
+        - {w: तालम्, stem: tAla, g: m, case: 2, num: 1, hint: {en: "beat, rhythm (object)", hi: "ताल (कर्म)"}}
+        - {w: दर्शय, dhatu: "01.1143", causative: true, lakara: lot, person: 2, num: 1, hint: {en: "show!", hi: "दिखाओ"}}
+    - who: ravi
+      sa: "पश्य! अहम् अङ्गुलिभिः वादयामि।"
+      en: "Look! I am playing with my fingers."
+      hi: "देखो! मैं उँगलियों से बजा रहा हूँ।"
+      words:
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अङ्गुलिभिः, stem: aNguli, g: f, case: 3, num: 3, hint: {en: "with the fingers", hi: "उँगलियों से"}}
+        - {w: वादयामि, dhatu: "01.1164", causative: true, lakara: lat, person: 1, num: 1, hint: {en: "play (I, an instrument)", hi: "बजाता हूँ, बजाती हूँ"}}
+    - who: shuka
+      sa: "अहम् अपि तालं जानामि! अहं नृत्यामि!"
+      en: "I know the beat too! I am dancing!"
+      hi: "मुझे भी ताल आती है! मैं नाच रहा हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: तालम्, stem: tAla, g: m, case: 2, num: 1, hint: {en: "beat, rhythm (object)", hi: "ताल (कर्म)"}}
+        - {w: जानामि, dhatu: "09.0043", lakara: lat, person: 1, num: 1, hint: {en: "(I) know", hi: "जानता/जानती हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: नृत्यामि, dhatu: "04.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) dance", hi: "नाचता/नाचती हूँ"}}
+    - who: mira
+      sa: "शुकः जनान् हासयति!"
+      en: "Shuka is making people laugh!"
+      hi: "शुक लोगों को हँसा रहा है!"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: जनान्, stem: jana, g: m, case: 2, num: 3, hint: {en: "people (object)", hi: "लोगों को"}}
+        - {w: हासयति, dhatu: "01.0822", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "makes laugh", hi: "हँसाता है, हँसाती है"}}
+    - who: ravi
+      sa: "मृदङ्गः शुकं नर्तयति!"
+      en: "The drum is making Shuka dance!"
+      hi: "मृदंग शुक को नचा रहा है!"
+      words:
+        - {w: मृदङ्गः, stem: mfdaNga, g: m, case: 1, num: 1, hint: {en: "mridangam, two-headed drum", hi: "मृदंग"}}
+        - {w: शुकम्, stem: Suka, g: m, case: 2, num: 1, hint: {en: "Shuka, the parrot (object)", hi: "शुक, तोते को"}}
+        - {w: नर्तयति, dhatu: "04.0010", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "makes dance", hi: "नचाता है, नचाती है"}}
+  questions:
+    - q: {en: "Who had the temple built?", hi: "मंदिर किसने बनवाया?"}
+      options: [{en: "A dancer", hi: "नर्तकी ने"}, {en: "A king", hi: "राजा ने"}, {en: "A farmer", hi: "किसान ने"}]
+      answer: 1
+    - q: {en: "What is Ravi learning to play?", hi: "रवि क्या बजाना सीख रहा है?"}
+      options: [{en: "The mridangam", hi: "मृदंग"}, {en: "The veena", hi: "वीणा"}, {en: "The flute", hi: "बाँसुरी"}]
+      answer: 0
+    - q: {en: "What makes Shuka dance?", hi: "शुक को कौन नचाता है?"}
+      options: [{en: "The rain", hi: "वर्षा"}, {en: "The king", hi: "राजा"}, {en: "The drum", hi: "मृदंग"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "पापात् निवारयति योजयते हिताय।"
+  source:
+    en: "Bhartṛhari, Nītiśataka (on the good friend)"
+    hi: "भर्तृहरि, नीतिशतक (अच्छे मित्र के बारे में)"
+  en: "A good friend keeps you from wrong and leads you to what is good."
+  hi: "अच्छा मित्र बुराई से रोकता है और भलाई में लगाता है।"
+  words:
+    - {w: पापात्, stem: pApa, g: n, case: 5, num: 1, hint: {en: "from wrong", hi: "पाप से"}}
+    - {w: निवारयति, pre: [ni], dhatu: "05.0008", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "holds back, keeps away", hi: "रोकता है"}}
+    - {w: योजयते, dhatu: "10.0338", lakara: lat, person: 3, num: 1, hint: {en: "joins, leads to", hi: "लगाता है, जोड़ता है"}}
+    - {w: हिताय, stem: hita, g: n, case: 4, num: 1, hint: {en: "to what is good", hi: "भलाई के लिए"}}
