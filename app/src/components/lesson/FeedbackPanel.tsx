@@ -4,7 +4,7 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { colors, Icon, type IconName, IconText, Pic, radius, size, T } from '@/components/ui';
-import { explainSentence, whyForm } from '@/lib/explain';
+import { explainSentence, joinRule, whyForm } from '@/lib/explain';
 import { type Exercise, type Feedback, type LessonStrings, sentenceOf } from '@/lib/lesson';
 import { type HelpScript, readingOf } from '@/lib/translit';
 import type { Lang } from '@/lib/types';
@@ -57,8 +57,8 @@ export function FeedbackPanel({
       {showAnswer ? (
         <View style={{ gap: 4 }}>
           {f.picture ? <Pic of={f.picture} size={48} /> : null}
-          <T sa={!!f.answerRoman} style={{ fontSize: f.answerRoman ? size.xl : size.lg }}>{f.answer}</T>
-          {romanize && f.answerRoman ? <T style={{ color: colors.muted }}>{readingOf(f.answer, romanize, f.answerRoman)}</T> : null}
+          <T sa={f.answerRoman !== undefined} style={{ fontSize: f.answerRoman !== undefined ? size.xl : size.lg }}>{f.answer}</T>
+          {romanize && f.answerRoman !== undefined ? <T style={{ color: colors.muted }}>{readingOf(f.answer, romanize, f.answerRoman || undefined)}</T> : null}
         </View>
       ) : null}
       {f.verdict !== 'wrong' && f.alsoCorrect ? (
@@ -85,6 +85,12 @@ export function FeedbackPanel({
           {ex.kind === 'fill_ending' && whyForm(ex.word, lang) ? (
             <T bold style={{ fontSize: size.sm }}>{whyForm(ex.word, lang)}</T>
           ) : null}
+          {(ex.kind === 'join' ? [ex.pair] : (sentence.pairs ?? [])).map((p) => (
+            <T key={`j${p.at}`} style={{ fontSize: size.sm }}>
+              <T bold style={{ fontSize: size.sm }}>{`${sentence.words[p.at].w} + ${sentence.words[p.at + 1].w} → ${p.right}`}</T>
+              {` · ${joinRule[p.rule][lang]}`}
+            </T>
+          ))}
           {explainSentence(sentence, lang).map((n, i) => (
             <T key={i} style={{ fontSize: size.sm }}>
               <T bold style={{ fontSize: size.sm }}>{n.w}</T>

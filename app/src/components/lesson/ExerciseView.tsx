@@ -6,6 +6,7 @@ import type { Lang } from '@/lib/types';
 
 import { Contrast } from './exercises/Contrast';
 import { FillEnding } from './exercises/FillEnding';
+import { Join, Split } from './exercises/Joining';
 import { LetterIntro } from './exercises/LetterIntro';
 import { LetterPick } from './exercises/LetterPick';
 import { MatchPairs } from './exercises/MatchPairs';
@@ -61,6 +62,10 @@ export function ExerciseView({ ex, ...rest }: Props) {
       return <TypeSanskrit ex={ex} {...rest} />;
     case 'fill_ending':
       return <FillEnding ex={ex} {...rest} />;
+    case 'split':
+      return <Split ex={ex} {...rest} />;
+    case 'join':
+      return <Join ex={ex} {...rest} />;
     case 'match_pairs':
       return <MatchPairs ex={ex} {...rest} />;
   }

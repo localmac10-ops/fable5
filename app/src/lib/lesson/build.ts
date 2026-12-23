@@ -4,7 +4,8 @@
 // New words are shown (teach) just before they are first asked.
 //
 // Mix: introductions and recognition first, then a match-pairs round, then production
-// (build/typing/fill-the-ending) interleaved with a few recycled items. Kids get no typing
+// (build/typing/fill-the-ending) interleaved with a few recycled items. A sentence with joined
+// words is split and joined instead of built and filled. Kids get no typing
 // and no fill-the-ending: pictures, letters, matching and simple tile translations.
 
 import { alignWords, equivalentSanskrit, sameSanskrit, saNormalize, sentenceTarget, tokens } from '../answer.ts';
@@ -180,6 +181,34 @@ function fillEnding(item: SentenceItem, ctx: Ctx): Exercise | null {
   return { id: '', itemId: item.id, kcs: kcsForItem(item), kind: 'fill_ending', item, token: c.token, word: c.word, options };
 }
 
+/** The joined sentence → its words. Wrong tiles: the joined forms themselves, then other forms of the words. */
+function split(item: SentenceItem, ctx: Ctx): Exercise | null {
+  if (!item.joined || !item.pairs?.length) return null;
+  const answer = tokens(item.sa);
+  const seen = new Set(answer.map(saNormalize));
+  const extra: string[] = [];
+  const traps = shuffle(tokens(item.joined), ctx.seed + item.id);
+  const forms = shuffle(item.words, ctx.seed + item.id + ':w').flatMap((w) => shuffle(w.distractors ?? [], ctx.seed + w.w).slice(0, 1));
+  for (const t of [...traps.slice(0, TILE_DISTRACTORS - 1), ...forms, ...traps]) {
+    const n = saNormalize(t);
+    if (extra.length >= TILE_DISTRACTORS || seen.has(n)) continue;
+    seen.add(n);
+    extra.push(t);
+  }
+  return { id: '', itemId: item.id, kcs: kcsForItem(item), kind: 'split', item, tiles: shuffle([...answer, ...extra], item.id + ':t') };
+}
+
+/** Two words of the sentence → how they are written together. */
+function join(item: SentenceItem, ctx: Ctx): Exercise | null {
+  const pair = shuffle((item.pairs ?? []).filter((p) => p.wrong.length >= 2), ctx.seed + item.id + ':pair')[0];
+  if (!pair) return null;
+  const options = shuffle([pair.right, ...pair.wrong], item.id + ':o');
+  return { id: '', itemId: item.id, kcs: kcsForItem(item), kind: 'join', item, pair, options };
+}
+
+/** For a sentence with joined words, practise the joining: these kinds replace the usual ones. */
+const JOINED_KIND: Partial<Record<ExerciseKind, ExerciseKind>> = { to_sanskrit: 'split', fill_ending: 'join' };
+
 /**
  * 4–5 pairs from the given items (in order: put the items to practise first). `shape` (default
  * `items`) decides the kind of pairs: word ↔ meaning when it has sentences, else letter or
@@ -237,7 +266,8 @@ function matchPairs(items: Item[], ctx: Ctx, shape: Item[] = items): Exercise | 
 /** One exercise of the requested kind, falling back to something the item supports. */
 function make(item: Item, kind: ExerciseKind, ctx: Ctx): Exercise | null {
   const typing = kind === 'type_lang' || kind === 'type_sanskrit';
-  if (ctx.kid && (typing || kind === 'fill_ending' || kind === 'to_sanskrit')) {
+  if (isSentence(item) && item.pairs?.length) kind = JOINED_KIND[kind] ?? kind;
+  if (ctx.kid && (typing || kind === 'fill_ending' || kind === 'to_sanskrit' || kind === 'split' || kind === 'join')) {
     kind = item.type === 'picture_choice' ? 'picture_pick' : 'to_lang';
   }
   switch (item.type) {
@@ -263,6 +293,10 @@ function make(item: Item, kind: ExerciseKind, ctx: Ctx): Exercise | null {
           return typeSanskrit(item, ctx);
         case 'fill_ending':
           return fillEnding(item, ctx) ?? toSanskrit(item, ctx);
+        case 'split':
+          return split(item, ctx) ?? toSanskrit(item, ctx);
+        case 'join':
+          return join(item, ctx) ?? split(item, ctx) ?? toSanskrit(item, ctx);
         default:
           return toSanskrit(item, ctx);
       }

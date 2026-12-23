@@ -7,7 +7,7 @@ import { colors, font, Icon, leading, radius, size, T } from '@/components/ui';
 import { grammar, meaning, sentenceWords } from '@/lib/explain';
 import type { Answer, ExerciseKind, ExerciseOf, LessonStrings } from '@/lib/lesson';
 import { type HelpScript, readingOf } from '@/lib/translit';
-import type { Lang, SentenceItem } from '@/lib/types';
+import type { Joined, Lang, SentenceItem } from '@/lib/types';
 
 export type ExerciseProps<K extends ExerciseKind> = {
   ex: ExerciseOf<K>;
@@ -196,7 +196,8 @@ export function TileBoard({
 
 /**
  * A Sanskrit sentence whose words can be tapped for meaning and grammar. `blank` hides one word
- * (fill the ending) and shows `fill` in its place.
+ * (fill the ending) and shows `fill` in its place. Where the course joins words, the line is shown
+ * as books print it; a tap opens the words inside.
  */
 export function SanskritLine({
   item,
@@ -209,7 +210,7 @@ export function SanskritLine({
   fillState,
   compact,
 }: {
-  item: Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'>;
+  item: Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'> & Joined;
   lang: Lang;
   romanize: HelpScript | false;
   kid: boolean;
@@ -221,8 +222,9 @@ export function SanskritLine({
   compact?: boolean;
 }) {
   const [tip, setTip] = useState<number | null>(null);
-  const words = sentenceWords(item);
-  const tipWord = tip !== null ? words[tip]?.word : undefined;
+  const joined = !!item.joined && blank === undefined;
+  const words = sentenceWords(item, joined);
+  const tipWords = tip !== null ? words[tip].words : [];
   const fontSize = compact ? size.xl : kid ? size.xxxl : size.xxl;
   const big = { fontSize, lineHeight: leading(fontSize) };
   return (
@@ -237,7 +239,7 @@ export function SanskritLine({
               </View>
             );
           }
-          if (!w.word) {
+          if (!w.words.length) {
             return (
               <T key={i} sa style={[big, { marginHorizontal: WORD_GAP / 2 }]}>
                 {w.text + w.after}
@@ -261,17 +263,22 @@ export function SanskritLine({
           );
         })}
       </View>
-      {romanize && blank === undefined && <Muted style={{ fontSize: compact ? size.sm : size.md, textAlign: kid ? 'center' : 'left' }}>{readingOf(item.sa, romanize, item.sa_iast)}</Muted>}
-      {tipWord ? (
+      {romanize && blank === undefined && <Muted style={{ fontSize: compact ? size.sm : size.md, textAlign: kid ? 'center' : 'left' }}>{joined ? readingOf(item.joined!, romanize, item.joined_iast) : readingOf(item.sa, romanize, item.sa_iast)}</Muted>}
+      {tipWords.length ? (
         <View style={s.wordTip} accessibilityLiveRegion="polite">
-          <T bold>
-            {tipWord.w}
-            {romanize ? ` (${readingOf(tipWord.w, romanize, tipWord.iast)})` : ''} · {meaning(tipWord, lang)}
-          </T>
-          {!kid && grammar(tipWord, lang) ? <Muted>{grammar(tipWord, lang)}</Muted> : null}
+          {tipWords.length > 1 ? <T bold sa style={{ color: colors.primaryDark }}>{tipWords.map((w) => w.w).join(' + ')}</T> : null}
+          {tipWords.map((w, i) => (
+            <View key={i} style={{ gap: 2 }}>
+              <T bold>
+                {w.w}
+                {romanize ? ` (${readingOf(w.w, romanize, w.iast)})` : ''} · {meaning(w, lang)}
+              </T>
+              {!kid && grammar(w, lang) ? <Muted>{grammar(w, lang)}</Muted> : null}
+            </View>
+          ))}
         </View>
       ) : compact ? null : (
-        <Muted style={{ fontSize: size.xs, textAlign: kid ? 'center' : 'left' }}>{t.tapWord}</Muted>
+        <Muted style={{ fontSize: size.xs, textAlign: kid ? 'center' : 'left' }}>{joined ? t.tapJoined : t.tapWord}</Muted>
       )}
     </View>
   );

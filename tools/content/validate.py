@@ -8,10 +8,13 @@ For every unit file under content/courses/ it checks:
   - vocabulary: every stem/root is in the base lexicon or a reviewed supplement
     (data/lexicon/supplement/*.tsv);
   - spelling: the sentence equals its words, with म् written as ं before a consonant;
+  - joined text (`joined`, the sentence as books print it): equals its words joined by the rules in
+    sandhi.py, and uses only the rules listed in `joins` of its unit or an earlier one;
   - hints: every analysed word has an English and a Hindi hint;
   - review status: approved items need reviewers (two for kids).
-The export adds IAST, lexicon glosses, and engine-generated wrong forms of each word
-(`distractors`, for "pick the right ending" exercises).
+The export adds IAST, lexicon glosses, engine-generated wrong forms of each word (`distractors`,
+for "pick the right ending" exercises), and for joined text which words are inside each written word
+(`chunks`) and the pairs that change, with wrong ways to join them (`pairs`).
 
 Usage:
     python tools/content/validate.py [--export app/src/content/pack.json]
@@ -31,6 +34,8 @@ from vidyut.lipi import Scheme, transliterate
 from vidyut.prakriya import (Dhatu, Gana, Krt, Lakara, Linga, Pada, Pratipadika, Prayoga, Purusha,
                              Sanadi, Vacana, Vibhakti, Vyakarana)
 
+import sandhi
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 COURSES = ("akshara", "adult", "kids")
 STATUSES = ("draft", "reviewed", "approved")
@@ -47,7 +52,7 @@ CASES = {1: Vibhakti.Prathama, 2: Vibhakti.Dvitiya, 3: Vibhakti.Trtiya, 4: Vibha
 NUMBERS = {1: Vacana.Eka, 2: Vacana.Dvi, 3: Vacana.Bahu}
 PERSONS = {1: Purusha.Uttama, 2: Purusha.Madhyama, 3: Purusha.Prathama}  # 1 = "I"
 LAKARAS = {"lat": Lakara.Lat, "lrt": Lakara.Lrt, "lot": Lakara.Lot, "lan": Lakara.Lan,
-           "vidhilin": Lakara.VidhiLin}
+           "vidhilin": Lakara.VidhiLin, "lit": Lakara.Lit}
 # Verb forms that never change: "to do" (tumun) and "having done" (ktvA; -ya after a prefix, 7.1.37).
 KRTS = {"tumun": Krt.tumun, "ktvA": Krt.ktvA}
 # Participles, which take gender, case and number: "gone" (kta), "has gone" (ktavatu), "going" (Satf),
@@ -67,6 +72,11 @@ NO_DISTRACTORS = {"Bavat", "dvi", "tri", "catur", "paYcan", "zaz", "saptan", "az
 # Who can speak in a story: the drawings in app/src/components/art/people.ts, and the parrot.
 SPEAKERS = ("ravi", "mira", "lata", "arjuna", "kabira", "shuka")
 PUNCT = "?!.,।॥"
+JOIN_RULES = ("m_vowel", "visarga_o", "visarga_avagraha", "visarga_gone", "sa", "visarga_r", "visarga_s",
+              "vowels_a", "vowels_same", "vowels_glide", "e_avagraha", "e_vowel", "au",
+              "stop_soft", "stop_nasal", "t_like", "n_double", "n_vowel", "n_s", "n_like")
+# Not asked as "how are these two written together?": the other spelling (वनयिति) is also allowed.
+NOT_ASKED = ("e_vowel", "au")
 
 
 def slp1(deva):
@@ -247,10 +257,48 @@ class Validator:
             if tok != exp:
                 self.error(where, f"sentence word {tok!r} should be {exp!r}")
 
+    # --- joined text ---------------------------------------------------------------------
+
+    def join_words(self, sa, words):
+        """The sentence as books print it. Returns (text, chunks, joints): see sandhi.join."""
+        pauses, after, n = set(), {}, -1
+        for raw in sa.split():
+            tok = raw.strip(PUNCT)
+            n += bool(tok)
+            tail = raw[len(raw.rstrip(PUNCT)):] if tok else raw
+            if tail:
+                pauses.add(n)
+                after[n] = after.get(n, "") + ("" if tok else " ") + tail
+        pads = []
+        for w in words:
+            form = slp1(w["w"])
+            r_stem = bool(w.get("ind") and form.endswith("H")
+                          and self.lexicon.get(form[:-1] + "r", {}).get("pos") == "ind")
+            pads.append((form, {"sa": w.get("stem") in ("tad", "etad") and form in ("saH", "ezaH"),
+                                "r": r_stem, "dual": w.get("num") == 2}))
+        chunks, joints = sandhi.join(pads, pauses)
+        text = " ".join(transliterate(t, Scheme.Slp1, Scheme.Devanagari) + after.get(idx[-1], "") for t, idx in chunks)
+        return text, chunks, joints
+
+    def check_joined(self, at, line, taught):
+        """taught: the joining rules learners know by this unit, or None for an old verse (any rule)."""
+        try:
+            text, _, joints = self.join_words(line["sa"], line["words"])
+        except sandhi.SandhiError as e:
+            return self.error(at, f"cannot join: {e}")
+        if line["joined"] != text:
+            self.error(at, f"joined is {line['joined']!r}, the rules give {text!r}")
+        for i, j in joints:
+            if taught is not None and j.rule not in taught:
+                self.error(at, f"{line['words'][i]['w']} {line['words'][i + 1]['w']}: joining rule {j.rule} not taught yet")
+
     # --- units ---------------------------------------------------------------------------
 
-    def check_unit(self, path, unit, seen_ids):
+    def check_unit(self, path, unit, seen_ids, taught=frozenset()):
         where = os.path.relpath(path, self.root)
+        for rule in unit.get("joins") or []:
+            if rule not in JOIN_RULES:
+                self.error(where, f"unknown joining rule {rule!r}")
         for key in ("unit", "course", "section", "order", "title", "items"):
             if key not in unit:
                 self.error(where, f"missing {key}")
@@ -306,22 +354,26 @@ class Validator:
                     self.check_word(at, word)
                 if item.get("sa"):
                     self.check_sentence(at, item["sa"], item["words"])
+                    if item.get("joined"):
+                        self.check_joined(at, item, taught)
 
-        self.check_story(where, unit)
+        self.check_story(where, unit, taught)
 
     def check_localized(self, at, value, what):
         for lang in ("en", "hi"):
             if not isinstance((value or {}).get(lang), str) or not value[lang]:
                 self.error(at, f"{what}{lang} missing")
 
-    def check_line(self, at, line):
+    def check_line(self, at, line, taught=None):
         """A sentence shown to read (story turn or verse): analysed like an item, with one translation."""
         self.check_localized(at, line, "")
         for word in line.get("words") or []:
             self.check_word(at, word)
         self.check_sentence(at, line.get("sa") or "", line.get("words") or [])
+        if line.get("joined"):
+            self.check_joined(at, line, taught)
 
-    def check_story(self, where, unit):
+    def check_story(self, where, unit, taught=frozenset()):
         story, verse = unit.get("story"), unit.get("verse")
         if story:
             self.check_localized(f"{where} story", story.get("title"), "title.")
@@ -331,7 +383,7 @@ class Validator:
                 at = f"{where} story line {n}"
                 if line.get("who") not in SPEAKERS:
                     self.error(at, f"who must be one of {SPEAKERS}")
-                self.check_line(at, line)
+                self.check_line(at, line, taught)
             for n, q in enumerate(story.get("questions") or [], 1):
                 at = f"{where} story question {n}"
                 self.check_localized(at, q.get("q"), "q.")
@@ -351,11 +403,13 @@ class Validator:
             self.check_line(at, verse)
 
     def run(self):
-        units, seen = [], set()
+        units, seen, taught = [], set(), {}
         for path in sorted(glob.glob(os.path.join(self.root, "content/courses/*/*.yaml"))):
             with open(path, encoding="utf-8") as f:
                 unit = yaml.safe_load(f)
-            self.check_unit(path, unit, seen)
+            rules = taught.setdefault(unit.get("course"), set())  # files sort in teaching order
+            rules.update(unit.get("joins") or [])
+            self.check_unit(path, unit, seen, frozenset(rules))
             units.append(unit)
         return units
 
@@ -398,6 +452,19 @@ class Validator:
         forms.discard(slp1(word["w"]))
         return sorted(transliterate(f, Scheme.Slp1, Scheme.Devanagari) for f in forms)
 
+    def export_joined(self, line):
+        """Which words are inside each written word, and the pairs that change (with wrong answers)."""
+        _, chunks, joints = self.join_words(line["sa"], line["words"])
+        line["joined_iast"] = transliterate(line["joined"], Scheme.Devanagari, Scheme.Iast)
+        line["chunks"] = [idx for _, idx in chunks]
+        deva = lambda s: transliterate(s, Scheme.Slp1, Scheme.Devanagari)
+        line["pairs"] = []
+        for i, j in joints:
+            a, b = slp1(line["words"][i]["w"]), slp1(line["words"][i + 1]["w"])
+            wrong = [] if j.rule in NOT_ASKED else sandhi.wrong_joints(a, b, j)
+            line["pairs"].append({"at": i, "rule": j.rule, "right": deva(j.first + ("" if j.glue else " ") + j.second),
+                                  "wrong": [deva(w) for w in wrong]})
+
     def export(self, units, out):
         """Write the app content pack: units plus IAST, lexicon glosses and distractor forms."""
         for unit in units:
@@ -405,6 +472,8 @@ class Validator:
             for item in unit["items"] + lines:
                 if item.get("sa"):
                     item["sa_iast"] = transliterate(item["sa"], Scheme.Devanagari, Scheme.Iast)
+                if item.get("joined"):
+                    self.export_joined(item)
                 for word in item.get("words") or []:
                     word["iast"] = transliterate(word["w"], Scheme.Devanagari, Scheme.Iast)
                     key = word.get("stem") or slp1(word["w"])
