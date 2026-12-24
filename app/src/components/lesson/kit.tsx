@@ -225,7 +225,9 @@ export function SanskritLine({
   const joined = !!item.joined && blank === undefined;
   const words = sentenceWords(item, joined);
   const tipWords = tip !== null ? words[tip].words : [];
-  const fontSize = compact ? size.xl : kid ? size.xxxl : size.xxl;
+  // A very long joined word brings the line down a step, so it fits a small phone with enlarged text.
+  const long = words.some((w) => w.text.length > 15);
+  const fontSize = compact ? (long ? size.lg : size.xl) : long ? size.xl : kid ? size.xxxl : size.xxl;
   const big = { fontSize, lineHeight: leading(fontSize) };
   return (
     <View style={{ gap: 8 }}>

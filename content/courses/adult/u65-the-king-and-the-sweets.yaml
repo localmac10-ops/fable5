@@ -1,0 +1,504 @@
+unit: adult-u65
+course: adult
+section: 7
+order: 5
+title: {en: "The king who missed a sandhi", hi: "राजा और एक संधि की भूल"}
+goal:
+  en: "Say “although … still” with यद्यपि … तथापि, and “may it not be” with मा भूत्."
+  hi: "यद्यपि … तथापि बोलें, और मा भूत् से कहें “ऐसा न हो”।"
+tip:
+  en: "यद्यपि … तथापि is 'although … still'. मा भूत् is 'may it not be'. भूत् belongs to an old past tense that you will mostly meet after मा, so learn the two words as one phrase. The story is told of a king in the Kathāsaritsāgara, 'the ocean of rivers of story'. Watch the join: मा 'do not' + उदकैः 'with water' becomes मोदकैः, which can also mean 'with sweets'."
+  hi: "यद्यपि … तथापि यानी 'हालाँकि … फिर भी'। मा भूत् यानी 'ऐसा न हो'। भूत् एक पुराने भूतकाल का रूप है जो प्रायः मा के बाद मिलता है, इसलिए दोनों शब्द एक साथ याद करें। यह कथा कथासरित्सागर में एक राजा के बारे में है। संधि देखिए: मा 'मत' + उदकैः 'जल से' मिलकर मोदकैः बनता है, और उसका अर्थ 'लड्डुओं से' भी है।"
+items:
+  - id: adult-u65-001
+    type: translate
+    sa: "व्याकरणम्"
+    en: ["the grammar", "grammar"]
+    hi: ["व्याकरण"]
+    word_order: free
+    words:
+      - {w: व्याकरणम्, stem: vyAkaraRa, g: n, case: 1, num: 1, hint: {en: "grammar", hi: "व्याकरण"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-002
+    type: translate
+    sa: "उदकं शीतलम् अस्ति।"
+    joined: "उदकं शीतलमस्ति।"
+    en: ["The water is cool.", "The water is cold."]
+    hi: ["जल ठंडा है।", "जल ठण्डा है।", "जल शीतल है।", "पानी ठंडा है।", "पानी ठण्डा है।", "पानी शीतल है।"]
+    word_order: free
+    words:
+      - {w: उदकम्, stem: udaka, g: n, case: 1, num: 1, hint: {en: "water", hi: "जल"}}
+      - {w: शीतलम्, stem: SItala, g: n, case: 1, num: 1, hint: {en: "cold, cool", hi: "ठंडा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-003
+    type: translate
+    sa: "पाणिनेः सूत्राणि लघूनि सन्ति।"
+    joined: "पाणिनेः सूत्राणि लघूनि सन्ति।"
+    en: ["Panini's rules are short.", "Panini's sutras are short.", "Panini's sūtras are short.", "Paninis rules are short.", "Paninis sutras are short.", "Paninis sūtras are short.", "Pāṇini's rules are short.", "Pāṇini's sutras are short.", "Pāṇini's sūtras are short."]
+    hi: ["पाणिनि के सूत्र छोटे हैं।", "पाणिनि के सूत्र लघु हैं।"]
+    word_order: free
+    words:
+      - {w: पाणिनेः, stem: pARini, g: m, case: 6, num: 1, hint: {en: "of Pāṇini", hi: "पाणिनि का"}}
+      - {w: सूत्राणि, stem: sUtra, g: n, case: 1, num: 3, hint: {en: "short rules, sūtras", hi: "सूत्र (अनेक)"}}
+      - {w: लघूनि, stem: laGu, g: n, case: 1, num: 3, hint: {en: "short, light", hi: "छोटे, हल्के"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-004
+    type: translate
+    sa: "अहं व्याकरणं पठामि।"
+    joined: "अहं व्याकरणं पठामि।"
+    en: ["I study grammar.", "I am studying grammar.", "I read grammar.", "I am reading grammar."]
+    hi: ["मैं व्याकरण पढ़ता हूँ।", "मैं व्याकरण पढ़ती हूँ।", "मैं व्याकरण पढ़ रहा हूँ।", "मैं व्याकरण पढ़ रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: व्याकरणम्, stem: vyAkaraRa, g: n, case: 2, num: 1, hint: {en: "grammar (object)", hi: "व्याकरण को"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) study, read", hi: "पढ़ता/पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-005
+    type: translate
+    sa: "यद्यपि वृष्टिः अस्ति, तथापि वयं क्रीडामः।"
+    joined: "यद्यपि वृष्टिरस्ति, तथापि वयं क्रीडामः।"
+    en: ["Although it is raining, still we play.", "Although it is raining, still we are playing.", "Although it is raining, we still play.", "Although it is raining, we still are playing.", "Although it is raining, we play.", "Although it is raining, we are playing.", "Although it is raining still we play.", "Although it is raining still we are playing.", "Although it is raining we still play.", "Although it is raining we still are playing.", "Although it is raining we play.", "Although it is raining we are playing.", "Although there is rain, still we play.", "Although there is rain, still we are playing.", "Although there is rain, we still play.", "Although there is rain, we still are playing.", "Although there is rain, we play.", "Although there is rain, we are playing.", "Although there is rain still we play.", "Although there is rain still we are playing.", "Although there is rain we still play.", "Although there is rain we still are playing.", "Although there is rain we play.", "Although there is rain we are playing."]
+    hi: ["यद्यपि बारिश हो रही है, फिर भी हम खेलते हैं।", "यद्यपि बारिश हो रही है, फिर भी हम खेल रहे हैं।", "यद्यपि बारिश हो रही है फिर भी हम खेलते हैं।", "यद्यपि बारिश हो रही है फिर भी हम खेल रहे हैं।", "यद्यपि वर्षा हो रही है, फिर भी हम खेलते हैं।", "यद्यपि वर्षा हो रही है, फिर भी हम खेल रहे हैं।", "यद्यपि वर्षा हो रही है फिर भी हम खेलते हैं।", "यद्यपि वर्षा हो रही है फिर भी हम खेल रहे हैं।", "हालाँकि बारिश हो रही है, फिर भी हम खेलते हैं।", "हालाँकि बारिश हो रही है, फिर भी हम खेल रहे हैं।", "हालाँकि बारिश हो रही है फिर भी हम खेलते हैं।", "हालाँकि बारिश हो रही है फिर भी हम खेल रहे हैं।", "हालाँकि वर्षा हो रही है, फिर भी हम खेलते हैं।", "हालाँकि वर्षा हो रही है, फिर भी हम खेल रहे हैं।", "हालाँकि वर्षा हो रही है फिर भी हम खेलते हैं।", "हालाँकि वर्षा हो रही है फिर भी हम खेल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: यद्यपि, ind: true, hint: {en: "although", hi: "यद्यपि, हालाँकि"}}
+      - {w: वृष्टिः, stem: vfzwi, g: f, case: 1, num: 1, hint: {en: "rain", hi: "वर्षा, बारिश"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: तथापि, ind: true, hint: {en: "still, even so", hi: "तथापि, फिर भी"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: क्रीडामः, dhatu: "01.0405", lakara: lat, person: 1, num: 3, hint: {en: "(we) play", hi: "खेलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-006
+    type: translate
+    sa: "यद्यपि सः श्रान्तः, तथापि पठति।"
+    joined: "यद्यपि स श्रान्तः, तथापि पठति।"
+    en: ["Although he is tired, he still studies.", "Although he is tired, he still reads.", "Although he is tired, he still is studying.", "Although he is tired, he still is reading.", "Although he is tired, still he studies.", "Although he is tired, still he reads.", "Although he is tired, still he is studying.", "Although he is tired, still he is reading.", "Although he is tired, he studies.", "Although he is tired, he reads.", "Although he is tired, he is studying.", "Although he is tired, he is reading.", "Although he is tired he still studies.", "Although he is tired he still reads.", "Although he is tired he still is studying.", "Although he is tired he still is reading.", "Although he is tired still he studies.", "Although he is tired still he reads.", "Although he is tired still he is studying.", "Although he is tired still he is reading.", "Although he is tired he studies.", "Although he is tired he reads.", "Although he is tired he is studying.", "Although he is tired he is reading."]
+    hi: ["यद्यपि वह थका है, फिर भी पढ़ता है।", "यद्यपि वह थका है, फिर भी पढ़ रहा है।", "यद्यपि वह थका है फिर भी पढ़ता है।", "यद्यपि वह थका है फिर भी पढ़ रहा है।", "यद्यपि वह थका हुआ है, फिर भी पढ़ता है।", "यद्यपि वह थका हुआ है, फिर भी पढ़ रहा है।", "यद्यपि वह थका हुआ है फिर भी पढ़ता है।", "यद्यपि वह थका हुआ है फिर भी पढ़ रहा है।", "हालाँकि वह थका है, फिर भी पढ़ता है।", "हालाँकि वह थका है, फिर भी पढ़ रहा है।", "हालाँकि वह थका है फिर भी पढ़ता है।", "हालाँकि वह थका है फिर भी पढ़ रहा है।", "हालाँकि वह थका हुआ है, फिर भी पढ़ता है।", "हालाँकि वह थका हुआ है, फिर भी पढ़ रहा है।", "हालाँकि वह थका हुआ है फिर भी पढ़ता है।", "हालाँकि वह थका हुआ है फिर भी पढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: यद्यपि, ind: true, hint: {en: "although", hi: "यद्यपि, हालाँकि"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: श्रान्तः, stem: SrAnta, g: m, case: 1, num: 1, hint: {en: "tired", hi: "थका हुआ"}}
+      - {w: तथापि, ind: true, hint: {en: "still, even so", hi: "तथापि, फिर भी"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-007
+    type: translate
+    sa: "यद्यपि पुस्तकं पुरातनम्, तथापि सुन्दरम्।"
+    joined: "यद्यपि पुस्तकं पुरातनम्, तथापि सुन्दरम्।"
+    en: ["Although the book is old, it is still beautiful.", "Although the book is old, it is beautiful.", "Although the book is old it is still beautiful.", "Although the book is old it is beautiful."]
+    hi: ["यद्यपि पुस्तक पुरानी है, फिर भी सुंदर है।", "यद्यपि पुस्तक पुरानी है, फिर भी सुन्दर है।", "यद्यपि पुस्तक पुरानी है फिर भी सुंदर है।", "यद्यपि पुस्तक पुरानी है फिर भी सुन्दर है।", "यद्यपि किताब पुरानी है, फिर भी सुंदर है।", "यद्यपि किताब पुरानी है, फिर भी सुन्दर है।", "यद्यपि किताब पुरानी है फिर भी सुंदर है।", "यद्यपि किताब पुरानी है फिर भी सुन्दर है।", "हालाँकि पुस्तक पुरानी है, फिर भी सुंदर है।", "हालाँकि पुस्तक पुरानी है, फिर भी सुन्दर है।", "हालाँकि पुस्तक पुरानी है फिर भी सुंदर है।", "हालाँकि पुस्तक पुरानी है फिर भी सुन्दर है।", "हालाँकि किताब पुरानी है, फिर भी सुंदर है।", "हालाँकि किताब पुरानी है, फिर भी सुन्दर है।", "हालाँकि किताब पुरानी है फिर भी सुंदर है।", "हालाँकि किताब पुरानी है फिर भी सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: यद्यपि, ind: true, hint: {en: "although", hi: "यद्यपि, हालाँकि"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: पुरातनम्, stem: purAtana, g: n, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुराना"}}
+      - {w: तथापि, ind: true, hint: {en: "still, even so", hi: "तथापि, फिर भी"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-008
+    type: translate
+    sa: "कलहः मा भूत्।"
+    joined: "कलहो मा भूत्।"
+    en: ["May there be no quarrel.", "Let there be no quarrel.", "May there not be a quarrel.", "Let there not be a quarrel."]
+    hi: ["झगड़ा न हो।", "कलह न हो।"]
+    word_order: free
+    words:
+      - {w: कलहः, stem: kalaha, g: m, case: 1, num: 1, hint: {en: "quarrel", hi: "झगड़ा, कलह"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: भूत्, exception: bhut, hint: {en: "may (it) be (after मा: may it not be)", hi: "हो (मा के बाद: न हो)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-009
+    type: translate
+    sa: "भयं मा भूत्।"
+    joined: "भयं मा भूत्।"
+    en: ["May there be no fear.", "Let there be no fear.", "Have no fear."]
+    hi: ["भय न हो।", "डर न हो।", "डरो मत।"]
+    word_order: free
+    words:
+      - {w: भयम्, stem: Baya, g: n, case: 1, num: 1, hint: {en: "fear", hi: "डर, भय"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: भूत्, exception: bhut, hint: {en: "may (it) be (after मा: may it not be)", hi: "हो (मा के बाद: न हो)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-010
+    type: translate
+    sa: "एषः शब्दः अशुद्धः अस्ति।"
+    joined: "एष शब्दोऽशुद्धोऽस्ति।"
+    en: ["This word is wrong.", "This word is incorrect.", "This word is not correct."]
+    hi: ["यह शब्द अशुद्ध है।", "यह शब्द ग़लत है।", "यह शब्द गलत है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+      - {w: अशुद्धः, stem: aSudDa, g: m, case: 1, num: 1, hint: {en: "wrong, not pure", hi: "अशुद्ध, ग़लत"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-011
+    type: translate
+    sa: "तव श्लोकः शुद्धः अस्ति।"
+    joined: "तव श्लोकः शुद्धोऽस्ति।"
+    en: ["Your verse is right.", "Your verse is correct.", "Your verse is pure."]
+    hi: ["तुम्हारा श्लोक शुद्ध है।", "तुम्हारा श्लोक सही है।", "आपका श्लोक शुद्ध है।", "आपका श्लोक सही है।"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: श्लोकः, stem: Sloka, g: m, case: 1, num: 1, hint: {en: "verse of thirty-two syllables", hi: "श्लोक"}}
+      - {w: शुद्धः, stem: SudDa, g: m, case: 1, num: 1, hint: {en: "right, pure", hi: "शुद्ध, सही"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-012
+    type: translate
+    sa: "मृदङ्गं ताडय।"
+    joined: "मृदङ्गं ताडय।"
+    en: ["Strike the drum.", "Strike the mridangam.", "Beat the drum.", "Beat the mridangam.", "Hit the drum.", "Hit the mridangam."]
+    hi: ["मृदंग बजाओ।", "मृदंग पीटो।", "मृदंग को बजाओ।", "मृदंग को पीटो।"]
+    word_order: free
+    words:
+      - {w: मृदङ्गम्, stem: mfdaNga, g: m, case: 2, num: 1, hint: {en: "mridangam (object)", hi: "मृदंग (कर्म)"}}
+      - {w: ताडय, dhatu: "10.0064", lakara: lot, person: 2, num: 1, hint: {en: "strike! hit!", hi: "मारो! पीटो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-013
+    type: translate
+    sa: "घटः मोदकैः पूर्णः अस्ति।"
+    joined: "घटो मोदकैः पूर्णोऽस्ति।"
+    en: ["The pot is full of modakas.", "The pot is full of sweets.", "The pot is full of sweet balls.", "The pot is filled with modakas.", "The pot is filled with sweets."]
+    hi: ["घड़ा मोदकों से भरा है।", "घड़ा मोदकों से भरा हुआ है।", "घड़ा मोदकों से पूर्ण है।", "घड़ा लड्डुओं से भरा है।", "घड़ा लड्डुओं से भरा हुआ है।", "घड़ा लड्डुओं से पूर्ण है।", "घट मोदकों से भरा है।", "घट मोदकों से भरा हुआ है।", "घट मोदकों से पूर्ण है।", "घट लड्डुओं से भरा है।", "घट लड्डुओं से भरा हुआ है।", "घट लड्डुओं से पूर्ण है।"]
+    word_order: free
+    words:
+      - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot", hi: "घड़ा"}}
+      - {w: मोदकैः, stem: modaka, g: m, case: 3, num: 3, hint: {en: "with sweet balls", hi: "मोदकों से"}}
+      - {w: पूर्णः, stem: pUrRa, g: m, case: 1, num: 1, hint: {en: "full", hi: "भरा हुआ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-014
+    type: translate
+    sa: "घटः उदकैः पूर्णः अस्ति।"
+    joined: "घट उदकैः पूर्णोऽस्ति।"
+    en: ["The pot is full of water.", "The pot is filled with water."]
+    hi: ["घड़ा जल से भरा है।", "घड़ा जल से भरा हुआ है।", "घड़ा जल से पूर्ण है।", "घड़ा पानी से भरा है।", "घड़ा पानी से भरा हुआ है।", "घड़ा पानी से पूर्ण है।", "घट जल से भरा है।", "घट जल से भरा हुआ है।", "घट जल से पूर्ण है।", "घट पानी से भरा है।", "घट पानी से भरा हुआ है।", "घट पानी से पूर्ण है।"]
+    word_order: free
+    words:
+      - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot", hi: "घड़ा"}}
+      - {w: उदकैः, stem: udaka, g: n, case: 3, num: 3, hint: {en: "with water", hi: "जल से"}}
+      - {w: पूर्णः, stem: pUrRa, g: m, case: 1, num: 1, hint: {en: "full", hi: "भरा हुआ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-015
+    type: translate
+    sa: "सेवकः मोदकान् आनयत्।"
+    joined: "सेवको मोदकानानयत्।"
+    en: ["The servant brought the modakas.", "The servant brought the sweets.", "The servant brought the sweet balls.", "The servant brought modakas.", "The servant brought sweets.", "The servant brought sweet balls."]
+    hi: ["सेवक मोदक लाया।", "सेवक मोदक ले आया।", "सेवक लड्डू लाया।", "सेवक लड्डू ले आया।", "नौकर मोदक लाया।", "नौकर मोदक ले आया।", "नौकर लड्डू लाया।", "नौकर लड्डू ले आया।"]
+    word_order: free
+    words:
+      - {w: सेवकः, stem: sevaka, g: m, case: 1, num: 1, hint: {en: "servant", hi: "सेवक"}}
+      - {w: मोदकान्, stem: modaka, g: m, case: 2, num: 3, hint: {en: "laddus (object)", hi: "लड्डू (बहुत, कर्म)"}}
+      - {w: आनयत्, pre: [AN], dhatu: "01.1049", lakara: lan, person: 3, num: 1, hint: {en: "brought", hi: "लाया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-016
+    type: translate
+    sa: "सन्धिः कठिनः न अस्ति।"
+    joined: "सन्धिः कठिनो नास्ति।"
+    en: ["Sandhi is not hard.", "Sandhi is not difficult.", "Sandhi isn't hard.", "Sandhi isn't difficult.", "The sandhi is not hard.", "The sandhi is not difficult.", "The sandhi isn't hard.", "The sandhi isn't difficult."]
+    hi: ["संधि कठिन नहीं है।", "संधि मुश्किल नहीं है।", "सन्धि कठिन नहीं है।", "सन्धि मुश्किल नहीं है।"]
+    word_order: free
+    words:
+      - {w: सन्धिः, stem: sanDi, g: m, case: 1, num: 1, hint: {en: "sandhi, the joining of sounds", hi: "संधि"}}
+      - {w: कठिनः, stem: kaWina, g: m, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-017
+    type: translate
+    sa: "गुरुः सन्धिं पाठयति।"
+    joined: "गुरुः सन्धिं पाठयति।"
+    en: ["The teacher teaches sandhi.", "The teacher teaches the sandhi.", "The teacher is teaching sandhi.", "The teacher is teaching the sandhi.", "The guru teaches sandhi.", "The guru teaches the sandhi.", "The guru is teaching sandhi.", "The guru is teaching the sandhi."]
+    hi: ["गुरु संधि पढ़ाते हैं।", "गुरु संधि पढ़ाता है।", "गुरु संधि पढ़ा रहे हैं।", "गुरु सन्धि पढ़ाते हैं।", "गुरु सन्धि पढ़ाता है।", "गुरु सन्धि पढ़ा रहे हैं।", "गुरुजी संधि पढ़ाते हैं।", "गुरुजी संधि पढ़ाता है।", "गुरुजी संधि पढ़ा रहे हैं।", "गुरुजी सन्धि पढ़ाते हैं।", "गुरुजी सन्धि पढ़ाता है।", "गुरुजी सन्धि पढ़ा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "teacher, guru", hi: "गुरु"}}
+      - {w: सन्धिम्, stem: sanDi, g: m, case: 2, num: 1, hint: {en: "sandhi (object)", hi: "संधि को"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-018
+    type: translate
+    sa: "राजा लज्जितः अभवत्।"
+    joined: "राजा लज्जितोऽभवत्।"
+    en: ["The king was ashamed.", "The king was embarrassed.", "The king became ashamed.", "The king became embarrassed.", "The king felt ashamed.", "The king felt embarrassed."]
+    hi: ["राजा लज्जित हुआ।", "राजा शर्मिंदा हुआ।", "राजा लज्जित हो गया।", "राजा शर्मिंदा हो गया।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: लज्जितः, stem: lajjita, g: m, case: 1, num: 1, hint: {en: "ashamed, embarrassed", hi: "लज्जित, शर्मिंदा"}}
+      - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-019
+    type: translate
+    sa: "राजा राज्ञ्या सह उद्याने अक्रीडत्।"
+    joined: "राजा राज्ञ्या सहोद्यानेऽक्रीडत्।"
+    en: ["The king played with the queen in the garden.", "The king played in the garden with the queen."]
+    hi: ["राजा रानी के साथ बगीचे में खेला।", "राजा रानी के साथ बगीचे में खेल रहा था।", "राजा रानी के साथ उद्यान में खेला।", "राजा रानी के साथ उद्यान में खेल रहा था।", "राजा रानी के साथ बाग में खेला।", "राजा रानी के साथ बाग में खेल रहा था।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: राज्ञ्या, stem: rAjYI, g: f, case: 3, num: 1, hint: {en: "with the queen, by the queen", hi: "रानी के साथ"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: अक्रीडत्, dhatu: "01.0405", lakara: lan, person: 3, num: 1, hint: {en: "played", hi: "खेला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-020
+    type: translate
+    sa: "यद्यपि मार्गः दीर्घः, तथापि वयं गच्छामः।"
+    joined: "यद्यपि मार्गो दीर्घः, तथापि वयं गच्छामः।"
+    en: ["Although the road is long, still we go.", "Although the road is long, we still go.", "Although the road is long, we are still going.", "Although the road is long still we go.", "Although the road is long we still go.", "Although the road is long we are still going.", "Although the path is long, still we go.", "Although the path is long, we still go.", "Although the path is long, we are still going.", "Although the path is long still we go.", "Although the path is long we still go.", "Although the path is long we are still going.", "Although the way is long, still we go.", "Although the way is long, we still go.", "Although the way is long, we are still going.", "Although the way is long still we go.", "Although the way is long we still go.", "Although the way is long we are still going."]
+    hi: ["यद्यपि रास्ता लंबा है, फिर भी हम जाते हैं।", "यद्यपि रास्ता लंबा है, फिर भी हम जा रहे हैं।", "यद्यपि रास्ता लंबा है फिर भी हम जाते हैं।", "यद्यपि रास्ता लंबा है फिर भी हम जा रहे हैं।", "यद्यपि मार्ग लंबा है, फिर भी हम जाते हैं।", "यद्यपि मार्ग लंबा है, फिर भी हम जा रहे हैं।", "यद्यपि मार्ग लंबा है फिर भी हम जाते हैं।", "यद्यपि मार्ग लंबा है फिर भी हम जा रहे हैं।", "हालाँकि रास्ता लंबा है, फिर भी हम जाते हैं।", "हालाँकि रास्ता लंबा है, फिर भी हम जा रहे हैं।", "हालाँकि रास्ता लंबा है फिर भी हम जाते हैं।", "हालाँकि रास्ता लंबा है फिर भी हम जा रहे हैं।", "हालाँकि मार्ग लंबा है, फिर भी हम जाते हैं।", "हालाँकि मार्ग लंबा है, फिर भी हम जा रहे हैं।", "हालाँकि मार्ग लंबा है फिर भी हम जाते हैं।", "हालाँकि मार्ग लंबा है फिर भी हम जा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: यद्यपि, ind: true, hint: {en: "although", hi: "यद्यपि, हालाँकि"}}
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+      - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+      - {w: तथापि, ind: true, hint: {en: "still, even so", hi: "तथापि, फिर भी"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: गच्छामः, dhatu: "01.1137", lakara: lat, person: 1, num: 3, hint: {en: "(we) go", hi: "जाते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-021
+    type: translate
+    sa: "राजा व्याकरणं न जानाति।"
+    joined: "राजा व्याकरणं न जानाति।"
+    en: ["The king does not know grammar.", "The king doesn't know grammar."]
+    hi: ["राजा व्याकरण नहीं जानता।", "राजा व्याकरण नहीं जानता है।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: व्याकरणम्, stem: vyAkaraRa, g: n, case: 2, num: 1, hint: {en: "grammar (object)", hi: "व्याकरण को"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: जानाति, dhatu: "09.0043", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u65-022
+    type: translate
+    sa: "मा मां ताडय।"
+    joined: "मा मां ताडय।"
+    en: ["Do not hit me.", "Do not strike me.", "Do not beat me.", "Don't hit me.", "Don't strike me.", "Don't beat me."]
+    hi: ["मुझे मत मारो।", "मुझे मत पीटो।"]
+    word_order: free
+    words:
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+      - {w: ताडय, dhatu: "10.0064", lakara: lot, person: 2, num: 1, hint: {en: "strike! hit!", hi: "मारो! पीटो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Not with water!", hi: "पानी से नहीं!"}
+  lines:
+    - who: mira
+      sa: "एकदा राजा राज्ञ्या सह सरोवरे अक्रीडत्।"
+      joined: "एकदा राजा राज्ञ्या सह सरोवरेऽक्रीडत्।"
+      en: "Once a king was playing with the queen in a lake."
+      hi: "एक बार राजा रानी के साथ सरोवर में खेल रहा था।"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: राज्ञ्या, stem: rAjYI, g: f, case: 3, num: 1, hint: {en: "with the queen, by the queen", hi: "रानी के साथ"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: सरोवरे, stem: sarovara, g: n, case: 7, num: 1, hint: {en: "in the lake", hi: "सरोवर में"}}
+        - {w: अक्रीडत्, dhatu: "01.0405", lakara: lan, person: 3, num: 1, hint: {en: "played", hi: "खेला"}}
+    - who: kabira
+      sa: "राज्ञी अवदत्, मा उदकैः मां ताडय! इति।"
+      joined: "राज्ञ्यवदत्, मोदकैर्मां ताडय! इति।"
+      en: "The queen said, “Do not splash me with water!”"
+      hi: "रानी ने कहा, “मुझे जल से मत मारो!”"
+      words:
+        - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: उदकैः, stem: udaka, g: n, case: 3, num: 3, hint: {en: "with water", hi: "जल से"}}
+        - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+        - {w: ताडय, dhatu: "10.0064", lakara: lot, person: 2, num: 1, hint: {en: "strike! hit!", hi: "मारो! पीटो!"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: mira
+      sa: "राजा केवलम् अशृणोत्, मोदकैः मां ताडय! सः मोदकान् आनयत्।"
+      joined: "राजा केवलमशृणोत्, मोदकैर्मां ताडय! स मोदकानानयत्।"
+      en: "All the king heard was, “Hit me with sweets!” He brought sweets."
+      hi: "राजा ने बस यह सुना, “मुझे मोदकों से मारो!” वह मोदक ले आया।"
+      words:
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+        - {w: अशृणोत्, dhatu: "01.1092", lakara: lan, person: 3, num: 1, hint: {en: "heard, listened to", hi: "सुना"}}
+        - {w: मोदकैः, stem: modaka, g: m, case: 3, num: 3, hint: {en: "with sweet balls", hi: "मोदकों से"}}
+        - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+        - {w: ताडय, dhatu: "10.0064", lakara: lot, person: 2, num: 1, hint: {en: "strike! hit!", hi: "मारो! पीटो!"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: मोदकान्, stem: modaka, g: m, case: 2, num: 3, hint: {en: "laddus (object)", hi: "लड्डू (बहुत, कर्म)"}}
+        - {w: आनयत्, pre: [AN], dhatu: "01.1049", lakara: lan, person: 3, num: 1, hint: {en: "brought", hi: "लाया"}}
+    - who: kabira
+      sa: "राज्ञी अहसत्। राजन्, त्वं सन्धिं न जानासि!"
+      joined: "राज्ञ्यहसत्। राजन्, त्वं सन्धिं न जानासि!"
+      en: "The queen laughed. “O king, you do not know sandhi!”"
+      hi: "रानी हँस पड़ी। “राजन्, तुम संधि नहीं जानते!”"
+      words:
+        - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी"}}
+        - {w: अहसत्, dhatu: "01.0822", lakara: lan, person: 3, num: 1, hint: {en: "laughed", hi: "हँसा, हँसी"}}
+        - {w: राजन्, stem: rAjan, g: m, case: 8, num: 1, hint: {en: "O king!", hi: "हे राजा!"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: सन्धिम्, stem: sanDi, g: m, case: 2, num: 1, hint: {en: "sandhi (object)", hi: "संधि को"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: जानासि, dhatu: "09.0043", lakara: lat, person: 2, num: 1, hint: {en: "(you) know", hi: "जानते/जानती हो"}}
+    - who: mira
+      sa: "राजा लज्जितः अभवत्। सः गुरुम् अवदत्, अहं व्याकरणं पठितुम् इच्छामि।"
+      joined: "राजा लज्जितोऽभवत्। स गुरुमवदत्, अहं व्याकरणं पठितुमिच्छामि।"
+      en: "The king was ashamed. He said to a teacher, “I want to study grammar.”"
+      hi: "राजा लज्जित हुआ। उसने गुरु से कहा, “मैं व्याकरण पढ़ना चाहता हूँ।”"
+      words:
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: लज्जितः, stem: lajjita, g: m, case: 1, num: 1, hint: {en: "ashamed, embarrassed", hi: "लज्जित, शर्मिंदा"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: गुरुम्, stem: guru, g: m, case: 2, num: 1, hint: {en: "teacher, guru (object)", hi: "गुरु (कर्म)"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: व्याकरणम्, stem: vyAkaraRa, g: n, case: 2, num: 1, hint: {en: "grammar (object)", hi: "व्याकरण को"}}
+        - {w: पठितुम्, dhatu: "01.0381", krt: tumun, hint: {en: "to read, to study", hi: "पढ़ना (चाहना, सकना)"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    - who: kabira
+      sa: "यद्यपि व्याकरणं कठिनम्, तथापि सः पठितवान्।"
+      joined: "यद्यपि व्याकरणं कठिनम्, तथापि स पठितवान्।"
+      en: "Although grammar is hard, still he studied it."
+      hi: "यद्यपि व्याकरण कठिन है, फिर भी उसने पढ़ा।"
+      words:
+        - {w: यद्यपि, ind: true, hint: {en: "although", hi: "यद्यपि, हालाँकि"}}
+        - {w: व्याकरणम्, stem: vyAkaraRa, g: n, case: 1, num: 1, hint: {en: "grammar", hi: "व्याकरण"}}
+        - {w: कठिनम्, stem: kaWina, g: n, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+        - {w: तथापि, ind: true, hint: {en: "still, even so", hi: "तथापि, फिर भी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: पठितवान्, dhatu: "01.0381", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has read (he)", hi: "पढ़ा"}}
+    - who: shuka
+      sa: "मोदकैः मां ताडय! अहं न लज्जितः!"
+      joined: "मोदकैर्मां ताडय! अहं न लज्जितः!"
+      en: "Hit me with sweets! I am not ashamed!"
+      hi: "मुझे मोदकों से मारो! मुझे लज्जा नहीं!"
+      words:
+        - {w: मोदकैः, stem: modaka, g: m, case: 3, num: 3, hint: {en: "with sweet balls", hi: "मोदकों से"}}
+        - {w: माम्, stem: asmad, g: m, case: 2, num: 1, hint: {en: "me (object)", hi: "मुझे (कर्म)"}}
+        - {w: ताडय, dhatu: "10.0064", lakara: lot, person: 2, num: 1, hint: {en: "strike! hit!", hi: "मारो! पीटो!"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: लज्जितः, stem: lajjita, g: m, case: 1, num: 1, hint: {en: "ashamed, embarrassed", hi: "लज्जित, शर्मिंदा"}}
+    - who: mira
+      sa: "शुक, तव सन्धिः शुद्धः, उदरं च रिक्तम्!"
+      joined: "शुक, तव सन्धिः शुद्धः, उदरं च रिक्तम्!"
+      en: "Shuka, your sandhi is right, and your belly is empty!"
+      hi: "शुक, तुम्हारी संधि शुद्ध है, और पेट ख़ाली है!"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (a name)", hi: "हे शुक! (नाम)"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: सन्धिः, stem: sanDi, g: m, case: 1, num: 1, hint: {en: "sandhi, the joining of sounds", hi: "संधि"}}
+        - {w: शुद्धः, stem: SudDa, g: m, case: 1, num: 1, hint: {en: "right, pure", hi: "शुद्ध, सही"}}
+        - {w: उदरम्, stem: udara, g: n, case: 1, num: 1, hint: {en: "belly, stomach", hi: "पेट"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: रिक्तम्, stem: rikta, g: n, case: 1, num: 1, hint: {en: "empty", hi: "खाली"}}
+  questions:
+    - q: {en: "What did the queen really say?", hi: "रानी ने सचमुच क्या कहा था?"}
+      options: [{en: "Bring me sweets", hi: "मुझे मोदक ला दो"}, {en: "Do not splash me with water", hi: "मुझे जल से मत मारो"}, {en: "Let us go home", hi: "घर चलें"}]
+      answer: 1
+    - q: {en: "Which two words were joined?", hi: "कौन-से दो शब्द जुड़े थे?"}
+      options: [{en: "मा + उदकैः", hi: "मा + उदकैः"}, {en: "मोद + कैः", hi: "मोद + कैः"}, {en: "माम् + उदकैः", hi: "माम् + उदकैः"}]
+      answer: 0
+    - q: {en: "What did the king do then?", hi: "फिर राजा ने क्या किया?"}
+      options: [{en: "He got angry", hi: "वह क्रुद्ध हुआ"}, {en: "He ate the sweets", hi: "उसने मोदक खाए"}, {en: "He studied grammar", hi: "उसने व्याकरण पढ़ा"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "यद्यपि बहु न अधीषे तथापि पठ पुत्र व्याकरणम्। स्वजनः श्वजनः मा भूत् सकलं शकलं सकृत् शकृत्॥"
+  joined: "यद्यपि बहु नाधीषे तथापि पठ पुत्र व्याकरणम्। स्वजनः श्वजनो मा भूत् सकलं शकलं सकृच्छकृत्॥"
+  source:
+    en: "An old verse for young students (author unknown)"
+    hi: "विद्यार्थियों के लिए एक पुराना श्लोक (रचयिता अज्ञात)"
+  en: "Even if you do not study much, my son, still learn grammar: so that “my people” (स्वजन) does not become “dog people” (श्वजन), “whole” (सकल) “a scrap” (शकल), nor “once” (सकृत्) “dung” (शकृत्)."
+  hi: "बेटा, यद्यपि तुम बहुत न पढ़ो, फिर भी व्याकरण पढ़ो: ताकि “स्वजन” (अपने लोग) “श्वजन” (कुत्ते) न हो जाए, “सकल” (पूरा) “शकल” (टुकड़ा) न हो जाए, और “सकृत्” (एक बार) “शकृत्” (गोबर) न हो जाए।"
+  words:
+    - {w: यद्यपि, ind: true, hint: {en: "although", hi: "यद्यपि"}}
+    - {w: बहु, stem: bahu, g: n, case: 2, num: 1, hint: {en: "much", hi: "बहुत"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: अधीषे, pre: [aDi], dhatu: "02.0041", lakara: lat, person: 2, num: 1, hint: {en: "you study", hi: "तुम पढ़ते हो"}}
+    - {w: तथापि, ind: true, hint: {en: "still", hi: "फिर भी"}}
+    - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "study!", hi: "पढ़ो"}}
+    - {w: पुत्र, stem: putra, g: m, case: 8, num: 1, hint: {en: "son!", hi: "हे पुत्र!"}}
+    - {w: व्याकरणम्, stem: vyAkaraRa, g: n, case: 2, num: 1, hint: {en: "grammar (object)", hi: "व्याकरण को"}}
+    - {w: स्वजनः, stem: svajana, g: m, case: 1, num: 1, hint: {en: "one's own people", hi: "अपने लोग"}}
+    - {w: श्वजनः, stem: Svajana, g: m, case: 1, num: 1, hint: {en: "dog people", hi: "कुत्ते (लोग)"}}
+    - {w: मा, ind: true, hint: {en: "do not, let not", hi: "मत"}}
+    - {w: भूत्, exception: bhut, hint: {en: "may (it) become", hi: "हो जाए"}}
+    - {w: सकलम्, stem: sakala, g: n, case: 1, num: 1, hint: {en: "whole", hi: "पूरा"}}
+    - {w: शकलम्, stem: Sakala, g: n, case: 1, num: 1, hint: {en: "a scrap, a piece", hi: "टुकड़ा"}}
+    - {w: सकृत्, ind: true, hint: {en: "once", hi: "एक बार"}}
+    - {w: शकृत्, stem: Sakft, g: n, case: 1, num: 1, hint: {en: "dung", hi: "गोबर"}}

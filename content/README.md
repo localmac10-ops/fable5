@@ -59,6 +59,10 @@ Every word in `sa` needs an analysis in `words`, in order. The validator re-deri
 - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches", hi: "पढ़ाता है"}}
 # "someone, something": the question word kim with cit
 - {w: कश्चित्, stem: kim, cit: true, g: m, case: 1, num: 1, hint: {en: "someone", hi: "कोई"}}
+# "having" the stem (matup): the stem is the thing had
+- {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise", hi: "बुद्धिमान"}}
+# the doer (krt: tfc) takes g, case and num like a participle; lakara lrn is "would have"
+- {w: वक्ता, dhatu: "02.0058", krt: tfc, g: m, case: 1, num: 1, hint: {en: "speaker", hi: "बोलने वाला"}}
 # indeclinable: must be an `ind` in the lexicon
 - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
 # correct form the engine can't derive yet: reviewed entry in content/exceptions/*.yaml
@@ -69,7 +73,7 @@ More rules:
 
 - Each stem or root must be in the base lexicon (`data/lexicon/lexicon.tsv`) or a reviewed supplement (`data/lexicon/supplement/*.tsv`). Add modern words to a supplement file.
 - **Spacing and sandhi:** in `sa`, words are always written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
-- **Joined text (Section 5):** `joined` is the same line as books print it: `sa: "कः अपि गच्छति।"`, `joined: "कोऽपि गच्छति।"`. The validator joins `sa` by the rules in `tools/content/sandhi.py` and refuses a `joined` that differs. The unit lists the rules it teaches under `joins:`; its sentences and story may use only rules taught by then, and its verse may use any.
+- **Joined text (from Section 5):** `joined` is the same line as books print it: `sa: "कः अपि गच्छति।"`, `joined: "कोऽपि गच्छति।"`. The validator joins `sa` by the rules in `tools/content/sandhi.py` and refuses a `joined` that differs. The unit lists the rules it teaches under `joins:`; its sentences and story may use only rules taught by then, and its verse may use any.
 - Every word needs `hint.en` and `hint.hi`: the word-tap meaning in the app, in both instruction languages.
 - The export adds `distractors` to each word: other forms of the same stem/root from the grammar engine, used for "pick the right ending" exercises.
 

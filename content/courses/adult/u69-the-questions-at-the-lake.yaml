@@ -1,0 +1,494 @@
+unit: adult-u69
+course: adult
+section: 7
+order: 9
+title: {en: "The questions at the lake", hi: "सरोवर के प्रश्न"}
+goal:
+  en: "Compare two things: भूमेः गुरुतरा 'weightier than the earth'."
+  hi: "दो चीज़ों की तुलना करें: भूमेः गुरुतरा 'भूमि से भारी'।"
+tip:
+  en: "To compare, put -तर on the quality and the other thing in the 'from' form: वातात् शीघ्रतरम् 'faster than the wind'. The quality still agrees with its noun, so a mother is गुरुतरा and a father उच्चतरः. The story is from the Mahābhārata, the forest book: a yakṣa guards a lake and asks Yudhiṣṭhira more than a hundred questions."
+  hi: "तुलना के लिए गुण के साथ -तर लगाएँ और दूसरी वस्तु को 'से' वाले रूप में रखें: वातात् शीघ्रतरम् 'हवा से तेज़'। गुण फिर भी संज्ञा के अनुसार चलता है: माता गुरुतरा, पिता उच्चतरः। कथा महाभारत के वनपर्व से है: एक यक्ष सरोवर की रक्षा करता है और युधिष्ठिर से सौ से भी अधिक प्रश्न पूछता है।"
+items:
+  - id: adult-u69-001
+    type: translate
+    sa: "चिन्ता"
+    en: ["a worry", "the worry", "worry"]
+    hi: ["चिंता", "चिन्ता"]
+    word_order: free
+    words:
+      - {w: चिन्ता, stem: cintA, g: f, case: 1, num: 1, hint: {en: "worry", hi: "चिंता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-002
+    type: translate
+    sa: "तृषितः शुनकः जलं पिबति।"
+    joined: "तृषितः शुनको जलं पिबति।"
+    en: ["The thirsty dog drinks water.", "The thirsty dog is drinking water."]
+    hi: ["प्यासा कुत्ता पानी पीता है।", "प्यासा कुत्ता पानी पी रहा है।", "प्यासा कुत्ता जल पीता है।", "प्यासा कुत्ता जल पी रहा है।"]
+    word_order: free
+    words:
+      - {w: तृषितः, stem: tfzita, g: m, case: 1, num: 1, hint: {en: "thirsty", hi: "प्यासा"}}
+      - {w: शुनकः, stem: Sunaka, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-003
+    type: translate
+    sa: "मह्यं जलं देहि।"
+    joined: "मह्यं जलं देहि।"
+    en: ["Give me water.", "Give me some water.", "Give me the water."]
+    hi: ["मुझे पानी दो।", "मुझे पानी दे दो।", "मुझे पानी दीजिए।", "मुझे जल दो।", "मुझे जल दे दो।", "मुझे जल दीजिए।"]
+    word_order: free
+    words:
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: देहि, dhatu: "03.0010", lakara: lot, person: 2, num: 1, hint: {en: "give!", hi: "दो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-004
+    type: translate
+    sa: "मम भ्रातरः ग्रामे वसन्ति।"
+    joined: "मम भ्रातरो ग्रामे वसन्ति।"
+    en: ["My brothers live in the village.", "My brothers live in a village."]
+    hi: ["मेरे भाई गाँव में रहते हैं।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: भ्रातरः, stem: BrAtf, g: m, case: 1, num: 3, hint: {en: "brothers", hi: "भाई (अनेक)"}}
+      - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+      - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-005
+    type: translate
+    sa: "पर्वतः वृक्षात् उच्चतरः अस्ति।"
+    joined: "पर्वतो वृक्षादुच्चतरोऽस्ति।"
+    en: ["The mountain is higher than the tree.", "The mountain is higher than a tree.", "The mountain is taller than the tree.", "The mountain is taller than a tree.", "A mountain is higher than the tree.", "A mountain is higher than a tree.", "A mountain is taller than the tree.", "A mountain is taller than a tree."]
+    hi: ["पर्वत पेड़ से ऊँचा है।", "पर्वत पेड़ से अधिक ऊँचा है।", "पर्वत वृक्ष से ऊँचा है।", "पर्वत वृक्ष से अधिक ऊँचा है।", "पहाड़ पेड़ से ऊँचा है।", "पहाड़ पेड़ से अधिक ऊँचा है।", "पहाड़ वृक्ष से ऊँचा है।", "पहाड़ वृक्ष से अधिक ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}
+      - {w: वृक्षात्, stem: vfkza, g: m, case: 5, num: 1, hint: {en: "from the tree", hi: "पेड़ से"}}
+      - {w: उच्चतरः, stem: uccatara, g: m, case: 1, num: 1, hint: {en: "higher, taller", hi: "अधिक ऊँचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-006
+    type: translate
+    sa: "वृक्षः तृणात् उच्चतरः अस्ति।"
+    joined: "वृक्षस्तृणादुच्चतरोऽस्ति।"
+    en: ["The tree is higher than the grass.", "The tree is higher than grass.", "The tree is taller than the grass.", "The tree is taller than grass.", "A tree is higher than the grass.", "A tree is higher than grass.", "A tree is taller than the grass.", "A tree is taller than grass."]
+    hi: ["पेड़ घास से ऊँचा है।", "पेड़ घास से अधिक ऊँचा है।", "वृक्ष घास से ऊँचा है।", "वृक्ष घास से अधिक ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: तृणात्, stem: tfRa, g: n, case: 5, num: 1, hint: {en: "than grass, from grass", hi: "घास से"}}
+      - {w: उच्चतरः, stem: uccatara, g: m, case: 1, num: 1, hint: {en: "higher, taller", hi: "अधिक ऊँचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-007
+    type: translate
+    sa: "विमानं वातात् शीघ्रतरम् अस्ति।"
+    joined: "विमानं वाताच्छीघ्रतरमस्ति।"
+    en: ["The plane is faster than the wind.", "A plane is faster than the wind.", "The airplane is faster than the wind.", "The aeroplane is faster than the wind.", "An airplane is faster than the wind.", "An aeroplane is faster than the wind."]
+    hi: ["विमान हवा से तेज़ है।", "विमान हवा से अधिक तेज़ है।", "विमान वायु से तेज़ है।", "विमान वायु से अधिक तेज़ है।", "हवाई जहाज़ हवा से तेज़ है।", "हवाई जहाज़ हवा से अधिक तेज़ है।", "हवाई जहाज़ वायु से तेज़ है।", "हवाई जहाज़ वायु से अधिक तेज़ है।"]
+    word_order: free
+    words:
+      - {w: विमानम्, stem: vimAna, g: n, case: 1, num: 1, hint: {en: "aeroplane", hi: "हवाई जहाज़"}}
+      - {w: वातात्, stem: vAta, g: m, case: 5, num: 1, hint: {en: "than the wind, from the wind", hi: "हवा से"}}
+      - {w: शीघ्रतरम्, stem: SIGratara, g: n, case: 1, num: 1, hint: {en: "faster", hi: "अधिक तेज़"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-008
+    type: translate
+    sa: "वृष्टिः खात् पतति।"
+    joined: "वृष्टिः खात् पतति।"
+    en: ["Rain falls from the sky.", "The rain falls from the sky."]
+    hi: ["बारिश आकाश से गिरती है।", "बारिश आकाश से होती है।", "बारिश आसमान से गिरती है।", "बारिश आसमान से होती है।", "वर्षा आकाश से गिरती है।", "वर्षा आकाश से होती है।", "वर्षा आसमान से गिरती है।", "वर्षा आसमान से होती है।"]
+    word_order: free
+    words:
+      - {w: वृष्टिः, stem: vfzwi, g: f, case: 1, num: 1, hint: {en: "rain", hi: "वर्षा, बारिश"}}
+      - {w: खात्, stem: Ka, g: n, case: 5, num: 1, hint: {en: "than the sky, from the sky", hi: "आकाश से"}}
+      - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls", hi: "गिरता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-009
+    type: translate
+    sa: "माता भूमेः गुरुतरा अस्ति।"
+    joined: "माता भूमेर्गुरुतरास्ति।"
+    en: ["A mother is weightier than the earth.", "A mother is heavier than the earth.", "A mother is greater than the earth.", "The mother is weightier than the earth.", "The mother is heavier than the earth.", "The mother is greater than the earth."]
+    hi: ["माता भूमि से भारी है।", "माता भूमि से अधिक भारी है।", "माता भूमि से बड़ी है।", "माता पृथ्वी से भारी है।", "माता पृथ्वी से अधिक भारी है।", "माता पृथ्वी से बड़ी है।", "माता धरती से भारी है।", "माता धरती से अधिक भारी है।", "माता धरती से बड़ी है।", "माँ भूमि से भारी है।", "माँ भूमि से अधिक भारी है।", "माँ भूमि से बड़ी है।", "माँ पृथ्वी से भारी है।", "माँ पृथ्वी से अधिक भारी है।", "माँ पृथ्वी से बड़ी है।", "माँ धरती से भारी है।", "माँ धरती से अधिक भारी है।", "माँ धरती से बड़ी है।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: भूमेः, stem: BUmi, g: f, case: 5, num: 1, hint: {en: "than the earth, from the earth", hi: "भूमि से"}}
+      - {w: गुरुतरा, stem: gurutara, g: f, case: 1, num: 1, hint: {en: "heavier, weightier (feminine)", hi: "अधिक भारी (स्त्रीलिंग)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-010
+    type: translate
+    sa: "चिन्ता मा भूत्।"
+    joined: "चिन्ता मा भूत्।"
+    en: ["May there be no worry.", "Let there be no worry.", "Do not worry.", "Don't worry."]
+    hi: ["चिंता न हो।", "चिंता न करो।", "चिन्ता न हो।", "चिन्ता न करो।", "चिंता मत करो।"]
+    word_order: free
+    words:
+      - {w: चिन्ता, stem: cintA, g: f, case: 1, num: 1, hint: {en: "worry", hi: "चिंता"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: भूत्, exception: bhut, hint: {en: "may (it) be (after मा: may it not be)", hi: "हो (मा के बाद: न हो)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-011
+    type: translate
+    sa: "छात्रः उत्तराणि लिखति।"
+    joined: "छात्र उत्तराणि लिखति।"
+    en: ["The student writes the answers.", "The student writes answers.", "The student is writing the answers.", "The student is writing answers."]
+    hi: ["छात्र उत्तर लिखता है।", "छात्र उत्तर लिख रहा है।", "विद्यार्थी उत्तर लिखता है।", "विद्यार्थी उत्तर लिख रहा है।"]
+    word_order: free
+    words:
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: उत्तराणि, stem: uttara, g: n, case: 2, num: 3, hint: {en: "answers (object)", hi: "उत्तरों को"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-012
+    type: translate
+    sa: "अहं वृक्षं जीवयिष्यामि।"
+    joined: "अहं वृक्षं जीवयिष्यामि।"
+    en: ["I will bring the tree back to life.", "I will revive the tree.", "I shall bring the tree back to life.", "I shall revive the tree."]
+    hi: ["मैं पेड़ को जिलाऊँगा।", "मैं पेड़ को जिलाऊँगी।", "मैं पेड़ को जीवित करूँगा।", "मैं पेड़ को जीवित करूँगी।", "मैं वृक्ष को जिलाऊँगा।", "मैं वृक्ष को जिलाऊँगी।", "मैं वृक्ष को जीवित करूँगा।", "मैं वृक्ष को जीवित करूँगी।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: वृक्षम्, stem: vfkza, g: m, case: 2, num: 1, hint: {en: "tree (object)", hi: "पेड़ (कर्म)"}}
+      - {w: जीवयिष्यामि, dhatu: "01.0643", causative: true, lakara: lrt, person: 1, num: 1, hint: {en: "(I) will bring back to life", hi: "मैं जिलाऊँगा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-013
+    type: translate
+    sa: "पशवः वने जीवन्तु।"
+    joined: "पशवो वने जीवन्तु।"
+    en: ["May the animals live in the forest.", "Let the animals live in the forest."]
+    hi: ["पशु वन में जिएँ।", "पशु वन में जीवित रहें।", "पशु जंगल में जिएँ।", "पशु जंगल में जीवित रहें।", "जानवर वन में जिएँ।", "जानवर वन में जीवित रहें।", "जानवर जंगल में जिएँ।", "जानवर जंगल में जीवित रहें।"]
+    word_order: free
+    words:
+      - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: जीवन्तु, dhatu: "01.0643", lakara: lot, person: 3, num: 3, hint: {en: "may they live", hi: "वे जिएँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-014
+    type: translate
+    sa: "मधु मोदकात् मधुरतरम् अस्ति।"
+    joined: "मधु मोदकान्मधुरतरमस्ति।"
+    en: ["Honey is sweeter than a modaka."]
+    hi: ["शहद मोदक से मीठा है।", "शहद मोदक से अधिक मीठा है।", "मधु मोदक से मीठा है।", "मधु मोदक से अधिक मीठा है।"]
+    word_order: free
+    words:
+      - {w: मधु, stem: maDu, g: n, case: 1, num: 1, hint: {en: "honey", hi: "शहद, मधु"}}
+      - {w: मोदकात्, stem: modaka, g: m, case: 5, num: 1, hint: {en: "than a modaka, from a modaka", hi: "मोदक से"}}
+      - {w: मधुरतरम्, stem: maDuratara, g: n, case: 1, num: 1, hint: {en: "sweeter", hi: "अधिक मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-015
+    type: translate
+    sa: "जले मत्स्याः मृताः सन्ति।"
+    joined: "जले मत्स्या मृताः सन्ति।"
+    en: ["The fish in the water are dead.", "There are dead fish in the water."]
+    hi: ["पानी में मछलियाँ मरी हुई हैं।", "पानी में मछलियाँ मरी हैं।", "पानी में मछलियाँ मृत हैं।", "जल में मछलियाँ मरी हुई हैं।", "जल में मछलियाँ मरी हैं।", "जल में मछलियाँ मृत हैं।"]
+    word_order: free
+    words:
+      - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water (place)", hi: "पानी में"}}
+      - {w: मत्स्याः, stem: matsya, g: m, case: 1, num: 3, hint: {en: "fish (three or more)", hi: "मछलियाँ (बहुवचन)"}}
+      - {w: मृताः, stem: mfta, g: m, case: 1, num: 3, hint: {en: "dead (more than one)", hi: "मृत (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-016
+    type: translate
+    sa: "युधिष्ठिरः सत्यं वदति।"
+    joined: "युधिष्ठिरः सत्यं वदति।"
+    en: ["Yudhishthira speaks the truth.", "Yudhishthira tells the truth.", "Yudhishthira is telling the truth.", "Yudhiṣṭhira speaks the truth.", "Yudhiṣṭhira tells the truth.", "Yudhiṣṭhira is telling the truth."]
+    hi: ["युधिष्ठिर सच बोलता है।", "युधिष्ठिर सच बोलते हैं।", "युधिष्ठिर सत्य बोलता है।", "युधिष्ठिर सत्य बोलते हैं।"]
+    word_order: free
+    words:
+      - {w: युधिष्ठिरः, stem: yuDizWira, g: m, case: 1, num: 1, hint: {en: "Yudhiṣṭhira, a prince", hi: "युधिष्ठिर"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "the truth (object)", hi: "सच (कर्म)"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-017
+    type: translate
+    sa: "नकुलः अश्वं पश्यति।"
+    joined: "नकुलोऽश्वं पश्यति।"
+    en: ["Nakula sees the horse.", "Nakula sees a horse.", "Nakula looks at the horse.", "Nakula looks at a horse.", "Nakula is looking at the horse.", "Nakula is looking at a horse."]
+    hi: ["नकुल घोड़ा देखता है।", "नकुल घोड़ा देख रहा है।", "नकुल घोड़ा देखते हैं।", "नकुल घोड़े को देखता है।", "नकुल घोड़े को देख रहा है।", "नकुल घोड़े को देखते हैं।"]
+    word_order: free
+    words:
+      - {w: नकुलः, stem: nakula, g: m, case: 1, num: 1, hint: {en: "Nakula, his half-brother", hi: "नकुल, उनके सौतेले भाई"}}
+      - {w: अश्वम्, stem: aSva, g: m, case: 2, num: 1, hint: {en: "horse (object)", hi: "घोड़ा (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-018
+    type: translate
+    sa: "गजः अश्वात् उच्चतरः अस्ति।"
+    joined: "गजोऽश्वादुच्चतरोऽस्ति।"
+    en: ["The elephant is taller than the horse.", "The elephant is taller than a horse.", "An elephant is taller than the horse.", "An elephant is taller than a horse."]
+    hi: ["हाथी घोड़े से ऊँचा है।", "हाथी घोड़े से अधिक ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: अश्वात्, stem: aSva, g: m, case: 5, num: 1, hint: {en: "than the horse, from the horse", hi: "घोड़े से"}}
+      - {w: उच्चतरः, stem: uccatara, g: m, case: 1, num: 1, hint: {en: "higher, taller", hi: "अधिक ऊँचा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-019
+    type: translate
+    sa: "मह्यम् उत्तरं देहि।"
+    joined: "मह्यमुत्तरं देहि।"
+    en: ["Give me the answer.", "Give me an answer."]
+    hi: ["मुझे उत्तर दो।", "मुझे उत्तर दीजिए।", "मुझे जवाब दो।", "मुझे जवाब दीजिए।"]
+    word_order: free
+    words:
+      - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+      - {w: उत्तरम्, stem: uttara, g: n, case: 2, num: 1, hint: {en: "answer (object)", hi: "उत्तर को"}}
+      - {w: देहि, dhatu: "03.0010", lakara: lot, person: 2, num: 1, hint: {en: "give!", hi: "दो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-020
+    type: translate
+    sa: "युधिष्ठिरः धर्मं न त्यजति।"
+    joined: "युधिष्ठिरो धर्मं न त्यजति।"
+    en: ["Yudhishthira does not give up dharma.", "Yudhishthira does not give up what is right.", "Yudhishthira does not abandon dharma.", "Yudhishthira does not abandon what is right.", "Yudhishthira does not leave dharma.", "Yudhishthira does not leave what is right.", "Yudhishthira doesn't give up dharma.", "Yudhishthira doesn't give up what is right.", "Yudhishthira doesn't abandon dharma.", "Yudhishthira doesn't abandon what is right.", "Yudhishthira doesn't leave dharma.", "Yudhishthira doesn't leave what is right.", "Yudhiṣṭhira does not give up dharma.", "Yudhiṣṭhira does not give up what is right.", "Yudhiṣṭhira does not abandon dharma.", "Yudhiṣṭhira does not abandon what is right.", "Yudhiṣṭhira does not leave dharma.", "Yudhiṣṭhira does not leave what is right.", "Yudhiṣṭhira doesn't give up dharma.", "Yudhiṣṭhira doesn't give up what is right.", "Yudhiṣṭhira doesn't abandon dharma.", "Yudhiṣṭhira doesn't abandon what is right.", "Yudhiṣṭhira doesn't leave dharma.", "Yudhiṣṭhira doesn't leave what is right."]
+    hi: ["युधिष्ठिर धर्म नहीं छोड़ते।", "युधिष्ठिर धर्म नहीं छोड़ता।"]
+    word_order: free
+    words:
+      - {w: युधिष्ठिरः, stem: yuDizWira, g: m, case: 1, num: 1, hint: {en: "Yudhiṣṭhira, a prince", hi: "युधिष्ठिर"}}
+      - {w: धर्मम्, stem: Darma, g: m, case: 2, num: 1, hint: {en: "dharma (object)", hi: "धर्म को"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: त्यजति, dhatu: "01.1141", lakara: lat, person: 3, num: 1, hint: {en: "leaves, gives up", hi: "छोड़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-021
+    type: translate
+    sa: "पर्णं वातात् पतति।"
+    joined: "पर्णं वातात् पतति।"
+    en: ["The leaf falls because of the wind.", "The leaf falls from the wind.", "A leaf falls because of the wind.", "A leaf falls from the wind."]
+    hi: ["पत्ता हवा से गिरता है।", "पत्ता हवा से गिर रहा है।", "पत्ता हवा के कारण गिरता है।", "पत्ता हवा के कारण गिर रहा है।"]
+    word_order: free
+    words:
+      - {w: पर्णम्, stem: parRa, g: n, case: 1, num: 1, hint: {en: "leaf", hi: "पत्ता"}}
+      - {w: वातात्, stem: vAta, g: m, case: 5, num: 1, hint: {en: "than the wind, from the wind", hi: "हवा से"}}
+      - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls", hi: "गिरता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u69-022
+    type: translate
+    sa: "मम भ्रातरः छात्राः सन्ति।"
+    joined: "मम भ्रातरश्छात्राः सन्ति।"
+    en: ["My brothers are students."]
+    hi: ["मेरे भाई छात्र हैं।", "मेरे भाई विद्यार्थी हैं।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: भ्रातरः, stem: BrAtf, g: m, case: 1, num: 3, hint: {en: "brothers", hi: "भाई (अनेक)"}}
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Faster than the wind", hi: "हवा से भी तेज़"}
+  lines:
+    - who: ravi
+      sa: "युधिष्ठिरः तृषितः आसीत्। तस्य भ्रातरः तीरे मृताः इव आसन्।"
+      joined: "युधिष्ठिरस्तृषित आसीत्। तस्य भ्रातरस्तीरे मृता इवासन्।"
+      en: "Yudhiṣṭhira was thirsty. His brothers lay on the shore as if dead."
+      hi: "युधिष्ठिर प्यासे थे। उनके भाई किनारे पर मृत जैसे पड़े थे।"
+      words:
+        - {w: युधिष्ठिरः, stem: yuDizWira, g: m, case: 1, num: 1, hint: {en: "Yudhiṣṭhira, a prince", hi: "युधिष्ठिर"}}
+        - {w: तृषितः, stem: tfzita, g: m, case: 1, num: 1, hint: {en: "thirsty", hi: "प्यासा"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+        - {w: भ्रातरः, stem: BrAtf, g: m, case: 1, num: 3, hint: {en: "brothers", hi: "भाई (अनेक)"}}
+        - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+        - {w: मृताः, stem: mfta, g: m, case: 1, num: 3, hint: {en: "dead (more than one)", hi: "मृत (अनेक)"}}
+        - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+        - {w: आसन्, dhatu: "02.0060", lakara: lan, person: 3, num: 3, hint: {en: "(they) were", hi: "थे, थीं"}}
+    - who: kabira
+      sa: "एकः यक्षः अवदत्, प्रथमम् उत्तराणि देहि, ततः जलं पिब!"
+      joined: "एको यक्षोऽवदत्, प्रथममुत्तराणि देहि, ततो जलं पिब!"
+      en: "A yakṣa said, “First give me answers, then drink the water!”"
+      hi: "एक यक्ष ने कहा, “पहले उत्तर दो, फिर पानी पियो!”"
+      words:
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+        - {w: उत्तराणि, stem: uttara, g: n, case: 2, num: 3, hint: {en: "answers (object)", hi: "उत्तरों को"}}
+        - {w: देहि, dhatu: "03.0010", lakara: lot, person: 2, num: 1, hint: {en: "give!", hi: "दो!"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+        - {w: पिब, dhatu: "01.1074", lakara: lot, person: 2, num: 1, hint: {en: "drink (to a friend)", hi: "पियो"}}
+    - who: ravi
+      sa: "भूमेः गुरुतरा का? माता! खात् उच्चतरः कः? पिता!"
+      joined: "भूमेर्गुरुतरा का? माता! खादुच्चतरः कः? पिता!"
+      en: "“What is weightier than the earth?” “A mother!” “What is higher than the sky?” “A father!”"
+      hi: "“भूमि से भारी कौन?” “माता!” “आकाश से ऊँचा कौन?” “पिता!”"
+      words:
+        - {w: भूमेः, stem: BUmi, g: f, case: 5, num: 1, hint: {en: "than the earth, from the earth", hi: "भूमि से"}}
+        - {w: गुरुतरा, stem: gurutara, g: f, case: 1, num: 1, hint: {en: "heavier, weightier (feminine)", hi: "अधिक भारी (स्त्रीलिंग)"}}
+        - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (feminine)", hi: "कौन? (स्त्री.)"}}
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+        - {w: खात्, stem: Ka, g: n, case: 5, num: 1, hint: {en: "than the sky, from the sky", hi: "आकाश से"}}
+        - {w: उच्चतरः, stem: uccatara, g: m, case: 1, num: 1, hint: {en: "higher, taller", hi: "अधिक ऊँचा"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+    - who: kabira
+      sa: "वातात् शीघ्रतरं किम्? मनः!"
+      joined: "वाताच्छीघ्रतरं किम्? मनः!"
+      en: "“What is faster than the wind?” “The mind!”"
+      hi: "“हवा से तेज़ क्या?” “मन!”"
+      words:
+        - {w: वातात्, stem: vAta, g: m, case: 5, num: 1, hint: {en: "than the wind, from the wind", hi: "हवा से"}}
+        - {w: शीघ्रतरम्, stem: SIGratara, g: n, case: 1, num: 1, hint: {en: "faster", hi: "अधिक तेज़"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: मनः, stem: manas, g: n, case: 1, num: 1, hint: {en: "mind", hi: "मन"}}
+    - who: ravi
+      sa: "यक्षः अवदत्, एकं भ्रातरं जीवयिष्यामि। कः जीवतु?"
+      joined: "यक्षोऽवदत्, एकं भ्रातरं जीवयिष्यामि। को जीवतु?"
+      en: "The yakṣa said, “I will bring one brother back to life. Who shall live?”"
+      hi: "यक्ष ने कहा, “एक भाई को जिलाऊँगा। कौन जिए?”"
+      words:
+        - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: भ्रातरम्, stem: BrAtf, g: m, case: 2, num: 1, hint: {en: "brother (object)", hi: "भाई को"}}
+        - {w: जीवयिष्यामि, dhatu: "01.0643", causative: true, lakara: lrt, person: 1, num: 1, hint: {en: "(I) will bring back to life", hi: "मैं जिलाऊँगा"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: जीवतु, dhatu: "01.0643", lakara: lot, person: 3, num: 1, hint: {en: "may (he, she) live", hi: "जिए"}}
+    - who: kabira
+      sa: "नकुलः जीवतु! सः मम मातुः पुत्रः न, तथापि मम भ्राता।"
+      joined: "नकुलो जीवतु! स मम मातुः पुत्रो न, तथापि मम भ्राता।"
+      en: "“Let Nakula live! He is not my mother's son, and still he is my brother.”"
+      hi: "“नकुल जिए! वह मेरी माँ का पुत्र नहीं, फिर भी मेरा भाई है।”"
+      words:
+        - {w: नकुलः, stem: nakula, g: m, case: 1, num: 1, hint: {en: "Nakula, his half-brother", hi: "नकुल, उनके सौतेले भाई"}}
+        - {w: जीवतु, dhatu: "01.0643", lakara: lot, person: 3, num: 1, hint: {en: "may (he, she) live", hi: "जिए"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: मातुः, stem: mAtf, g: f, case: 6, num: 1, hint: {en: "mother's", hi: "माँ का"}}
+        - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: तथापि, ind: true, hint: {en: "still, even so", hi: "तथापि, फिर भी"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+    - who: ravi
+      sa: "यक्षः प्रसन्नः अभवत्। सर्वे भ्रातरः जीवन्तु!"
+      joined: "यक्षः प्रसन्नोऽभवत्। सर्वे भ्रातरो जीवन्तु!"
+      en: "The yakṣa was pleased. “Let all the brothers live!”"
+      hi: "यक्ष प्रसन्न हुआ। “सब भाई जिएँ!”"
+      words:
+        - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "प्रसन्न, खुश"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: भ्रातरः, stem: BrAtf, g: m, case: 1, num: 3, hint: {en: "brothers", hi: "भाई (अनेक)"}}
+        - {w: जीवन्तु, dhatu: "01.0643", lakara: lot, person: 3, num: 3, hint: {en: "may they live", hi: "वे जिएँ"}}
+    - who: shuka
+      sa: "मोदकात् मधुरतरं किम्? द्वितीयः मोदकः!"
+      joined: "मोदकान्मधुरतरं किम्? द्वितीयो मोदकः!"
+      en: "What is sweeter than a modaka? The second modaka!"
+      hi: "मोदक से मीठा क्या है? दूसरा मोदक!"
+      words:
+        - {w: मोदकात्, stem: modaka, g: m, case: 5, num: 1, hint: {en: "than a modaka, from a modaka", hi: "मोदक से"}}
+        - {w: मधुरतरम्, stem: maDuratara, g: n, case: 1, num: 1, hint: {en: "sweeter", hi: "अधिक मीठा"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: द्वितीयः, stem: dvitIya, g: m, case: 1, num: 1, hint: {en: "second", hi: "दूसरा"}}
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+  questions:
+    - q: {en: "What is faster than the wind?", hi: "हवा से तेज़ क्या है?"}
+      options: [{en: "A horse", hi: "घोड़ा"}, {en: "The mind", hi: "मन"}, {en: "A bird", hi: "पक्षी"}]
+      answer: 1
+    - q: {en: "Whom did Yudhiṣṭhira choose?", hi: "युधिष्ठिर ने किसे चुना?"}
+      options: [{en: "Nakula, his other mother's son", hi: "नकुल, दूसरी माँ का पुत्र"}, {en: "The strongest brother", hi: "सबसे बलवान भाई"}, {en: "Himself", hi: "स्वयं को"}]
+      answer: 0
+    - q: {en: "What did the yakṣa do in the end?", hi: "अंत में यक्ष ने क्या किया?"}
+      options: [{en: "He took the lake away", hi: "सरोवर ले गया"}, {en: "He gave one brother back", hi: "एक भाई लौटाया"}, {en: "He gave all the brothers back", hi: "सब भाई लौटा दिए"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "माता गुरुतरा भूमेः खात् पिता उच्चतरः तथा। मनः शीघ्रतरं वातात् चिन्ता बहुतरी तृणात्॥"
+  joined: "माता गुरुतरा भूमेः खात् पितोच्चतरस्तथा। मनः शीघ्रतरं वाताच्चिन्ता बहुतरी तृणात्॥"
+  source:
+    en: "Mahābhārata, Vanaparva, the Yakṣa's questions (chapter and wording differ by edition)"
+    hi: "महाभारत, वनपर्व, यक्ष-प्रश्न (अध्याय और पाठ संस्करण के अनुसार अलग हैं)"
+  en: "A mother is weightier than the earth, and a father higher than the sky. The mind is faster than the wind, and worries are more numerous than blades of grass."
+  hi: "माता भूमि से भारी है और पिता आकाश से ऊँचे। मन हवा से तेज़ है और चिंताएँ घास के तिनकों से भी अधिक।"
+  words:
+    - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माता"}}
+    - {w: गुरुतरा, stem: gurutara, g: f, case: 1, num: 1, hint: {en: "weightier", hi: "अधिक भारी"}}
+    - {w: भूमेः, stem: BUmi, g: f, case: 5, num: 1, hint: {en: "than the earth", hi: "भूमि से"}}
+    - {w: खात्, stem: Ka, g: n, case: 5, num: 1, hint: {en: "than the sky", hi: "आकाश से"}}
+    - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+    - {w: उच्चतरः, stem: uccatara, g: m, case: 1, num: 1, hint: {en: "higher", hi: "अधिक ऊँचा"}}
+    - {w: तथा, ind: true, hint: {en: "likewise", hi: "वैसे ही"}}
+    - {w: मनः, stem: manas, g: n, case: 1, num: 1, hint: {en: "the mind", hi: "मन"}}
+    - {w: शीघ्रतरम्, stem: SIGratara, g: n, case: 1, num: 1, hint: {en: "faster", hi: "अधिक तेज़"}}
+    - {w: वातात्, stem: vAta, g: m, case: 5, num: 1, hint: {en: "than the wind", hi: "हवा से"}}
+    - {w: चिन्ता, stem: cintA, g: f, case: 1, num: 1, hint: {en: "worry", hi: "चिंता"}}
+    - {w: बहुतरी, exception: bahutari, hint: {en: "more numerous", hi: "अधिक संख्या में"}}
+    - {w: तृणात्, stem: tfRa, g: n, case: 5, num: 1, hint: {en: "than grass", hi: "घास से"}}

@@ -1,0 +1,465 @@
+unit: adult-u60
+course: adult
+section: 6
+order: 10
+title: {en: "The lion-makers", hi: "सिंह बनाने वाले"}
+goal:
+  en: "Read a whole tale with everything from this section: learning is good, but sense comes first."
+  hi: "इस भाग की सारी बातों के साथ पूरी कथा पढ़ें: विद्या अच्छी है, पर बुद्धि पहले।"
+tip:
+  en: "This unit adds little that is new and brings the section together. विद्वान् 'a learned person' has the plural विद्वांसः. अस्मान् means 'us'. Watch how the old way of telling moves: प्रथमेन अस्थीनि योजितानि 'by the first the bones were joined', then a warning in the future, सः खादिष्यति, and at the end the sad conditional, यदि ते अश्रोष्यन् 'if they had listened'. The tale is in the last book of the Pañcatantra."
+  hi: "इस पाठ में नया थोड़ा है; यह पूरे भाग को जोड़ता है। विद्वान् का बहुवचन विद्वांसः है। अस्मान् यानी 'हमको'। देखिए पुराने ढंग से कथा कैसे चलती है: प्रथमेन अस्थीनि योजितानि 'पहले ने हड्डियाँ जोड़ीं', फिर भविष्य में चेतावनी, सः खादिष्यति, और अंत में पछतावे का रूप, यदि ते अश्रोष्यन् 'यदि वे सुनते'। यह कथा पञ्चतन्त्र के अंतिम तन्त्र में है।"
+items:
+  - id: adult-u60-001
+    type: translate
+    sa: "विद्वान्"
+    en: ["a learned person", "a scholar", "a learned man", "a learned", "the learned person", "the scholar", "the learned man", "the learned", "learned person", "scholar", "learned man", "learned"]
+    hi: ["विद्वान"]
+    word_order: free
+    words:
+      - {w: विद्वान्, exception: vidvan, hint: {en: "learned, a learned person", hi: "विद्वान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-002
+    type: translate
+    sa: "पण्डिताः ग्रन्थं पठन्ति।"
+    joined: "पण्डिता ग्रन्थं पठन्ति।"
+    en: ["The scholars read the book.", "The scholars read a book.", "The scholars are reading the book.", "The scholars are reading a book.", "Scholars read the book.", "Scholars read a book.", "Scholars are reading the book.", "Scholars are reading a book."]
+    hi: ["पंडित ग्रंथ पढ़ते हैं।", "पंडित ग्रंथ पढ़ रहे हैं।", "पंडित पुस्तक पढ़ते हैं।", "पंडित पुस्तक पढ़ रहे हैं।", "पंडित किताब पढ़ते हैं।", "पंडित किताब पढ़ रहे हैं।", "पंडित ग्रन्थ पढ़ते हैं।", "पंडित ग्रन्थ पढ़ रहे हैं।", "विद्वान ग्रंथ पढ़ते हैं।", "विद्वान ग्रंथ पढ़ रहे हैं।", "विद्वान पुस्तक पढ़ते हैं।", "विद्वान पुस्तक पढ़ रहे हैं।", "विद्वान किताब पढ़ते हैं।", "विद्वान किताब पढ़ रहे हैं।", "विद्वान ग्रन्थ पढ़ते हैं।", "विद्वान ग्रन्थ पढ़ रहे हैं।", "पण्डित ग्रंथ पढ़ते हैं।", "पण्डित ग्रंथ पढ़ रहे हैं।", "पण्डित पुस्तक पढ़ते हैं।", "पण्डित पुस्तक पढ़ रहे हैं।", "पण्डित किताब पढ़ते हैं।", "पण्डित किताब पढ़ रहे हैं।", "पण्डित ग्रन्थ पढ़ते हैं।", "पण्डित ग्रन्थ पढ़ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: पण्डिताः, stem: paRqita, g: m, case: 1, num: 3, hint: {en: "scholars", hi: "पंडित, विद्वान (अनेक)"}}
+      - {w: ग्रन्थम्, stem: granTa, g: m, case: 2, num: 1, hint: {en: "book (object)", hi: "ग्रंथ (कर्म)"}}
+      - {w: पठन्ति, dhatu: "01.0381", lakara: lat, person: 3, num: 3, hint: {en: "(they) study, read", hi: "पढ़ते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-003
+    type: translate
+    sa: "सः विद्वान् अस्ति, किन्तु बुद्धिमान् न।"
+    joined: "स विद्वानस्ति, किन्तु बुद्धिमान् न।"
+    en: ["He is learned, but not wise.", "He is learned, but not sensible.", "He is learned but not wise.", "He is learned but not sensible.", "He is a scholar, but not wise.", "He is a scholar, but not sensible.", "He is a scholar but not wise.", "He is a scholar but not sensible."]
+    hi: ["वह विद्वान है, पर बुद्धिमान नहीं है।", "वह विद्वान है, पर बुद्धिमान नहीं।", "वह विद्वान है, पर समझदार नहीं है।", "वह विद्वान है, पर समझदार नहीं।", "वह विद्वान है, लेकिन बुद्धिमान नहीं है।", "वह विद्वान है, लेकिन बुद्धिमान नहीं।", "वह विद्वान है, लेकिन समझदार नहीं है।", "वह विद्वान है, लेकिन समझदार नहीं।", "वह विद्वान है, किंतु बुद्धिमान नहीं है।", "वह विद्वान है, किंतु बुद्धिमान नहीं।", "वह विद्वान है, किंतु समझदार नहीं है।", "वह विद्वान है, किंतु समझदार नहीं।", "वह विद्वान है पर बुद्धिमान नहीं है।", "वह विद्वान है पर बुद्धिमान नहीं।", "वह विद्वान है पर समझदार नहीं है।", "वह विद्वान है पर समझदार नहीं।", "वह विद्वान है लेकिन बुद्धिमान नहीं है।", "वह विद्वान है लेकिन बुद्धिमान नहीं।", "वह विद्वान है लेकिन समझदार नहीं है।", "वह विद्वान है लेकिन समझदार नहीं।", "वह विद्वान है किंतु बुद्धिमान नहीं है।", "वह विद्वान है किंतु बुद्धिमान नहीं।", "वह विद्वान है किंतु समझदार नहीं है।", "वह विद्वान है किंतु समझदार नहीं।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: विद्वान्, exception: vidvan, hint: {en: "learned, a learned person", hi: "विद्वान"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+      - {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise, sensible", hi: "बुद्धिमान"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-004
+    type: translate
+    sa: "विद्वांसः सभायां वदन्ति।"
+    joined: "विद्वांसः सभायां वदन्ति।"
+    en: ["The learned speak in the assembly.", "The learned speak in the meeting.", "The learned speak in the hall.", "The learned are speaking in the assembly.", "The learned are speaking in the meeting.", "The learned are speaking in the hall.", "Learned people speak in the assembly.", "Learned people speak in the meeting.", "Learned people speak in the hall.", "Learned people are speaking in the assembly.", "Learned people are speaking in the meeting.", "Learned people are speaking in the hall.", "The scholars speak in the assembly.", "The scholars speak in the meeting.", "The scholars speak in the hall.", "The scholars are speaking in the assembly.", "The scholars are speaking in the meeting.", "The scholars are speaking in the hall.", "Scholars speak in the assembly.", "Scholars speak in the meeting.", "Scholars speak in the hall.", "Scholars are speaking in the assembly.", "Scholars are speaking in the meeting.", "Scholars are speaking in the hall."]
+    hi: ["विद्वान सभा में बोलते हैं।", "विद्वान सभा में बोल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: विद्वांसः, exception: vidvamsah, hint: {en: "learned people", hi: "विद्वान (अनेक)"}}
+      - {w: सभायाम्, stem: saBA, g: f, case: 7, num: 1, hint: {en: "in the assembly", hi: "सभा में"}}
+      - {w: वदन्ति, dhatu: "01.1164", lakara: lat, person: 3, num: 3, hint: {en: "speak, say (they)", hi: "बोलते हैं, कहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-005
+    type: translate
+    sa: "शुनकः अस्थीनि खादति।"
+    joined: "शुनकोऽस्थीनि खादति।"
+    en: ["The dog eats bones.", "The dog eats the bones.", "The dog is eating bones.", "The dog is eating the bones."]
+    hi: ["कुत्ता हड्डियाँ खाता है।", "कुत्ता हड्डियाँ खा रहा है।", "कुत्ता हड्डी खाता है।", "कुत्ता हड्डी खा रहा है।"]
+    word_order: free
+    words:
+      - {w: शुनकः, stem: Sunaka, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}
+      - {w: अस्थीनि, exception: asthini_acc, hint: {en: "bones (object)", hi: "हड्डियों को"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-006
+    type: translate
+    sa: "सिंहः मांसं खादति।"
+    joined: "सिंहो मांसं खादति।"
+    en: ["The lion eats meat.", "The lion eats flesh.", "The lion is eating meat.", "The lion is eating flesh.", "A lion eats meat.", "A lion eats flesh.", "A lion is eating meat.", "A lion is eating flesh."]
+    hi: ["सिंह मांस खाता है।", "सिंह मांस खा रहा है।", "शेर मांस खाता है।", "शेर मांस खा रहा है।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: मांसम्, stem: mAMsa, g: n, case: 2, num: 1, hint: {en: "meat, flesh (object)", hi: "मांस को"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-007
+    type: translate
+    sa: "मृतस्य सिंहस्य अस्थीनि तत्र सन्ति।"
+    joined: "मृतस्य सिंहस्यास्थीनि तत्र सन्ति।"
+    en: ["The bones of a dead lion are there.", "The bones of the dead lion are there.", "There are the bones of a dead lion.", "There are the bones of the dead lion.", "There are bones of a dead lion there."]
+    hi: ["मरे हुए सिंह की हड्डियाँ वहाँ हैं।", "मरे हुए शेर की हड्डियाँ वहाँ हैं।", "मरे सिंह की हड्डियाँ वहाँ हैं।", "मरे शेर की हड्डियाँ वहाँ हैं।", "मृत सिंह की हड्डियाँ वहाँ हैं।", "मृत शेर की हड्डियाँ वहाँ हैं।", "वहाँ मरे हुए सिंह की हड्डियाँ हैं।", "वहाँ मरे हुए शेर की हड्डियाँ हैं।", "वहाँ मरे सिंह की हड्डियाँ हैं।", "वहाँ मरे शेर की हड्डियाँ हैं।", "वहाँ मृत सिंह की हड्डियाँ हैं।", "वहाँ मृत शेर की हड्डियाँ हैं।"]
+    word_order: free
+    words:
+      - {w: मृतस्य, dhatu: "06.0139", krt: kta, g: m, case: 6, num: 1, hint: {en: "of a dead (one)", hi: "मरे हुए का"}}
+      - {w: सिंहस्य, stem: siMha, g: m, case: 6, num: 1, hint: {en: "the lion's", hi: "सिंह का"}}
+      - {w: अस्थीनि, stem: asTi, g: n, case: 1, num: 3, hint: {en: "bones", hi: "हड्डियाँ"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-008
+    type: translate
+    sa: "प्रथमेन अस्थीनि योजितानि।"
+    joined: "प्रथमेनास्थीनि योजितानि।"
+    en: ["The bones were joined by the first.", "The bones were put together by the first.", "The bones were joined together by the first.", "The first joined the bones.", "The first put together the bones.", "The first joined together the bones."]
+    hi: ["पहले ने हड्डियाँ जोड़ीं।", "पहले ने हड्डियाँ जोड़ दीं।", "पहले के द्वारा हड्डियाँ जोड़ी गईं।"]
+    word_order: free
+    words:
+      - {w: प्रथमेन, stem: praTama, g: m, case: 3, num: 1, hint: {en: "by the first", hi: "पहले ने"}}
+      - {w: अस्थीनि, stem: asTi, g: n, case: 1, num: 3, hint: {en: "bones", hi: "हड्डियाँ"}}
+      - {w: योजितानि, dhatu: "07.0007", causative: true, krt: kta, g: n, case: 1, num: 3, hint: {en: "joined together", hi: "जोड़ी गईं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-009
+    type: translate
+    sa: "द्वितीयेन चर्म दत्तम्।"
+    joined: "द्वितीयेन चर्म दत्तम्।"
+    en: ["The skin was given by the second.", "The hide was given by the second.", "The second gave the skin.", "The second gave the hide.", "The second gave it skin.", "The second gave skin."]
+    hi: ["दूसरे ने खाल दी।", "दूसरे ने चमड़ी दी।", "दूसरे ने चर्म दी।", "दूसरे के द्वारा खाल दी गई।", "दूसरे के द्वारा चमड़ी दी गई।"]
+    word_order: free
+    words:
+      - {w: द्वितीयेन, stem: dvitIya, g: m, case: 3, num: 1, hint: {en: "by the second", hi: "दूसरे ने"}}
+      - {w: चर्म, stem: carman, g: n, case: 1, num: 1, hint: {en: "skin, hide", hi: "खाल, चमड़ी"}}
+      - {w: दत्तम्, dhatu: "03.0010", krt: kta, g: n, case: 1, num: 1, hint: {en: "given", hi: "दिया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-010
+    type: translate
+    sa: "सः धनं दातुम् इच्छति।"
+    joined: "स धनं दातुमिच्छति।"
+    en: ["He wants to give money.", "He wants to give the money.", "He wishes to give money.", "He wishes to give the money."]
+    hi: ["वह धन देना चाहता है।", "वह पैसा देना चाहता है।", "वह पैसे देना चाहता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: धनम्, stem: Dana, g: n, case: 2, num: 1, hint: {en: "money (object)", hi: "पैसा (कर्म)"}}
+      - {w: दातुम्, dhatu: "03.0010", krt: tumun, hint: {en: "to give", hi: "देने के लिए, देना"}}
+      - {w: इच्छति, dhatu: "06.0078", lakara: lat, person: 3, num: 1, hint: {en: "wants", hi: "चाहता है, चाहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-011
+    type: translate
+    sa: "वैद्यः प्राणान् रक्षति।"
+    joined: "वैद्यः प्राणान् रक्षति।"
+    en: ["The doctor saves lives.", "The doctor saves life.", "The doctor protects lives.", "The doctor protects life.", "The doctor is saving lives.", "The doctor is saving life.", "A doctor saves lives.", "A doctor saves life.", "A doctor protects lives.", "A doctor protects life.", "A doctor is saving lives.", "A doctor is saving life."]
+    hi: ["वैद्य प्राणों की रक्षा करता है।", "वैद्य प्राण बचाता है।", "वैद्य जान बचाता है।", "वैद्य प्राणों की रक्षा करते हैं।", "वैद्य प्राण बचाते हैं।", "डॉक्टर प्राणों की रक्षा करता है।", "डॉक्टर प्राण बचाता है।", "डॉक्टर जान बचाता है।", "डॉक्टर प्राणों की रक्षा करते हैं।", "डॉक्टर प्राण बचाते हैं।"]
+    word_order: free
+    words:
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+      - {w: प्राणान्, stem: prARa, g: m, case: 2, num: 3, hint: {en: "life, breath (always in the plural; object)", hi: "प्राणों को"}}
+      - {w: रक्षति, dhatu: "01.0746", lakara: lat, person: 3, num: 1, hint: {en: "protects", hi: "रक्षा करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-012
+    type: translate
+    sa: "चतुर्थः बालकः वृक्षम् आरोहत्।"
+    joined: "चतुर्थो बालको वृक्षमारोहत्।"
+    en: ["The fourth boy climbed a tree.", "The fourth boy climbed the tree."]
+    hi: ["चौथा लड़का पेड़ पर चढ़ा।", "चौथा लड़का पेड़ पर चढ़ गया।", "चौथा लड़का वृक्ष पर चढ़ा।", "चौथा लड़का वृक्ष पर चढ़ गया।", "चौथा बालक पेड़ पर चढ़ा।", "चौथा बालक पेड़ पर चढ़ गया।", "चौथा बालक वृक्ष पर चढ़ा।", "चौथा बालक वृक्ष पर चढ़ गया।"]
+    word_order: free
+    words:
+      - {w: चतुर्थः, stem: caturTa, g: m, case: 1, num: 1, hint: {en: "fourth", hi: "चौथा"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: वृक्षम्, stem: vfkza, g: m, case: 2, num: 1, hint: {en: "tree (object)", hi: "पेड़ (कर्म)"}}
+      - {w: आरोहत्, pre: [AN], dhatu: "01.0995", lakara: lan, person: 3, num: 1, hint: {en: "climbed", hi: "चढ़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-013
+    type: translate
+    sa: "सिंहः मृगं खादिष्यति।"
+    joined: "सिंहो मृगं खादिष्यति।"
+    en: ["The lion will eat the deer.", "A lion will eat a deer.", "A lion will eat the deer.", "The lion will eat a deer."]
+    hi: ["सिंह हिरन को खाएगा।", "शेर हिरन को खाएगा।", "सिंह हिरन खाएगा।", "सिंह हिरन को खा जाएगा।", "सिंह हिरण खाएगा।", "सिंह हिरण को खा जाएगा।", "सिंह मृग खाएगा।", "सिंह मृग को खा जाएगा।", "शेर हिरन खाएगा।", "शेर हिरन को खा जाएगा।", "शेर हिरण खाएगा।", "शेर हिरण को खा जाएगा।", "शेर मृग खाएगा।", "शेर मृग को खा जाएगा।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: मृगम्, stem: mfga, g: m, case: 2, num: 1, hint: {en: "deer, wild animal (object)", hi: "हिरण, पशु (कर्म)"}}
+      - {w: खादिष्यति, dhatu: "01.0051", lakara: lrt, person: 3, num: 1, hint: {en: "will eat", hi: "खाएगा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-014
+    type: translate
+    sa: "गुरुः अस्मान् पाठयति।"
+    joined: "गुरुरस्मान् पाठयति।"
+    en: ["The teacher teaches us.", "The teacher is teaching us.", "The guru teaches us.", "The guru is teaching us.", "Our teacher teaches us.", "Our teacher is teaching us."]
+    hi: ["गुरु हमें पढ़ाते हैं।", "गुरु हमें पढ़ाता है।", "गुरु हमें पढ़ा रहे हैं।", "गुरु हमको पढ़ाते हैं।", "गुरु हमको पढ़ाता है।", "गुरु हमको पढ़ा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "teacher, guru", hi: "गुरु"}}
+      - {w: अस्मान्, stem: asmad, g: m, case: 2, num: 3, hint: {en: "us", hi: "हमको"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-015
+    type: translate
+    sa: "सिंहः शनैः उदतिष्ठत्।"
+    joined: "सिंहः शनैरुदतिष्ठत्।"
+    en: ["The lion slowly stood up.", "The lion stood up slowly.", "The lion slowly rose.", "The lion rose slowly.", "The lion slowly got up.", "The lion got up slowly."]
+    hi: ["सिंह धीरे-धीरे उठा।", "सिंह धीरे-धीरे उठ खड़ा हुआ।", "सिंह धीरे-धीरे उठ गया।", "सिंह धीरे-धीरे खड़ा हुआ।", "शेर धीरे-धीरे उठा।", "शेर धीरे-धीरे उठ खड़ा हुआ।", "शेर धीरे-धीरे उठ गया।", "शेर धीरे-धीरे खड़ा हुआ।", "सिंह धीरे से उठा।", "सिंह धीरे से उठ खड़ा हुआ।", "शेर धीरे से उठा।", "शेर धीरे से उठ खड़ा हुआ।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: उदतिष्ठत्, pre: [ud], dhatu: "01.1077", lakara: lan, person: 3, num: 1, hint: {en: "stood up, rose", hi: "उठ खड़ा हुआ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-016
+    type: translate
+    sa: "त्रयः मृगाः हताः।"
+    joined: "त्रयो मृगा हताः।"
+    en: ["Three deer were killed.", "Three deer are dead."]
+    hi: ["तीन हिरन मारे गए।", "तीन हिरण मारे गए।", "तीन मृग मारे गए।"]
+    word_order: free
+    words:
+      - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+      - {w: मृगाः, stem: mfga, g: m, case: 1, num: 3, hint: {en: "deer, wild animals", hi: "हिरण, पशु (बहुत)"}}
+      - {w: हताः, dhatu: "02.0002", krt: kta, g: m, case: 1, num: 3, hint: {en: "killed", hi: "मारे गए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-017
+    type: translate
+    sa: "केवलं चतुर्थः जीवति।"
+    joined: "केवलं चतुर्थो जीवति।"
+    en: ["Only the fourth lives.", "Only the fourth is alive.", "The fourth alone lives.", "The fourth alone is alive."]
+    hi: ["केवल चौथा जीवित है।", "केवल चौथा ज़िंदा है।", "केवल चौथा जीता है।", "सिर्फ़ चौथा जीवित है।", "सिर्फ़ चौथा ज़िंदा है।", "सिर्फ़ चौथा जीता है।"]
+    word_order: free
+    words:
+      - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+      - {w: चतुर्थः, stem: caturTa, g: m, case: 1, num: 1, hint: {en: "fourth", hi: "चौथा"}}
+      - {w: जीवति, dhatu: "01.0643", lakara: lat, person: 3, num: 1, hint: {en: "lives, is alive", hi: "जीता है, जीवित है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-018
+    type: translate
+    sa: "विद्यया विनयः भवति।"
+    joined: "विद्यया विनयो भवति।"
+    en: ["Humility comes from learning.", "Humility comes through learning.", "Humility comes by learning.", "Humility comes with learning.", "Modesty comes from learning.", "Modesty comes through learning.", "Modesty comes by learning.", "Modesty comes with learning.", "From learning comes humility.", "From learning comes modesty.", "Through learning comes humility.", "Through learning comes modesty.", "By learning comes humility.", "By learning comes modesty.", "With learning comes humility.", "With learning comes modesty.", "Learning brings humility.", "Learning brings modesty."]
+    hi: ["विद्या से विनय होता है।", "विद्या से विनय आता है।", "विद्या से विनय होती है।", "विद्या से विनय आती है।"]
+    word_order: free
+    words:
+      - {w: विद्यया, stem: vidyA, g: f, case: 3, num: 1, hint: {en: "by learning, with learning", hi: "विद्या से"}}
+      - {w: विनयः, stem: vinaya, g: m, case: 1, num: 1, hint: {en: "humility, good conduct", hi: "विनय, नम्रता"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-019
+    type: translate
+    sa: "बुद्ध्या विना विद्या न शोभते।"
+    joined: "बुद्ध्या विना विद्या न शोभते।"
+    en: ["Without sense, learning does not shine.", "Without sense, learning doesn't shine.", "Without sense learning does not shine.", "Without sense learning doesn't shine.", "Without good sense, learning does not shine.", "Without good sense, learning doesn't shine.", "Without good sense learning does not shine.", "Without good sense learning doesn't shine.", "Without wisdom, learning does not shine.", "Without wisdom, learning doesn't shine.", "Without wisdom learning does not shine.", "Without wisdom learning doesn't shine.", "Learning does not shine without sense.", "Learning does not shine without good sense.", "Learning does not shine without wisdom.", "Learning doesn't shine without sense.", "Learning doesn't shine without good sense.", "Learning doesn't shine without wisdom."]
+    hi: ["बुद्धि के बिना विद्या शोभा नहीं देती।", "बुद्धि के बिना विद्या नहीं शोभती।", "बुद्धि के बिना विद्या की शोभा नहीं होती।"]
+    word_order: free
+    words:
+      - {w: बुद्ध्या, stem: budDi, g: f, case: 3, num: 1, hint: {en: "with good sense", hi: "बुद्धि से"}}
+      - {w: विना, ind: true, hint: {en: "without", hi: "के बिना"}}
+      - {w: विद्या, stem: vidyA, g: f, case: 1, num: 1, hint: {en: "knowledge, learning", hi: "विद्या"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: शोभते, dhatu: "01.0853", lakara: lat, person: 3, num: 1, hint: {en: "shines, looks beautiful", hi: "शोभा देता है, सुंदर लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u60-020
+    type: translate
+    sa: "यदि ते अश्रोष्यन्, तर्हि अजीविष्यन्।"
+    joined: "यदि तेऽश्रोष्यन्, तर्ह्यजीविष्यन्।"
+    en: ["If they had listened, they would have lived.", "If they had listened they would have lived.", "They would have lived if they had listened.", "Had they listened, they would have lived.", "Had they listened they would have lived."]
+    hi: ["यदि वे सुनते तो जीवित रहते।", "यदि वे सुनते तो बच जाते।", "यदि वे सुनते तो जीते।", "यदि उन्होंने सुना होता तो जीवित रहते।", "यदि उन्होंने सुना होता तो बच जाते।", "यदि उन्होंने सुना होता तो जीते।", "अगर वे सुनते तो जीवित रहते।", "अगर वे सुनते तो बच जाते।", "अगर वे सुनते तो जीते।", "अगर उन्होंने सुना होता तो जीवित रहते।", "अगर उन्होंने सुना होता तो बच जाते।", "अगर उन्होंने सुना होता तो जीते।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+      - {w: अश्रोष्यन्, dhatu: "01.1092", lakara: lrn, person: 3, num: 3, hint: {en: "(they) had listened", hi: "वे सुनते, उन्होंने सुना होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: अजीविष्यन्, dhatu: "01.0643", lakara: lrn, person: 3, num: 3, hint: {en: "(they) would have lived", hi: "वे जीवित रहते"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Bones, skin, breath", hi: "हड्डी, खाल, प्राण"}
+  lines:
+    - who: arjuna
+      sa: "ग्रामे चत्वारः बालकाः अवसन्। त्रयः विद्वांसः आसन्, चतुर्थः केवलं बुद्धिमान्।"
+      joined: "ग्रामे चत्वारो बालका अवसन्। त्रयो विद्वांस आसन्, चतुर्थः केवलं बुद्धिमान्।"
+      en: "Four boys lived in a village. Three were learned; the fourth was only sensible."
+      hi: "एक गाँव में चार लड़के रहते थे। तीन विद्वान थे, चौथा केवल बुद्धिमान।"
+      words:
+        - {w: ग्रामे, stem: grAma, g: m, case: 7, num: 1, hint: {en: "in the village (place)", hi: "गाँव में (स्थान)"}}
+        - {w: चत्वारः, stem: catur, g: m, case: 1, num: 3, hint: {en: "four", hi: "चार"}}
+        - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+        - {w: अवसन्, dhatu: "01.1160", lakara: lan, person: 3, num: 3, hint: {en: "(they) lived", hi: "रहते थे"}}
+        - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+        - {w: विद्वांसः, exception: vidvamsah, hint: {en: "learned people", hi: "विद्वान (अनेक)"}}
+        - {w: आसन्, dhatu: "02.0060", lakara: lan, person: 3, num: 3, hint: {en: "(they) were", hi: "थे, थीं"}}
+        - {w: चतुर्थः, stem: caturTa, g: m, case: 1, num: 1, hint: {en: "fourth", hi: "चौथा"}}
+        - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+        - {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise, sensible", hi: "बुद्धिमान"}}
+    - who: lata
+      sa: "वने ते मृतस्य सिंहस्य अस्थीनि अपश्यन्।"
+      joined: "वने ते मृतस्य सिंहस्यास्थीन्यपश्यन्।"
+      en: "In the forest they saw the bones of a dead lion."
+      hi: "वन में उन्होंने मरे हुए सिंह की हड्डियाँ देखीं।"
+      words:
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: मृतस्य, dhatu: "06.0139", krt: kta, g: m, case: 6, num: 1, hint: {en: "of a dead (one)", hi: "मरे हुए का"}}
+        - {w: सिंहस्य, stem: siMha, g: m, case: 6, num: 1, hint: {en: "the lion's", hi: "सिंह का"}}
+        - {w: अस्थीनि, exception: asthini_acc, hint: {en: "bones (object)", hi: "हड्डियों को"}}
+        - {w: अपश्यन्, dhatu: "01.1143", lakara: lan, person: 3, num: 3, hint: {en: "(they) saw", hi: "(उन्होंने) देखा"}}
+    - who: arjuna
+      sa: "प्रथमेन अस्थीनि योजितानि। द्वितीयेन चर्म दत्तम्।"
+      joined: "प्रथमेनास्थीनि योजितानि। द्वितीयेन चर्म दत्तम्।"
+      en: "The first put the bones together. The second gave it skin."
+      hi: "पहले ने हड्डियाँ जोड़ दीं। दूसरे ने खाल चढ़ा दी।"
+      words:
+        - {w: प्रथमेन, stem: praTama, g: m, case: 3, num: 1, hint: {en: "by the first", hi: "पहले ने"}}
+        - {w: अस्थीनि, stem: asTi, g: n, case: 1, num: 3, hint: {en: "bones", hi: "हड्डियाँ"}}
+        - {w: योजितानि, dhatu: "07.0007", causative: true, krt: kta, g: n, case: 1, num: 3, hint: {en: "joined together", hi: "जोड़ी गईं"}}
+        - {w: द्वितीयेन, stem: dvitIya, g: m, case: 3, num: 1, hint: {en: "by the second", hi: "दूसरे ने"}}
+        - {w: चर्म, stem: carman, g: n, case: 1, num: 1, hint: {en: "skin, hide", hi: "खाल, चमड़ी"}}
+        - {w: दत्तम्, dhatu: "03.0010", krt: kta, g: n, case: 1, num: 1, hint: {en: "given", hi: "दिया गया"}}
+    - who: lata
+      sa: "तृतीयः प्राणान् दातुम् ऐच्छत्। चतुर्थः अवदत्, अयं सिंहः! सः अस्मान् खादिष्यति!"
+      joined: "तृतीयः प्राणान् दातुमैच्छत्। चतुर्थोऽवदत्, अयं सिंहः! सोऽस्मान् खादिष्यति!"
+      en: "The third wanted to give it life. The fourth said, “This is a lion! It will eat us!”"
+      hi: "तीसरा प्राण डालना चाहता था। चौथे ने कहा, “यह सिंह है! यह हमें खा जाएगा!”"
+      words:
+        - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+        - {w: प्राणान्, stem: prARa, g: m, case: 2, num: 3, hint: {en: "life, breath (always in the plural; object)", hi: "प्राणों को"}}
+        - {w: दातुम्, dhatu: "03.0010", krt: tumun, hint: {en: "to give", hi: "देने के लिए, देना"}}
+        - {w: ऐच्छत्, dhatu: "06.0078", lakara: lan, person: 3, num: 1, hint: {en: "wanted", hi: "चाहा, चाहता था"}}
+        - {w: चतुर्थः, stem: caturTa, g: m, case: 1, num: 1, hint: {en: "fourth", hi: "चौथा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अस्मान्, stem: asmad, g: m, case: 2, num: 3, hint: {en: "us", hi: "हमको"}}
+        - {w: खादिष्यति, dhatu: "01.0051", lakara: lrt, person: 3, num: 1, hint: {en: "will eat", hi: "खाएगा"}}
+    - who: arjuna
+      sa: "ते न अशृण्वन्। चतुर्थः शीघ्रं वृक्षम् आरोहत्।"
+      joined: "ते नाशृण्वन्। चतुर्थः शीघ्रं वृक्षमारोहत्।"
+      en: "They did not listen. The fourth quickly climbed a tree."
+      hi: "उन्होंने नहीं सुना। चौथा झट से पेड़ पर चढ़ गया।"
+      words:
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अशृण्वन्, dhatu: "01.1092", lakara: lan, person: 3, num: 3, hint: {en: "they listened, heard", hi: "उन्होंने सुना"}}
+        - {w: चतुर्थः, stem: caturTa, g: m, case: 1, num: 1, hint: {en: "fourth", hi: "चौथा"}}
+        - {w: शीघ्रम्, ind: true, hint: {en: "fast, quickly", hi: "तेज़, जल्दी"}}
+        - {w: वृक्षम्, stem: vfkza, g: m, case: 2, num: 1, hint: {en: "tree (object)", hi: "पेड़ (कर्म)"}}
+        - {w: आरोहत्, pre: [AN], dhatu: "01.0995", lakara: lan, person: 3, num: 1, hint: {en: "climbed", hi: "चढ़ा"}}
+    - who: lata
+      sa: "सिंहः उदतिष्ठत्, अगर्जत् च। त्रयः पण्डिताः हताः।"
+      joined: "सिंह उदतिष्ठत्, अगर्जच्च। त्रयः पण्डिता हताः।"
+      en: "The lion rose and roared. The three scholars were killed."
+      hi: "सिंह उठा और गरजा। तीनों पंडित मारे गए।"
+      words:
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: उदतिष्ठत्, pre: [ud], dhatu: "01.1077", lakara: lan, person: 3, num: 1, hint: {en: "stood up, rose", hi: "उठ खड़ा हुआ"}}
+        - {w: अगर्जत्, dhatu: "01.0258", lakara: lan, person: 3, num: 1, hint: {en: "roared", hi: "गरजा"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+        - {w: पण्डिताः, stem: paRqita, g: m, case: 1, num: 3, hint: {en: "scholars", hi: "पंडित, विद्वान (अनेक)"}}
+        - {w: हताः, dhatu: "02.0002", krt: kta, g: m, case: 1, num: 3, hint: {en: "killed", hi: "मारे गए"}}
+    - who: arjuna
+      sa: "यदि ते मित्रस्य वचः अश्रोष्यन्, तर्हि अजीविष्यन्।"
+      joined: "यदि ते मित्रस्य वचोऽश्रोष्यन्, तर्ह्यजीविष्यन्।"
+      en: "If they had listened to their friend, they would have lived."
+      hi: "यदि वे मित्र की बात सुनते, तो जीवित रहते।"
+      words:
+        - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: मित्रस्य, stem: mitra, g: n, case: 6, num: 1, hint: {en: "a friend's", hi: "मित्र का"}}
+        - {w: वचः, stem: vacas, g: n, case: 2, num: 1, hint: {en: "word (object)", hi: "वचन को, बात को"}}
+        - {w: अश्रोष्यन्, dhatu: "01.1092", lakara: lrn, person: 3, num: 3, hint: {en: "(they) had listened", hi: "वे सुनते, उन्होंने सुना होता"}}
+        - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+        - {w: अजीविष्यन्, dhatu: "01.0643", lakara: lrn, person: 3, num: 3, hint: {en: "(they) would have lived", hi: "वे जीवित रहते"}}
+    - who: shuka
+      sa: "विद्यया सह बुद्धिः अपि भवतु!"
+      joined: "विद्यया सह बुद्धिरपि भवतु!"
+      en: "Along with learning, let there be sense too!"
+      hi: "विद्या के साथ बुद्धि भी हो!"
+      words:
+        - {w: विद्यया, stem: vidyA, g: f, case: 3, num: 1, hint: {en: "by learning, with learning", hi: "विद्या से"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: बुद्धिः, stem: budDi, g: f, case: 1, num: 1, hint: {en: "intelligence, mind", hi: "बुद्धि"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+  questions:
+    - q: {en: "What did the first scholar do?", hi: "पहले पंडित ने क्या किया?"}
+      options: [{en: "He gave the lion life", hi: "सिंह में प्राण डाले"}, {en: "He put the bones together", hi: "हड्डियाँ जोड़ीं"}, {en: "He climbed a tree", hi: "पेड़ पर चढ़ा"}]
+      answer: 1
+    - q: {en: "Why did the fourth climb a tree?", hi: "चौथा पेड़ पर क्यों चढ़ा?"}
+      options: [{en: "He knew a living lion would eat them", hi: "वह जानता था कि जीवित सिंह उन्हें खा जाएगा"}, {en: "To pick fruit", hi: "फल तोड़ने"}, {en: "To see the village", hi: "गाँव देखने"}]
+      answer: 0
+    - q: {en: "What does the tale put first?", hi: "कथा किसे पहले रखती है?"}
+      options: [{en: "Learning", hi: "विद्या को"}, {en: "Strength", hi: "बल को"}, {en: "Good sense", hi: "बुद्धि को"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "वरं बुद्धिः न सा विद्या विद्यायाः बुद्धिः उत्तमा। बुद्धिहीनाः विनश्यन्ति यथा ते सिंहकारकाः॥"
+  joined: "वरं बुद्धिर्न सा विद्या विद्याया बुद्धिरुत्तमा। बुद्धिहीना विनश्यन्ति यथा ते सिंहकारकाः॥"
+  source:
+    en: "Pañcatantra, Book 5 (5.35 in one edition; the number differs)"
+    hi: "पञ्चतन्त्र, पञ्चम तन्त्र (एक संस्करण में 5.35; संख्या अलग-अलग है)"
+  en: "Better good sense than that learning; sense stands above learning. Those without sense perish, like the lion-makers."
+  hi: "वैसी विद्या से बुद्धि भली; विद्या से बुद्धि बड़ी है। बुद्धिहीन लोग सिंह बनाने वालों की तरह नष्ट हो जाते हैं।"
+  words:
+    - {w: वरम्, ind: true, hint: {en: "better", hi: "अच्छा, भला"}}
+    - {w: बुद्धिः, stem: budDi, g: f, case: 1, num: 1, hint: {en: "good sense", hi: "बुद्धि"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "that", hi: "वह"}}
+    - {w: विद्या, stem: vidyA, g: f, case: 1, num: 1, hint: {en: "learning", hi: "विद्या"}}
+    - {w: विद्यायाः, stem: vidyA, g: f, case: 5, num: 1, hint: {en: "than learning", hi: "विद्या से"}}
+    - {w: बुद्धिः, stem: budDi, g: f, case: 1, num: 1, hint: {en: "good sense", hi: "बुद्धि"}}
+    - {w: उत्तमा, stem: uttama, g: f, case: 1, num: 1, hint: {en: "higher, best", hi: "उत्तम"}}
+    - {w: बुद्धिहीनाः, stem: budDihIna, g: m, case: 1, num: 3, hint: {en: "those without sense", hi: "बुद्धिहीन लोग"}}
+    - {w: विनश्यन्ति, pre: [vi], dhatu: "04.0091", lakara: lat, person: 3, num: 3, hint: {en: "perish", hi: "नष्ट होते हैं"}}
+    - {w: यथा, ind: true, hint: {en: "like", hi: "जैसे"}}
+    - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "those", hi: "वे"}}
+    - {w: सिंहकारकाः, stem: siMhakAraka, g: m, case: 1, num: 3, hint: {en: "lion-makers", hi: "सिंह बनाने वाले"}}

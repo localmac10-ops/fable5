@@ -1,0 +1,514 @@
+unit: adult-u64
+course: adult
+section: 7
+order: 4
+title: {en: "The plant that heals nothing", hi: "जो पौधा दवा नहीं"}
+goal:
+  en: "Use the small beginnings सु- 'good, easy', दुः- 'bad, hard' and अन्- 'not', and talk about health."
+  hi: "छोटे उपसर्ग सु- 'अच्छा, आसान', दुः- 'बुरा, कठिन' और अन्- 'नहीं' लगाएँ, और स्वास्थ्य की बात करें।"
+tip:
+  en: "Four small beginnings change a word. सु- is 'good' or 'easy': सुगन्धः 'good smell', सुकरम् 'easy to do'. दुः- is 'bad' or 'hard': दुर्गन्धः, दुष्करम्. निः- is 'without': नीरोगः 'without illness'. अ- is 'not', and before a vowel it becomes अन्-: अनौषधम् 'what is not a medicine'. The story of the student Jīvaka is told in the old Buddhist books. He later became the Buddha's doctor."
+  hi: "चार छोटे उपसर्ग शब्द का अर्थ बदल देते हैं। सु- यानी 'अच्छा' या 'आसान': सुगन्धः, सुकरम्। दुः- यानी 'बुरा' या 'कठिन': दुर्गन्धः, दुष्करम्। निः- यानी 'बिना': नीरोगः। अ- यानी 'नहीं', और स्वर से पहले वह अन्- हो जाता है: अनौषधम् 'जो औषध नहीं'। विद्यार्थी जीवक की कथा पुराने बौद्ध ग्रंथों में है। वे आगे चलकर बुद्ध के वैद्य बने।"
+items:
+  - id: adult-u64-001
+    type: translate
+    sa: "तुलसी"
+    en: ["the holy basil", "the tulsi", "the basil", "holy basil", "tulsi", "basil"]
+    hi: ["तुलसी"]
+    word_order: free
+    words:
+      - {w: तुलसी, stem: tulasI, g: f, case: 1, num: 1, hint: {en: "holy basil", hi: "तुलसी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-002
+    type: translate
+    sa: "हरिद्रा"
+    en: ["the turmeric", "turmeric"]
+    hi: ["हल्दी", "हरिद्रा"]
+    word_order: free
+    words:
+      - {w: हरिद्रा, stem: haridrA, g: f, case: 1, num: 1, hint: {en: "turmeric", hi: "हल्दी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-003
+    type: translate
+    sa: "रोगः"
+    en: ["an illness", "an disease", "an sickness", "the illness", "the disease", "the sickness", "illness", "disease", "sickness"]
+    hi: ["रोग", "बीमारी"]
+    word_order: free
+    words:
+      - {w: रोगः, stem: roga, g: m, case: 1, num: 1, hint: {en: "illness", hi: "रोग, बीमारी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-004
+    type: translate
+    sa: "एतत् कार्यं सुकरम् अस्ति।"
+    joined: "एतत् कार्यं सुकरमस्ति।"
+    en: ["This work is easy to do.", "This work is easy.", "This task is easy to do.", "This task is easy.", "This job is easy to do.", "This job is easy."]
+    hi: ["यह काम आसान है।", "यह काम सरल है।", "यह काम सुकर है।", "यह कार्य आसान है।", "यह कार्य सरल है।", "यह कार्य सुकर है।", "यह काम करने में आसान है।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this (neuter)", hi: "यह (नपुं.)"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 1, num: 1, hint: {en: "work", hi: "काम"}}
+      - {w: सुकरम्, stem: sukara, g: n, case: 1, num: 1, hint: {en: "easy to do", hi: "करने में आसान"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-005
+    type: translate
+    sa: "मौनं दुष्करम् अस्ति।"
+    joined: "मौनं दुष्करमस्ति।"
+    en: ["Silence is hard.", "Silence is difficult.", "Silence is hard to do.", "Keeping silent is hard.", "Keeping silent is difficult.", "Keeping silent is hard to do.", "Staying silent is hard.", "Staying silent is difficult.", "Staying silent is hard to do.", "Being silent is hard.", "Being silent is difficult.", "Being silent is hard to do."]
+    hi: ["मौन कठिन है।", "मौन मुश्किल है।", "मौन दुष्कर है।", "चुप रहना कठिन है।", "चुप रहना मुश्किल है।", "चुप रहना दुष्कर है।", "मौन रहना कठिन है।", "मौन रहना मुश्किल है।", "मौन रहना दुष्कर है।"]
+    word_order: free
+    words:
+      - {w: मौनम्, stem: mOna, g: n, case: 1, num: 1, hint: {en: "silence", hi: "मौन, चुप्पी"}}
+      - {w: दुष्करम्, stem: duzkara, g: n, case: 1, num: 1, hint: {en: "hard to do", hi: "करने में कठिन"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-006
+    type: translate
+    sa: "अत्र दुर्गन्धः अस्ति।"
+    joined: "अत्र दुर्गन्धोऽस्ति।"
+    en: ["There is a bad smell here.", "It smells bad here.", "It stinks here."]
+    hi: ["यहाँ बदबू है।", "यहाँ दुर्गंध है।", "यहाँ दुर्गन्ध है।", "यहाँ बदबू आ रही है।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: दुर्गन्धः, stem: durganDa, g: m, case: 1, num: 1, hint: {en: "bad smell", hi: "दुर्गंध, बदबू"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-007
+    type: translate
+    sa: "रोगी औषधं पिबति।"
+    joined: "रोग्यौषधं पिबति।"
+    en: ["The patient drinks the medicine.", "The patient drinks medicine.", "The patient takes the medicine.", "The patient takes medicine.", "The patient is drinking the medicine.", "The patient is drinking medicine.", "The patient is taking the medicine.", "The patient is taking medicine.", "The sick person drinks the medicine.", "The sick person drinks medicine.", "The sick person takes the medicine.", "The sick person takes medicine.", "The sick person is drinking the medicine.", "The sick person is drinking medicine.", "The sick person is taking the medicine.", "The sick person is taking medicine.", "The sick man drinks the medicine.", "The sick man drinks medicine.", "The sick man takes the medicine.", "The sick man takes medicine.", "The sick man is drinking the medicine.", "The sick man is drinking medicine.", "The sick man is taking the medicine.", "The sick man is taking medicine."]
+    hi: ["रोगी दवा पीता है।", "रोगी दवा पी रहा है।", "रोगी औषध पीता है।", "रोगी औषध पी रहा है।", "रोगी दवाई पीता है।", "रोगी दवाई पी रहा है।", "बीमार दवा पीता है।", "बीमार दवा पी रहा है।", "बीमार औषध पीता है।", "बीमार औषध पी रहा है।", "बीमार दवाई पीता है।", "बीमार दवाई पी रहा है।", "मरीज़ दवा पीता है।", "मरीज़ दवा पी रहा है।", "मरीज़ औषध पीता है।", "मरीज़ औषध पी रहा है।", "मरीज़ दवाई पीता है।", "मरीज़ दवाई पी रहा है।"]
+    word_order: free
+    words:
+      - {w: रोगी, stem: rogin, g: m, case: 1, num: 1, hint: {en: "sick person, patient", hi: "रोगी, बीमार"}}
+      - {w: औषधम्, stem: OzaDa, g: n, case: 2, num: 1, hint: {en: "medicine (object)", hi: "दवा (कर्म)"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-008
+    type: translate
+    sa: "आचार्य, अहं नीरोगः अस्मि।"
+    joined: "आचार्य, अहं नीरोगोऽस्मि।"
+    en: ["Master, I am healthy.", "Master, I am well.", "Master, I am free of illness.", "Master I am healthy.", "Master I am well.", "Master I am free of illness.", "Teacher, I am healthy.", "Teacher, I am well.", "Teacher, I am free of illness.", "Teacher I am healthy.", "Teacher I am well.", "Teacher I am free of illness."]
+    hi: ["आचार्य, मैं स्वस्थ हूँ।", "आचार्य, मैं नीरोग हूँ।", "आचार्य मैं स्वस्थ हूँ।", "आचार्य मैं नीरोग हूँ।"]
+    word_order: free
+    words:
+      - {w: आचार्य, stem: AcArya, g: m, case: 8, num: 1, hint: {en: "master!", hi: "हे आचार्य!"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: नीरोगः, stem: nIroga, g: m, case: 1, num: 1, hint: {en: "free of illness, healthy", hi: "नीरोग, स्वस्थ"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-009
+    type: translate
+    sa: "नीरोगः नरः सुखी भवति।"
+    joined: "नीरोगो नरः सुखी भवति।"
+    en: ["A healthy man is happy.", "A healthy person is happy.", "The healthy man is happy.", "The healthy person is happy.", "A man free of illness is happy.", "A person free of illness is happy."]
+    hi: ["नीरोग मनुष्य सुखी होता है।", "नीरोग मनुष्य सुखी रहता है।", "नीरोग आदमी सुखी होता है।", "नीरोग आदमी सुखी रहता है।", "नीरोग नर सुखी होता है।", "नीरोग नर सुखी रहता है।", "नीरोग व्यक्ति सुखी होता है।", "नीरोग व्यक्ति सुखी रहता है।", "स्वस्थ मनुष्य सुखी होता है।", "स्वस्थ मनुष्य सुखी रहता है।", "स्वस्थ आदमी सुखी होता है।", "स्वस्थ आदमी सुखी रहता है।", "स्वस्थ नर सुखी होता है।", "स्वस्थ नर सुखी रहता है।", "स्वस्थ व्यक्ति सुखी होता है।", "स्वस्थ व्यक्ति सुखी रहता है।"]
+    word_order: free
+    words:
+      - {w: नीरोगः, stem: nIroga, g: m, case: 1, num: 1, hint: {en: "free of illness, healthy", hi: "नीरोग, स्वस्थ"}}
+      - {w: नरः, stem: nara, g: m, case: 1, num: 1, hint: {en: "man", hi: "मनुष्य, नर"}}
+      - {w: सुखी, stem: suKin, g: m, case: 1, num: 1, hint: {en: "happy", hi: "सुखी"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-010
+    type: translate
+    sa: "वने ओषधयः सन्ति।"
+    joined: "वन ओषधयः सन्ति।"
+    en: ["There are healing plants in the forest.", "There are herbs in the forest.", "There are medicinal plants in the forest.", "In the forest there are healing plants.", "In the forest there are herbs.", "In the forest there are medicinal plants."]
+    hi: ["वन में जड़ी-बूटियाँ हैं।", "वन में ओषधियाँ हैं।", "वन में औषधियाँ हैं।", "जंगल में जड़ी-बूटियाँ हैं।", "जंगल में ओषधियाँ हैं।", "जंगल में औषधियाँ हैं।"]
+    word_order: free
+    words:
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: ओषधयः, stem: ozaDi, g: f, case: 1, num: 3, hint: {en: "healing plants", hi: "जड़ी-बूटियाँ"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-011
+    type: translate
+    sa: "हरिद्रा औषधम् अपि अस्ति।"
+    joined: "हरिद्रौषधमप्यस्ति।"
+    en: ["Turmeric is also a medicine.", "Turmeric is a medicine too.", "Turmeric is also medicine."]
+    hi: ["हल्दी दवा भी है।", "हल्दी औषध भी है।"]
+    word_order: free
+    words:
+      - {w: हरिद्रा, stem: haridrA, g: f, case: 1, num: 1, hint: {en: "turmeric", hi: "हल्दी"}}
+      - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-012
+    type: translate
+    sa: "ओषधिः नद्याः तीरे वर्धते।"
+    joined: "ओषधिर्नद्यास्तीरे वर्धते।"
+    en: ["The herb grows on the river bank.", "The herb grows on the riverbank.", "The healing plant grows on the river bank.", "The healing plant grows on the riverbank."]
+    hi: ["जड़ी-बूटी नदी के किनारे उगती है।", "जड़ी-बूटी नदी के किनारे बढ़ती है।", "जड़ी-बूटी नदी के तट पर उगती है।", "जड़ी-बूटी नदी के तट पर बढ़ती है।"]
+    word_order: free
+    words:
+      - {w: ओषधिः, stem: ozaDi, g: f, case: 1, num: 1, hint: {en: "healing plant, herb", hi: "जड़ी-बूटी"}}
+      - {w: नद्याः, stem: nadI, g: f, case: 5, num: 1, hint: {en: "from the river", hi: "नदी से"}}
+      - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+      - {w: वर्धते, dhatu: "01.0863", lakara: lat, person: 3, num: 1, hint: {en: "grows", hi: "बढ़ता है, बढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-013
+    type: translate
+    sa: "फलं शरीराय पथ्यम् अस्ति।"
+    joined: "फलं शरीराय पथ्यमस्ति।"
+    en: ["Fruit is good for the body.", "Fruit is healthy for the body.", "The fruit is good for the body.", "The fruit is healthy for the body."]
+    hi: ["फल शरीर के लिए अच्छा है।", "फल शरीर के लिए पथ्य है।", "फल शरीर के लिए अच्छा होता है।"]
+    word_order: free
+    words:
+      - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+      - {w: शरीराय, stem: SarIra, g: n, case: 4, num: 1, hint: {en: "for the body (purpose)", hi: "शरीर के लिए"}}
+      - {w: पथ्यम्, stem: paTya, g: n, case: 1, num: 1, hint: {en: "good for one's health", hi: "पथ्य, सेहत के लिए अच्छा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-014
+    type: translate
+    sa: "जीवकः आचार्यं नमति।"
+    joined: "जीवक आचार्यं नमति।"
+    en: ["Jivaka bows to the teacher.", "Jivaka bows to the master.", "Jivaka bows to his teacher.", "Jivaka bows to his master.", "Jivaka greets the teacher.", "Jivaka greets the master.", "Jivaka greets his teacher.", "Jivaka greets his master.", "Jivaka is bowing to the teacher.", "Jivaka is bowing to the master.", "Jivaka is bowing to his teacher.", "Jivaka is bowing to his master.", "Jīvaka bows to the teacher.", "Jīvaka bows to the master.", "Jīvaka bows to his teacher.", "Jīvaka bows to his master.", "Jīvaka greets the teacher.", "Jīvaka greets the master.", "Jīvaka greets his teacher.", "Jīvaka greets his master.", "Jīvaka is bowing to the teacher.", "Jīvaka is bowing to the master.", "Jīvaka is bowing to his teacher.", "Jīvaka is bowing to his master."]
+    hi: ["जीवक आचार्य को नमन करता है।", "जीवक आचार्य को प्रणाम करता है।"]
+    word_order: free
+    words:
+      - {w: जीवकः, stem: jIvaka, g: m, case: 1, num: 1, hint: {en: "Jīvaka, a doctor's name", hi: "जीवक, एक वैद्य का नाम"}}
+      - {w: आचार्यम्, stem: AcArya, g: m, case: 2, num: 1, hint: {en: "teacher (object)", hi: "आचार्य को"}}
+      - {w: नमति, dhatu: "01.1136", lakara: lat, person: 3, num: 1, hint: {en: "bows", hi: "झुकता है, नमन करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-015
+    type: translate
+    sa: "आचार्यः जीवकं पाठयति।"
+    joined: "आचार्यो जीवकं पाठयति।"
+    en: ["The teacher teaches Jivaka.", "The teacher teaches Jīvaka.", "The teacher is teaching Jivaka.", "The teacher is teaching Jīvaka.", "The master teaches Jivaka.", "The master teaches Jīvaka.", "The master is teaching Jivaka.", "The master is teaching Jīvaka."]
+    hi: ["आचार्य जीवक को पढ़ाते हैं।", "आचार्य जीवक को पढ़ाता है।", "आचार्य जीवक को पढ़ा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: आचार्यः, stem: AcArya, g: m, case: 1, num: 1, hint: {en: "teacher, master", hi: "आचार्य"}}
+      - {w: जीवकम्, stem: jIvaka, g: m, case: 2, num: 1, hint: {en: "Jīvaka (object)", hi: "जीवक को"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-016
+    type: translate
+    sa: "अत्र अनौषधं न अस्ति।"
+    joined: "अत्रानौषधं नास्ति।"
+    en: ["There is nothing here that is not a medicine.", "There is nothing here that is not medicine.", "Nothing here is not a medicine.", "Nothing here is not medicine."]
+    hi: ["यहाँ ऐसा कुछ नहीं जो दवा न हो।", "यहाँ ऐसा कुछ नहीं जो औषध न हो।", "यहाँ कुछ भी ऐसा नहीं है जो दवा न हो।", "यहाँ कुछ भी ऐसा नहीं है जो औषध न हो।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: अनौषधम्, stem: anOzaDa, g: n, case: 1, num: 1, hint: {en: "what is not a medicine", hi: "जो औषध नहीं है"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-017
+    type: translate
+    sa: "सर्वं सुन्दरम् अस्ति।"
+    joined: "सर्वं सुन्दरमस्ति।"
+    en: ["Everything is beautiful.", "All is beautiful."]
+    hi: ["सब सुंदर है।", "सब सुन्दर है।", "सब कुछ सुंदर है।", "सब कुछ सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: सर्वम्, stem: sarva, g: n, case: 1, num: 1, hint: {en: "everything, all", hi: "सब कुछ"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-018
+    type: translate
+    sa: "सः शनैः वने अचलत्।"
+    joined: "स शनैर्वनेऽचलत्।"
+    en: ["He walked slowly in the forest.", "He slowly walked in the forest."]
+    hi: ["वह वन में धीरे-धीरे चला।", "वह जंगल में धीरे-धीरे चला।", "वह धीरे-धीरे वन में चला।", "वह धीरे-धीरे जंगल में चला।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: अचलत्, dhatu: "01.0966", lakara: lan, person: 3, num: 1, hint: {en: "walked, moved", hi: "चला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-019
+    type: translate
+    sa: "तुलसी अङ्गणे वर्धते।"
+    joined: "तुलस्यङ्गणे वर्धते।"
+    en: ["Holy basil grows in the courtyard.", "The holy basil grows in the courtyard.", "Tulsi grows in the courtyard.", "The tulsi grows in the courtyard."]
+    hi: ["तुलसी आँगन में उगती है।", "तुलसी आँगन में बढ़ती है।"]
+    word_order: free
+    words:
+      - {w: तुलसी, stem: tulasI, g: f, case: 1, num: 1, hint: {en: "holy basil", hi: "तुलसी"}}
+      - {w: अङ्गणे, stem: aNgaRa, g: n, case: 7, num: 1, hint: {en: "in the courtyard", hi: "आँगन में"}}
+      - {w: वर्धते, dhatu: "01.0863", lakara: lat, person: 3, num: 1, hint: {en: "grows", hi: "बढ़ता है, बढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-020
+    type: translate
+    sa: "सर्वं सुकरं न भवति।"
+    joined: "सर्वं सुकरं न भवति।"
+    en: ["Not everything is easy to do.", "Not everything is easy.", "Everything is not easy to do.", "Everything is not easy."]
+    hi: ["सब कुछ आसान नहीं होता।", "सब कुछ सरल नहीं होता।", "सब आसान नहीं होता।", "सब सरल नहीं होता।"]
+    word_order: free
+    words:
+      - {w: सर्वम्, stem: sarva, g: n, case: 1, num: 1, hint: {en: "everything, all", hi: "सब कुछ"}}
+      - {w: सुकरम्, stem: sukara, g: n, case: 1, num: 1, hint: {en: "easy to do", hi: "करने में आसान"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-021
+    type: translate
+    sa: "रोगी शनैः चलति।"
+    joined: "रोगी शनैश्चलति।"
+    en: ["The patient walks slowly.", "The patient is walking slowly.", "The sick person walks slowly.", "The sick person is walking slowly.", "The sick man walks slowly.", "The sick man is walking slowly."]
+    hi: ["रोगी धीरे-धीरे चलता है।", "रोगी धीरे-धीरे चल रहा है।", "रोगी धीरे चलता है।", "रोगी धीरे चल रहा है।", "बीमार धीरे-धीरे चलता है।", "बीमार धीरे-धीरे चल रहा है।", "बीमार धीरे चलता है।", "बीमार धीरे चल रहा है।", "मरीज़ धीरे-धीरे चलता है।", "मरीज़ धीरे-धीरे चल रहा है।", "मरीज़ धीरे चलता है।", "मरीज़ धीरे चल रहा है।"]
+    word_order: free
+    words:
+      - {w: रोगी, stem: rogin, g: m, case: 1, num: 1, hint: {en: "sick person, patient", hi: "रोगी, बीमार"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-022
+    type: translate
+    sa: "दुर्गन्धः कुतः आगच्छति?"
+    joined: "दुर्गन्धः कुत आगच्छति?"
+    en: ["Where does the bad smell come from?", "Where is the bad smell coming from?", "From where does the bad smell come?"]
+    hi: ["बदबू कहाँ से आती है?", "बदबू कहाँ से आ रही है?", "दुर्गंध कहाँ से आती है?", "दुर्गंध कहाँ से आ रही है?", "दुर्गन्ध कहाँ से आती है?", "दुर्गन्ध कहाँ से आ रही है?"]
+    word_order: free
+    words:
+      - {w: दुर्गन्धः, stem: durganDa, g: m, case: 1, num: 1, hint: {en: "bad smell", hi: "दुर्गंध, बदबू"}}
+      - {w: कुतः, ind: true, hint: {en: "from where?", hi: "कहाँ से?"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-023
+    type: translate
+    sa: "जीवकः उत्तमः वैद्यः आसीत्।"
+    joined: "जीवक उत्तमो वैद्य आसीत्।"
+    en: ["Jivaka was an excellent doctor.", "Jivaka was a very good doctor.", "Jīvaka was an excellent doctor.", "Jīvaka was a very good doctor."]
+    hi: ["जीवक उत्तम वैद्य थे।", "जीवक उत्तम वैद्य था।", "जीवक बहुत अच्छे वैद्य थे।", "जीवक बहुत अच्छे वैद्य था।", "जीवक बहुत अच्छा वैद्य थे।", "जीवक बहुत अच्छा वैद्य था।"]
+    word_order: free
+    words:
+      - {w: जीवकः, stem: jIvaka, g: m, case: 1, num: 1, hint: {en: "Jīvaka, a doctor's name", hi: "जीवक, एक वैद्य का नाम"}}
+      - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u64-024
+    type: translate
+    sa: "उष्णं जलं पथ्यम् अस्ति।"
+    joined: "उष्णं जलं पथ्यमस्ति।"
+    en: ["Hot water is good for health.", "Hot water is healthy.", "Hot water is good for one's health.", "Warm water is good for health.", "Warm water is healthy.", "Warm water is good for one's health."]
+    hi: ["गरम पानी पथ्य है।", "गरम पानी सेहत के लिए अच्छा है।", "गरम पानी स्वास्थ्य के लिए अच्छा है।", "गर्म पानी पथ्य है।", "गर्म पानी सेहत के लिए अच्छा है।", "गर्म पानी स्वास्थ्य के लिए अच्छा है।"]
+    word_order: free
+    words:
+      - {w: उष्णम्, stem: uzRa, g: n, case: 1, num: 1, hint: {en: "hot", hi: "गरम"}}
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी, जल"}}
+      - {w: पथ्यम्, stem: paTya, g: n, case: 1, num: 1, hint: {en: "good for one's health", hi: "पथ्य, सेहत के लिए अच्छा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Jīvaka's last test", hi: "जीवक की अंतिम परीक्षा"}
+  lines:
+    - who: arjuna
+      sa: "एकदा आचार्यः जीवकम् अवदत्, वनं गच्छ।"
+      joined: "एकदाचार्यो जीवकमवदत्, वनं गच्छ।"
+      en: "One day the master said to Jīvaka, “Go to the forest.”"
+      hi: "एक दिन आचार्य ने जीवक से कहा, “वन में जाओ।”"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: आचार्यः, stem: AcArya, g: m, case: 1, num: 1, hint: {en: "teacher, master", hi: "आचार्य"}}
+        - {w: जीवकम्, stem: jIvaka, g: m, case: 2, num: 1, hint: {en: "Jīvaka (object)", hi: "जीवक को"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: वनम्, stem: vana, g: n, case: 2, num: 1, hint: {en: "(to) the forest (goal)", hi: "वन (की ओर)"}}
+        - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go (to a friend)", hi: "जाओ"}}
+    - who: mira
+      sa: "यत् औषधं न अस्ति, तत् आनय!"
+      joined: "यदौषधं नास्ति, तदानय!"
+      en: "“Bring me something that is not a medicine!”"
+      hi: "“जो औषध न हो, वह ले आओ!”"
+      words:
+        - {w: यत्, stem: yad, g: n, case: 1, num: 1, hint: {en: "which, what", hi: "जो"}}
+        - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+        - {w: आनय, pre: [AN], dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "bring (to a friend)", hi: "लाओ"}}
+    - who: arjuna
+      sa: "जीवकः चिरं वने अचलत्। सः मूलानि पुष्पाणि च दृष्टवान्।"
+      joined: "जीवकश्चिरं वनेऽचलत्। स मूलानि पुष्पाणि च दृष्टवान्।"
+      en: "Jīvaka walked in the forest for a long time. He looked at roots and flowers."
+      hi: "जीवक देर तक वन में घूमा। उसने जड़ें और फूल देखे।"
+      words:
+        - {w: जीवकः, stem: jIvaka, g: m, case: 1, num: 1, hint: {en: "Jīvaka, a doctor's name", hi: "जीवक, एक वैद्य का नाम"}}
+        - {w: चिरम्, ind: true, hint: {en: "for a long time", hi: "चिरकाल तक, लंबे समय तक"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: अचलत्, dhatu: "01.0966", lakara: lan, person: 3, num: 1, hint: {en: "walked, moved", hi: "चला"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: मूलानि, stem: mUla, g: n, case: 1, num: 3, hint: {en: "roots", hi: "जड़ें"}}
+        - {w: पुष्पाणि, stem: puzpa, g: n, case: 2, num: 3, hint: {en: "flowers (object)", hi: "फूलों को"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: दृष्टवान्, dhatu: "01.1143", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has seen (he)", hi: "देखा"}}
+    - who: mira
+      sa: "सः आगत्य अवदत्, आचार्य! वने अनौषधं न अस्ति।"
+      joined: "स आगत्यावदत्, आचार्य! वनेऽनौषधं नास्ति।"
+      en: "He came back and said, “Master! In the forest there is nothing that is not a medicine.”"
+      hi: "उसने लौटकर कहा, “आचार्य! वन में ऐसा कुछ नहीं जो औषध न हो।”"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: आगत्य, pre: [AN], dhatu: "01.1137", krt: ktvA, hint: {en: "having come", hi: "आकर"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: आचार्य, stem: AcArya, g: m, case: 8, num: 1, hint: {en: "master!", hi: "हे आचार्य!"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: अनौषधम्, stem: anOzaDa, g: n, case: 1, num: 1, hint: {en: "what is not a medicine", hi: "जो औषध नहीं है"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "आचार्यः प्रसन्नः अभवत्। इदानीं त्वं वैद्यः! इति सः उक्तवान्।"
+      joined: "आचार्यः प्रसन्नोऽभवत्। इदानीं त्वं वैद्यः! इति स उक्तवान्।"
+      en: "The master was pleased. “Now you are a doctor!” he said."
+      hi: "आचार्य प्रसन्न हुए। “अब तुम वैद्य हो!” उन्होंने कहा।"
+      words:
+        - {w: आचार्यः, stem: AcArya, g: m, case: 1, num: 1, hint: {en: "teacher, master", hi: "आचार्य"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "प्रसन्न, खुश"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: उक्तवान्, dhatu: "02.0058", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has said, told (he)", hi: "कहा"}}
+    - who: mira
+      sa: "अत्र अपि तुलसी हरिद्रा च। सर्वम् औषधम्!"
+      joined: "अत्रापि तुलसी हरिद्रा च। सर्वमौषधम्!"
+      en: "Here too there is basil and turmeric. Everything is medicine!"
+      hi: "यहाँ भी तुलसी और हल्दी है। सब कुछ औषध है!"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: तुलसी, stem: tulasI, g: f, case: 1, num: 1, hint: {en: "holy basil", hi: "तुलसी"}}
+        - {w: हरिद्रा, stem: haridrA, g: f, case: 1, num: 1, hint: {en: "turmeric", hi: "हल्दी"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: सर्वम्, stem: sarva, g: n, case: 1, num: 1, hint: {en: "everything, all", hi: "सब कुछ"}}
+        - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+    - who: shuka
+      sa: "मोदकः अपि औषधम्? मम उदरे वेदना अस्ति!"
+      joined: "मोदकोऽप्यौषधम्? ममोदरे वेदनास्ति!"
+      en: "Is a modaka medicine too? I have a pain in my belly!"
+      hi: "क्या मोदक भी औषध है? मेरे पेट में दर्द है!"
+      words:
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: उदरे, stem: udara, g: n, case: 7, num: 1, hint: {en: "in the stomach (place)", hi: "पेट में"}}
+        - {w: वेदना, stem: vedanA, g: f, case: 1, num: 1, hint: {en: "pain", hi: "दर्द"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "न, शुक! बहवः मोदकाः रोगः, न औषधम्!"
+      joined: "न, शुक! बहवो मोदका रोगः, नौषधम्!"
+      en: "No, Shuka! Many modakas are an illness, not a medicine!"
+      hi: "नहीं, शुक! बहुत मोदक रोग हैं, औषध नहीं!"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (a name)", hi: "हे शुक! (नाम)"}}
+        - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+        - {w: मोदकाः, stem: modaka, g: m, case: 1, num: 3, hint: {en: "laddus, sweets", hi: "लड्डू (अनेक)"}}
+        - {w: रोगः, stem: roga, g: m, case: 1, num: 1, hint: {en: "illness", hi: "रोग, बीमारी"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: औषधम्, stem: OzaDa, g: n, case: 1, num: 1, hint: {en: "medicine", hi: "दवा"}}
+  questions:
+    - q: {en: "What was Jīvaka asked to bring?", hi: "जीवक से क्या लाने को कहा गया?"}
+      options: [{en: "A rare flower", hi: "दुर्लभ फूल"}, {en: "Something that is not a medicine", hi: "जो औषध न हो"}, {en: "Water from the river", hi: "नदी का जल"}]
+      answer: 1
+    - q: {en: "What did he find?", hi: "उसे क्या मिला?"}
+      options: [{en: "Every plant heals something", hi: "हर पौधा किसी न किसी काम की दवा है"}, {en: "The forest was empty", hi: "वन ख़ाली था"}, {en: "He was lost", hi: "वह रास्ता भूल गया"}]
+      answer: 0
+    - q: {en: "What does दुः- do in दुष्करम्?", hi: "दुष्करम् में दुः- क्या करता है?"}
+      options: [{en: "It means 'without'", hi: "यानी 'बिना'"}, {en: "It means 'easy'", hi: "यानी 'आसान'"}, {en: "It means 'hard'", hi: "यानी 'कठिन'"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "समदोषः समाग्निः च समधातुमलक्रियः। प्रसन्नात्मेन्द्रियमनाः स्वस्थः इति अभिधीयते॥"
+  joined: "समदोषः समाग्निश्च समधातुमलक्रियः। प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते॥"
+  source:
+    en: "Suśrutasaṃhitā, Sūtrasthāna, chapter 15 (the verse number differs by edition)"
+    hi: "सुश्रुतसंहिता, सूत्रस्थान, अध्याय 15 (श्लोक संख्या संस्करण के अनुसार अलग है)"
+  en: "One whose humours are in balance, whose digestion is even, whose body builds and cleanses itself as it should, and whose self, senses and mind are clear and glad: that person is called healthy."
+  hi: "जिसके दोष सम हों, जिसकी पाचन-अग्नि सम हो, जिसके शरीर की धातुएँ और मल-क्रिया ठीक हों, और जिसकी आत्मा, इन्द्रियाँ और मन प्रसन्न हों, वही स्वस्थ कहलाता है।"
+  words:
+    - {w: समदोषः, stem: samadoza, g: m, case: 1, num: 1, hint: {en: "whose humours are in balance", hi: "जिसके दोष सम हों"}}
+    - {w: समाग्निः, stem: samAgni, g: m, case: 1, num: 1, hint: {en: "whose digestive fire is even", hi: "जिसकी पाचन-अग्नि सम हो"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: समधातुमलक्रियः, stem: samaDAtumalakriya, g: m, case: 1, num: 1, hint: {en: "whose tissues and cleansing work evenly", hi: "जिसकी धातु और मल-क्रिया सम हो"}}
+    - {w: प्रसन्नात्मेन्द्रियमनाः, stem: prasannAtmendriyamanas, g: m, case: 1, num: 1, hint: {en: "whose self, senses and mind are glad", hi: "जिसकी आत्मा, इन्द्रियाँ और मन प्रसन्न हों"}}
+    - {w: स्वस्थः, stem: svasTa, g: m, case: 1, num: 1, hint: {en: "healthy", hi: "स्वस्थ"}}
+    - {w: इति, ind: true, hint: {en: "thus (marks the word quoted)", hi: "ऐसा"}}
+    - {w: अभिधीयते, pre: [aBi], dhatu: "03.0011", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is called", hi: "कहलाता है"}}

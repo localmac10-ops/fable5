@@ -259,6 +259,14 @@ export function checkTypedSanskrit(answer: string, target: SanskritTarget): Chec
   return sanskritResult(best, target);
 }
 
+/** The accepted answers of an item, normalized once: every level compares its prompts with the whole pack. */
+const normalized = new WeakMap<string[], string[]>();
+function normalizedAnswers(answers: string[]): string[] {
+  let n = normalized.get(answers);
+  if (!n) normalized.set(answers, (n = answers.map(normalize)));
+  return n;
+}
+
 /** Convenience for sentence items. */
 export function sentenceTarget(item: SentenceItem): SanskritTarget {
   return { sa: item.sa, word_order: item.word_order, words: item.words };
@@ -279,7 +287,7 @@ export function equivalentSanskrit(item: SentenceItem, allItems: Item[], lang: L
   const out: SentenceItem[] = [];
   for (const o of allItems) {
     if ((o.type !== 'translate' && o.type !== 'picture_choice') || o.id === item.id) continue;
-    if (!o[lang].some((a) => normalize(a) === key)) continue;
+    if (!normalizedAnswers(o[lang]).includes(key)) continue;
     const k = saTokens(o.sa).join(' ');
     // Skip sentences the item already accepts (the same words, or another order of free words).
     if (seen.has(k) || checkSanskritTiles(tokens(o.sa), own).verdict !== 'wrong') continue;

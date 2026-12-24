@@ -1,0 +1,494 @@
+unit: adult-u52
+course: adult
+section: 6
+order: 2
+title: {en: "The king and the two parrots", hi: "राजा और दो तोते"}
+goal:
+  en: "Use राजन् and आत्मन् in every case: the king, by the king, one's own self."
+  hi: "राजन् और आत्मन् के रूप सीखें: राजा को, राजा ने, अपना, अपने आप।"
+tip:
+  en: "राजा 'king' is राजन् at heart, and the न् comes back in the other forms: राजानम् 'the king' (object), राज्ञा 'by the king', राज्ञे 'to the king', राजानः 'kings', and राजन्! when you call him. आत्मा 'self' works in the same way: आत्मानम्, आत्मना, आत्मनः, आत्मनि. आत्मनः is also how Sanskrit says 'one's own'. नाम 'name' has नाम्ना, 'by name'."
+  hi: "राजा मूल में राजन् है, और दूसरे रूपों में न् लौट आता है: राजानम् 'राजा को', राज्ञा 'राजा ने', राज्ञे 'राजा के लिए', राजानः 'अनेक राजा', और पुकारने पर राजन्! आत्मा भी ऐसे ही चलता है: आत्मानम्, आत्मना, आत्मनः, आत्मनि। 'अपना' के लिए भी आत्मनः कहते हैं। नाम का रूप नाम्ना है, यानी 'नाम से'।"
+items:
+  - id: adult-u52-001
+    type: translate
+    sa: "आश्रमः"
+    en: ["a hermitage", "a ashram", "the hermitage", "the ashram", "hermitage", "ashram"]
+    hi: ["आश्रम"]
+    word_order: free
+    words:
+      - {w: आश्रमः, stem: ASrama, g: m, case: 1, num: 1, hint: {en: "hermitage", hi: "आश्रम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-002
+    type: translate
+    sa: "आत्मा"
+    en: ["the self", "the soul", "self", "soul"]
+    hi: ["आत्मा", "स्वयं"]
+    word_order: free
+    words:
+      - {w: आत्मा, stem: Atman, g: m, case: 1, num: 1, hint: {en: "self, soul", hi: "आत्मा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-003
+    type: translate
+    sa: "अहं राजानं पश्यामि।"
+    joined: "अहं राजानं पश्यामि।"
+    en: ["I see the king.", "I am looking at the king.", "I look at the king."]
+    hi: ["मैं राजा को देखता हूँ।", "मैं राजा को देख रहा हूँ।", "मैं राजा को देखती हूँ।", "मैं राजा को देख रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: राजानम्, stem: rAjan, g: m, case: 2, num: 1, hint: {en: "king (object)", hi: "राजा को"}}
+      - {w: पश्यामि, dhatu: "01.1143", lakara: lat, person: 1, num: 1, hint: {en: "(I) see", hi: "देखता/देखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-004
+    type: translate
+    sa: "राज्ञा वनं दृष्टम्।"
+    joined: "राज्ञा वनं दृष्टम्।"
+    en: ["The king saw the forest.", "The king saw a forest.", "The forest was seen by the king.", "A forest was seen by the king."]
+    hi: ["राजा ने वन देखा।", "राजा ने जंगल देखा।", "राजा द्वारा वन देखा गया।", "राजा द्वारा जंगल देखा गया।"]
+    word_order: free
+    words:
+      - {w: राज्ञा, stem: rAjan, g: m, case: 3, num: 1, hint: {en: "by the king", hi: "राजा ने, राजा के द्वारा"}}
+      - {w: वनम्, stem: vana, g: n, case: 1, num: 1, hint: {en: "forest", hi: "वन, जंगल"}}
+      - {w: दृष्टम्, dhatu: "01.1143", krt: kta, g: n, case: 1, num: 1, hint: {en: "seen", hi: "देखा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-005
+    type: translate
+    sa: "सा राज्ञे मालां ददाति।"
+    joined: "सा राज्ञे मालां ददाति।"
+    en: ["She gives a garland to the king.", "She gives the garland to the king.", "She is giving a garland to the king.", "She is giving the garland to the king.", "She gives the king a garland.", "She gives the king the garland.", "She is giving the king a garland.", "She is giving the king the garland."]
+    hi: ["वह राजा को माला देती है।", "वह राजा को माला दे रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: राज्ञे, stem: rAjan, g: m, case: 4, num: 1, hint: {en: "to the king, for the king", hi: "राजा को, राजा के लिए"}}
+      - {w: मालाम्, stem: mAlA, g: f, case: 2, num: 1, hint: {en: "garland (object)", hi: "माला (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-006
+    type: translate
+    sa: "राजन्, स्वागतम्!"
+    joined: "राजन्, स्वागतम्!"
+    en: ["Welcome, O king!!", "Welcome, O king!", "Welcome, king!!", "Welcome, king!", "Welcome, your majesty!!", "Welcome, your majesty!", "Welcome O king!!", "Welcome O king!", "Welcome king!!", "Welcome king!", "Welcome your majesty!!", "Welcome your majesty!", "O king, welcome!", "O king welcome!", "King, welcome!", "King welcome!"]
+    hi: ["हे राजा, स्वागत है!", "हे राजा, आपका स्वागत है!", "हे राजा स्वागत है!", "हे राजा आपका स्वागत है!", "हे राजन्, स्वागत है!", "हे राजन्, आपका स्वागत है!", "हे राजन् स्वागत है!", "हे राजन् आपका स्वागत है!", "राजन्, स्वागत है!", "राजन्, आपका स्वागत है!", "राजन् स्वागत है!", "राजन् आपका स्वागत है!", "हे राजा, स्वागत!", "हे राजा स्वागत!", "हे राजन्, स्वागत!", "हे राजन् स्वागत!", "राजन्, स्वागत!", "राजन् स्वागत!"]
+    word_order: free
+    words:
+      - {w: राजन्, stem: rAjan, g: m, case: 8, num: 1, hint: {en: "O king!", hi: "हे राजा!"}}
+      - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-007
+    type: translate
+    sa: "राजानः प्रासादे वसन्ति।"
+    joined: "राजानः प्रासादे वसन्ति।"
+    en: ["Kings live in a palace.", "Kings live in palaces.", "Kings live in the palace.", "The kings live in a palace.", "The kings live in the palace."]
+    hi: ["राजा महल में रहते हैं।", "राजा लोग महल में रहते हैं।"]
+    word_order: free
+    words:
+      - {w: राजानः, stem: rAjan, g: m, case: 1, num: 3, hint: {en: "kings", hi: "राजा (अनेक)"}}
+      - {w: प्रासादे, stem: prAsAda, g: m, case: 7, num: 1, hint: {en: "in the palace (place)", hi: "महल में"}}
+      - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-008
+    type: translate
+    sa: "तस्य नाम किम्?"
+    joined: "तस्य नाम किम्?"
+    en: ["What is his name?"]
+    hi: ["उसका नाम क्या है?", "उनका नाम क्या है?"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-009
+    type: translate
+    sa: "एकः राजा नाम्ना विजयः आसीत्।"
+    joined: "एको राजा नाम्ना विजय आसीत्।"
+    en: ["There was a king, Vijaya by name.", "There was a king Vijaya by name.", "There was a king named Vijaya.", "There was a king called Vijaya.", "There was a king by the name of Vijaya.", "There was a king by name Vijaya."]
+    hi: ["विजय नाम का एक राजा था।", "विजय नामक एक राजा था।", "एक राजा था विजय नाम का।"]
+    word_order: free
+    words:
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: नाम्ना, stem: nAman, g: n, case: 3, num: 1, hint: {en: "by name", hi: "नाम से"}}
+      - {w: विजयः, stem: vijaya, g: m, case: 1, num: 1, hint: {en: "Vijaya (a name)", hi: "विजय"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-010
+    type: translate
+    sa: "वृक्षे द्वौ शुकौ स्तः।"
+    joined: "वृक्षे द्वौ शुकौ स्तः।"
+    en: ["Two parrots are in the tree.", "Two parrots are on the tree.", "There are two parrots in the tree.", "There are two parrots on the tree.", "In the tree there are two parrots.", "On the tree there are two parrots."]
+    hi: ["पेड़ पर दो तोते हैं।", "पेड़ पर दो शुक हैं।", "वृक्ष पर दो तोते हैं।", "वृक्ष पर दो शुक हैं।"]
+    word_order: free
+    words:
+      - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+      - {w: द्वौ, stem: dvi, g: m, case: 1, num: 2, hint: {en: "two (masc.)", hi: "दो (पुं.)"}}
+      - {w: शुकौ, stem: Suka, g: m, case: 1, num: 2, hint: {en: "two parrots", hi: "दो तोते"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-011
+    type: translate
+    sa: "शुकौ भ्रातरौ आस्ताम्।"
+    joined: "शुकौ भ्रातरावास्ताम्।"
+    en: ["The two parrots were brothers.", "The parrots were brothers."]
+    hi: ["दोनों तोते भाई थे।", "दो तोते भाई थे।", "तोते भाई थे।", "दोनों शुक भाई थे।"]
+    word_order: free
+    words:
+      - {w: शुकौ, stem: Suka, g: m, case: 1, num: 2, hint: {en: "two parrots", hi: "दो तोते"}}
+      - {w: भ्रातरौ, stem: BrAtf, g: m, case: 1, num: 2, hint: {en: "two brothers", hi: "दो भाई"}}
+      - {w: आस्ताम्, dhatu: "02.0060", lakara: lan, person: 3, num: 2, hint: {en: "(the two) were", hi: "थे (दो)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-012
+    type: translate
+    sa: "मुनयः आश्रमे वसन्ति।"
+    joined: "मुनय आश्रमे वसन्ति।"
+    en: ["The sages live in the hermitage.", "The sages live in the ashram.", "The sages live in a hermitage.", "The sages live in a ashram.", "Sages live in the hermitage.", "Sages live in the ashram.", "Sages live in a hermitage.", "Sages live in a ashram."]
+    hi: ["मुनि आश्रम में रहते हैं।"]
+    word_order: free
+    words:
+      - {w: मुनयः, stem: muni, g: m, case: 1, num: 3, hint: {en: "sages", hi: "मुनि (अनेक)"}}
+      - {w: आश्रमे, stem: ASrama, g: m, case: 7, num: 1, hint: {en: "in the hermitage", hi: "आश्रम में"}}
+      - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-013
+    type: translate
+    sa: "मुनीनाम् आश्रमः शान्तः अस्ति।"
+    joined: "मुनीनामाश्रमः शान्तोऽस्ति।"
+    en: ["The sages' hermitage is peaceful.", "The sages' hermitage is calm.", "The sages' hermitage is quiet.", "The sages' ashram is peaceful.", "The sages' ashram is calm.", "The sages' ashram is quiet.", "The sages hermitage is peaceful.", "The sages hermitage is calm.", "The sages hermitage is quiet.", "The sages ashram is peaceful.", "The sages ashram is calm.", "The sages ashram is quiet.", "The hermitage of the sages is peaceful.", "The hermitage of the sages is calm.", "The hermitage of the sages is quiet.", "The ashram of the sages is peaceful.", "The ashram of the sages is calm.", "The ashram of the sages is quiet."]
+    hi: ["मुनियों का आश्रम शांत है।"]
+    word_order: free
+    words:
+      - {w: मुनीनाम्, stem: muni, g: m, case: 6, num: 3, hint: {en: "of the sages", hi: "मुनियों का"}}
+      - {w: आश्रमः, stem: ASrama, g: m, case: 1, num: 1, hint: {en: "hermitage", hi: "आश्रम"}}
+      - {w: शान्तः, stem: SAnta, g: m, case: 1, num: 1, hint: {en: "peaceful, quiet", hi: "शांत"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-014
+    type: translate
+    sa: "एकः शुकः मुनिभिः सह वसति।"
+    joined: "एकः शुको मुनिभिः सह वसति।"
+    en: ["One parrot lives with the sages.", "One parrot lives with sages."]
+    hi: ["एक तोता मुनियों के साथ रहता है।", "एक शुक मुनियों के साथ रहता है।"]
+    word_order: free
+    words:
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+      - {w: मुनिभिः, stem: muni, g: m, case: 3, num: 3, hint: {en: "by the sages, with the sages", hi: "मुनियों ने, मुनियों के साथ"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-015
+    type: translate
+    sa: "अन्यः शुकः चोरैः सह वसति।"
+    joined: "अन्यः शुकश्चोरैः सह वसति।"
+    en: ["The other parrot lives with the thieves.", "The other parrot lives with thieves.", "The other parrot lives with robbers.", "Another parrot lives with the thieves.", "Another parrot lives with thieves.", "Another parrot lives with robbers."]
+    hi: ["दूसरा तोता चोरों के साथ रहता है।", "दूसरा शुक चोरों के साथ रहता है।"]
+    word_order: free
+    words:
+      - {w: अन्यः, stem: anya, g: m, case: 1, num: 1, hint: {en: "another, other", hi: "दूसरा"}}
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+      - {w: चोरैः, stem: cora, g: m, case: 3, num: 3, hint: {en: "by the thieves, with the thieves", hi: "चोरों ने, चोरों के साथ"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-016
+    type: translate
+    sa: "चोराः वदन्ति, गृह्णीत!"
+    joined: "चोरा वदन्ति, गृह्णीत!"
+    en: ["The thieves say, seize him!", "The thieves say, seize them!", "The thieves say, seize!", "The thieves say, catch him!", "The thieves say, catch them!", "The thieves say, catch!", "The thieves say seize him!", "The thieves say seize them!", "The thieves say seize!", "The thieves say catch him!", "The thieves say catch them!", "The thieves say catch!", "Thieves say, seize him!", "Thieves say, seize them!", "Thieves say, seize!", "Thieves say, catch him!", "Thieves say, catch them!", "Thieves say, catch!", "Thieves say seize him!", "Thieves say seize them!", "Thieves say seize!", "Thieves say catch him!", "Thieves say catch them!", "Thieves say catch!"]
+    hi: ["चोर कहते हैं, पकड़ो!", "चोर कहते हैं पकड़ो!", "चोर बोलते हैं, पकड़ो!", "चोर बोलते हैं पकड़ो!"]
+    word_order: free
+    words:
+      - {w: चोराः, stem: cora, g: m, case: 1, num: 3, hint: {en: "thieves", hi: "चोर (अनेक)"}}
+      - {w: वदन्ति, dhatu: "01.1164", lakara: lat, person: 3, num: 3, hint: {en: "speak, say (they)", hi: "बोलते हैं, कहते हैं"}}
+      - {w: गृह्णीत, dhatu: "09.0071", lakara: lot, person: 2, num: 3, hint: {en: "seize! catch! (to many)", hi: "पकड़ो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-017
+    type: translate
+    sa: "संसर्गः"
+    en: ["company", "association", "the company one keeps"]
+    hi: ["संगति", "साथ", "संसर्ग"]
+    word_order: free
+    words:
+      - {w: संसर्गः, stem: saMsarga, g: m, case: 1, num: 1, hint: {en: "company, the people one lives with", hi: "संगति"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-018
+    type: translate
+    sa: "संसर्गात् गुणाः भवन्ति।"
+    joined: "संसर्गाद्गुणा भवन्ति।"
+    en: ["Good qualities come from company.", "Virtues come from company.", "From company come good qualities.", "From company come virtues."]
+    hi: ["संगति से गुण आते हैं।", "संगति से गुण होते हैं।", "संगति से गुण बनते हैं।"]
+    word_order: free
+    words:
+      - {w: संसर्गात्, stem: saMsarga, g: m, case: 5, num: 1, hint: {en: "from (one's) company", hi: "संगति से"}}
+      - {w: गुणाः, stem: guRa, g: m, case: 1, num: 3, hint: {en: "good qualities", hi: "गुण"}}
+      - {w: भवन्ति, dhatu: "01.0001", lakara: lat, person: 3, num: 3, hint: {en: "are, become", hi: "होते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-019
+    type: translate
+    sa: "दोषाः अपि तथा एव भवन्ति।"
+    joined: "दोषा अपि तथैव भवन्ति।"
+    en: ["Faults come in just the same way too.", "Faults come in the same way too.", "Faults arise in just the same way too.", "Faults arise in the same way too.", "Faults too come in just the same way.", "Faults too come in the same way.", "Faults too arise in just the same way.", "Faults too arise in the same way.", "Faults also come in just the same way.", "Faults also come in the same way.", "Faults also arise in just the same way.", "Faults also arise in the same way."]
+    hi: ["दोष भी वैसे ही आते हैं।", "दोष भी वैसे ही होते हैं।", "दोष भी वैसे ही बनते हैं।", "दोष भी उसी तरह आते हैं।", "दोष भी उसी तरह होते हैं।", "दोष भी उसी तरह बनते हैं।", "दोष भी उसी प्रकार आते हैं।", "दोष भी उसी प्रकार होते हैं।", "दोष भी उसी प्रकार बनते हैं।"]
+    word_order: free
+    words:
+      - {w: दोषाः, stem: doza, g: m, case: 1, num: 3, hint: {en: "faults", hi: "दोष"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: तथा, ind: true, hint: {en: "so, in that way", hi: "वैसा, वैसे"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: भवन्ति, dhatu: "01.0001", lakara: lat, person: 3, num: 3, hint: {en: "are, become", hi: "होते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-020
+    type: translate
+    sa: "इदम् आत्मनः पुस्तकम्।"
+    joined: "इदमात्मनः पुस्तकम्।"
+    en: ["This is one's own book.", "This is my own book.", "This is his own book.", "This is her own book."]
+    hi: ["यह अपनी पुस्तक है।", "यह अपनी किताब है।", "यह मेरी अपनी पुस्तक है।", "यह मेरी अपनी किताब है।", "यह उसकी अपनी पुस्तक है।", "यह उसकी अपनी किताब है।"]
+    word_order: free
+    words:
+      - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this (thing)", hi: "यह"}}
+      - {w: आत्मनः, stem: Atman, g: m, case: 6, num: 1, hint: {en: "one's own, of oneself", hi: "अपना"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-021
+    type: translate
+    sa: "सः आत्मना भोजनं पचति।"
+    joined: "स आत्मना भोजनं पचति।"
+    en: ["He cooks the food himself.", "He cooks the food by himself.", "He cooks food himself.", "He cooks food by himself.", "He cooks his food himself.", "He cooks his food by himself.", "He is cooking the food himself.", "He is cooking the food by himself.", "He is cooking food himself.", "He is cooking food by himself.", "He is cooking his food himself.", "He is cooking his food by himself.", "He himself cooks the food.", "He himself cooks food.", "He himself is cooking the food.", "He himself is cooking food."]
+    hi: ["वह स्वयं भोजन बनाता है।", "वह स्वयं भोजन पकाता है।", "वह स्वयं भोजन बना रहा है।", "वह स्वयं भोजन पका रहा है।", "वह स्वयं खाना बनाता है।", "वह स्वयं खाना पकाता है।", "वह स्वयं खाना बना रहा है।", "वह स्वयं खाना पका रहा है।", "वह खुद भोजन बनाता है।", "वह खुद भोजन पकाता है।", "वह खुद भोजन बना रहा है।", "वह खुद भोजन पका रहा है।", "वह खुद खाना बनाता है।", "वह खुद खाना पकाता है।", "वह खुद खाना बना रहा है।", "वह खुद खाना पका रहा है।", "वह अपने आप भोजन बनाता है।", "वह अपने आप भोजन पकाता है।", "वह अपने आप भोजन बना रहा है।", "वह अपने आप भोजन पका रहा है।", "वह अपने आप खाना बनाता है।", "वह अपने आप खाना पकाता है।", "वह अपने आप खाना बना रहा है।", "वह अपने आप खाना पका रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: आत्मना, stem: Atman, g: m, case: 3, num: 1, hint: {en: "by oneself", hi: "अपने आप, स्वयं"}}
+      - {w: भोजनम्, stem: Bojana, g: n, case: 2, num: 1, hint: {en: "meal, food (object)", hi: "भोजन, खाना (कर्म)"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks", hi: "पकाता है, खाना बनाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u52-022
+    type: translate
+    sa: "आत्मनि श्रद्धा भवतु।"
+    joined: "आत्मनि श्रद्धा भवतु।"
+    en: ["May there be faith in oneself.", "May there be faith in yourself.", "Let there be faith in oneself.", "Let there be faith in yourself.", "Have faith in oneself.", "Have faith in yourself."]
+    hi: ["अपने में श्रद्धा हो।", "अपने में श्रद्धा रखो।", "अपने में श्रद्धा रखें।", "अपने में विश्वास हो।", "अपने में विश्वास रखो।", "अपने में विश्वास रखें।", "अपने आप में श्रद्धा हो।", "अपने आप में श्रद्धा रखो।", "अपने आप में श्रद्धा रखें।", "अपने आप में विश्वास हो।", "अपने आप में विश्वास रखो।", "अपने आप में विश्वास रखें।", "स्वयं में श्रद्धा हो।", "स्वयं में श्रद्धा रखो।", "स्वयं में श्रद्धा रखें।", "स्वयं में विश्वास हो।", "स्वयं में विश्वास रखो।", "स्वयं में विश्वास रखें।", "अपने पर श्रद्धा हो।", "अपने पर श्रद्धा रखो।", "अपने पर श्रद्धा रखें।", "अपने पर विश्वास हो।", "अपने पर विश्वास रखो।", "अपने पर विश्वास रखें।"]
+    word_order: free
+    words:
+      - {w: आत्मनि, stem: Atman, g: m, case: 7, num: 1, hint: {en: "in oneself", hi: "अपने में"}}
+      - {w: श्रद्धा, stem: SradDA, g: f, case: 1, num: 1, hint: {en: "faith, trust", hi: "श्रद्धा"}}
+      - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Two brothers, two voices", hi: "दो भाई, दो बोलियाँ"}
+  lines:
+    - who: ravi
+      sa: "एकः राजा वनम् अगच्छत्। वृक्षे एकः शुकः आसीत्।"
+      joined: "एको राजा वनमगच्छत्। वृक्ष एकः शुक आसीत्।"
+      en: "A king went to the forest. A parrot was in a tree."
+      hi: "एक राजा वन गया। पेड़ पर एक तोता था।"
+      words:
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: वनम्, stem: vana, g: n, case: 2, num: 1, hint: {en: "(to) the forest (goal)", hi: "वन (की ओर)"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+        - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in/on the tree (place)", hi: "पेड़ पर (स्थान)"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: mira
+      sa: "शुकः उच्चैः अवदत्, चोराः! राजानं गृह्णीत! इति।"
+      joined: "शुक उच्चैरवदत्, चोराः! राजानं गृह्णीत! इति।"
+      en: "The parrot shouted, “Thieves! Seize the king!”"
+      hi: "तोते ने ज़ोर से कहा, “चोरो! राजा को पकड़ो!”"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: चोराः, stem: cora, g: m, case: 1, num: 3, hint: {en: "thieves", hi: "चोर (अनेक)"}}
+        - {w: राजानम्, stem: rAjan, g: m, case: 2, num: 1, hint: {en: "king (object)", hi: "राजा को"}}
+        - {w: गृह्णीत, dhatu: "09.0071", lakara: lot, person: 2, num: 3, hint: {en: "seize! catch! (to many)", hi: "पकड़ो!"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: ravi
+      sa: "राजा शीघ्रम् अन्यत्र अगच्छत्। तत्र मुनीनाम् आश्रमः आसीत्।"
+      joined: "राजा शीघ्रमन्यत्रागच्छत्। तत्र मुनीनामाश्रम आसीत्।"
+      en: "The king quickly rode elsewhere. The sages' hermitage was there."
+      hi: "राजा तुरंत दूसरी ओर गया। वहाँ मुनियों का आश्रम था।"
+      words:
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: शीघ्रम्, ind: true, hint: {en: "fast, quickly", hi: "तेज़, जल्दी"}}
+        - {w: अन्यत्र, ind: true, hint: {en: "elsewhere", hi: "दूसरी जगह"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: मुनीनाम्, stem: muni, g: m, case: 6, num: 3, hint: {en: "of the sages", hi: "मुनियों का"}}
+        - {w: आश्रमः, stem: ASrama, g: m, case: 1, num: 1, hint: {en: "hermitage", hi: "आश्रम"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: mira
+      sa: "तत्र अन्यः शुकः अवदत्, राजन्, स्वागतम्! जलं पिबतु! इति।"
+      joined: "तत्रान्यः शुकोऽवदत्, राजन्, स्वागतम्! जलं पिबतु! इति।"
+      en: "There another parrot said, “Welcome, O king! Please drink some water!”"
+      hi: "वहाँ दूसरे तोते ने कहा, “राजन्, स्वागत है! जल पीजिए!”"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: अन्यः, stem: anya, g: m, case: 1, num: 1, hint: {en: "another, other", hi: "दूसरा"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: राजन्, stem: rAjan, g: m, case: 8, num: 1, hint: {en: "O king!", hi: "हे राजा!"}}
+        - {w: स्वागतम्, stem: svAgata, g: n, case: 1, num: 1, hint: {en: "welcome", hi: "स्वागत"}}
+        - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+        - {w: पिबतु, dhatu: "01.1074", lakara: lot, person: 3, num: 1, hint: {en: "please drink", hi: "पीजिए"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: ravi
+      sa: "राज्ञा उक्तम्, एकः शुकः मधुरं वदति, अन्यः तथा न वदति। कथम्?"
+      joined: "राज्ञोक्तम्, एकः शुको मधुरं वदति, अन्यस्तथा न वदति। कथम्?"
+      en: "The king said, “One parrot speaks sweetly, the other does not. How is that?”"
+      hi: "राजा ने कहा, “एक तोता मधुर बोलता है, दूसरा वैसा नहीं। कैसे?”"
+      words:
+        - {w: राज्ञा, stem: rAjan, g: m, case: 3, num: 1, hint: {en: "by the king", hi: "राजा ने, राजा के द्वारा"}}
+        - {w: उक्तम्, dhatu: "02.0058", krt: kta, g: n, case: 1, num: 1, hint: {en: "was said", hi: "कहा गया"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: मधुरम्, stem: maDura, g: n, case: 2, num: 1, hint: {en: "sweet (with the object)", hi: "मीठा (कर्म के साथ)"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+        - {w: अन्यः, stem: anya, g: m, case: 1, num: 1, hint: {en: "another, other", hi: "दूसरा"}}
+        - {w: तथा, ind: true, hint: {en: "so, in that way", hi: "वैसा, वैसे"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+        - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+    - who: mira
+      sa: "शुकः अवदत्, आवां भ्रातरौ। सः चोरैः सह वसति, अहं मुनिभिः सह वसामि।"
+      joined: "शुकोऽवदत्, आवां भ्रातरौ। स चोरैः सह वसति, अहं मुनिभिः सह वसामि।"
+      en: "The parrot said, “We are brothers. He lives with thieves; I live with sages.”"
+      hi: "तोते ने कहा, “हम भाई हैं। वह चोरों के साथ रहता है, मैं मुनियों के साथ।”"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: आवाम्, stem: asmad, g: m, case: 1, num: 2, hint: {en: "we two", hi: "हम दोनों"}}
+        - {w: भ्रातरौ, stem: BrAtf, g: m, case: 1, num: 2, hint: {en: "two brothers", hi: "दो भाई"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: चोरैः, stem: cora, g: m, case: 3, num: 3, hint: {en: "by the thieves, with the thieves", hi: "चोरों ने, चोरों के साथ"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मुनिभिः, stem: muni, g: m, case: 3, num: 3, hint: {en: "by the sages, with the sages", hi: "मुनियों ने, मुनियों के साथ"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: वसामि, dhatu: "01.1160", lakara: lat, person: 1, num: 1, hint: {en: "(I) live", hi: "रहता/रहती हूँ"}}
+    - who: ravi
+      sa: "संसर्गात् गुणाः, संसर्गात् दोषाः।"
+      joined: "संसर्गाद्गुणाः, संसर्गाद्दोषाः।"
+      en: "From company come virtues, from company come faults."
+      hi: "संगति से गुण, संगति से दोष।"
+      words:
+        - {w: संसर्गात्, stem: saMsarga, g: m, case: 5, num: 1, hint: {en: "from (one's) company", hi: "संगति से"}}
+        - {w: गुणाः, stem: guRa, g: m, case: 1, num: 3, hint: {en: "good qualities", hi: "गुण"}}
+        - {w: संसर्गात्, stem: saMsarga, g: m, case: 5, num: 1, hint: {en: "from (one's) company", hi: "संगति से"}}
+        - {w: दोषाः, stem: doza, g: m, case: 1, num: 3, hint: {en: "faults", hi: "दोष"}}
+    - who: shuka
+      sa: "अहं रविणा सह वसामि। अतः मधुरं वदामि!"
+      joined: "अहं रविणा सह वसामि। अतो मधुरं वदामि!"
+      en: "I live with Ravi. That is why I speak sweetly!"
+      hi: "मैं रवि के साथ रहता हूँ। इसलिए मधुर बोलता हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: रविणा, stem: ravi, g: m, case: 3, num: 1, hint: {en: "Ravi (instrumental, with सह)", hi: "रवि (तृतीया)"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: वसामि, dhatu: "01.1160", lakara: lat, person: 1, num: 1, hint: {en: "(I) live", hi: "रहता/रहती हूँ"}}
+        - {w: अतः, ind: true, hint: {en: "so, therefore", hi: "इसलिए"}}
+        - {w: मधुरम्, stem: maDura, g: n, case: 2, num: 1, hint: {en: "sweet (with the object)", hi: "मीठा (कर्म के साथ)"}}
+        - {w: वदामि, dhatu: "01.1164", lakara: lat, person: 1, num: 1, hint: {en: "(I) speak, say", hi: "बोलता/बोलती हूँ"}}
+  questions:
+    - q: {en: "What did the first parrot shout?", hi: "पहला तोता क्या चिल्लाया?"}
+      options: [{en: "“Welcome!”", hi: "“स्वागत है!”"}, {en: "“Seize the king!”", hi: "“राजा को पकड़ो!”"}, {en: "“Drink some water!”", hi: "“जल पीजिए!”"}]
+      answer: 1
+    - q: {en: "How were the two parrots related?", hi: "दोनों तोतों का क्या रिश्ता था?"}
+      options: [{en: "They were brothers", hi: "वे भाई थे"}, {en: "They were strangers", hi: "वे अनजान थे"}, {en: "They were father and son", hi: "वे पिता-पुत्र थे"}]
+      answer: 0
+    - q: {en: "Why did they speak so differently?", hi: "वे इतना अलग क्यों बोलते थे?"}
+      options: [{en: "One was older", hi: "एक बड़ा था"}, {en: "One was ill", hi: "एक बीमार था"}, {en: "They grew up in different company", hi: "वे अलग-अलग संगति में पले"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "श्रूयतां धर्मसर्वस्वं श्रुत्वा च एव अवधार्यताम्। आत्मनः प्रतिकूलानि परेषां न समाचरेत्॥"
+  joined: "श्रूयतां धर्मसर्वस्वं श्रुत्वा चैवावधार्यताम्। आत्मनः प्रतिकूलानि परेषां न समाचरेत्॥"
+  source:
+    en: "Pañcatantra, Book 3 (3.104 in one edition; the number differs)"
+    hi: "पञ्चतन्त्र, तृतीय तन्त्र (एक संस्करण में 3.104; संख्या अलग-अलग है)"
+  en: "Hear the whole of right conduct, and having heard it, keep it in mind: do not do to others what you would not want done to yourself."
+  hi: "धर्म का सार सुनो और सुनकर मन में रखो: जो अपने को बुरा लगे, वह दूसरों के साथ मत करो।"
+  words:
+    - {w: श्रूयताम्, dhatu: "01.1092", lakara: lot, person: 3, num: 1, passive: true, hint: {en: "let it be heard", hi: "सुना जाए"}}
+    - {w: धर्मसर्वस्वम्, stem: Darmasarvasva, g: n, case: 1, num: 1, hint: {en: "the whole of right conduct", hi: "धर्म का सार"}}
+    - {w: श्रुत्वा, dhatu: "01.1092", krt: ktvA, hint: {en: "having heard", hi: "सुनकर"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: एव, ind: true, hint: {en: "indeed", hi: "ही"}}
+    - {w: अवधार्यताम्, pre: [ava], dhatu: "01.1047", causative: true, lakara: lot, person: 3, num: 1, passive: true, hint: {en: "let it be kept in mind", hi: "मन में रखा जाए"}}
+    - {w: आत्मनः, stem: Atman, g: m, case: 6, num: 1, hint: {en: "of oneself, for oneself", hi: "अपने"}}
+    - {w: प्रतिकूलानि, stem: pratikUla, g: n, case: 2, num: 3, hint: {en: "unwelcome (things)", hi: "जो अच्छा न लगे"}}
+    - {w: परेषाम्, stem: para, g: m, case: 6, num: 3, hint: {en: "of others, to others", hi: "दूसरों का"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: समाचरेत्, pre: [sam, AN], dhatu: "01.0640", lakara: vidhilin, person: 3, num: 1, hint: {en: "one should do", hi: "करे, आचरण करे"}}

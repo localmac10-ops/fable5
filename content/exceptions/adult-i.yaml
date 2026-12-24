@@ -1,0 +1,32 @@
+# Correct forms used in adult units 61 to 70 that the validator cannot derive. Each needs the
+# derivation and a reviewer before any item using it can be approved.
+
+bhut:
+  form: भूत्
+  analysis: BU (01.0001), luṅ, kartari, 3rd person, singular, after mā
+  rule: >-
+    3.3.175 māṅi luṅ gives luṅ with mā in a prohibition; 2.4.77 gātisthāghupābhūbhyaḥ drops sic;
+    3.4.100 itaśca shortens ti to t; 6.4.74 na māṅyoge drops the augment a: मा भूत्, "may it not be".
+  reason: The validator does not cover luṅ.
+  status: draft
+  reviewers: []
+
+agacchan:
+  form: अगच्छन्
+  analysis: na + gacchat (gam, śatṛ), masculine, nominative, singular, "not going"
+  rule: >-
+    2.2.6 nañ joins na to the participle and 6.3.73 nalopo nañaḥ leaves a-. The rest is गच्छन्:
+    gam + śatṛ, 7.1.70 ugidacāṃ adds n, and 8.2.23 saṃyogāntasya lopaḥ drops the final t.
+  reason: The validator does not join na to a participle.
+  status: draft
+  reviewers: []
+
+bahutari:
+  form: बहुतरी
+  analysis: bahu + tarap, feminine, nominative, singular
+  rule: >-
+    5.3.57 dvivacanavibhajyopapade tarabīyasunau gives bahutara. The feminine by 4.1.4 is बहुतरा; the
+    printed editions of the Mahābhārata have बहुतरी here, with ī in place of ā.
+  reason: A form of the epic text, kept as printed.
+  status: draft
+  reviewers: []

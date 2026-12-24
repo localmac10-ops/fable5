@@ -1,0 +1,479 @@
+unit: adult-u51
+course: adult
+section: 6
+order: 1
+title: {en: "The doves and the net", hi: "कपोत और जाल"}
+goal:
+  en: "Say “by the doves, for the doves, of the doves, among the doves”. Read an old tale of unity."
+  hi: "“कबूतरों ने, कबूतरों के लिए, कबूतरों का, कबूतरों में” कहें। एकता की पुरानी कथा पढ़ें।"
+tip:
+  en: "You know how one dove acts, gives and owns. Many doves need four new endings. कपोतैः means 'by or with the doves', कपोतेभ्यः 'for the doves' or 'from the doves', कपोतानाम् 'of the doves', and कपोतेषु 'among the doves'. Words ending in आ take -भिः, -भ्यः, -नाम् and -सु: बालिकाभिः, बालिकाभ्यः, बालिकानाम्, बालिकासु. The tale in this unit is told in the Hitopadeśa and the Pañcatantra."
+  hi: "एक कबूतर के रूप आप जानते हैं। अनेक के लिए चार नए अंत सीखें। कपोतैः यानी 'कबूतरों ने या कबूतरों के साथ', कपोतेभ्यः 'कबूतरों के लिए' या 'कबूतरों से', कपोतानाम् 'कबूतरों का', और कपोतेषु 'कबूतरों में'। आ पर समाप्त शब्दों में -भिः, -भ्यः, -नाम् और -सु लगते हैं: बालिकाभिः, बालिकाभ्यः, बालिकानाम्, बालिकासु। इस पाठ की कथा हितोपदेश और पञ्चतन्त्र में आती है।"
+items:
+  - id: adult-u51-001
+    type: picture_choice
+    picture: "🕊"
+    sa: "कपोतः"
+    en: ["a dove", "a pigeon", "the dove", "the pigeon", "dove", "pigeon"]
+    hi: ["कबूतर", "कपोत"]
+    words:
+      - {w: कपोतः, stem: kapota, g: m, case: 1, num: 1, hint: {en: "dove, pigeon", hi: "कबूतर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-002
+    type: translate
+    sa: "जालम्"
+    en: ["a net", "the net", "net"]
+    hi: ["जाल"]
+    word_order: free
+    words:
+      - {w: जालम्, stem: jAla, g: n, case: 1, num: 1, hint: {en: "net", hi: "जाल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-003
+    type: translate
+    sa: "कपोताः भूमौ उपविशन्ति।"
+    joined: "कपोता भूमावुपविशन्ति।"
+    en: ["The doves sit on the ground.", "The doves are sitting on the ground.", "The pigeons sit on the ground.", "The pigeons are sitting on the ground."]
+    hi: ["कबूतर ज़मीन पर बैठते हैं।", "कबूतर ज़मीन पर बैठे हैं।", "कबूतर भूमि पर बैठते हैं।", "कबूतर भूमि पर बैठे हैं।", "कबूतर धरती पर बैठते हैं।", "कबूतर धरती पर बैठे हैं।", "कपोत ज़मीन पर बैठते हैं।", "कपोत ज़मीन पर बैठे हैं।", "कपोत भूमि पर बैठते हैं।", "कपोत भूमि पर बैठे हैं।", "कपोत धरती पर बैठते हैं।", "कपोत धरती पर बैठे हैं।"]
+    word_order: free
+    words:
+      - {w: कपोताः, stem: kapota, g: m, case: 1, num: 3, hint: {en: "doves", hi: "कबूतर (अनेक)"}}
+      - {w: भूमौ, stem: BUmi, g: f, case: 7, num: 1, hint: {en: "on the ground", hi: "ज़मीन पर"}}
+      - {w: उपविशन्ति, pre: [upa], dhatu: "06.0160", lakara: lat, person: 3, num: 3, hint: {en: "sit down (they)", hi: "बैठते हैं, बैठती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-004
+    type: translate
+    sa: "व्याधः जालम् अक्षिपत्।"
+    joined: "व्याधो जालमक्षिपत्।"
+    en: ["The hunter threw a net.", "The hunter threw the net."]
+    hi: ["शिकारी ने जाल फेंका।", "शिकारी ने जाल डाला।", "शिकारी ने जाल बिछाया।"]
+    word_order: free
+    words:
+      - {w: व्याधः, stem: vyADa, g: m, case: 1, num: 1, hint: {en: "hunter", hi: "शिकारी"}}
+      - {w: जालम्, stem: jAla, g: n, case: 2, num: 1, hint: {en: "net (object)", hi: "जाल को"}}
+      - {w: अक्षिपत्, dhatu: "06.0005", lakara: lan, person: 3, num: 1, hint: {en: "threw, shot", hi: "फेंका, चलाया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-005
+    type: translate
+    sa: "कपोताः जाले बद्धाः।"
+    joined: "कपोता जाले बद्धाः।"
+    en: ["The doves are caught in the net.", "The doves are tied in the net.", "The doves are trapped in the net.", "The pigeons are caught in the net.", "The pigeons are tied in the net.", "The pigeons are trapped in the net.", "The doves were caught in the net.", "The doves were trapped in the net.", "The pigeons were caught in the net.", "The pigeons were trapped in the net."]
+    hi: ["कबूतर जाल में फँस गए।", "कबूतर जाल में फँसे हैं।", "कबूतर जाल में बँधे हैं।", "कबूतर जाल में बँध गए।", "कपोत जाल में फँस गए।", "कपोत जाल में फँसे हैं।", "कपोत जाल में बँधे हैं।", "कपोत जाल में बँध गए।"]
+    word_order: free
+    words:
+      - {w: कपोताः, stem: kapota, g: m, case: 1, num: 3, hint: {en: "doves", hi: "कबूतर (अनेक)"}}
+      - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+      - {w: बद्धाः, dhatu: "09.0044", krt: kta, g: m, case: 1, num: 3, hint: {en: "caught, tied", hi: "बँधे हुए, फँसे"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-006
+    type: translate
+    sa: "व्याधः कपोतान् पश्यति।"
+    joined: "व्याधः कपोतान् पश्यति।"
+    en: ["The hunter sees the doves.", "The hunter sees the pigeons.", "The hunter is looking at the doves.", "The hunter is looking at the pigeons.", "The hunter looks at the doves.", "The hunter looks at the pigeons."]
+    hi: ["शिकारी कबूतरों को देखता है।", "शिकारी कबूतरों को देख रहा है।", "शिकारी कपोतों को देखता है।", "शिकारी कपोतों को देख रहा है।"]
+    word_order: free
+    words:
+      - {w: व्याधः, stem: vyADa, g: m, case: 1, num: 1, hint: {en: "hunter", hi: "शिकारी"}}
+      - {w: कपोतान्, stem: kapota, g: m, case: 2, num: 3, hint: {en: "doves (object)", hi: "कबूतरों को"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-007
+    type: translate
+    sa: "कपोतैः जालं दृष्टम्।"
+    joined: "कपोतैर्जालं दृष्टम्।"
+    en: ["The net was seen by the doves.", "The net was seen by the pigeons.", "The doves saw the net.", "The pigeons saw the net."]
+    hi: ["कबूतरों ने जाल देखा।", "कपोतों ने जाल देखा।", "कबूतरों द्वारा जाल देखा गया।", "कपोतों द्वारा जाल देखा गया।"]
+    word_order: free
+    words:
+      - {w: कपोतैः, stem: kapota, g: m, case: 3, num: 3, hint: {en: "by the doves, with the doves", hi: "कबूतरों ने, कबूतरों के साथ"}}
+      - {w: जालम्, stem: jAla, g: n, case: 1, num: 1, hint: {en: "net", hi: "जाल"}}
+      - {w: दृष्टम्, dhatu: "01.1143", krt: kta, g: n, case: 1, num: 1, hint: {en: "seen", hi: "देखा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-008
+    type: translate
+    sa: "बालकः कपोतेभ्यः जलं ददाति।"
+    joined: "बालकः कपोतेभ्यो जलं ददाति।"
+    en: ["The boy gives water to the doves.", "The boy gives water to the pigeons.", "The boy is giving water to the doves.", "The boy is giving water to the pigeons.", "The boy gives the doves water.", "The boy gives the pigeons water.", "The boy is giving the doves water.", "The boy is giving the pigeons water."]
+    hi: ["लड़का कबूतरों को पानी देता है।", "लड़का कबूतरों को पानी दे रहा है।", "लड़का कबूतरों को जल देता है।", "लड़का कबूतरों को जल दे रहा है।", "लड़का कपोतों को पानी देता है।", "लड़का कपोतों को पानी दे रहा है।", "लड़का कपोतों को जल देता है।", "लड़का कपोतों को जल दे रहा है।", "बालक कबूतरों को पानी देता है।", "बालक कबूतरों को पानी दे रहा है।", "बालक कबूतरों को जल देता है।", "बालक कबूतरों को जल दे रहा है।", "बालक कपोतों को पानी देता है।", "बालक कपोतों को पानी दे रहा है।", "बालक कपोतों को जल देता है।", "बालक कपोतों को जल दे रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: कपोतेभ्यः, stem: kapota, g: m, case: 4, num: 3, hint: {en: "for the doves, to the doves", hi: "कबूतरों के लिए, कबूतरों को"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-009
+    type: translate
+    sa: "कपोतानां राजा चित्रग्रीवः अस्ति।"
+    joined: "कपोतानां राजा चित्रग्रीवोऽस्ति।"
+    en: ["The king of the doves is Chitragriva.", "The king of the doves is Citragriva.", "The king of the pigeons is Chitragriva.", "The king of the pigeons is Citragriva.", "Chitragriva is the king of the doves.", "Chitragriva is the king of the pigeons.", "Citragriva is the king of the doves.", "Citragriva is the king of the pigeons."]
+    hi: ["कबूतरों का राजा चित्रग्रीव है।", "कपोतों का राजा चित्रग्रीव है।", "चित्रग्रीव कबूतरों का राजा है।", "चित्रग्रीव कपोतों का राजा है।"]
+    word_order: free
+    words:
+      - {w: कपोतानाम्, stem: kapota, g: m, case: 6, num: 3, hint: {en: "of the doves", hi: "कबूतरों का"}}
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: चित्रग्रीवः, stem: citragrIva, g: m, case: 1, num: 1, hint: {en: "Citragrīva 'Bright-neck', king of the doves", hi: "चित्रग्रीव, कबूतरों का राजा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-010
+    type: translate
+    sa: "कपोतेषु एकः वृद्धः अस्ति।"
+    joined: "कपोतेष्वेको वृद्धोऽस्ति।"
+    en: ["Among the doves one is old.", "Among the pigeons one is old.", "One of the doves is old.", "One of the pigeons is old.", "One among the doves is old.", "One among the pigeons is old."]
+    hi: ["कबूतरों में एक बूढ़ा है।", "कबूतरों में एक वृद्ध है।", "कपोतों में एक बूढ़ा है।", "कपोतों में एक वृद्ध है।"]
+    word_order: free
+    words:
+      - {w: कपोतेषु, stem: kapota, g: m, case: 7, num: 3, hint: {en: "among the doves", hi: "कबूतरों में"}}
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: वृद्धः, stem: vfdDa, g: m, case: 1, num: 1, hint: {en: "old (a person)", hi: "बूढ़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-011
+    type: translate
+    sa: "तेषां मित्रम् एकः मूषकः अस्ति।"
+    joined: "तेषां मित्रमेको मूषकोऽस्ति।"
+    en: ["A mouse is their friend.", "One mouse is their friend.", "Their friend is a mouse.", "Their friend is one mouse."]
+    hi: ["एक चूहा उनका मित्र है।", "एक चूहा उनका दोस्त है।", "उनका मित्र एक चूहा है।", "उनका दोस्त एक चूहा है।"]
+    word_order: free
+    words:
+      - {w: तेषाम्, stem: tad, g: m, case: 6, num: 3, hint: {en: "their, of them", hi: "उनका"}}
+      - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र"}}
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-012
+    type: translate
+    sa: "मूषकः जालं छिनत्ति।"
+    joined: "मूषको जालं छिनत्ति।"
+    en: ["The mouse cuts the net.", "The mouse is cutting the net."]
+    hi: ["चूहा जाल काटता है।", "चूहा जाल काट रहा है।"]
+    word_order: free
+    words:
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+      - {w: जालम्, stem: jAla, g: n, case: 2, num: 1, hint: {en: "net (object)", hi: "जाल को"}}
+      - {w: छिनत्ति, dhatu: "07.0003", lakara: lat, person: 3, num: 1, hint: {en: "cuts", hi: "काटता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-013
+    type: translate
+    sa: "कपोताः मुक्ताः।"
+    joined: "कपोता मुक्ताः।"
+    en: ["The doves are free.", "The doves are freed.", "The doves are set free.", "The pigeons are free.", "The pigeons are freed.", "The pigeons are set free.", "The doves were freed.", "The doves were set free.", "The pigeons were freed.", "The pigeons were set free."]
+    hi: ["कबूतर मुक्त हैं।", "कबूतर मुक्त हो गए।", "कबूतर छूट गए।", "कबूतर आज़ाद हैं।", "कबूतर आज़ाद हो गए।", "कपोत मुक्त हैं।", "कपोत मुक्त हो गए।", "कपोत छूट गए।", "कपोत आज़ाद हैं।", "कपोत आज़ाद हो गए।"]
+    word_order: free
+    words:
+      - {w: कपोताः, stem: kapota, g: m, case: 1, num: 3, hint: {en: "doves", hi: "कबूतर (अनेक)"}}
+      - {w: मुक्ताः, dhatu: "06.0166", krt: kta, g: m, case: 1, num: 3, hint: {en: "set free", hi: "मुक्त, छूटे हुए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-014
+    type: translate
+    sa: "कपोताः जालेन सह उदपतन्।"
+    joined: "कपोता जालेन सहोदपतन्।"
+    en: ["The doves flew up with the net.", "The doves flew away with the net.", "The pigeons flew up with the net.", "The pigeons flew away with the net."]
+    hi: ["कबूतर जाल के साथ उड़ गए।", "कबूतर जाल के साथ उड़े।", "कपोत जाल के साथ उड़ गए।", "कपोत जाल के साथ उड़े।", "कबूतर जाल समेत उड़ गए।", "कबूतर जाल समेत उड़े।", "कपोत जाल समेत उड़ गए।", "कपोत जाल समेत उड़े।"]
+    word_order: free
+    words:
+      - {w: कपोताः, stem: kapota, g: m, case: 1, num: 3, hint: {en: "doves", hi: "कबूतर (अनेक)"}}
+      - {w: जालेन, stem: jAla, g: n, case: 3, num: 1, hint: {en: "with the net", hi: "जाल के साथ, जाल से"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: उदपतन्, pre: [ud], dhatu: "01.0979", lakara: lan, person: 3, num: 3, hint: {en: "flew up", hi: "उड़ गए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-015
+    type: translate
+    sa: "बालकाः कथाम् अशृण्वन्।"
+    joined: "बालकाः कथामशृण्वन्।"
+    en: ["The boys listened to the story.", "The boys listened to a story.", "The boys heard the story.", "The boys heard a story."]
+    hi: ["लड़कों ने कहानी सुनी।", "लड़कों ने कथा सुनी।", "बालकों ने कहानी सुनी।", "बालकों ने कथा सुनी।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: कथाम्, stem: kaTA, g: f, case: 2, num: 1, hint: {en: "story (object)", hi: "कहानी (कर्म)"}}
+      - {w: अशृण्वन्, dhatu: "01.1092", lakara: lan, person: 3, num: 3, hint: {en: "they listened, heard", hi: "उन्होंने सुना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-016
+    type: translate
+    sa: "एकता"
+    en: ["unity"]
+    hi: ["एकता"]
+    word_order: free
+    words:
+      - {w: एकता, stem: ekatA, g: f, case: 1, num: 1, hint: {en: "unity", hi: "एकता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-017
+    type: translate
+    sa: "एकतायां बलम् अस्ति।"
+    joined: "एकतायां बलमस्ति।"
+    en: ["There is strength in unity.", "In unity there is strength."]
+    hi: ["एकता में बल है।", "एकता में शक्ति है।", "एकता में ताक़त है।"]
+    word_order: free
+    words:
+      - {w: एकतायाम्, stem: ekatA, g: f, case: 7, num: 1, hint: {en: "in unity", hi: "एकता में"}}
+      - {w: बलम्, stem: bala, g: n, case: 1, num: 1, hint: {en: "strength", hi: "बल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-018
+    type: translate
+    sa: "छात्राणां पुस्तकानि अत्र सन्ति।"
+    joined: "छात्राणां पुस्तकान्यत्र सन्ति।"
+    en: ["The students' books are here.", "The students books are here.", "The books of the students are here."]
+    hi: ["छात्रों की पुस्तकें यहाँ हैं।", "छात्रों की किताबें यहाँ हैं।", "विद्यार्थियों की पुस्तकें यहाँ हैं।", "विद्यार्थियों की किताबें यहाँ हैं।"]
+    word_order: free
+    words:
+      - {w: छात्राणाम्, stem: CAtra, g: m, case: 6, num: 3, hint: {en: "of the students", hi: "छात्रों का"}}
+      - {w: पुस्तकानि, stem: pustaka, g: n, case: 1, num: 3, hint: {en: "books (three or more)", hi: "पुस्तकें (बहुवचन)"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-019
+    type: translate
+    sa: "अहं मित्रेभ्यः मोदकान् आनयामि।"
+    joined: "अहं मित्रेभ्यो मोदकानानयामि।"
+    en: ["I bring sweets for my friends.", "I bring sweets for friends.", "I bring modaks for my friends.", "I bring modaks for friends.", "I am bringing sweets for my friends.", "I am bringing sweets for friends.", "I am bringing modaks for my friends.", "I am bringing modaks for friends."]
+    hi: ["मैं मित्रों के लिए लड्डू लाता हूँ।", "मैं मित्रों के लिए लड्डू ला रहा हूँ।", "मैं मित्रों के लिए लड्डू लाती हूँ।", "मैं मित्रों के लिए लड्डू ला रही हूँ।", "मैं मित्रों के लिए मोदक लाता हूँ।", "मैं मित्रों के लिए मोदक ला रहा हूँ।", "मैं मित्रों के लिए मोदक लाती हूँ।", "मैं मित्रों के लिए मोदक ला रही हूँ।", "मैं दोस्तों के लिए लड्डू लाता हूँ।", "मैं दोस्तों के लिए लड्डू ला रहा हूँ।", "मैं दोस्तों के लिए लड्डू लाती हूँ।", "मैं दोस्तों के लिए लड्डू ला रही हूँ।", "मैं दोस्तों के लिए मोदक लाता हूँ।", "मैं दोस्तों के लिए मोदक ला रहा हूँ।", "मैं दोस्तों के लिए मोदक लाती हूँ।", "मैं दोस्तों के लिए मोदक ला रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: मित्रेभ्यः, stem: mitra, g: n, case: 4, num: 3, hint: {en: "for friends, to friends", hi: "मित्रों के लिए, मित्रों को"}}
+      - {w: मोदकान्, stem: modaka, g: m, case: 2, num: 3, hint: {en: "laddus (object)", hi: "लड्डू (बहुत, कर्म)"}}
+      - {w: आनयामि, pre: [AN], dhatu: "01.1049", lakara: lat, person: 1, num: 1, hint: {en: "(I) bring", hi: "लाता/लाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-020
+    type: translate
+    sa: "सः मित्रैः सह क्रीडति।"
+    joined: "स मित्रैः सह क्रीडति।"
+    en: ["He plays with friends.", "He plays with his friends.", "He is playing with friends.", "He is playing with his friends."]
+    hi: ["वह मित्रों के साथ खेलता है।", "वह मित्रों के साथ खेल रहा है।", "वह दोस्तों के साथ खेलता है।", "वह दोस्तों के साथ खेल रहा है।", "वह अपने मित्रों के साथ खेलता है।", "वह अपने मित्रों के साथ खेल रहा है।", "वह अपने दोस्तों के साथ खेलता है।", "वह अपने दोस्तों के साथ खेल रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मित्रैः, stem: mitra, g: n, case: 3, num: 3, hint: {en: "with friends, by friends", hi: "मित्रों के साथ, मित्रों ने"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays", hi: "खेलता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-021
+    type: translate
+    sa: "बालिकानां गीतं मधुरम् अस्ति।"
+    joined: "बालिकानां गीतं मधुरमस्ति।"
+    en: ["The girls' song is sweet.", "The girls song is sweet.", "The song of the girls is sweet."]
+    hi: ["लड़कियों का गीत मधुर है।", "लड़कियों का गीत मीठा है।", "बालिकाओं का गीत मधुर है।", "बालिकाओं का गीत मीठा है।"]
+    word_order: free
+    words:
+      - {w: बालिकानाम्, stem: bAlikA, g: f, case: 6, num: 3, hint: {en: "of the girls", hi: "लड़कियों का"}}
+      - {w: गीतम्, stem: gIta, g: n, case: 1, num: 1, hint: {en: "song", hi: "गीत"}}
+      - {w: मधुरम्, stem: maDura, g: n, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u51-022
+    type: translate
+    sa: "माता बालिकाभ्यः फलानि ददाति।"
+    joined: "माता बालिकाभ्यः फलानि ददाति।"
+    en: ["Mother gives fruit to the girls.", "Mother is giving fruit to the girls.", "The mother gives fruit to the girls.", "The mother is giving fruit to the girls.", "Mother gives the girls fruit.", "Mother gives the girls fruits.", "Mother is giving the girls fruit.", "Mother is giving the girls fruits.", "The mother gives the girls fruit.", "The mother gives the girls fruits.", "The mother is giving the girls fruit.", "The mother is giving the girls fruits.", "Mother gives fruits to the girls.", "The mother gives fruits to the girls."]
+    hi: ["माँ लड़कियों को फल देती है।", "माँ लड़कियों को फल देती हैं।", "माँ लड़कियों को फल दे रही है।", "माँ लड़कियों को फल दे रही हैं।", "माँ बालिकाओं को फल देती है।", "माँ बालिकाओं को फल देती हैं।", "माँ बालिकाओं को फल दे रही है।", "माँ बालिकाओं को फल दे रही हैं।", "माता लड़कियों को फल देती है।", "माता लड़कियों को फल देती हैं।", "माता लड़कियों को फल दे रही है।", "माता लड़कियों को फल दे रही हैं।", "माता बालिकाओं को फल देती है।", "माता बालिकाओं को फल देती हैं।", "माता बालिकाओं को फल दे रही है।", "माता बालिकाओं को फल दे रही हैं।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: बालिकाभ्यः, stem: bAlikA, g: f, case: 4, num: 3, hint: {en: "for the girls, to the girls", hi: "लड़कियों के लिए, लड़कियों को"}}
+      - {w: फलानि, stem: Pala, g: n, case: 2, num: 3, hint: {en: "fruits (object, plural)", hi: "फल (कर्म, बहुवचन)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The net that flew", hi: "उड़ता हुआ जाल"}
+  lines:
+    - who: lata
+      sa: "एकदा कपोताः भूमौ तण्डुलान् अपश्यन्। किन्तु तत्र जालम् अपि आसीत्।"
+      joined: "एकदा कपोता भूमौ तण्डुलानपश्यन्। किन्तु तत्र जालमप्यासीत्।"
+      en: "Once the doves saw grains of rice on the ground. But a net was there too."
+      hi: "एक बार कबूतरों ने ज़मीन पर चावल देखे। पर वहाँ जाल भी था।"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: कपोताः, stem: kapota, g: m, case: 1, num: 3, hint: {en: "doves", hi: "कबूतर (अनेक)"}}
+        - {w: भूमौ, stem: BUmi, g: f, case: 7, num: 1, hint: {en: "on the ground", hi: "ज़मीन पर"}}
+        - {w: तण्डुलान्, stem: taRqula, g: m, case: 2, num: 3, hint: {en: "rice (grains, object)", hi: "चावल (कर्म)"}}
+        - {w: अपश्यन्, dhatu: "01.1143", lakara: lan, person: 3, num: 3, hint: {en: "(they) saw", hi: "(उन्होंने) देखा"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: जालम्, stem: jAla, g: n, case: 1, num: 1, hint: {en: "net", hi: "जाल"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: kabira
+      sa: "चित्रग्रीवः अवदत्, वने तण्डुलाः कुतः? इति।"
+      joined: "चित्रग्रीवोऽवदत्, वने तण्डुलाः कुतः? इति।"
+      en: "Citragrīva said, “Rice in a forest? Where from?”"
+      hi: "चित्रग्रीव ने कहा, “वन में चावल कहाँ से?”"
+      words:
+        - {w: चित्रग्रीवः, stem: citragrIva, g: m, case: 1, num: 1, hint: {en: "Citragrīva 'Bright-neck', king of the doves", hi: "चित्रग्रीव, कबूतरों का राजा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: तण्डुलाः, stem: taRqula, g: m, case: 1, num: 3, hint: {en: "rice (grains)", hi: "चावल"}}
+        - {w: कुतः, ind: true, hint: {en: "from where?", hi: "कहाँ से?"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: lata
+      sa: "कपोताः न अशृण्वन्। सर्वे जाले बद्धाः।"
+      joined: "कपोता नाशृण्वन्। सर्वे जाले बद्धाः।"
+      en: "The doves did not listen. All were caught in the net."
+      hi: "कबूतरों ने नहीं सुना। सब जाल में फँस गए।"
+      words:
+        - {w: कपोताः, stem: kapota, g: m, case: 1, num: 3, hint: {en: "doves", hi: "कबूतर (अनेक)"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अशृण्वन्, dhatu: "01.1092", lakara: lan, person: 3, num: 3, hint: {en: "they listened, heard", hi: "उन्होंने सुना"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+        - {w: बद्धाः, dhatu: "09.0044", krt: kta, g: m, case: 1, num: 3, hint: {en: "caught, tied", hi: "बँधे हुए, फँसे"}}
+    - who: kabira
+      sa: "तदा कपोतानां राजा अवदत्, एकतायां बलम् अस्ति।"
+      joined: "तदा कपोतानां राजावदत्, एकतायां बलमस्ति।"
+      en: "Then the king of the doves said, “There is strength in unity.”"
+      hi: "तब कबूतरों के राजा ने कहा, “एकता में बल है।”"
+      words:
+        - {w: तदा, ind: true, hint: {en: "then, at that time", hi: "तब"}}
+        - {w: कपोतानाम्, stem: kapota, g: m, case: 6, num: 3, hint: {en: "of the doves", hi: "कबूतरों का"}}
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: एकतायाम्, stem: ekatA, g: f, case: 7, num: 1, hint: {en: "in unity", hi: "एकता में"}}
+        - {w: बलम्, stem: bala, g: n, case: 1, num: 1, hint: {en: "strength", hi: "बल"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: lata
+      sa: "सर्वे जालेन सह उदपतन्। व्याधः केवलम् अपश्यत्।"
+      joined: "सर्वे जालेन सहोदपतन्। व्याधः केवलमपश्यत्।"
+      en: "They all flew up together with the net. The hunter could only watch."
+      hi: "सब जाल के साथ उड़ गए। शिकारी बस देखता रह गया।"
+      words:
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: जालेन, stem: jAla, g: n, case: 3, num: 1, hint: {en: "with the net", hi: "जाल के साथ, जाल से"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: उदपतन्, pre: [ud], dhatu: "01.0979", lakara: lan, person: 3, num: 3, hint: {en: "flew up", hi: "उड़ गए"}}
+        - {w: व्याधः, stem: vyADa, g: m, case: 1, num: 1, hint: {en: "hunter", hi: "शिकारी"}}
+        - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+        - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+    - who: kabira
+      sa: "तेषां मित्रं मूषकः जालं छिनत्ति। कपोताः मुक्ताः।"
+      joined: "तेषां मित्रं मूषको जालं छिनत्ति। कपोता मुक्ताः।"
+      en: "Their friend the mouse cuts the net. The doves are free."
+      hi: "उनका मित्र चूहा जाल काटता है। कबूतर मुक्त हैं।"
+      words:
+        - {w: तेषाम्, stem: tad, g: m, case: 6, num: 3, hint: {en: "their, of them", hi: "उनका"}}
+        - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र"}}
+        - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+        - {w: जालम्, stem: jAla, g: n, case: 2, num: 1, hint: {en: "net (object)", hi: "जाल को"}}
+        - {w: छिनत्ति, dhatu: "07.0003", lakara: lat, person: 3, num: 1, hint: {en: "cuts", hi: "काटता है"}}
+        - {w: कपोताः, stem: kapota, g: m, case: 1, num: 3, hint: {en: "doves", hi: "कबूतर (अनेक)"}}
+        - {w: मुक्ताः, dhatu: "06.0166", krt: kta, g: m, case: 1, num: 3, hint: {en: "set free", hi: "मुक्त, छूटे हुए"}}
+    - who: shuka
+      sa: "कपोतेषु शुकः न आसीत्!"
+      joined: "कपोतेषु शुको नासीत्!"
+      en: "There was no parrot among the doves!"
+      hi: "कबूतरों में तोता नहीं था!"
+      words:
+        - {w: कपोतेषु, stem: kapota, g: m, case: 7, num: 3, hint: {en: "among the doves", hi: "कबूतरों में"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: lata
+      sa: "सत्यम्! मित्रैः सह सर्वदा बलं भवति।"
+      joined: "सत्यम्! मित्रैः सह सर्वदा बलं भवति।"
+      en: "True! With friends there is always strength."
+      hi: "सच! मित्रों के साथ सदा बल होता है।"
+      words:
+        - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+        - {w: मित्रैः, stem: mitra, g: n, case: 3, num: 3, hint: {en: "with friends, by friends", hi: "मित्रों के साथ, मित्रों ने"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: सर्वदा, ind: true, hint: {en: "always", hi: "हमेशा"}}
+        - {w: बलम्, stem: bala, g: n, case: 1, num: 1, hint: {en: "strength", hi: "बल"}}
+        - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+  questions:
+    - q: {en: "Why did Citragrīva warn the others?", hi: "चित्रग्रीव ने दूसरों को क्यों चेताया?"}
+      options: [{en: "The rice was old", hi: "चावल पुराने थे"}, {en: "Rice does not lie about in a forest", hi: "वन में चावल यूँ ही नहीं पड़े होते"}, {en: "He was not hungry", hi: "उसे भूख नहीं थी"}]
+      answer: 1
+    - q: {en: "How did the doves get away from the hunter?", hi: "कबूतर शिकारी से कैसे बचे?"}
+      options: [{en: "They flew up together, net and all", hi: "वे जाल समेत साथ उड़ गए"}, {en: "The net was weak", hi: "जाल कमज़ोर था"}, {en: "The hunter let them go", hi: "शिकारी ने छोड़ दिया"}]
+      answer: 0
+    - q: {en: "Who cut the net?", hi: "जाल किसने काटा?"}
+      options: [{en: "The king of the doves", hi: "कबूतरों के राजा ने"}, {en: "A parrot", hi: "तोते ने"}, {en: "A mouse, their friend", hi: "उनके मित्र चूहे ने"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अल्पानाम् अपि वस्तूनां संहतिः कार्यसाधिका। तृणैः गुणत्वम् आपन्नैः बध्यन्ते मत्तदन्तिनः॥"
+  joined: "अल्पानामपि वस्तूनां संहतिः कार्यसाधिका। तृणैर्गुणत्वमापन्नैर्बध्यन्ते मत्तदन्तिनः॥"
+  source:
+    en: "Hitopadeśa, Book 1 (1.36; the number differs by edition)"
+    hi: "हितोपदेश, प्रथम भाग (1.36; अलग संस्करणों में संख्या अलग है)"
+  en: "Even small things, joined together, get the work done: blades of grass twisted into a rope hold mighty elephants."
+  hi: "छोटी-छोटी वस्तुएँ भी मिल जाएँ तो काम बन जाता है: तिनके रस्सी बनकर मतवाले हाथियों को बाँध लेते हैं।"
+  words:
+    - {w: अल्पानाम्, stem: alpa, g: n, case: 6, num: 3, hint: {en: "of small (things)", hi: "छोटी (वस्तुओं) का"}}
+    - {w: अपि, ind: true, hint: {en: "even", hi: "भी"}}
+    - {w: वस्तूनाम्, stem: vastu, g: n, case: 6, num: 3, hint: {en: "of things", hi: "वस्तुओं का"}}
+    - {w: संहतिः, stem: saMhati, g: f, case: 1, num: 1, hint: {en: "joining together", hi: "मेल, संगठन"}}
+    - {w: कार्यसाधिका, stem: kAryasADikA, g: f, case: 1, num: 1, hint: {en: "getting the work done", hi: "काम बनाने वाली"}}
+    - {w: तृणैः, stem: tfRa, g: n, case: 3, num: 3, hint: {en: "by blades of grass", hi: "तिनकों से"}}
+    - {w: गुणत्वम्, stem: guRatva, g: n, case: 2, num: 1, hint: {en: "the state of a rope (object)", hi: "रस्सी का रूप"}}
+    - {w: आपन्नैः, pre: [AN], dhatu: "04.0065", krt: kta, g: n, case: 3, num: 3, hint: {en: "that have become", hi: "जो बन गए हैं"}}
+    - {w: बध्यन्ते, dhatu: "09.0044", lakara: lat, person: 3, num: 3, passive: true, hint: {en: "are tied, are held", hi: "बाँधे जाते हैं"}}
+    - {w: मत्तदन्तिनः, stem: mattadantin, g: m, case: 1, num: 3, hint: {en: "elephants in rut", hi: "मतवाले हाथी"}}

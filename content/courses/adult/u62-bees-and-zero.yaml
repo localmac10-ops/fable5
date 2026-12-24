@@ -1,0 +1,500 @@
+unit: adult-u62
+course: adult
+section: 7
+order: 2
+title: {en: "Fifteen bees and a zero", hi: "पंद्रह भौंरे और एक शून्य"}
+goal:
+  en: "Do a little arithmetic: numbers, parts, sums and zero."
+  hi: "थोड़ा गणित करें: संख्या, भाग, योग और शून्य।"
+tip:
+  en: "Old Indian books of mathematics are in verse, so that they could be learnt by heart. An order number with भागः gives a fraction: तृतीयः भागः 'the third part' is one third, पञ्चमः भागः one fifth. -गुण means 'times': दशगुणम् is 'ten times'. The riddle of the bees is retold, a little simpler, from the Līlāvatī of Bhāskara, written about 1150. Tradition says that Līlāvatī was his daughter."
+  hi: "गणित की पुरानी भारतीय पुस्तकें पद्य में हैं, ताकि याद हो सकें। क्रम-संख्या के साथ भागः लगाने से भिन्न बनती है: तृतीयः भागः यानी एक तिहाई, पञ्चमः भागः यानी पाँचवाँ हिस्सा। -गुण यानी 'गुना': दशगुणम् 'दस गुना'। भौंरों की पहेली भास्कर की लीलावती (लगभग 1150) से है, यहाँ थोड़ी सरल करके। परंपरा कहती है कि लीलावती उनकी बेटी थीं।"
+items:
+  - id: adult-u62-001
+    type: translate
+    sa: "शून्यम्"
+    en: ["a zero", "a nought", "the zero", "the nought", "zero", "nought"]
+    hi: ["शून्य", "ज़ीरो"]
+    word_order: free
+    words:
+      - {w: शून्यम्, stem: SUnya, g: n, case: 1, num: 1, hint: {en: "zero", hi: "शून्य"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-002
+    type: translate
+    sa: "सङ्ख्या"
+    en: ["a number", "the number", "number"]
+    hi: ["संख्या", "सङ्ख्या"]
+    word_order: free
+    words:
+      - {w: सङ्ख्या, stem: saNKyA, g: f, case: 1, num: 1, hint: {en: "number", hi: "संख्या"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-003
+    type: translate
+    sa: "लीलावती गणितं पठति।"
+    joined: "लीलावती गणितं पठति।"
+    en: ["Lilavati studies mathematics.", "Lilavati studies arithmetic.", "Lilavati studies maths.", "Lilavati studies math.", "Lilavati is studying mathematics.", "Lilavati is studying arithmetic.", "Lilavati is studying maths.", "Lilavati is studying math.", "Lilavati learns mathematics.", "Lilavati learns arithmetic.", "Lilavati learns maths.", "Lilavati learns math.", "Līlāvatī studies mathematics.", "Līlāvatī studies arithmetic.", "Līlāvatī studies maths.", "Līlāvatī studies math.", "Līlāvatī is studying mathematics.", "Līlāvatī is studying arithmetic.", "Līlāvatī is studying maths.", "Līlāvatī is studying math.", "Līlāvatī learns mathematics.", "Līlāvatī learns arithmetic.", "Līlāvatī learns maths.", "Līlāvatī learns math."]
+    hi: ["लीलावती गणित पढ़ती है।", "लीलावती गणित पढ़ रही है।"]
+    word_order: free
+    words:
+      - {w: लीलावती, stem: lIlAvatI, g: f, case: 1, num: 1, hint: {en: "Līlāvatī, a name", hi: "लीलावती, एक नाम"}}
+      - {w: गणितम्, stem: gaRita, g: n, case: 2, num: 1, hint: {en: "mathematics (object)", hi: "गणित को"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-004
+    type: translate
+    sa: "दश अङ्काः सन्ति।"
+    joined: "दशाङ्काः सन्ति।"
+    en: ["There are ten digits.", "There are 10 digits."]
+    hi: ["दस अंक हैं।", "10 अंक हैं।"]
+    word_order: free
+    words:
+      - {w: दश, stem: daSan, g: m, case: 1, num: 3, hint: {en: "ten", hi: "दस"}}
+      - {w: अङ्काः, stem: aNka, g: m, case: 1, num: 3, hint: {en: "digits", hi: "अंक (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-005
+    type: translate
+    sa: "द्वे त्रीणि च पञ्च भवन्ति।"
+    joined: "द्वे त्रीणि च पञ्च भवन्ति।"
+    en: ["Two and three are five.", "Two and three make five."]
+    hi: ["दो और तीन पाँच होते हैं।", "दो और तीन पाँच होता है।"]
+    word_order: free
+    words:
+      - {w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}
+      - {w: त्रीणि, stem: tri, g: n, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: पञ्च, stem: paYcan, g: m, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+      - {w: भवन्ति, dhatu: "01.0001", lakara: lat, person: 3, num: 3, hint: {en: "are, become", hi: "होते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-006
+    type: translate
+    sa: "लीलावति, योगः कः?"
+    joined: "लीलावति, योगः कः?"
+    en: ["Lilavati, what is the sum?", "Lilavati, what is the total?", "Lilavati what is the sum?", "Lilavati what is the total?", "Līlāvatī, what is the sum?", "Līlāvatī, what is the total?", "Līlāvatī what is the sum?", "Līlāvatī what is the total?"]
+    hi: ["लीलावती, योग क्या है?", "लीलावती, योग कितना है?", "लीलावती, जोड़ क्या है?", "लीलावती, जोड़ कितना है?", "लीलावती योग क्या है?", "लीलावती योग कितना है?", "लीलावती जोड़ क्या है?", "लीलावती जोड़ कितना है?"]
+    word_order: free
+    words:
+      - {w: लीलावति, stem: lIlAvatI, g: f, case: 8, num: 1, hint: {en: "Līlāvatī!", hi: "लीलावती!"}}
+      - {w: योगः, stem: yoga, g: m, case: 1, num: 1, hint: {en: "sum, adding up", hi: "योग, जोड़"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-007
+    type: translate
+    sa: "तृतीयः भागः कुत्र अस्ति?"
+    joined: "तृतीयो भागः कुत्रास्ति?"
+    en: ["Where is the third part?", "Where is the third share?"]
+    hi: ["तीसरा भाग कहाँ है?", "तीसरा हिस्सा कहाँ है?"]
+    word_order: free
+    words:
+      - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+      - {w: भागः, stem: BAga, g: m, case: 1, num: 1, hint: {en: "part, share", hi: "भाग, हिस्सा"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-008
+    type: translate
+    sa: "पञ्चमः छात्रः रविः अस्ति।"
+    joined: "पञ्चमश्छात्रो रविरस्ति।"
+    en: ["The fifth student is Ravi.", "Ravi is the fifth student."]
+    hi: ["पाँचवाँ छात्र रवि है।", "पाँचवाँ विद्यार्थी रवि है।", "रवि पाँचवाँ छात्र है।", "रवि पाँचवाँ विद्यार्थी है।"]
+    word_order: free
+    words:
+      - {w: पञ्चमः, stem: paYcama, g: m, case: 1, num: 1, hint: {en: "fifth", hi: "पाँचवाँ"}}
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: रविः, stem: ravi, g: m, case: 1, num: 1, hint: {en: "Ravi (a name)", hi: "रवि"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-009
+    type: translate
+    sa: "भ्रमराणां सङ्ख्या पञ्चदश अस्ति।"
+    joined: "भ्रमराणां सङ्ख्या पञ्चदशास्ति।"
+    en: ["The number of bees is fifteen.", "The number of bees is 15.", "There are fifteen bees.", "There are 15 bees."]
+    hi: ["भौंरों की संख्या पंद्रह है।", "भौंरों की संख्या पन्द्रह है।", "भौंरों की संख्या 15 है।"]
+    word_order: free
+    words:
+      - {w: भ्रमराणाम्, stem: Bramara, g: m, case: 6, num: 3, hint: {en: "of the bees", hi: "भौंरों का"}}
+      - {w: सङ्ख्या, stem: saNKyA, g: f, case: 1, num: 1, hint: {en: "number", hi: "संख्या"}}
+      - {w: पञ्चदश, stem: paYcadaSan, g: m, case: 1, num: 3, hint: {en: "fifteen", hi: "पंद्रह"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-010
+    type: translate
+    sa: "भ्रमराः पुष्पाणि गच्छन्ति।"
+    joined: "भ्रमराः पुष्पाणि गच्छन्ति।"
+    en: ["The bees go to the flowers.", "The bees are going to the flowers.", "Bees go to the flowers."]
+    hi: ["भौंरे फूलों पर जाते हैं।", "भौंरे फूलों पर जा रहे हैं।", "भौंरे फूलों के पास जाते हैं।", "भौंरे फूलों के पास जा रहे हैं।", "भौंरे फूलों की ओर जाते हैं।", "भौंरे फूलों की ओर जा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: भ्रमराः, stem: Bramara, g: m, case: 1, num: 3, hint: {en: "bumblebees", hi: "भौंरे"}}
+      - {w: पुष्पाणि, stem: puzpa, g: n, case: 2, num: 3, hint: {en: "flowers (object)", hi: "फूलों को"}}
+      - {w: गच्छन्ति, dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) go", hi: "जाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-011
+    type: translate
+    sa: "एकः भ्रमरः शेषः अस्ति।"
+    joined: "एको भ्रमरः शेषोऽस्ति।"
+    en: ["One bee is left.", "One bee remains."]
+    hi: ["एक भौंरा बाकी है।", "एक भौंरा शेष है।", "एक भौंरा बचा है।"]
+    word_order: free
+    words:
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: भ्रमरः, stem: Bramara, g: m, case: 1, num: 1, hint: {en: "black bee, bumblebee", hi: "भौंरा"}}
+      - {w: शेषः, stem: Seza, g: m, case: 1, num: 1, hint: {en: "what is left, the rest", hi: "शेष, बाकी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-012
+    type: translate
+    sa: "शतं दशगुणं सहस्रं भवति।"
+    joined: "शतं दशगुणं सहस्रं भवति।"
+    en: ["A hundred times ten is a thousand.", "A hundred times ten is one thousand.", "A hundred times ten makes a thousand.", "A hundred times ten makes one thousand.", "One hundred times ten is a thousand.", "One hundred times ten is one thousand.", "One hundred times ten makes a thousand.", "One hundred times ten makes one thousand.", "Ten times a hundred is a thousand.", "Ten times a hundred is one thousand.", "Ten times a hundred makes a thousand.", "Ten times a hundred makes one thousand.", "Ten times one hundred is a thousand.", "Ten times one hundred is one thousand.", "Ten times one hundred makes a thousand.", "Ten times one hundred makes one thousand."]
+    hi: ["सौ का दस गुना हज़ार होता है।", "सौ का दस गुना हज़ार बनता है।", "सौ का दस गुना हज़ार है।", "सौ दस गुना हज़ार होता है।", "सौ दस गुना हज़ार बनता है।", "सौ दस गुना हज़ार है।", "सौ का दस गुना एक हज़ार होता है।"]
+    word_order: free
+    words:
+      - {w: शतम्, stem: Sata, g: n, case: 1, num: 1, hint: {en: "a hundred", hi: "सौ"}}
+      - {w: दशगुणम्, stem: daSaguRa, g: n, case: 1, num: 1, hint: {en: "ten times", hi: "दस गुना"}}
+      - {w: सहस्रम्, stem: sahasra, g: n, case: 1, num: 1, hint: {en: "a thousand", hi: "हज़ार"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-013
+    type: translate
+    sa: "मम स्थानं कुत्र अस्ति?"
+    joined: "मम स्थानं कुत्रास्ति?"
+    en: ["Where is my place?", "Where is my seat?"]
+    hi: ["मेरी जगह कहाँ है?", "मेरा स्थान कहाँ है?"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: स्थानम्, stem: sTAna, g: n, case: 1, num: 1, hint: {en: "place", hi: "स्थान, जगह"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-014
+    type: translate
+    sa: "सः स्थानात् न चलति।"
+    joined: "स स्थानान्न चलति।"
+    en: ["He does not move from the place.", "He does not move from the seat.", "He does not move from the spot.", "He does not move from his place.", "He does not move from his seat.", "He does not move from his spot.", "He doesn't move from the place.", "He doesn't move from the seat.", "He doesn't move from the spot.", "He doesn't move from his place.", "He doesn't move from his seat.", "He doesn't move from his spot."]
+    hi: ["वह अपनी जगह से नहीं हिलता।", "वह अपनी जगह से नहीं चलता।", "वह जगह से नहीं हिलता।", "वह जगह से नहीं चलता।", "वह स्थान से नहीं हिलता।", "वह स्थान से नहीं चलता।", "वह अपने स्थान से नहीं हिलता।", "वह अपने स्थान से नहीं चलता।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: स्थानात्, stem: sTAna, g: n, case: 5, num: 1, hint: {en: "from the place", hi: "स्थान से"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-015
+    type: translate
+    sa: "भास्करः पुत्रीं गणितं पाठयति।"
+    joined: "भास्करः पुत्रीं गणितं पाठयति।"
+    en: ["Bhaskara teaches his daughter mathematics.", "Bhaskara teaches his daughter arithmetic.", "Bhaskara teaches his daughter maths.", "Bhaskara teaches his daughter math.", "Bhaskara teaches the daughter mathematics.", "Bhaskara teaches the daughter arithmetic.", "Bhaskara teaches the daughter maths.", "Bhaskara teaches the daughter math.", "Bhāskara teaches his daughter mathematics.", "Bhāskara teaches his daughter arithmetic.", "Bhāskara teaches his daughter maths.", "Bhāskara teaches his daughter math.", "Bhāskara teaches the daughter mathematics.", "Bhāskara teaches the daughter arithmetic.", "Bhāskara teaches the daughter maths.", "Bhāskara teaches the daughter math."]
+    hi: ["भास्कर बेटी को गणित पढ़ाता है।", "भास्कर बेटी को गणित पढ़ाते हैं।", "भास्कर पुत्री को गणित पढ़ाता है।", "भास्कर पुत्री को गणित पढ़ाते हैं।", "भास्कर अपनी बेटी को गणित पढ़ाता है।", "भास्कर अपनी बेटी को गणित पढ़ाते हैं।", "भास्कर अपनी पुत्री को गणित पढ़ाता है।", "भास्कर अपनी पुत्री को गणित पढ़ाते हैं।"]
+    word_order: free
+    words:
+      - {w: भास्करः, stem: BAskara, g: m, case: 1, num: 1, hint: {en: "Bhāskara, a mathematician", hi: "भास्कर, एक गणितज्ञ"}}
+      - {w: पुत्रीम्, stem: putrI, g: f, case: 2, num: 1, hint: {en: "daughter (object)", hi: "बेटी को"}}
+      - {w: गणितम्, stem: gaRita, g: n, case: 2, num: 1, hint: {en: "mathematics (object)", hi: "गणित को"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-016
+    type: translate
+    sa: "प्रश्नः कठिनः, किन्तु उत्तरं सुलभम्।"
+    joined: "प्रश्नः कठिनः, किन्तूत्तरं सुलभम्।"
+    en: ["The question is hard, but the answer is easy.", "The question is hard but the answer is easy.", "The question is difficult, but the answer is easy.", "The question is difficult but the answer is easy."]
+    hi: ["प्रश्न कठिन है, पर उत्तर आसान है।", "प्रश्न कठिन है, पर उत्तर सुलभ है।", "प्रश्न कठिन है, लेकिन उत्तर आसान है।", "प्रश्न कठिन है, लेकिन उत्तर सुलभ है।", "प्रश्न कठिन है, किंतु उत्तर आसान है।", "प्रश्न कठिन है, किंतु उत्तर सुलभ है।", "प्रश्न कठिन है पर उत्तर आसान है।", "प्रश्न कठिन है पर उत्तर सुलभ है।", "प्रश्न कठिन है लेकिन उत्तर आसान है।", "प्रश्न कठिन है लेकिन उत्तर सुलभ है।", "प्रश्न कठिन है किंतु उत्तर आसान है।", "प्रश्न कठिन है किंतु उत्तर सुलभ है।", "प्रश्न मुश्किल है, पर उत्तर आसान है।", "प्रश्न मुश्किल है, पर उत्तर सुलभ है।", "प्रश्न मुश्किल है, लेकिन उत्तर आसान है।", "प्रश्न मुश्किल है, लेकिन उत्तर सुलभ है।", "प्रश्न मुश्किल है, किंतु उत्तर आसान है।", "प्रश्न मुश्किल है, किंतु उत्तर सुलभ है।", "प्रश्न मुश्किल है पर उत्तर आसान है।", "प्रश्न मुश्किल है पर उत्तर सुलभ है।", "प्रश्न मुश्किल है लेकिन उत्तर आसान है।", "प्रश्न मुश्किल है लेकिन उत्तर सुलभ है।", "प्रश्न मुश्किल है किंतु उत्तर आसान है।", "प्रश्न मुश्किल है किंतु उत्तर सुलभ है।"]
+    word_order: free
+    words:
+      - {w: प्रश्नः, stem: praSna, g: m, case: 1, num: 1, hint: {en: "question", hi: "प्रश्न"}}
+      - {w: कठिनः, stem: kaWina, g: m, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+      - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+      - {w: उत्तरम्, stem: uttara, g: n, case: 1, num: 1, hint: {en: "answer", hi: "उत्तर"}}
+      - {w: सुलभम्, stem: sulaBa, g: n, case: 1, num: 1, hint: {en: "easy to find", hi: "सुलभ, आसान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-017
+    type: translate
+    sa: "गणितं सुन्दरम् अस्ति।"
+    joined: "गणितं सुन्दरमस्ति।"
+    en: ["Mathematics is beautiful.", "Arithmetic is beautiful.", "Maths is beautiful.", "Math is beautiful."]
+    hi: ["गणित सुंदर है।", "गणित सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: गणितम्, stem: gaRita, g: n, case: 1, num: 1, hint: {en: "mathematics, arithmetic", hi: "गणित"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-018
+    type: translate
+    sa: "गणितं कठिनं न अस्ति।"
+    joined: "गणितं कठिनं नास्ति।"
+    en: ["Mathematics is not hard.", "Mathematics is not difficult.", "Mathematics isn't hard.", "Mathematics isn't difficult.", "Arithmetic is not hard.", "Arithmetic is not difficult.", "Arithmetic isn't hard.", "Arithmetic isn't difficult.", "Maths is not hard.", "Maths is not difficult.", "Maths isn't hard.", "Maths isn't difficult.", "Math is not hard.", "Math is not difficult.", "Math isn't hard.", "Math isn't difficult."]
+    hi: ["गणित कठिन नहीं है।", "गणित मुश्किल नहीं है।"]
+    word_order: free
+    words:
+      - {w: गणितम्, stem: gaRita, g: n, case: 1, num: 1, hint: {en: "mathematics, arithmetic", hi: "गणित"}}
+      - {w: कठिनम्, stem: kaWina, g: n, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-019
+    type: translate
+    sa: "मोदकस्य तृतीयः भागः मम अस्ति।"
+    joined: "मोदकस्य तृतीयो भागो ममास्ति।"
+    en: ["A third of the modaka is mine.", "The third part of the modaka is mine.", "One third of the modaka is mine."]
+    hi: ["मोदक का तीसरा हिस्सा मेरा है।", "मोदक का तीसरा भाग मेरा है।", "मोदक का तीसरा वाला हिस्सा मेरा है।", "मोदक का तीसरा वाला भाग मेरा है।"]
+    word_order: free
+    words:
+      - {w: मोदकस्य, stem: modaka, g: m, case: 6, num: 1, hint: {en: "of the laddu", hi: "लड्डू का"}}
+      - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+      - {w: भागः, stem: BAga, g: m, case: 1, num: 1, hint: {en: "part, share", hi: "भाग, हिस्सा"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-020
+    type: translate
+    sa: "शेषः मोदकः कस्य अस्ति?"
+    joined: "शेषो मोदकः कस्यास्ति?"
+    en: ["Whose is the remaining modaka?", "Whose is the modaka that is left?", "Whose is the last modaka?"]
+    hi: ["बचा हुआ मोदक किसका है?", "बाकी मोदक किसका है?", "शेष मोदक किसका है?"]
+    word_order: free
+    words:
+      - {w: शेषः, stem: Seza, g: m, case: 1, num: 1, hint: {en: "what is left, the rest", hi: "शेष, बाकी"}}
+      - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+      - {w: कस्य, stem: kim, g: m, case: 6, num: 1, hint: {en: "whose? (a man's, or anyone's)", hi: "किसका?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-021
+    type: translate
+    sa: "भास्करः पण्डितः आसीत्।"
+    joined: "भास्करः पण्डित आसीत्।"
+    en: ["Bhaskara was a scholar.", "Bhaskara was a learned man.", "Bhaskara was learned.", "Bhāskara was a scholar.", "Bhāskara was a learned man.", "Bhāskara was learned."]
+    hi: ["भास्कर पंडित था।", "भास्कर पंडित थे।", "भास्कर पण्डित था।", "भास्कर पण्डित थे।", "भास्कर विद्वान था।", "भास्कर विद्वान थे।"]
+    word_order: free
+    words:
+      - {w: भास्करः, stem: BAskara, g: m, case: 1, num: 1, hint: {en: "Bhāskara, a mathematician", hi: "भास्कर, एक गणितज्ञ"}}
+      - {w: पण्डितः, stem: paRqita, g: m, case: 1, num: 1, hint: {en: "scholar", hi: "पंडित, विद्वान"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u62-022
+    type: translate
+    sa: "भ्रमराणां यूथम् उद्याने अस्ति।"
+    joined: "भ्रमराणां यूथमुद्यानेऽस्ति।"
+    en: ["The swarm of bees is in the garden.", "A swarm of bees is in the garden.", "There is a swarm of bees in the garden."]
+    hi: ["बगीचे में भौंरों का झुंड है।", "बगीचे में भौंरों का समूह है।", "उद्यान में भौंरों का झुंड है।", "उद्यान में भौंरों का समूह है।", "बाग में भौंरों का झुंड है।", "बाग में भौंरों का समूह है।", "भौंरों का झुंड बगीचे में है।", "भौंरों का झुंड उद्यान में है।", "भौंरों का झुंड बाग में है।", "भौंरों का समूह बगीचे में है।", "भौंरों का समूह उद्यान में है।", "भौंरों का समूह बाग में है।"]
+    word_order: free
+    words:
+      - {w: भ्रमराणाम्, stem: Bramara, g: m, case: 6, num: 3, hint: {en: "of the bees", hi: "भौंरों का"}}
+      - {w: यूथम्, stem: yUTa, g: n, case: 1, num: 1, hint: {en: "herd", hi: "झुंड"}}
+      - {w: उद्याने, stem: udyAna, g: n, case: 7, num: 1, hint: {en: "in the garden, in the park (place)", hi: "उद्यान में, बगीचे में (स्थान)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Līlāvatī counts the bees", hi: "लीलावती भौंरे गिनती है"}
+  lines:
+    - who: mira
+      sa: "भास्करः पुत्रीम् अवदत्, लीलावति! भ्रमराणां यूथम् अस्ति।"
+      joined: "भास्करः पुत्रीमवदत्, लीलावति! भ्रमराणां यूथमस्ति।"
+      en: "Bhāskara said to his daughter, “Līlāvatī! There is a swarm of bees.”"
+      hi: "भास्कर ने बेटी से कहा, “लीलावती! भौंरों का एक झुंड है।”"
+      words:
+        - {w: भास्करः, stem: BAskara, g: m, case: 1, num: 1, hint: {en: "Bhāskara, a mathematician", hi: "भास्कर, एक गणितज्ञ"}}
+        - {w: पुत्रीम्, stem: putrI, g: f, case: 2, num: 1, hint: {en: "daughter (object)", hi: "बेटी को"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: लीलावति, stem: lIlAvatI, g: f, case: 8, num: 1, hint: {en: "Līlāvatī!", hi: "लीलावती!"}}
+        - {w: भ्रमराणाम्, stem: Bramara, g: m, case: 6, num: 3, hint: {en: "of the bees", hi: "भौंरों का"}}
+        - {w: यूथम्, stem: yUTa, g: n, case: 1, num: 1, hint: {en: "herd", hi: "झुंड"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "पञ्चमः भागः वृक्षं गच्छति। तृतीयः भागः पुष्पाणि गच्छति।"
+      joined: "पञ्चमो भागो वृक्षं गच्छति। तृतीयो भागः पुष्पाणि गच्छति।"
+      en: "“One fifth goes to a tree. One third goes to the flowers.”"
+      hi: "“पाँचवाँ हिस्सा एक पेड़ पर जाता है। तीसरा हिस्सा फूलों पर जाता है।”"
+      words:
+        - {w: पञ्चमः, stem: paYcama, g: m, case: 1, num: 1, hint: {en: "fifth", hi: "पाँचवाँ"}}
+        - {w: भागः, stem: BAga, g: m, case: 1, num: 1, hint: {en: "part, share", hi: "भाग, हिस्सा"}}
+        - {w: वृक्षम्, stem: vfkza, g: m, case: 2, num: 1, hint: {en: "tree (object)", hi: "पेड़ (कर्म)"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+        - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+        - {w: भागः, stem: BAga, g: m, case: 1, num: 1, hint: {en: "part, share", hi: "भाग, हिस्सा"}}
+        - {w: पुष्पाणि, stem: puzpa, g: n, case: 2, num: 3, hint: {en: "flowers (object)", hi: "फूलों को"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    - who: mira
+      sa: "षट् भ्रमराः नदीं गच्छन्ति। एकः शेषः, सः आकाशे गायति।"
+      joined: "षड्भ्रमरा नदीं गच्छन्ति। एकः शेषः, स आकाशे गायति।"
+      en: "“Six bees go to the river. One is left: it hums in the air.”"
+      hi: "“छह भौंरे नदी की ओर जाते हैं। एक बचा, वह आकाश में गुनगुनाता है।”"
+      words:
+        - {w: षट्, stem: zaz, g: n, case: 1, num: 3, hint: {en: "six", hi: "छह"}}
+        - {w: भ्रमराः, stem: Bramara, g: m, case: 1, num: 3, hint: {en: "bumblebees", hi: "भौंरे"}}
+        - {w: नदीम्, stem: nadI, g: f, case: 2, num: 1, hint: {en: "river (object)", hi: "नदी (कर्म)"}}
+        - {w: गच्छन्ति, dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) go", hi: "जाती हैं"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: शेषः, stem: Seza, g: m, case: 1, num: 1, hint: {en: "what is left, the rest", hi: "शेष, बाकी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    - who: kabira
+      sa: "वद, कति भ्रमराः सन्ति? इति भास्करः अपृच्छत्।"
+      joined: "वद, कति भ्रमराः सन्ति? इति भास्करोऽपृच्छत्।"
+      en: "“Tell me, how many bees are there?” asked Bhāskara."
+      hi: "“बताओ, कितने भौंरे हैं?” भास्कर ने पूछा।"
+      words:
+        - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+        - {w: कति, ind: true, hint: {en: "how many?", hi: "कितने?"}}
+        - {w: भ्रमराः, stem: Bramara, g: m, case: 1, num: 3, hint: {en: "bumblebees", hi: "भौंरे"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: भास्करः, stem: BAskara, g: m, case: 1, num: 1, hint: {en: "Bhāskara, a mathematician", hi: "भास्कर, एक गणितज्ञ"}}
+        - {w: अपृच्छत्, dhatu: "06.0149", lakara: lan, person: 3, num: 1, hint: {en: "asked", hi: "पूछा"}}
+    - who: mira
+      sa: "लीलावती अचिन्तयत्। त्रयः, पञ्च, षट्, एकः च। योगः पञ्चदश!"
+      joined: "लीलावत्यचिन्तयत्। त्रयः, पञ्च, षट्, एकश्च। योगः पञ्चदश!"
+      en: "Līlāvatī thought. “Three, five, six and one. The sum is fifteen!”"
+      hi: "लीलावती ने सोचा। “तीन, पाँच, छह और एक। योग पंद्रह!”"
+      words:
+        - {w: लीलावती, stem: lIlAvatI, g: f, case: 1, num: 1, hint: {en: "Līlāvatī, a name", hi: "लीलावती, एक नाम"}}
+        - {w: अचिन्तयत्, dhatu: "10.0002", lakara: lan, person: 3, num: 1, hint: {en: "thought", hi: "सोचा"}}
+        - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+        - {w: पञ्च, stem: paYcan, g: m, case: 1, num: 3, hint: {en: "five", hi: "पाँच"}}
+        - {w: षट्, stem: zaz, g: n, case: 1, num: 3, hint: {en: "six", hi: "छह"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: योगः, stem: yoga, g: m, case: 1, num: 1, hint: {en: "sum, adding up", hi: "योग, जोड़"}}
+        - {w: पञ्चदश, stem: paYcadaSan, g: m, case: 1, num: 3, hint: {en: "fifteen", hi: "पंद्रह"}}
+    - who: kabira
+      sa: "पिता प्रसन्नः अभवत्। उत्तरं सत्यम् आसीत्।"
+      joined: "पिता प्रसन्नोऽभवत्। उत्तरं सत्यमासीत्।"
+      en: "Her father was pleased. The answer was right."
+      hi: "पिता प्रसन्न हुए। उत्तर सही था।"
+      words:
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "प्रसन्न, खुश"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+        - {w: उत्तरम्, stem: uttara, g: n, case: 1, num: 1, hint: {en: "answer", hi: "उत्तर"}}
+        - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: shuka
+      sa: "मम गणितं सुलभम्। एकः मोदकः, ततः शून्यम्!"
+      joined: "मम गणितं सुलभम्। एको मोदकः, ततः शून्यम्!"
+      en: "My arithmetic is easy. One modaka, then zero!"
+      hi: "मेरा गणित आसान है। एक मोदक, फिर शून्य!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: गणितम्, stem: gaRita, g: n, case: 1, num: 1, hint: {en: "mathematics, arithmetic", hi: "गणित"}}
+        - {w: सुलभम्, stem: sulaBa, g: n, case: 1, num: 1, hint: {en: "easy to find", hi: "सुलभ, आसान"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: शून्यम्, stem: SUnya, g: n, case: 1, num: 1, hint: {en: "zero", hi: "शून्य"}}
+    - who: mira
+      sa: "शून्यम् अपि सङ्ख्या, शुक!"
+      joined: "शून्यमपि सङ्ख्या, शुक!"
+      en: "Zero is a number too, Shuka!"
+      hi: "शून्य भी एक संख्या है, शुक!"
+      words:
+        - {w: शून्यम्, stem: SUnya, g: n, case: 1, num: 1, hint: {en: "zero", hi: "शून्य"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सङ्ख्या, stem: saNKyA, g: f, case: 1, num: 1, hint: {en: "number", hi: "संख्या"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (a name)", hi: "हे शुक! (नाम)"}}
+  questions:
+    - q: {en: "How many bees were there in all?", hi: "कुल कितने भौंरे थे?"}
+      options: [{en: "Six", hi: "छह"}, {en: "Fifteen", hi: "पंद्रह"}, {en: "Thirty", hi: "तीस"}]
+      answer: 1
+    - q: {en: "What did the last bee do?", hi: "आख़िरी भौंरे ने क्या किया?"}
+      options: [{en: "It hummed in the air", hi: "आकाश में गुनगुनाता रहा"}, {en: "It slept in a flower", hi: "फूल में सो गया"}, {en: "It went to the river", hi: "नदी की ओर गया"}]
+      answer: 0
+    - q: {en: "What is तृतीयः भागः of fifteen?", hi: "पंद्रह का तृतीयः भागः कितना है?"}
+      options: [{en: "Three", hi: "तीन"}, {en: "Five", hi: "पाँच"}, {en: "Twelve", hi: "बारह"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "एकं दश च शतं च सहस्रं तु अयुतनियुते तथा प्रयुतम्। कोट्यर्बुदं च वृन्दं स्थानात् स्थानं दशगुणं स्यात्॥"
+  joined: "एकं दश च शतं च सहस्रं त्वयुतनियुते तथा प्रयुतम्। कोट्यर्बुदं च वृन्दं स्थानात् स्थानं दशगुणं स्यात्॥"
+  source:
+    en: "Āryabhaṭa, Āryabhaṭīya 2.2 (year 499; the number differs by edition)"
+    hi: "आर्यभट, आर्यभटीय 2.2 (सन् 499; संख्या संस्करण के अनुसार अलग है)"
+  en: "One, ten, a hundred, a thousand, ten thousand, a hundred thousand, a million, ten million, a hundred million, a thousand million: from place to place, each is ten times the one before."
+  hi: "एक, दस, सौ, हज़ार, दस हज़ार, लाख, दस लाख, करोड़, दस करोड़, अरब: एक स्थान से अगला स्थान दस गुना होता है।"
+  words:
+    - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+    - {w: दश, stem: daSan, g: n, case: 1, num: 3, hint: {en: "ten", hi: "दस"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: शतम्, stem: Sata, g: n, case: 1, num: 1, hint: {en: "hundred", hi: "सौ"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: सहस्रम्, stem: sahasra, g: n, case: 1, num: 1, hint: {en: "thousand", hi: "हज़ार"}}
+    - {w: तु, ind: true, hint: {en: "and then", hi: "और फिर"}}
+    - {w: अयुतनियुते, stem: ayutaniyuta, g: n, case: 1, num: 2, hint: {en: "ten thousand and a hundred thousand", hi: "दस हज़ार और लाख"}}
+    - {w: तथा, ind: true, hint: {en: "likewise", hi: "वैसे ही"}}
+    - {w: प्रयुतम्, stem: prayuta, g: n, case: 1, num: 1, hint: {en: "a million", hi: "दस लाख"}}
+    - {w: कोट्यर्बुदम्, stem: kowyarbuda, g: n, case: 1, num: 1, hint: {en: "ten million and a hundred million", hi: "करोड़ और दस करोड़"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: वृन्दम्, stem: vfnda, g: n, case: 1, num: 1, hint: {en: "a thousand million", hi: "अरब"}}
+    - {w: स्थानात्, stem: sTAna, g: n, case: 5, num: 1, hint: {en: "from a place", hi: "एक स्थान से"}}
+    - {w: स्थानम्, stem: sTAna, g: n, case: 1, num: 1, hint: {en: "the (next) place", hi: "(अगला) स्थान"}}
+    - {w: दशगुणम्, stem: daSaguRa, g: n, case: 1, num: 1, hint: {en: "ten times", hi: "दस गुना"}}
+    - {w: स्यात्, dhatu: "02.0060", lakara: vidhilin, person: 3, num: 1, hint: {en: "would be, is", hi: "होता है"}}

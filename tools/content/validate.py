@@ -32,7 +32,7 @@ import sys
 import yaml
 from vidyut.lipi import Scheme, transliterate
 from vidyut.prakriya import (Dhatu, Gana, Krt, Lakara, Linga, Pada, Pratipadika, Prayoga, Purusha,
-                             Sanadi, Vacana, Vibhakti, Vyakarana)
+                             Sanadi, Taddhita, Vacana, Vibhakti, Vyakarana)
 
 import sandhi
 
@@ -52,13 +52,13 @@ CASES = {1: Vibhakti.Prathama, 2: Vibhakti.Dvitiya, 3: Vibhakti.Trtiya, 4: Vibha
 NUMBERS = {1: Vacana.Eka, 2: Vacana.Dvi, 3: Vacana.Bahu}
 PERSONS = {1: Purusha.Uttama, 2: Purusha.Madhyama, 3: Purusha.Prathama}  # 1 = "I"
 LAKARAS = {"lat": Lakara.Lat, "lrt": Lakara.Lrt, "lot": Lakara.Lot, "lan": Lakara.Lan,
-           "vidhilin": Lakara.VidhiLin, "lit": Lakara.Lit}
+           "vidhilin": Lakara.VidhiLin, "lit": Lakara.Lit, "lrn": Lakara.Lrn}
 # Verb forms that never change: "to do" (tumun) and "having done" (ktvA; -ya after a prefix, 7.1.37).
 KRTS = {"tumun": Krt.tumun, "ktvA": Krt.ktvA}
 # Participles, which take gender, case and number: "gone" (kta), "has gone" (ktavatu), "going" (Satf),
-# "to be done" (tavya, anIyar).
+# "to be done" (tavya, anIyar), and the doer (tfc: vaktA "speaker"), which takes the same endings.
 PARTICIPLES = {"kta": Krt.kta, "ktavatu": Krt.ktavatu, "Satf": Krt.Satf, "tavya": Krt.tavya,
-               "anIyar": Krt.anIyar}
+               "anIyar": Krt.anIyar, "tfc": Krt.tfc}
 GANAS = [Gana.Bhvadi, Gana.Adadi, Gana.Juhotyadi, Gana.Divadi, Gana.Svadi, Gana.Tudadi,
          Gana.Rudhadi, Gana.Tanadi, Gana.Kryadi, Gana.Curadi]
 # Grammar-engine stems whose DCS lemma is spelled differently.
@@ -118,8 +118,11 @@ class Validator:
 
     # --- grammar -------------------------------------------------------------------------
 
-    def derive_nominal(self, stem, gender, case, number):
-        if gender == "f" and stem[-1] in "AI":  # ā/ī feminines take ṭāp/ṅīp (e.g. bAlikA)
+    def derive_nominal(self, stem, gender, case, number, matup=False):
+        """matup: "having" the stem: budDi → budDimAn, bala → balavAn (5.2.94)."""
+        if matup:
+            prati = Pratipadika.taddhitanta(Pratipadika.basic(stem), Taddhita.matup)
+        elif gender == "f" and stem[-1] in "AI":  # ā/ī feminines take ṭāp/ṅīp (e.g. bAlikA)
             prati = Pratipadika.nyap(stem)
         else:
             prati = Pratipadika.basic(stem)
@@ -176,7 +179,7 @@ class Validator:
         if word.get("cit"):
             return self.derive_some(word["case"], word["g"], word["num"])
         if "stem" in word:
-            return self.derive_nominal(word["stem"], word["g"], word["case"], word["num"])
+            return self.derive_nominal(word["stem"], word["g"], word["case"], word["num"], word.get("matup", False))
         pre, causative = word.get("pre", []), word.get("causative", False)
         if word.get("krt") in PARTICIPLES:
             return self.derive_participle(word["dhatu"], word["krt"], word["g"], word["case"], word["num"], pre, causative)
@@ -425,7 +428,7 @@ class Validator:
                     continue
                 for num in NUMBERS:
                     forms |= (self.derive_some(case, word["g"], num) if word.get("cit")
-                              else self.derive_nominal(word["stem"], word["g"], case, num))
+                              else self.derive_nominal(word["stem"], word["g"], case, num, word.get("matup", False)))
         elif word.get("krt") in PARTICIPLES:  # other cases, and the other genders of the doer
             for num in NUMBERS:
                 for case in CASES:
@@ -481,7 +484,8 @@ class Validator:
                         key = next((k for k, r in self.lexicon.items()
                                     if word["dhatu"] in r.get("dhatu", "").split(",")), key)
                     row = self.lexicon.get(LEXICON_ALIASES.get(key, key))
-                    if row and "gloss" not in word and not word.get("causative"):  # the gloss is of the plain verb
+                    derived = word.get("causative") or word.get("matup") or word.get("krt") == "tfc"
+                    if row and "gloss" not in word and not derived:  # the gloss is of the plain word
                         word["gloss"] = row["gloss"]
                     word["distractors"] = self.distractors(word)
         units.sort(key=lambda u: (COURSES.index(u["course"]), u["section"], u["order"]))

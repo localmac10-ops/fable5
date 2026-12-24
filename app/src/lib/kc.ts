@@ -7,8 +7,9 @@ import type { Item, Word } from './types.ts';
 
 export function lexeme(word: Word): string {
   // A prefix makes a new word: आगच्छति "comes" is not गच्छति "goes".
-  // So does the causative (पाठयति "teaches", पठति "reads") and चित् (कश्चित् "someone", कः "who").
-  return `lex:${[...(word.pre ?? []), word.stem ?? word.dhatu ?? word.w, ...(word.causative ? ['nic'] : []), ...(word.cit ? ['cit'] : [])].join('+')}`;
+  // So does the causative (पाठयति "teaches", पठति "reads") and चित् (कश्चित् "someone", कः "who"),
+  // -मत्/-वत् (बुद्धिमान् "wise", बुद्धिः "sense") and the doer (वक्ता "speaker", वदति "speaks").
+  return `lex:${[...(word.pre ?? []), word.stem ?? word.dhatu ?? word.w, ...(word.causative ? ['nic'] : []), ...(word.cit ? ['cit'] : []), ...(word.matup ? ['matup'] : []), ...(word.krt === 'tfc' ? ['tfc'] : [])].join('+')}`;
 }
 
 export function kcsForWord(word: Word): string[] {

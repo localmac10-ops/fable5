@@ -1,0 +1,490 @@
+unit: adult-u70
+course: adult
+section: 7
+order: 10
+title: {en: "The ant and the eagle", hi: "चींटी और गरुड़"}
+goal:
+  en: "Close one book and open the next: say what you can read now."
+  hi: "एक पुस्तक बंद करें, दूसरी खोलें: कहें कि अब आप क्या पढ़ सकते हैं।"
+tip:
+  en: "गच्छन् is 'going'. Put अ- in front and you get अगच्छन् 'not going'. The same spelling can also be the past tense 'they went'. When you read alone, forms like this will meet you often: look at the other words, and only one meaning will fit. With this unit you know every kind of sentence the course has taught. The old books are open to you, slowly and with a dictionary."
+  hi: "गच्छन् यानी 'जाता हुआ'। आगे अ- लगाएँ तो अगच्छन् 'न जाता हुआ'। यही वर्तनी भूतकाल 'वे गए' भी हो सकती है। अकेले पढ़ते समय ऐसे रूप अक्सर मिलेंगे: साथ के शब्द देखिए, एक ही अर्थ बैठेगा। इस इकाई के साथ आप पाठ्यक्रम के हर प्रकार के वाक्य जानते हैं। पुरानी पुस्तकें अब आपके लिए खुली हैं, धीरे-धीरे और शब्दकोश के साथ।"
+items:
+  - id: adult-u70-001
+    type: translate
+    sa: "आरम्भः"
+    en: ["the beginning", "the start", "a beginning", "a start", "beginning", "start"]
+    hi: ["आरंभ", "आरम्भ", "शुरुआत"]
+    word_order: free
+    words:
+      - {w: आरम्भः, stem: AramBa, g: m, case: 1, num: 1, hint: {en: "beginning", hi: "आरंभ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-002
+    type: translate
+    sa: "पिपीलकः लघुः अस्ति।"
+    joined: "पिपीलको लघुरस्ति।"
+    en: ["The ant is small.", "The ant is little.", "The ant is light.", "An ant is small.", "An ant is little.", "An ant is light."]
+    hi: ["चींटी छोटी है।", "चींटी छोटी होती है।", "चींटी छोटी होता है।", "चींटा छोटा है।", "चींटा छोटा होती है।", "चींटा छोटा होता है।"]
+    word_order: free
+    words:
+      - {w: पिपीलकः, stem: pipIlaka, g: m, case: 1, num: 1, hint: {en: "ant", hi: "चींटा, चींटी"}}
+      - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-003
+    type: translate
+    sa: "पिपीलकाः पङ्क्तौ चलन्ति।"
+    joined: "पिपीलकाः पङ्क्तौ चलन्ति।"
+    en: ["The ants walk in a line.", "The ants walk in a row.", "The ants go in a line.", "The ants go in a row.", "The ants move in a line.", "The ants move in a row.", "The ants are walking in a line.", "The ants are walking in a row.", "Ants walk in a line.", "Ants walk in a row.", "Ants go in a line.", "Ants go in a row.", "Ants move in a line.", "Ants move in a row.", "Ants are walking in a line.", "Ants are walking in a row."]
+    hi: ["चींटियाँ पंक्ति में चलती हैं।", "चींटियाँ पंक्ति में चल रही हैं।", "चींटियाँ कतार में चलती हैं।", "चींटियाँ कतार में चल रही हैं।"]
+    word_order: free
+    words:
+      - {w: पिपीलकाः, stem: pipIlaka, g: m, case: 1, num: 3, hint: {en: "ants", hi: "चींटियाँ"}}
+      - {w: पङ्क्तौ, stem: paNkti, g: f, case: 7, num: 1, hint: {en: "in the row, in the line", hi: "पंक्ति में, कतार में"}}
+      - {w: चलन्ति, dhatu: "01.0966", lakara: lat, person: 3, num: 3, hint: {en: "they move", hi: "वे चलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-004
+    type: translate
+    sa: "गरुडः आकाशे अस्ति।"
+    joined: "गरुड आकाशेऽस्ति।"
+    en: ["Garuda is in the sky.", "Garuḍa is in the sky."]
+    hi: ["गरुड़ आकाश में है।", "गरुड़ आसमान में है।"]
+    word_order: free
+    words:
+      - {w: गरुडः, stem: garuqa, g: m, case: 1, num: 1, hint: {en: "Garuḍa, king of birds", hi: "गरुड़"}}
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-005
+    type: translate
+    sa: "अगच्छन् नरः ग्रामं न पश्यति।"
+    joined: "अगच्छन् नरो ग्रामं न पश्यति।"
+    en: ["A man who does not go does not see the village.", "A man who does not go doesn't see the village.", "The man who does not go does not see the village.", "The man who does not go doesn't see the village.", "The man, not going, does not see the village.", "The man, not going does not see the village.", "The man not going, does not see the village.", "The man not going does not see the village."]
+    hi: ["न जाने वाला आदमी गाँव नहीं देखता।", "न जाने वाला मनुष्य गाँव नहीं देखता।", "न जाने वाला नर गाँव नहीं देखता।", "न जाता हुआ आदमी गाँव नहीं देखता।", "न जाता हुआ मनुष्य गाँव नहीं देखता।", "न जाता हुआ नर गाँव नहीं देखता।"]
+    word_order: free
+    words:
+      - {w: अगच्छन्, exception: agacchan, hint: {en: "not going", hi: "न जाता हुआ"}}
+      - {w: नरः, stem: nara, g: m, case: 1, num: 1, hint: {en: "man", hi: "मनुष्य, नर"}}
+      - {w: ग्रामम्, stem: grAma, g: m, case: 2, num: 1, hint: {en: "(to) the village", hi: "गाँव (को)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-006
+    type: translate
+    sa: "ग्रामः दश योजनानि दूरे अस्ति।"
+    joined: "ग्रामो दश योजनानि दूरेऽस्ति।"
+    en: ["The village is ten yojanas.", "The village is ten yojanas away.", "The village is ten yojanas far.", "The village is 10 yojanas.", "The village is 10 yojanas away.", "The village is 10 yojanas far."]
+    hi: ["गाँव दस योजन दूर है।", "गाँव 10 योजन दूर है।"]
+    word_order: free
+    words:
+      - {w: ग्रामः, stem: grAma, g: m, case: 1, num: 1, hint: {en: "village", hi: "गाँव"}}
+      - {w: दश, stem: daSan, g: m, case: 2, num: 3, hint: {en: "ten (object)", hi: "दस (कर्म)"}}
+      - {w: योजनानि, stem: yojana, g: n, case: 2, num: 3, hint: {en: "yojanas (an old measure, some 13 km each)", hi: "योजन (पुरानी नाप, लगभग 13 कि.मी.)"}}
+      - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-007
+    type: translate
+    sa: "अहम् एकं पदं गच्छामि।"
+    joined: "अहमेकं पदं गच्छामि।"
+    en: ["I go one step.", "I take one step.", "I am taking one step."]
+    hi: ["मैं एक क़दम चलता हूँ।", "मैं एक क़दम चलती हूँ।", "मैं एक क़दम जाता हूँ।", "मैं एक क़दम जाती हूँ।", "मैं एक कदम चलता हूँ।", "मैं एक कदम चलती हूँ।", "मैं एक कदम जाता हूँ।", "मैं एक कदम जाती हूँ।", "मैं एक पग चलता हूँ।", "मैं एक पग चलती हूँ।", "मैं एक पग जाता हूँ।", "मैं एक पग जाती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+      - {w: पदम्, stem: pada, g: n, case: 2, num: 1, hint: {en: "step (object)", hi: "क़दम, पग"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-008
+    type: translate
+    sa: "शिशुः पदानि गच्छति।"
+    joined: "शिशुः पदानि गच्छति।"
+    en: ["The baby takes steps.", "The baby is taking steps.", "The child takes steps.", "The child is taking steps."]
+    hi: ["शिशु क़दम चलता है।", "शिशु क़दम बढ़ाता है।", "शिशु क़दम चल रहा है।", "शिशु क़दम बढ़ा रहा है।", "शिशु कदम चलता है।", "शिशु कदम बढ़ाता है।", "शिशु कदम चल रहा है।", "शिशु कदम बढ़ा रहा है।", "शिशु पग चलता है।", "शिशु पग बढ़ाता है।", "शिशु पग चल रहा है।", "शिशु पग बढ़ा रहा है।", "बच्चा क़दम चलता है।", "बच्चा क़दम बढ़ाता है।", "बच्चा क़दम चल रहा है।", "बच्चा क़दम बढ़ा रहा है।", "बच्चा कदम चलता है।", "बच्चा कदम बढ़ाता है।", "बच्चा कदम चल रहा है।", "बच्चा कदम बढ़ा रहा है।", "बच्चा पग चलता है।", "बच्चा पग बढ़ाता है।", "बच्चा पग चल रहा है।", "बच्चा पग बढ़ा रहा है।"]
+    word_order: free
+    words:
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, बच्चा"}}
+      - {w: पदानि, stem: pada, g: n, case: 2, num: 3, hint: {en: "steps (object)", hi: "क़दम (अनेक)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-009
+    type: translate
+    sa: "आरम्भः कठिनः, किन्तु मार्गः सुन्दरः।"
+    joined: "आरम्भः कठिनः, किन्तु मार्गः सुन्दरः।"
+    en: ["The beginning is hard, but the road is beautiful.", "The beginning is hard, but the path is beautiful.", "The beginning is hard, but the way is beautiful.", "The beginning is hard but the road is beautiful.", "The beginning is hard but the path is beautiful.", "The beginning is hard but the way is beautiful.", "The beginning is difficult, but the road is beautiful.", "The beginning is difficult, but the path is beautiful.", "The beginning is difficult, but the way is beautiful.", "The beginning is difficult but the road is beautiful.", "The beginning is difficult but the path is beautiful.", "The beginning is difficult but the way is beautiful.", "The start is hard, but the road is beautiful.", "The start is hard, but the path is beautiful.", "The start is hard, but the way is beautiful.", "The start is hard but the road is beautiful.", "The start is hard but the path is beautiful.", "The start is hard but the way is beautiful.", "The start is difficult, but the road is beautiful.", "The start is difficult, but the path is beautiful.", "The start is difficult, but the way is beautiful.", "The start is difficult but the road is beautiful.", "The start is difficult but the path is beautiful.", "The start is difficult but the way is beautiful."]
+    hi: ["आरंभ कठिन है, पर रास्ता सुंदर है।", "आरंभ कठिन है, पर मार्ग सुंदर है।", "आरंभ कठिन है, लेकिन रास्ता सुंदर है।", "आरंभ कठिन है, लेकिन मार्ग सुंदर है।", "आरंभ कठिन है पर रास्ता सुंदर है।", "आरंभ कठिन है पर मार्ग सुंदर है।", "आरंभ कठिन है लेकिन रास्ता सुंदर है।", "आरंभ कठिन है लेकिन मार्ग सुंदर है।", "शुरुआत कठिन है, पर रास्ता सुंदर है।", "शुरुआत कठिन है, पर मार्ग सुंदर है।", "शुरुआत कठिन है, लेकिन रास्ता सुंदर है।", "शुरुआत कठिन है, लेकिन मार्ग सुंदर है।", "शुरुआत कठिन है पर रास्ता सुंदर है।", "शुरुआत कठिन है पर मार्ग सुंदर है।", "शुरुआत कठिन है लेकिन रास्ता सुंदर है।", "शुरुआत कठिन है लेकिन मार्ग सुंदर है।"]
+    word_order: free
+    words:
+      - {w: आरम्भः, stem: AramBa, g: m, case: 1, num: 1, hint: {en: "beginning", hi: "आरंभ"}}
+      - {w: कठिनः, stem: kaWina, g: m, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+      - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+      - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful, handsome", hi: "सुंदर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-010
+    type: translate
+    sa: "मम कार्यं समाप्तम्।"
+    joined: "मम कार्यं समाप्तम्।"
+    en: ["My work is finished.", "My work is done.", "My work is complete."]
+    hi: ["मेरा काम समाप्त हुआ।", "मेरा काम समाप्त हो गया।", "मेरा काम पूरा हुआ।", "मेरा काम पूरा हो गया।", "मेरा कार्य समाप्त हुआ।", "मेरा कार्य समाप्त हो गया।", "मेरा कार्य पूरा हुआ।", "मेरा कार्य पूरा हो गया।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 1, num: 1, hint: {en: "work", hi: "काम"}}
+      - {w: समाप्तम्, pre: [sam], dhatu: "05.0016", krt: kta, g: n, case: 1, num: 1, hint: {en: "finished", hi: "समाप्त"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-011
+    type: translate
+    sa: "पाठकः काव्यं पठति।"
+    joined: "पाठकः काव्यं पठति।"
+    en: ["The reader reads a poem.", "The reader reads the poem.", "The reader is reading a poem.", "The reader is reading the poem.", "The reader reads poetry.", "The reader is reading poetry."]
+    hi: ["पाठक काव्य पढ़ता है।", "पाठक काव्य पढ़ रहा है।", "पाठक कविता पढ़ता है।", "पाठक कविता पढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: पाठकः, stem: pAWaka, g: m, case: 1, num: 1, hint: {en: "reader", hi: "पाठक"}}
+      - {w: काव्यम्, stem: kAvya, g: n, case: 2, num: 1, hint: {en: "poem, poetry (object)", hi: "काव्य, कविता (कर्म)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-012
+    type: translate
+    sa: "पाठकाः पुस्तकालये सन्ति।"
+    joined: "पाठकाः पुस्तकालये सन्ति।"
+    en: ["The readers are in the library."]
+    hi: ["पाठक पुस्तकालय में हैं।"]
+    word_order: free
+    words:
+      - {w: पाठकाः, stem: pAWaka, g: m, case: 1, num: 3, hint: {en: "readers", hi: "पाठक (अनेक)"}}
+      - {w: पुस्तकालये, stem: pustakAlaya, g: m, case: 7, num: 1, hint: {en: "in the library", hi: "पुस्तकालय में"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-013
+    type: translate
+    sa: "पात्रं जलेन पूर्णम् अस्ति।"
+    joined: "पात्रं जलेन पूर्णमस्ति।"
+    en: ["The vessel is full of water.", "The vessel is filled with water.", "The pot is full of water.", "The pot is filled with water.", "The bowl is full of water.", "The bowl is filled with water."]
+    hi: ["पात्र पानी से भरा है।", "पात्र पानी से भरा हुआ है।", "पात्र पानी से पूर्ण है।", "पात्र जल से भरा है।", "पात्र जल से भरा हुआ है।", "पात्र जल से पूर्ण है।", "बर्तन पानी से भरा है।", "बर्तन पानी से भरा हुआ है।", "बर्तन पानी से पूर्ण है।", "बर्तन जल से भरा है।", "बर्तन जल से भरा हुआ है।", "बर्तन जल से पूर्ण है।"]
+    word_order: free
+    words:
+      - {w: पात्रम्, stem: pAtra, g: n, case: 1, num: 1, hint: {en: "vessel, pot", hi: "बरतन"}}
+      - {w: जलेन, stem: jala, g: n, case: 3, num: 1, hint: {en: "with water", hi: "पानी से"}}
+      - {w: पूर्णम्, stem: pUrRa, g: n, case: 1, num: 1, hint: {en: "full", hi: "भरा हुआ, पूर्ण"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-014
+    type: translate
+    sa: "एषः श्लोकः सुलभः अस्ति।"
+    joined: "एष श्लोकः सुलभोऽस्ति।"
+    en: ["This verse is easy."]
+    hi: ["यह श्लोक आसान है।", "यह श्लोक सरल है।", "यह श्लोक सुलभ है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: श्लोकः, stem: Sloka, g: m, case: 1, num: 1, hint: {en: "verse of thirty-two syllables", hi: "श्लोक"}}
+      - {w: सुलभः, stem: sulaBa, g: m, case: 1, num: 1, hint: {en: "easy to get, easy", hi: "सुलभ, आसान"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-015
+    type: translate
+    sa: "यः प्रतिदिनं पठति, सः पण्डितः भवति।"
+    joined: "यः प्रतिदिनं पठति, स पण्डितो भवति।"
+    en: ["The one who reads every day becomes a scholar.", "The one who reads every day becomes learned.", "The one who studies every day becomes a scholar.", "The one who studies every day becomes learned.", "Whoever reads every day becomes a scholar.", "Whoever reads every day becomes learned.", "Whoever studies every day becomes a scholar.", "Whoever studies every day becomes learned.", "One who reads every day becomes a scholar.", "One who reads every day becomes learned.", "One who studies every day becomes a scholar.", "One who studies every day becomes learned.", "He who reads every day becomes a scholar.", "He who reads every day becomes learned.", "He who studies every day becomes a scholar.", "He who studies every day becomes learned."]
+    hi: ["जो प्रतिदिन पढ़ता है, वह पंडित बनता है।", "जो प्रतिदिन पढ़ता है, वह पंडित हो जाता है।", "जो प्रतिदिन पढ़ता है, वह पंडित होता है।", "जो प्रतिदिन पढ़ता है वह पंडित बनता है।", "जो प्रतिदिन पढ़ता है वह पंडित हो जाता है।", "जो प्रतिदिन पढ़ता है वह पंडित होता है।", "जो हर दिन पढ़ता है, वह पंडित बनता है।", "जो हर दिन पढ़ता है, वह पंडित हो जाता है।", "जो हर दिन पढ़ता है, वह पंडित होता है।", "जो हर दिन पढ़ता है वह पंडित बनता है।", "जो हर दिन पढ़ता है वह पंडित हो जाता है।", "जो हर दिन पढ़ता है वह पंडित होता है।", "जो रोज़ पढ़ता है, वह पंडित बनता है।", "जो रोज़ पढ़ता है, वह पंडित हो जाता है।", "जो रोज़ पढ़ता है, वह पंडित होता है।", "जो रोज़ पढ़ता है वह पंडित बनता है।", "जो रोज़ पढ़ता है वह पंडित हो जाता है।", "जो रोज़ पढ़ता है वह पंडित होता है।"]
+    word_order: free
+    words:
+      - {w: यः, stem: yad, g: m, case: 1, num: 1, hint: {en: "who, the one who (man)", hi: "जो (पु.)"}}
+      - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: पण्डितः, stem: paRqita, g: m, case: 1, num: 1, hint: {en: "scholar", hi: "पंडित, विद्वान"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-016
+    type: translate
+    sa: "अहं संस्कृतं पठितुं शक्नोमि।"
+    joined: "अहं संस्कृतं पठितुं शक्नोमि।"
+    en: ["I can read Sanskrit.", "I am able to read Sanskrit."]
+    hi: ["मैं संस्कृत पढ़ सकता हूँ।", "मैं संस्कृत पढ़ सकती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: संस्कृतम्, stem: saMskfta, g: n, case: 2, num: 1, hint: {en: "Sanskrit (object)", hi: "संस्कृत (कर्म)"}}
+      - {w: पठितुम्, dhatu: "01.0381", krt: tumun, hint: {en: "to read, to study", hi: "पढ़ना (चाहना, सकना)"}}
+      - {w: शक्नोमि, dhatu: "05.0017", lakara: lat, person: 1, num: 1, hint: {en: "(I) can", hi: "सकता/सकती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-017
+    type: translate
+    sa: "कथायाः आरम्भः मधुरः अस्ति।"
+    joined: "कथाया आरम्भो मधुरोऽस्ति।"
+    en: ["The beginning of the story is sweet.", "The start of the story is sweet."]
+    hi: ["कहानी का आरंभ मधुर है।", "कहानी का आरम्भ मधुर है।", "कथा का आरंभ मधुर है।", "कथा का आरम्भ मधुर है।", "कहानी की शुरुआत मधुर है।", "कहानी की शुरुआत मीठी है।", "कथा की शुरुआत मधुर है।", "कथा की शुरुआत मीठी है।"]
+    word_order: free
+    words:
+      - {w: कथायाः, stem: kaTA, g: f, case: 6, num: 1, hint: {en: "of the story", hi: "कहानी का"}}
+      - {w: आरम्भः, stem: AramBa, g: m, case: 1, num: 1, hint: {en: "beginning", hi: "आरंभ"}}
+      - {w: मधुरः, stem: maDura, g: m, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-018
+    type: translate
+    sa: "गरुडः महान् पक्षी अस्ति।"
+    joined: "गरुडो महान् पक्ष्यस्ति।"
+    en: ["Garuda is a great bird.", "Garuḍa is a great bird."]
+    hi: ["गरुड़ महान पक्षी है।", "गरुड़ बड़ा पक्षी है।"]
+    word_order: free
+    words:
+      - {w: गरुडः, stem: garuqa, g: m, case: 1, num: 1, hint: {en: "Garuḍa, king of birds", hi: "गरुड़"}}
+      - {w: महान्, exception: mahan, hint: {en: "great, big", hi: "महान, बड़ा"}}
+      - {w: पक्षी, stem: pakzin, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-019
+    type: translate
+    sa: "भोजनं समाप्तम्।"
+    joined: "भोजनं समाप्तम्।"
+    en: ["The meal is finished.", "The meal is over.", "The food is finished.", "The food is over.", "Dinner is finished.", "Dinner is over."]
+    hi: ["भोजन समाप्त हुआ।", "भोजन समाप्त हो गया।", "भोजन खत्म हुआ।", "भोजन खत्म हो गया।", "भोजन ख़त्म हुआ।", "भोजन ख़त्म हो गया।", "खाना समाप्त हुआ।", "खाना समाप्त हो गया।", "खाना खत्म हुआ।", "खाना खत्म हो गया।", "खाना ख़त्म हुआ।", "खाना ख़त्म हो गया।"]
+    word_order: free
+    words:
+      - {w: भोजनम्, stem: Bojana, g: n, case: 1, num: 1, hint: {en: "food, meal", hi: "भोजन"}}
+      - {w: समाप्तम्, pre: [sam], dhatu: "05.0016", krt: kta, g: n, case: 1, num: 1, hint: {en: "finished", hi: "समाप्त"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-020
+    type: translate
+    sa: "सः गच्छन् गायति।"
+    joined: "स गच्छन् गायति।"
+    en: ["He sings while walking.", "He sings as he walks.", "He sings while going.", "He sings as he goes."]
+    hi: ["वह जाते हुए गाता है।", "वह जाते हुए गा रहा है।", "वह चलते हुए गाता है।", "वह चलते हुए गा रहा है।", "वह जाता हुआ गाता है।", "वह जाता हुआ गा रहा है।", "वह चलता हुआ गाता है।", "वह चलता हुआ गा रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गच्छन्, dhatu: "01.1137", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while going (he)", hi: "जाते हुए (पु.)"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-021
+    type: translate
+    sa: "पाठकः प्रतिदिनम् एकं श्लोकं पठति।"
+    joined: "पाठकः प्रतिदिनमेकं श्लोकं पठति।"
+    en: ["The reader reads one verse every day.", "Every day the reader reads one verse."]
+    hi: ["पाठक हर दिन एक श्लोक पढ़ता है।", "पाठक प्रतिदिन एक श्लोक पढ़ता है।", "पाठक रोज़ एक श्लोक पढ़ता है।"]
+    word_order: free
+    words:
+      - {w: पाठकः, stem: pAWaka, g: m, case: 1, num: 1, hint: {en: "reader", hi: "पाठक"}}
+      - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+      - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+      - {w: श्लोकम्, stem: Sloka, g: m, case: 2, num: 1, hint: {en: "verse (object)", hi: "श्लोक को"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u70-022
+    type: translate
+    sa: "पिपीलकः शनैः वृक्षम् आरोहति।"
+    joined: "पिपीलकः शनैर्वृक्षमारोहति।"
+    en: ["The ant climbs the tree slowly.", "The ant is climbing the tree slowly.", "The ant slowly climbs the tree.", "The ant slowly is climbing the tree."]
+    hi: ["चींटी धीरे-धीरे पेड़ पर चढ़ती है।", "चींटी धीरे-धीरे पेड़ पर चढ़ता है।", "चींटी धीरे-धीरे पेड़ पर चढ़ रही है।", "चींटी धीरे-धीरे पेड़ पर चढ़ रहा है।", "चींटी धीरे-धीरे वृक्ष पर चढ़ती है।", "चींटी धीरे-धीरे वृक्ष पर चढ़ता है।", "चींटी धीरे-धीरे वृक्ष पर चढ़ रही है।", "चींटी धीरे-धीरे वृक्ष पर चढ़ रहा है।", "चींटा धीरे-धीरे पेड़ पर चढ़ती है।", "चींटा धीरे-धीरे पेड़ पर चढ़ता है।", "चींटा धीरे-धीरे पेड़ पर चढ़ रही है।", "चींटा धीरे-धीरे पेड़ पर चढ़ रहा है।", "चींटा धीरे-धीरे वृक्ष पर चढ़ती है।", "चींटा धीरे-धीरे वृक्ष पर चढ़ता है।", "चींटा धीरे-धीरे वृक्ष पर चढ़ रही है।", "चींटा धीरे-धीरे वृक्ष पर चढ़ रहा है।"]
+    word_order: free
+    words:
+      - {w: पिपीलकः, stem: pipIlaka, g: m, case: 1, num: 1, hint: {en: "ant", hi: "चींटा, चींटी"}}
+      - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+      - {w: वृक्षम्, stem: vfkza, g: m, case: 2, num: 1, hint: {en: "tree (object)", hi: "पेड़ (कर्म)"}}
+      - {w: आरोहति, pre: [AN], dhatu: "01.0995", lakara: lat, person: 3, num: 1, hint: {en: "climbs", hi: "चढ़ता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "One verse a day", hi: "हर दिन एक श्लोक"}
+  lines:
+    - who: ravi
+      sa: "अस्माकं पुस्तकं समाप्तम्!"
+      joined: "अस्माकं पुस्तकं समाप्तम्!"
+      en: "Our book is finished!"
+      hi: "हमारी पुस्तक समाप्त हुई!"
+      words:
+        - {w: अस्माकम्, stem: asmad, g: m, case: 6, num: 3, hint: {en: "our", hi: "हमारा"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: समाप्तम्, pre: [sam], dhatu: "05.0016", krt: kta, g: n, case: 1, num: 1, hint: {en: "finished", hi: "समाप्त"}}
+    - who: lata
+      sa: "न, रवे! एषः आरम्भः एव।"
+      joined: "न, रवे! एष आरम्भ एव।"
+      en: "No, Ravi! This is only the beginning."
+      hi: "नहीं, रवि! यह तो आरंभ ही है।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: रवे, stem: ravi, g: m, case: 8, num: 1, hint: {en: "Ravi! (a name)", hi: "हे रवि! (नाम)"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: आरम्भः, stem: AramBa, g: m, case: 1, num: 1, hint: {en: "beginning", hi: "आरंभ"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+    - who: mira
+      sa: "अहं प्रतिदिनम् एकं श्लोकं पठिष्यामि।"
+      joined: "अहं प्रतिदिनमेकं श्लोकं पठिष्यामि।"
+      en: "I shall read one verse every day."
+      hi: "मैं हर दिन एक श्लोक पढ़ूँगी।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: श्लोकम्, stem: Sloka, g: m, case: 2, num: 1, hint: {en: "verse (object)", hi: "श्लोक को"}}
+        - {w: पठिष्यामि, dhatu: "01.0381", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will study, will read", hi: "पढ़ूँगा/पढ़ूँगी"}}
+    - who: kabira
+      sa: "पश्य, पिपीलकः! सः लघुः, तथापि शनैः गृहं गच्छति।"
+      joined: "पश्य, पिपीलकः! स लघुः, तथापि शनैर्गृहं गच्छति।"
+      en: "Look, an ant! It is small, and still it slowly goes home."
+      hi: "देखो, चींटी! वह छोटी है, फिर भी धीरे-धीरे घर जा रही है।"
+      words:
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: पिपीलकः, stem: pipIlaka, g: m, case: 1, num: 1, hint: {en: "ant", hi: "चींटा, चींटी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+        - {w: तथापि, ind: true, hint: {en: "still, even so", hi: "तथापि, फिर भी"}}
+        - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    - who: arjuna
+      sa: "यः चलति, सः एव शिखरं पश्यति।"
+      joined: "यश्चलति, स एव शिखरं पश्यति।"
+      en: "Only the one who walks sees the peak."
+      hi: "जो चलता है, वही शिखर देखता है।"
+      words:
+        - {w: यः, stem: yad, g: m, case: 1, num: 1, hint: {en: "who, the one who (man)", hi: "जो (पु.)"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: शिखरम्, stem: SiKara, g: n, case: 1, num: 1, hint: {en: "peak", hi: "शिखर, चोटी"}}
+        - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    - who: shuka
+      sa: "अहं न गच्छामि, यतः मम उदरं पूर्णम्!"
+      joined: "अहं न गच्छामि, यतो ममोदरं पूर्णम्!"
+      en: "I am not walking, because my belly is full!"
+      hi: "मैं नहीं चल रहा, क्योंकि मेरा पेट भरा है!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+        - {w: यतः, ind: true, hint: {en: "where, from where; because", hi: "जहाँ, जहाँ से; क्योंकि"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: उदरम्, stem: udara, g: n, case: 1, num: 1, hint: {en: "belly, stomach", hi: "पेट"}}
+        - {w: पूर्णम्, stem: pUrRa, g: n, case: 1, num: 1, hint: {en: "full", hi: "भरा हुआ, पूर्ण"}}
+    - who: mira
+      sa: "शुक, एकं पदं गच्छ! ततः एकं श्लोकं पठ!"
+      joined: "शुक, एकं पदं गच्छ! तत एकं श्लोकं पठ!"
+      en: "Shuka, take one step! Then read one verse!"
+      hi: "शुक, एक क़दम चलो! फिर एक श्लोक पढ़ो!"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (a name)", hi: "हे शुक! (नाम)"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: पदम्, stem: pada, g: n, case: 2, num: 1, hint: {en: "step (object)", hi: "क़दम, पग"}}
+        - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go (to a friend)", hi: "जाओ"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: श्लोकम्, stem: Sloka, g: m, case: 2, num: 1, hint: {en: "verse (object)", hi: "श्लोक को"}}
+        - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+    - who: shuka
+      sa: "अहं संस्कृतं पठितुं शक्नोमि! त्वम् अपि!"
+      joined: "अहं संस्कृतं पठितुं शक्नोमि! त्वमपि!"
+      en: "I can read Sanskrit! And so can you!"
+      hi: "मैं संस्कृत पढ़ सकता हूँ! तुम भी!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: संस्कृतम्, stem: saMskfta, g: n, case: 2, num: 1, hint: {en: "Sanskrit (object)", hi: "संस्कृत (कर्म)"}}
+        - {w: पठितुम्, dhatu: "01.0381", krt: tumun, hint: {en: "to read, to study", hi: "पढ़ना (चाहना, सकना)"}}
+        - {w: शक्नोमि, dhatu: "05.0017", lakara: lat, person: 1, num: 1, hint: {en: "(I) can", hi: "सकता/सकती हूँ"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+  questions:
+    - q: {en: "What does Lata say about the end of the book?", hi: "पुस्तक की समाप्ति पर लता क्या कहती है?"}
+      options: [{en: "It was too short", hi: "बहुत छोटी थी"}, {en: "It is only the beginning", hi: "यह तो आरंभ है"}, {en: "We must go back", hi: "हमें लौटना है"}]
+      answer: 1
+    - q: {en: "What does the ant show?", hi: "चींटी क्या दिखाती है?"}
+      options: [{en: "Small steps bring you home", hi: "छोटे क़दम भी घर पहुँचाते हैं"}, {en: "Ants are clever", hi: "चींटियाँ चतुर हैं"}, {en: "It is better to fly", hi: "उड़ना अच्छा है"}]
+      answer: 0
+    - q: {en: "What will Mira do every day?", hi: "मीरा हर दिन क्या करेगी?"}
+      options: [{en: "Climb a mountain", hi: "पर्वत चढ़ेगी"}, {en: "Write a letter", hi: "पत्र लिखेगी"}, {en: "Read one verse", hi: "एक श्लोक पढ़ेगी"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "गच्छन् पिपीलकः याति योजनानां शतानि अपि। अगच्छन् वैनतेयः अपि पदम् एकं न गच्छति॥"
+  joined: "गच्छन् पिपीलको याति योजनानां शतान्यपि। अगच्छन् वैनतेयोऽपि पदमेकं न गच्छति॥"
+  source:
+    en: "An old verse (author unknown)"
+    hi: "एक पुराना श्लोक (रचयिता अज्ञात)"
+  en: "An ant that keeps going travels even hundreds of yojanas. An eagle that does not go, though it is Garuḍa himself, does not move one step."
+  hi: "चलती हुई चींटी सैकड़ों योजन भी चली जाती है। न चलता हुआ गरुड़ भी एक क़दम नहीं बढ़ता।"
+  words:
+    - {w: गच्छन्, dhatu: "01.1137", krt: Satf, g: m, case: 1, num: 1, hint: {en: "going", hi: "जाता हुआ"}}
+    - {w: पिपीलकः, stem: pipIlaka, g: m, case: 1, num: 1, hint: {en: "an ant", hi: "चींटी"}}
+    - {w: याति, dhatu: "02.0044", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}
+    - {w: योजनानाम्, stem: yojana, g: n, case: 6, num: 3, hint: {en: "of yojanas", hi: "योजनों का"}}
+    - {w: शतानि, stem: Sata, g: n, case: 2, num: 3, hint: {en: "hundreds", hi: "सैकड़ों"}}
+    - {w: अपि, ind: true, hint: {en: "even", hi: "भी"}}
+    - {w: अगच्छन्, exception: agacchan, hint: {en: "not going", hi: "न जाता हुआ"}}
+    - {w: वैनतेयः, stem: vEnateya, g: m, case: 1, num: 1, hint: {en: "Garuḍa, son of Vinatā", hi: "गरुड़, विनता के पुत्र"}}
+    - {w: अपि, ind: true, hint: {en: "even", hi: "भी"}}
+    - {w: पदम्, stem: pada, g: n, case: 2, num: 1, hint: {en: "step (object)", hi: "क़दम"}}
+    - {w: एकम्, stem: eka, g: n, case: 2, num: 1, hint: {en: "one", hi: "एक"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है"}}

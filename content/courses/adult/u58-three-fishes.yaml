@@ -1,0 +1,475 @@
+unit: adult-u58
+course: adult
+section: 6
+order: 8
+title: {en: "The three fishes", hi: "तीन मछलियाँ"}
+goal:
+  en: "Say what would have happened: “If he had gone, he would have lived.”"
+  hi: "जो हो सकता था, पर हुआ नहीं, वह कहें: “वह जाता तो जीवित रहता।”"
+tip:
+  en: "One verb form is kept for what did not happen. Take the future, गमिष्यति, put the अ of the past in front and give it past endings: अगमिष्यत् 'would have gone'. Sanskrit uses it in both halves: यदि सः अगमिष्यत्, तर्हि अजीविष्यत् 'if he had gone, he would have lived'. The three fishes of the old tale are called अनागतविधाता 'who plans for what has not come', प्रत्युत्पन्नमतिः 'quick-witted' and यद्भविष्यः 'what will be, will be'."
+  hi: "जो हुआ नहीं, उसके लिए क्रिया का एक अलग रूप है। भविष्य का रूप लें, गमिष्यति; आगे भूतकाल का अ और अंत में भूतकाल का प्रत्यय लगाएँ: अगमिष्यत् 'गया होता'। संस्कृत में यह वाक्य के दोनों भागों में आता है: यदि सः अगमिष्यत्, तर्हि अजीविष्यत् 'वह गया होता तो जीवित रहता'। पुरानी कथा में तीन मछलियों के नाम हैं अनागतविधाता 'आने वाले की तैयारी करने वाला', प्रत्युत्पन्नमतिः 'तुरंत सोच लेने वाला' और यद्भविष्यः 'जो होगा सो होगा'।"
+items:
+  - id: adult-u58-001
+    type: translate
+    sa: "धीवराः"
+    en: ["the fishermen", "the fisherfolk", "fishermen", "fisherfolk"]
+    hi: ["मछुआरे"]
+    word_order: free
+    words:
+      - {w: धीवराः, stem: DIvara, g: m, case: 1, num: 3, hint: {en: "fishermen", hi: "मछुआरे"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-002
+    type: translate
+    sa: "जलाशये त्रयः मत्स्याः सन्ति।"
+    joined: "जलाशये त्रयो मत्स्याः सन्ति।"
+    en: ["There are three fish in the pond.", "There are three fish in the lake.", "There are 3 fish in the pond.", "There are 3 fish in the lake.", "There are three fishes in the pond.", "There are three fishes in the lake.", "In the pond there are three fish.", "In the pond there are 3 fish.", "In the lake there are three fish.", "In the lake there are 3 fish."]
+    hi: ["जलाशय में तीन मछलियाँ हैं।", "जलाशय में 3 मछलियाँ हैं।", "तालाब में तीन मछलियाँ हैं।", "तालाब में 3 मछलियाँ हैं।"]
+    word_order: free
+    words:
+      - {w: जलाशये, stem: jalASaya, g: m, case: 7, num: 1, hint: {en: "in the pond", hi: "तालाब में"}}
+      - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+      - {w: मत्स्याः, stem: matsya, g: m, case: 1, num: 3, hint: {en: "fish (three or more)", hi: "मछलियाँ (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-003
+    type: translate
+    sa: "मत्स्यः चिन्तयति।"
+    joined: "मत्स्यश्चिन्तयति।"
+    en: ["The fish thinks.", "The fish is thinking."]
+    hi: ["मछली सोचती है।", "मछली सोच रही है।"]
+    word_order: free
+    words:
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: चिन्तयति, dhatu: "10.0002", lakara: lat, person: 3, num: 1, hint: {en: "thinks", hi: "सोचता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-004
+    type: translate
+    sa: "श्वः धीवराः आगमिष्यन्ति।"
+    joined: "श्वो धीवरा आगमिष्यन्ति।"
+    en: ["Tomorrow the fishermen will come tomorrow.", "Tomorrow the fishermen will come.", "Tomorrow, the fishermen will come tomorrow.", "Tomorrow, the fishermen will come.", "The fishermen will come tomorrow.", "The fishermen will come."]
+    hi: ["कल मछुआरे आएँगे।", "मछुआरे कल आएँगे।"]
+    word_order: free
+    words:
+      - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+      - {w: धीवराः, stem: DIvara, g: m, case: 1, num: 3, hint: {en: "fishermen", hi: "मछुआरे"}}
+      - {w: आगमिष्यन्ति, pre: [AN], dhatu: "01.1137", lakara: lrt, person: 3, num: 3, hint: {en: "they will come", hi: "वे आएँगे"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-005
+    type: translate
+    sa: "मत्स्यः धीवरेण गृहीतः।"
+    joined: "मत्स्यो धीवरेण गृहीतः।"
+    en: ["The fish was caught by the fisherman.", "The fisherman caught the fish."]
+    hi: ["मछुआरे ने मछली पकड़ी।", "मछुआरे ने मछली पकड़ ली।", "मछली मछुआरे द्वारा पकड़ी गई।", "मछली मछुआरे द्वारा पकड़ ली गई।"]
+    word_order: free
+    words:
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: धीवरेण, stem: DIvara, g: m, case: 3, num: 1, hint: {en: "by the fisherman", hi: "मछुआरे ने"}}
+      - {w: गृहीतः, dhatu: "09.0071", krt: kta, g: m, case: 1, num: 1, hint: {en: "caught, seized", hi: "पकड़ा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-006
+    type: translate
+    sa: "सः मृतः इव अतिष्ठत्।"
+    joined: "स मृत इवातिष्ठत्।"
+    en: ["He stayed as if dead.", "He stayed as though dead.", "He stood as if dead.", "He stood as though dead.", "He lay as if dead.", "He lay as though dead.", "He remained as if dead.", "He remained as though dead.", "He stayed like one dead."]
+    hi: ["वह मरे हुए की तरह रहा।", "वह मरे हुए की तरह पड़ा रहा।", "वह मरे हुए की तरह खड़ा रहा।", "वह मरे हुए जैसा रहा।", "वह मरे हुए जैसा पड़ा रहा।", "वह मरे हुए जैसा खड़ा रहा।", "वह मरा हुआ सा रहा।", "वह मरा हुआ सा पड़ा रहा।", "वह मरा हुआ सा खड़ा रहा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मृतः, dhatu: "06.0139", krt: kta, g: m, case: 1, num: 1, hint: {en: "dead", hi: "मरा हुआ, मर गया"}}
+      - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+      - {w: अतिष्ठत्, dhatu: "01.1077", lakara: lan, person: 3, num: 1, hint: {en: "stood, stayed", hi: "खड़ा था, रहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-007
+    type: translate
+    sa: "भवान् इच्छति चेत् आगच्छतु।"
+    joined: "भवानिच्छति चेदागच्छतु।"
+    en: ["Come if you wish.", "Come if you want.", "Come if you like.", "Please come if you wish.", "Please come if you want.", "Please come if you like.", "If you wish, please come.", "If you wish, come.", "If you wish please come.", "If you wish come.", "If you want, please come.", "If you want, come.", "If you want please come.", "If you want come.", "If you like, please come.", "If you like, come.", "If you like please come.", "If you like come."]
+    hi: ["आप चाहें तो आइए।", "आप चाहें तो आएँ।", "आप चाहते हैं तो आइए।", "आप चाहते हैं तो आएँ।", "आपकी इच्छा हो तो आइए।", "आपकी इच्छा हो तो आएँ।", "यदि आप चाहें तो आइए।", "यदि आप चाहें तो आएँ।"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: इच्छति, dhatu: "06.0078", lakara: lat, person: 3, num: 1, hint: {en: "wants", hi: "चाहता है, चाहती है"}}
+      - {w: चेत्, ind: true, hint: {en: "if (stands after its words)", hi: "यदि, अगर (शब्दों के बाद आता है)"}}
+      - {w: आगच्छतु, pre: [AN], dhatu: "01.1137", lakara: lot, person: 3, num: 1, hint: {en: "please come", hi: "आइए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-008
+    type: translate
+    sa: "यदि सः अगमिष्यत्, तर्हि अजीविष्यत्।"
+    joined: "यदि सोऽगमिष्यत्, तर्ह्यजीविष्यत्।"
+    en: ["If he had gone, he would have lived.", "If he had gone he would have lived.", "He would have lived if he had gone.", "Had he gone, he would have lived.", "Had he gone he would have lived."]
+    hi: ["यदि वह गया होता तो जीवित रहता।", "यदि वह गया होता तो जीता।", "यदि वह गया होता तो बच जाता।", "यदि वह जाता तो जीवित रहता।", "यदि वह जाता तो जीता।", "यदि वह जाता तो बच जाता।", "अगर वह गया होता तो जीवित रहता।", "अगर वह गया होता तो जीता।", "अगर वह गया होता तो बच जाता।", "अगर वह जाता तो जीवित रहता।", "अगर वह जाता तो जीता।", "अगर वह जाता तो बच जाता।", "वह गया होता तो जीवित रहता।", "वह गया होता तो जीता।", "वह गया होता तो बच जाता।", "वह जाता तो जीवित रहता।", "वह जाता तो जीता।", "वह जाता तो बच जाता।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अगमिष्यत्, dhatu: "01.1137", lakara: lrn, person: 3, num: 1, hint: {en: "had gone, would have gone", hi: "गया होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: अजीविष्यत्, dhatu: "01.0643", lakara: lrn, person: 3, num: 1, hint: {en: "would have lived", hi: "जीवित रहता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-009
+    type: translate
+    sa: "यदि वर्षा अभविष्यत्, तर्हि सः न आगमिष्यत्।"
+    joined: "यदि वर्षाभविष्यत्, तर्हि स नागमिष्यत्।"
+    en: ["If it had rained, he would not have come.", "If it had rained he would not have come.", "If there had been rain, he would not have come.", "If there had been rain he would not have come.", "He would not have come if it had rained.", "He would not have come if there had been rain."]
+    hi: ["यदि बारिश होती तो वह नहीं आता।", "यदि बारिश होती तो वह नहीं आया होता।", "यदि बारिश हुई होती तो वह नहीं आता।", "यदि बारिश हुई होती तो वह नहीं आया होता।", "यदि वर्षा होती तो वह नहीं आता।", "यदि वर्षा होती तो वह नहीं आया होता।", "यदि वर्षा हुई होती तो वह नहीं आता।", "यदि वर्षा हुई होती तो वह नहीं आया होता।", "अगर बारिश होती तो वह नहीं आता।", "अगर बारिश होती तो वह नहीं आया होता।", "अगर बारिश हुई होती तो वह नहीं आता।", "अगर बारिश हुई होती तो वह नहीं आया होता।", "अगर वर्षा होती तो वह नहीं आता।", "अगर वर्षा होती तो वह नहीं आया होता।", "अगर वर्षा हुई होती तो वह नहीं आता।", "अगर वर्षा हुई होती तो वह नहीं आया होता।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: वर्षा, stem: varzA, g: f, case: 1, num: 1, hint: {en: "rain", hi: "बारिश, वर्षा"}}
+      - {w: अभविष्यत्, dhatu: "01.0001", lakara: lrn, person: 3, num: 1, hint: {en: "would have been, had been", hi: "होता, हुआ होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: आगमिष्यत्, pre: [AN], dhatu: "01.1137", lakara: lrn, person: 3, num: 1, hint: {en: "would have come, had come", hi: "आया होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-010
+    type: translate
+    sa: "यदि त्वम् आगमिष्यः, तर्हि वयम् अक्रीडिष्याम।"
+    joined: "यदि त्वमागमिष्यः, तर्हि वयमक्रीडिष्याम।"
+    en: ["If you had come, we would have played.", "If you had come we would have played.", "We would have played if you had come."]
+    hi: ["यदि तुम आते तो हम खेलते।", "यदि तुम आते तो हम खेले होते।", "यदि तुम आए होते तो हम खेलते।", "यदि तुम आए होते तो हम खेले होते।", "अगर तुम आते तो हम खेलते।", "अगर तुम आते तो हम खेले होते।", "अगर तुम आए होते तो हम खेलते।", "अगर तुम आए होते तो हम खेले होते।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: आगमिष्यः, pre: [AN], dhatu: "01.1137", lakara: lrn, person: 2, num: 1, hint: {en: "(you) had come, would have come", hi: "तुम आए होते"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: अक्रीडिष्याम, dhatu: "01.0405", lakara: lrn, person: 1, num: 3, hint: {en: "(we) would have played", hi: "हम खेलते, हम खेले होते"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-011
+    type: translate
+    sa: "यदि सः अपठिष्यत्, तर्हि सफलः अभविष्यत्।"
+    joined: "यदि सोऽपठिष्यत्, तर्हि सफलोऽभविष्यत्।"
+    en: ["If he had studied, he would have been successful.", "If he had studied, he would have succeeded.", "If he had studied he would have been successful.", "If he had studied he would have succeeded.", "If he had read, he would have been successful.", "If he had read, he would have succeeded.", "If he had read he would have been successful.", "If he had read he would have succeeded.", "He would have been successful if he had studied.", "He would have been successful if he had read.", "He would have succeeded if he had studied.", "He would have succeeded if he had read."]
+    hi: ["यदि वह पढ़ता तो सफल होता।", "यदि वह पढ़ता तो सफल हुआ होता।", "अगर वह पढ़ता तो सफल होता।", "अगर वह पढ़ता तो सफल हुआ होता।", "यदि उसने पढ़ा होता तो सफल होता।", "यदि उसने पढ़ा होता तो सफल हुआ होता।", "अगर उसने पढ़ा होता तो सफल होता।", "अगर उसने पढ़ा होता तो सफल हुआ होता।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अपठिष्यत्, dhatu: "01.0381", lakara: lrn, person: 3, num: 1, hint: {en: "had read, had studied", hi: "पढ़ा होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: सफलः, stem: saPala, g: m, case: 1, num: 1, hint: {en: "successful", hi: "सफल"}}
+      - {w: अभविष्यत्, dhatu: "01.0001", lakara: lrn, person: 3, num: 1, hint: {en: "would have been, had been", hi: "होता, हुआ होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-012
+    type: translate
+    sa: "यदि पुस्तकम् अभविष्यत्, तर्हि अहम् अपठिष्यम्।"
+    joined: "यदि पुस्तकमभविष्यत्, तर्ह्यहमपठिष्यम्।"
+    en: ["If there had been a book, I would have read it.", "If there had been a book, I would have read.", "If there had been a book I would have read it.", "If there had been a book I would have read.", "If I had had a book, I would have read it.", "If I had had a book, I would have read.", "If I had had a book I would have read it.", "If I had had a book I would have read.", "If I had had the book, I would have read it.", "If I had had the book, I would have read.", "If I had had the book I would have read it.", "If I had had the book I would have read."]
+    hi: ["यदि पुस्तक होती तो मैं पढ़ता।", "यदि पुस्तक होती तो मैं पढ़ती।", "यदि किताब होती तो मैं पढ़ता।", "यदि किताब होती तो मैं पढ़ती।", "अगर पुस्तक होती तो मैं पढ़ता।", "अगर पुस्तक होती तो मैं पढ़ती।", "अगर किताब होती तो मैं पढ़ता।", "अगर किताब होती तो मैं पढ़ती।", "यदि पुस्तक होती तो मैंने पढ़ी होती।", "यदि किताब होती तो मैंने पढ़ी होती।", "अगर पुस्तक होती तो मैंने पढ़ी होती।", "अगर किताब होती तो मैंने पढ़ी होती।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: अभविष्यत्, dhatu: "01.0001", lakara: lrn, person: 3, num: 1, hint: {en: "would have been, had been", hi: "होता, हुआ होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: अपठिष्यम्, dhatu: "01.0381", lakara: lrn, person: 1, num: 1, hint: {en: "(I) would have read", hi: "मैंने पढ़ा होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-013
+    type: translate
+    sa: "यदि अहम् अद्रक्ष्यम्, तर्हि अवदिष्यम्।"
+    joined: "यद्यहमद्रक्ष्यम्, तर्ह्यवदिष्यम्।"
+    en: ["If I had seen it, I would have said so.", "If I had seen it, I would have told you.", "If I had seen it, I would have spoken.", "If I had seen it I would have said so.", "If I had seen it I would have told you.", "If I had seen it I would have spoken.", "If I had seen, I would have said so.", "If I had seen, I would have told you.", "If I had seen, I would have spoken.", "If I had seen I would have said so.", "If I had seen I would have told you.", "If I had seen I would have spoken.", "I would have said so if I had seen it.", "I would have said so if I had seen.", "I would have told you if I had seen it.", "I would have told you if I had seen.", "I would have spoken if I had seen it.", "I would have spoken if I had seen."]
+    hi: ["यदि मैंने देखा होता तो कहता।", "यदि मैंने देखा होता तो कहती।", "यदि मैंने देखा होता तो कहा होता।", "यदि मैं देखता तो कहता।", "यदि मैं देखता तो कहती।", "यदि मैं देखता तो कहा होता।", "यदि मैं देखती तो कहता।", "यदि मैं देखती तो कहती।", "यदि मैं देखती तो कहा होता।", "अगर मैंने देखा होता तो कहता।", "अगर मैंने देखा होता तो कहती।", "अगर मैंने देखा होता तो कहा होता।", "अगर मैं देखता तो कहता।", "अगर मैं देखता तो कहती।", "अगर मैं देखता तो कहा होता।", "अगर मैं देखती तो कहता।", "अगर मैं देखती तो कहती।", "अगर मैं देखती तो कहा होता।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: अद्रक्ष्यम्, dhatu: "01.1143", lakara: lrn, person: 1, num: 1, hint: {en: "(I) had seen, would have seen", hi: "मैंने देखा होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: अवदिष्यम्, dhatu: "01.1164", lakara: lrn, person: 1, num: 1, hint: {en: "(I) would have said", hi: "मैंने कहा होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-014
+    type: translate
+    sa: "यदि धनम् अभविष्यत्, तर्हि अहम् अदास्यम्।"
+    joined: "यदि धनमभविष्यत्, तर्ह्यहमदास्यम्।"
+    en: ["If there had been money, I would have given it.", "If there had been money, I would have given.", "If there had been money I would have given it.", "If there had been money I would have given.", "If I had had money, I would have given it.", "If I had had money, I would have given.", "If I had had money I would have given it.", "If I had had money I would have given."]
+    hi: ["यदि धन होता तो मैं देता।", "यदि धन होता तो मैं देती।", "यदि पैसा होता तो मैं देता।", "यदि पैसा होता तो मैं देती।", "अगर धन होता तो मैं देता।", "अगर धन होता तो मैं देती।", "अगर पैसा होता तो मैं देता।", "अगर पैसा होता तो मैं देती।", "यदि धन होता तो मैंने दिया होता।", "यदि पैसा होता तो मैंने दिया होता।", "अगर धन होता तो मैंने दिया होता।", "अगर पैसा होता तो मैंने दिया होता।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: धनम्, stem: Dana, g: n, case: 1, num: 1, hint: {en: "money, wealth", hi: "धन, पैसा"}}
+      - {w: अभविष्यत्, dhatu: "01.0001", lakara: lrn, person: 3, num: 1, hint: {en: "would have been, had been", hi: "होता, हुआ होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: अदास्यम्, dhatu: "03.0010", lakara: lrn, person: 1, num: 1, hint: {en: "(I) would have given", hi: "मैंने दिया होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-015
+    type: translate
+    sa: "यदि दीपः न अभविष्यत्, तर्हि वयं किम् अकरिष्याम?"
+    joined: "यदि दीपो नाभविष्यत्, तर्हि वयं किमकरिष्याम?"
+    en: ["If there had been no lamp, what would we have done?", "If there had been no lamp what would we have done?", "What would we have done if there had been no lamp?"]
+    hi: ["यदि दीपक न होता तो हम क्या करते?", "यदि दीया न होता तो हम क्या करते?", "यदि दीप न होता तो हम क्या करते?", "अगर दीपक न होता तो हम क्या करते?", "अगर दीया न होता तो हम क्या करते?", "अगर दीप न होता तो हम क्या करते?", "यदि दीपक नहीं होता तो हम क्या करते?", "यदि दीया नहीं होता तो हम क्या करते?", "यदि दीप नहीं होता तो हम क्या करते?", "अगर दीपक नहीं होता तो हम क्या करते?", "अगर दीया नहीं होता तो हम क्या करते?", "अगर दीप नहीं होता तो हम क्या करते?"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: दीपः, stem: dIpa, g: m, case: 1, num: 1, hint: {en: "lamp", hi: "दीया, दीपक"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अभविष्यत्, dhatu: "01.0001", lakara: lrn, person: 3, num: 1, hint: {en: "would have been, had been", hi: "होता, हुआ होता"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+      - {w: अकरिष्याम, dhatu: "08.0010", lakara: lrn, person: 1, num: 3, hint: {en: "(we) would have done", hi: "हमने किया होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-016
+    type: translate
+    sa: "यदि अहं मत्स्यः अभविष्यम्, तर्हि समुद्रम् अद्रक्ष्यम्।"
+    joined: "यद्यहं मत्स्योऽभविष्यम्, तर्हि समुद्रमद्रक्ष्यम्।"
+    en: ["If I had been a fish, I would have seen the sea.", "If I had been a fish, I would have seen the ocean.", "If I had been a fish I would have seen the sea.", "If I had been a fish I would have seen the ocean.", "I would have seen the sea if I had been a fish.", "I would have seen the ocean if I had been a fish."]
+    hi: ["यदि मैं मछली होता तो समुद्र देखता।", "यदि मैं मछली होता तो समुद्र देखती।", "यदि मैं मछली होता तो सागर देखता।", "यदि मैं मछली होता तो सागर देखती।", "यदि मैं मछली होती तो समुद्र देखता।", "यदि मैं मछली होती तो समुद्र देखती।", "यदि मैं मछली होती तो सागर देखता।", "यदि मैं मछली होती तो सागर देखती।", "अगर मैं मछली होता तो समुद्र देखता।", "अगर मैं मछली होता तो समुद्र देखती।", "अगर मैं मछली होता तो सागर देखता।", "अगर मैं मछली होता तो सागर देखती।", "अगर मैं मछली होती तो समुद्र देखता।", "अगर मैं मछली होती तो समुद्र देखती।", "अगर मैं मछली होती तो सागर देखता।", "अगर मैं मछली होती तो सागर देखती।"]
+    word_order: free
+    words:
+      - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: अभविष्यम्, dhatu: "01.0001", lakara: lrn, person: 1, num: 1, hint: {en: "(I) had been, would have been", hi: "मैं होता, मैं होती"}}
+      - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+      - {w: समुद्रम्, stem: samudra, g: m, case: 2, num: 1, hint: {en: "sea (object)", hi: "समुद्र (कर्म)"}}
+      - {w: अद्रक्ष्यम्, dhatu: "01.1143", lakara: lrn, person: 1, num: 1, hint: {en: "(I) had seen, would have seen", hi: "मैंने देखा होता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-017
+    type: translate
+    sa: "मत्स्यः जाले न अतिष्ठत्।"
+    joined: "मत्स्यो जाले नातिष्ठत्।"
+    en: ["The fish did not stay in the net.", "The fish did not remain in the net."]
+    hi: ["मछली जाल में नहीं रही।", "मछली जाल में नहीं ठहरी।", "मछली जाल में नहीं रुकी।"]
+    word_order: free
+    words:
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अतिष्ठत्, dhatu: "01.1077", lakara: lan, person: 3, num: 1, hint: {en: "stood, stayed", hi: "खड़ा था, रहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-018
+    type: translate
+    sa: "प्रथमः मत्स्यः बुद्धिमान् अस्ति।"
+    joined: "प्रथमो मत्स्यो बुद्धिमानस्ति।"
+    en: ["The first fish is wise.", "The first fish is intelligent.", "The first fish is clever.", "The first fish is sensible."]
+    hi: ["पहली मछली बुद्धिमान है।", "पहली मछली समझदार है।", "पहली मछली होशियार है।"]
+    word_order: free
+    words:
+      - {w: प्रथमः, stem: praTama, g: m, case: 1, num: 1, hint: {en: "first", hi: "पहला"}}
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise, sensible", hi: "बुद्धिमान"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u58-019
+    type: translate
+    sa: "सः पठति चेत् सफलः भविष्यति।"
+    joined: "स पठति चेत् सफलो भविष्यति।"
+    en: ["If he studies, he will be successful.", "If he studies, he will succeed.", "If he studies he will be successful.", "If he studies he will succeed.", "If he reads, he will be successful.", "If he reads, he will succeed.", "If he reads he will be successful.", "If he reads he will succeed.", "He will be successful if he studies.", "He will be successful if he reads.", "He will succeed if he studies.", "He will succeed if he reads."]
+    hi: ["यदि वह पढ़े तो सफल होगा।", "यदि वह पढ़ता है तो सफल होगा।", "यदि वह पढ़ेगा तो सफल होगा।", "अगर वह पढ़े तो सफल होगा।", "अगर वह पढ़ता है तो सफल होगा।", "अगर वह पढ़ेगा तो सफल होगा।", "वह पढ़े तो सफल होगा।", "वह पढ़ता है तो सफल होगा।", "वह पढ़ेगा तो सफल होगा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "studies, reads", hi: "पढ़ता है"}}
+      - {w: चेत्, ind: true, hint: {en: "if (stands after its words)", hi: "यदि, अगर (शब्दों के बाद आता है)"}}
+      - {w: सफलः, stem: saPala, g: m, case: 1, num: 1, hint: {en: "successful", hi: "सफल"}}
+      - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Tomorrow the nets come", hi: "कल जाल आएँगे"}
+  lines:
+    - who: kabira
+      sa: "जलाशये त्रयः मत्स्याः अवसन्। प्रथमः बुद्धिमान्, द्वितीयः चतुरः, तृतीयः मूर्खः।"
+      joined: "जलाशये त्रयो मत्स्या अवसन्। प्रथमो बुद्धिमान्, द्वितीयश्चतुरः, तृतीयो मूर्खः।"
+      en: "Three fishes lived in a pond. The first was wise, the second clever, the third foolish."
+      hi: "एक तालाब में तीन मछलियाँ रहती थीं। पहली बुद्धिमान, दूसरी चतुर, तीसरी मूर्ख।"
+      words:
+        - {w: जलाशये, stem: jalASaya, g: m, case: 7, num: 1, hint: {en: "in the pond", hi: "तालाब में"}}
+        - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+        - {w: मत्स्याः, stem: matsya, g: m, case: 1, num: 3, hint: {en: "fish (three or more)", hi: "मछलियाँ (बहुवचन)"}}
+        - {w: अवसन्, dhatu: "01.1160", lakara: lan, person: 3, num: 3, hint: {en: "(they) lived", hi: "रहते थे"}}
+        - {w: प्रथमः, stem: praTama, g: m, case: 1, num: 1, hint: {en: "first", hi: "पहला"}}
+        - {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise, sensible", hi: "बुद्धिमान"}}
+        - {w: द्वितीयः, stem: dvitIya, g: m, case: 1, num: 1, hint: {en: "second", hi: "दूसरा"}}
+        - {w: चतुरः, stem: catura, g: m, case: 1, num: 1, hint: {en: "clever", hi: "चतुर"}}
+        - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+        - {w: मूर्खः, stem: mUrKa, g: m, case: 1, num: 1, hint: {en: "foolish", hi: "मूर्ख"}}
+    - who: lata
+      sa: "ते अशृण्वन्, श्वः धीवराः आगमिष्यन्ति इति।"
+      joined: "तेऽशृण्वन्, श्वो धीवरा आगमिष्यन्तीति।"
+      en: "They heard, “Tomorrow the fishermen will come.”"
+      hi: "उन्होंने सुना, “कल मछुआरे आएँगे।”"
+      words:
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: अशृण्वन्, dhatu: "01.1092", lakara: lan, person: 3, num: 3, hint: {en: "they listened, heard", hi: "उन्होंने सुना"}}
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: धीवराः, stem: DIvara, g: m, case: 1, num: 3, hint: {en: "fishermen", hi: "मछुआरे"}}
+        - {w: आगमिष्यन्ति, pre: [AN], dhatu: "01.1137", lakara: lrt, person: 3, num: 3, hint: {en: "they will come", hi: "वे आएँगे"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: kabira
+      sa: "प्रथमः मत्स्यः रात्रौ एव अन्यत्र अगच्छत्।"
+      joined: "प्रथमो मत्स्यो रात्रावेवान्यत्रागच्छत्।"
+      en: "The first fish went elsewhere that very night."
+      hi: "पहली मछली रात में ही दूसरी जगह चली गई।"
+      words:
+        - {w: प्रथमः, stem: praTama, g: m, case: 1, num: 1, hint: {en: "first", hi: "पहला"}}
+        - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+        - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: अन्यत्र, ind: true, hint: {en: "elsewhere", hi: "दूसरी जगह"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+    - who: lata
+      sa: "द्वितीयः जाले मृतः इव अतिष्ठत्। धीवरः तम् अत्यजत्।"
+      joined: "द्वितीयो जाले मृत इवातिष्ठत्। धीवरस्तमत्यजत्।"
+      en: "The second lay in the net as if dead. The fisherman let it go."
+      hi: "दूसरी जाल में मरी हुई सी पड़ी रही। मछुआरे ने उसे छोड़ दिया।"
+      words:
+        - {w: द्वितीयः, stem: dvitIya, g: m, case: 1, num: 1, hint: {en: "second", hi: "दूसरा"}}
+        - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+        - {w: मृतः, dhatu: "06.0139", krt: kta, g: m, case: 1, num: 1, hint: {en: "dead", hi: "मरा हुआ, मर गया"}}
+        - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+        - {w: अतिष्ठत्, dhatu: "01.1077", lakara: lan, person: 3, num: 1, hint: {en: "stood, stayed", hi: "खड़ा था, रहा"}}
+        - {w: धीवरः, stem: DIvara, g: m, case: 1, num: 1, hint: {en: "fisherman", hi: "मछुआरा"}}
+        - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+        - {w: अत्यजत्, dhatu: "01.1141", lakara: lan, person: 3, num: 1, hint: {en: "left, let go", hi: "छोड़ दिया"}}
+    - who: kabira
+      sa: "तृतीयः अवदत्, मम जलाशयः, मम गृहम्! सः धीवरेण गृहीतः।"
+      joined: "तृतीयोऽवदत्, मम जलाशयः, मम गृहम्! स धीवरेण गृहीतः।"
+      en: "The third said, “My pond, my home!” It was caught by the fisherman."
+      hi: "तीसरी ने कहा, “मेरा तालाब, मेरा घर!” वह मछुआरे के हाथ लग गई।"
+      words:
+        - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: जलाशयः, stem: jalASaya, g: m, case: 1, num: 1, hint: {en: "pond", hi: "तालाब"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: धीवरेण, stem: DIvara, g: m, case: 3, num: 1, hint: {en: "by the fisherman", hi: "मछुआरे ने"}}
+        - {w: गृहीतः, dhatu: "09.0071", krt: kta, g: m, case: 1, num: 1, hint: {en: "caught, seized", hi: "पकड़ा गया"}}
+    - who: lata
+      sa: "यदि सः अन्यत्र अगमिष्यत्, तर्हि अजीविष्यत्।"
+      joined: "यदि सोऽन्यत्रागमिष्यत्, तर्ह्यजीविष्यत्।"
+      en: "If it had gone elsewhere, it would have lived."
+      hi: "वह दूसरी जगह गई होती तो जीवित रहती।"
+      words:
+        - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अन्यत्र, ind: true, hint: {en: "elsewhere", hi: "दूसरी जगह"}}
+        - {w: अगमिष्यत्, dhatu: "01.1137", lakara: lrn, person: 3, num: 1, hint: {en: "had gone, would have gone", hi: "गया होता"}}
+        - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+        - {w: अजीविष्यत्, dhatu: "01.0643", lakara: lrn, person: 3, num: 1, hint: {en: "would have lived", hi: "जीवित रहता"}}
+    - who: shuka
+      sa: "यदि अहं मत्स्यः अभविष्यम्, तर्हि अवदिष्यम्, अद्य एव गच्छ!"
+      joined: "यद्यहं मत्स्योऽभविष्यम्, तर्ह्यवदिष्यम्, अद्यैव गच्छ!"
+      en: "If I had been a fish, I would have said, “Go this very day!”"
+      hi: "मैं मछली होता तो कहता, “आज ही जाओ!”"
+      words:
+        - {w: यदि, ind: true, hint: {en: "if", hi: "यदि, अगर"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+        - {w: अभविष्यम्, dhatu: "01.0001", lakara: lrn, person: 1, num: 1, hint: {en: "(I) had been, would have been", hi: "मैं होता, मैं होती"}}
+        - {w: तर्हि, ind: true, hint: {en: "then (after 'if')", hi: "तो"}}
+        - {w: अवदिष्यम्, dhatu: "01.1164", lakara: lrn, person: 1, num: 1, hint: {en: "(I) would have said", hi: "मैंने कहा होता"}}
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go (to a friend)", hi: "जाओ"}}
+    - who: kabira
+      sa: "बुद्धिमान् प्रथमं चिन्तयति। श्वः न, अद्य चिन्तय!"
+      joined: "बुद्धिमान् प्रथमं चिन्तयति। श्वो न, अद्य चिन्तय!"
+      en: "The wise one thinks first. Not tomorrow: think today!"
+      hi: "बुद्धिमान पहले सोचता है। कल नहीं, आज सोचो!"
+      words:
+        - {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise, sensible", hi: "बुद्धिमान"}}
+        - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+        - {w: चिन्तयति, dhatu: "10.0002", lakara: lat, person: 3, num: 1, hint: {en: "thinks", hi: "सोचता है"}}
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: चिन्तय, dhatu: "10.0002", lakara: lot, person: 2, num: 1, hint: {en: "think!", hi: "सोचो!"}}
+  questions:
+    - q: {en: "How did the second fish escape?", hi: "दूसरी मछली कैसे बची?"}
+      options: [{en: "It bit the net", hi: "उसने जाल काटा"}, {en: "It played dead", hi: "वह मरी हुई सी पड़ी रही"}, {en: "It hid under a stone", hi: "वह पत्थर के नीचे छिप गई"}]
+      answer: 1
+    - q: {en: "What did the first fish do?", hi: "पहली मछली ने क्या किया?"}
+      options: [{en: "It left before the nets came", hi: "जाल आने से पहले चली गई"}, {en: "It called the others foolish", hi: "दूसरों को मूर्ख कहा"}, {en: "It waited", hi: "उसने प्रतीक्षा की"}]
+      answer: 0
+    - q: {en: "What does अजीविष्यत् mean?", hi: "अजीविष्यत् का अर्थ क्या है?"}
+      options: [{en: "He lives", hi: "वह जीता है"}, {en: "He will live", hi: "वह जिएगा"}, {en: "He would have lived", hi: "वह जीवित रहता"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "किं वा अभविष्यत् अरुणः तमसां विभेत्ता तं चेत् सहस्रकिरणः धुरि न अकरिष्यत्॥"
+  joined: "किं वाभविष्यदरुणस्तमसां विभेत्ता तं चेत् सहस्रकिरणो धुरि नाकरिष्यत्॥"
+  source:
+    en: "Kālidāsa, Abhijñānaśākuntalam, Act 7, verse 4 (second half)"
+    hi: "कालिदास, अभिज्ञानशाकुन्तलम्, सप्तम अंक, श्लोक 4 (उत्तरार्ध)"
+  en: "Could Aruṇa, the dawn, have broken up the darkness, if the sun of a thousand rays had not set him at the front of his chariot?"
+  hi: "क्या अरुण अंधकार को मिटा पाता, यदि सहस्र किरणों वाले सूर्य ने उसे अपने रथ के आगे न बिठाया होता?"
+  words:
+    - {w: किम्, ind: true, hint: {en: "(question word)", hi: "क्या"}}
+    - {w: वा, ind: true, hint: {en: "indeed (in a question)", hi: "भला"}}
+    - {w: अभविष्यत्, dhatu: "01.0001", lakara: lrn, person: 3, num: 1, hint: {en: "would have been", hi: "हुआ होता"}}
+    - {w: अरुणः, stem: aruRa, g: m, case: 1, num: 1, hint: {en: "Aruṇa, dawn, the sun's charioteer", hi: "अरुण, सूर्य का सारथि"}}
+    - {w: तमसाम्, stem: tamas, g: n, case: 6, num: 3, hint: {en: "of darkness", hi: "अंधकार का"}}
+    - {w: विभेत्ता, pre: [vi], dhatu: "07.0002", krt: tfc, g: m, case: 1, num: 1, hint: {en: "one who breaks up, scatterer", hi: "मिटाने वाला"}}
+    - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "him", hi: "उसको"}}
+    - {w: चेत्, ind: true, hint: {en: "if", hi: "यदि"}}
+    - {w: सहस्रकिरणः, stem: sahasrakiraRa, g: m, case: 1, num: 1, hint: {en: "the thousand-rayed one, the sun", hi: "सहस्र किरणों वाला, सूर्य"}}
+    - {w: धुरि, stem: Dur, g: f, case: 7, num: 1, hint: {en: "at the front (of the chariot)", hi: "(रथ के) आगे"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: अकरिष्यत्, dhatu: "08.0010", lakara: lrn, person: 3, num: 1, hint: {en: "had put, would have done", hi: "किया होता, रखा होता"}}

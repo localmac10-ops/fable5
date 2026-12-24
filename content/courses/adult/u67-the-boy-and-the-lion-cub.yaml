@@ -1,0 +1,467 @@
+unit: adult-u67
+course: adult
+section: 7
+order: 7
+title: {en: "The boy who counted a lion's teeth", hi: "सिंह के दाँत गिनने वाला बालक"}
+goal:
+  en: "Read a play: who enters, who leaves, and who speaks to himself."
+  hi: "नाटक पढ़ें: कौन आता है, कौन जाता है, और कौन मन ही मन बोलता है।"
+tip:
+  en: "A Sanskrit play tells you on the page what happens on the stage. ततः प्रविशति 'then enters', निष्क्रान्तः 'has gone out' (निष्क्रान्ता for a woman), आत्मगतम् 'to himself, aside'. People call out with भोः 'hey!' and अये 'oh!'. The scene here is from the last act of Kālidāsa's Abhijñānaśākuntalam, much shortened. In the play itself most women and children speak Prakrit, the everyday speech of the time."
+  hi: "संस्कृत नाटक पन्ने पर ही बता देता है कि मंच पर क्या हो रहा है। ततः प्रविशति 'तब प्रवेश करता है', निष्क्रान्तः 'चला गया' (स्त्री के लिए निष्क्रान्ता), आत्मगतम् 'मन ही मन'। पुकारने के लिए भोः 'अरे!' और अये 'ओह!'। यह दृश्य कालिदास के अभिज्ञानशाकुन्तलम् के अंतिम अंक से है, बहुत छोटा करके। नाटक में अधिकतर स्त्रियाँ और बच्चे प्राकृत बोलते हैं, जो उस समय की बोलचाल थी।"
+items:
+  - id: adult-u67-001
+    type: translate
+    sa: "भोः, कः तत्र अस्ति?"
+    joined: "भोः, कस्तत्रास्ति?"
+    en: ["Hey, who is there?", "Hey who is there?", "Hello, who is there?", "Hello who is there?"]
+    hi: ["अरे, वहाँ कौन है?", "अरे वहाँ कौन है?", "ओ, वहाँ कौन है?", "ओ वहाँ कौन है?"]
+    word_order: free
+    words:
+      - {w: भोः, ind: true, hint: {en: "hey!", hi: "अरे!"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-002
+    type: translate
+    sa: "अये, शकुन्तला आगच्छति!"
+    joined: "अये, शकुन्तलागच्छति!"
+    en: ["Oh, Shakuntala is coming!", "Oh, Śakuntalā is coming!", "Oh Shakuntala is coming!", "Oh Śakuntalā is coming!", "Ah, Shakuntala is coming!", "Ah, Śakuntalā is coming!", "Ah Shakuntala is coming!", "Ah Śakuntalā is coming!"]
+    hi: ["ओह, शकुन्तला आ रही है!", "ओह, शकुंतला आ रही है!", "ओह शकुन्तला आ रही है!", "ओह शकुंतला आ रही है!", "अरे, शकुन्तला आ रही है!", "अरे, शकुंतला आ रही है!", "अरे शकुन्तला आ रही है!", "अरे शकुंतला आ रही है!"]
+    word_order: free
+    words:
+      - {w: अये, ind: true, hint: {en: "oh! (surprise)", hi: "ओह! अरे! (आश्चर्य)"}}
+      - {w: शकुन्तला, stem: SakuntalA, g: f, case: 1, num: 1, hint: {en: "Śakuntalā, a name", hi: "शकुन्तला, एक नाम"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-003
+    type: translate
+    sa: "वत्स, सिंहशिशुं मुञ्च।"
+    joined: "वत्स, सिंहशिशुं मुञ्च।"
+    en: ["Child, let the lion cub go.", "Child, let go of the lion cub.", "Child let the lion cub go.", "Child let go of the lion cub.", "Dear boy, let the lion cub go.", "Dear boy, let go of the lion cub.", "Dear boy let the lion cub go.", "Dear boy let go of the lion cub.", "Child, release the lion cub.", "Child release the lion cub.", "Dear boy, release the lion cub.", "Dear boy release the lion cub."]
+    hi: ["बेटा, सिंह के बच्चे को छोड़ो।", "बेटा, सिंह के बच्चे को छोड़ दो।", "बेटा सिंह के बच्चे को छोड़ो।", "बेटा सिंह के बच्चे को छोड़ दो।", "वत्स, सिंह के बच्चे को छोड़ो।", "वत्स, सिंह के बच्चे को छोड़ दो।", "वत्स सिंह के बच्चे को छोड़ो।", "वत्स सिंह के बच्चे को छोड़ दो।", "बेटा, शेर के बच्चे को छोड़ो।", "बेटा, शेर के बच्चे को छोड़ दो।", "बेटा शेर के बच्चे को छोड़ो।", "बेटा शेर के बच्चे को छोड़ दो।", "वत्स, शेर के बच्चे को छोड़ो।", "वत्स, शेर के बच्चे को छोड़ दो।", "वत्स शेर के बच्चे को छोड़ो।", "वत्स शेर के बच्चे को छोड़ दो।"]
+    word_order: free
+    words:
+      - {w: वत्स, stem: vatsa, g: m, case: 8, num: 1, hint: {en: "child! dear boy!", hi: "बेटा!"}}
+      - {w: सिंहशिशुम्, stem: siMhaSiSu, g: m, case: 2, num: 1, hint: {en: "lion cub (object)", hi: "सिंह के बच्चे को"}}
+      - {w: मुञ्च, dhatu: "06.0166", lakara: lot, person: 2, num: 1, hint: {en: "let go!", hi: "छोड़ो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-004
+    type: translate
+    sa: "सिंह, मुखम् उद्घाटय।"
+    joined: "सिंह, मुखमुद्घाटय।"
+    en: ["O lion, open your mouth.", "O lion open your mouth.", "Lion, open your mouth.", "Lion open your mouth."]
+    hi: ["हे सिंह, मुँह खोलो।", "हे सिंह, मुँह खोल।", "हे सिंह, मुख खोलो।", "हे सिंह, मुख खोल।", "हे सिंह, अपना मुँह खोलो।", "हे सिंह, अपना मुँह खोल।", "हे सिंह मुँह खोलो।", "हे सिंह मुँह खोल।", "हे सिंह मुख खोलो।", "हे सिंह मुख खोल।", "हे सिंह अपना मुँह खोलो।", "हे सिंह अपना मुँह खोल।", "सिंह, मुँह खोलो।", "सिंह, मुँह खोल।", "सिंह, मुख खोलो।", "सिंह, मुख खोल।", "सिंह, अपना मुँह खोलो।", "सिंह, अपना मुँह खोल।", "सिंह मुँह खोलो।", "सिंह मुँह खोल।", "सिंह मुख खोलो।", "सिंह मुख खोल।", "सिंह अपना मुँह खोलो।", "सिंह अपना मुँह खोल।"]
+    word_order: free
+    words:
+      - {w: सिंह, stem: siMha, g: m, case: 8, num: 1, hint: {en: "lion!", hi: "हे सिंह!"}}
+      - {w: मुखम्, stem: muKa, g: n, case: 2, num: 1, hint: {en: "mouth (object)", hi: "मुँह (कर्म)"}}
+      - {w: उद्घाटय, pre: [ud], dhatu: "10.0248", lakara: lot, person: 2, num: 1, hint: {en: "open!", hi: "खोलो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-005
+    type: translate
+    sa: "अहं दन्तान् गणयिष्यामि।"
+    joined: "अहं दन्तान् गणयिष्यामि।"
+    en: ["I will count the teeth.", "I will count your teeth.", "I shall count the teeth.", "I shall count your teeth.", "I'll count the teeth.", "I'll count your teeth."]
+    hi: ["मैं दाँत गिनूँगा।", "मैं दाँत गिनूँगी।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: दन्तान्, stem: danta, g: m, case: 2, num: 3, hint: {en: "teeth (object)", hi: "दाँत (कर्म)"}}
+      - {w: गणयिष्यामि, dhatu: "10.0391", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will count", hi: "मैं गिनूँगा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-006
+    type: translate
+    sa: "राजा निष्क्रान्तः।"
+    joined: "राजा निष्क्रान्तः।"
+    en: ["The king has gone out.", "The king went out.", "The king has left.", "Exit the king."]
+    hi: ["राजा निकल गया।", "राजा चला गया।", "राजा बाहर चला गया।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: निष्क्रान्तः, pre: [nis], dhatu: "01.0545", krt: kta, g: m, case: 1, num: 1, hint: {en: "has gone out, exit", hi: "निकल गया, चला गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-007
+    type: translate
+    sa: "शकुन्तला निष्क्रान्ता।"
+    joined: "शकुन्तला निष्क्रान्ता।"
+    en: ["Shakuntala has gone out.", "Shakuntala went out.", "Shakuntala has left.", "Śakuntalā has gone out.", "Śakuntalā went out.", "Śakuntalā has left.", "Exit Shakuntala.", "Exit Śakuntalā."]
+    hi: ["शकुन्तला निकल गई।", "शकुन्तला चली गई।", "शकुन्तला बाहर चली गई।", "शकुंतला निकल गई।", "शकुंतला चली गई।", "शकुंतला बाहर चली गई।"]
+    word_order: free
+    words:
+      - {w: शकुन्तला, stem: SakuntalA, g: f, case: 1, num: 1, hint: {en: "Śakuntalā, a name", hi: "शकुन्तला, एक नाम"}}
+      - {w: निष्क्रान्ता, pre: [nis], dhatu: "01.0545", krt: kta, g: f, case: 1, num: 1, hint: {en: "has gone out, exit (woman)", hi: "निकल गई, चली गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-008
+    type: translate
+    sa: "दुष्यन्तः आत्मगतं वदति।"
+    joined: "दुष्यन्त आत्मगतं वदति।"
+    en: ["Dushyanta speaks to himself.", "Dushyanta says to himself.", "Duṣyanta speaks to himself.", "Duṣyanta says to himself.", "Dushyanta speaks aside.", "Duṣyanta speaks aside."]
+    hi: ["दुष्यन्त मन ही मन बोलता है।", "दुष्यन्त मन ही मन कहता है।", "दुष्यंत मन ही मन बोलता है।", "दुष्यंत मन ही मन कहता है।"]
+    word_order: free
+    words:
+      - {w: दुष्यन्तः, stem: duzyanta, g: m, case: 1, num: 1, hint: {en: "Duṣyanta, a king", hi: "दुष्यन्त, एक राजा"}}
+      - {w: आत्मगतम्, ind: true, hint: {en: "to himself, aside", hi: "मन ही मन"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-009
+    type: translate
+    sa: "तापसी आश्रमे वसति।"
+    joined: "तापस्याश्रमे वसति।"
+    en: ["The ascetic lives in the ashram.", "The ascetic lives in the hermitage.", "The hermit lives in the ashram.", "The hermit lives in the hermitage.", "The tapasi lives in the ashram.", "The tapasi lives in the hermitage.", "The tāpasī lives in the ashram.", "The tāpasī lives in the hermitage.", "The ascetic woman lives in the ashram.", "The ascetic woman lives in the hermitage."]
+    hi: ["तापसी आश्रम में रहती है।"]
+    word_order: free
+    words:
+      - {w: तापसी, stem: tApasI, g: f, case: 1, num: 1, hint: {en: "woman who lives in an ashram", hi: "तापसी, आश्रम की साध्वी"}}
+      - {w: आश्रमे, stem: ASrama, g: m, case: 7, num: 1, hint: {en: "in the hermitage", hi: "आश्रम में"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-010
+    type: translate
+    sa: "बालकः निर्भयः अस्ति।"
+    joined: "बालको निर्भयोऽस्ति।"
+    en: ["The boy is fearless.", "The boy is not afraid."]
+    hi: ["लड़का निर्भय है।", "लड़का निडर है।", "बालक निर्भय है।", "बालक निडर है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: निर्भयः, stem: nirBaya, g: m, case: 1, num: 1, hint: {en: "fearless", hi: "निर्भय, निडर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-011
+    type: translate
+    sa: "सिंहशिशुः मातुः समीपे शेते।"
+    joined: "सिंहशिशुर्मातुः समीपे शेते।"
+    en: ["The lion cub lies near its mother.", "The lion cub is lying near its mother.", "The lion cub sleeps near its mother."]
+    hi: ["सिंह का बच्चा माँ के पास लेटा है।", "सिंह का बच्चा माँ के पास सोता है।", "सिंह का बच्चा माँ के पास सो रहा है।", "शेर का बच्चा माँ के पास लेटा है।", "शेर का बच्चा माँ के पास सोता है।", "शेर का बच्चा माँ के पास सो रहा है।"]
+    word_order: free
+    words:
+      - {w: सिंहशिशुः, stem: siMhaSiSu, g: m, case: 1, num: 1, hint: {en: "lion cub", hi: "सिंह का बच्चा"}}
+      - {w: मातुः, stem: mAtf, g: f, case: 6, num: 1, hint: {en: "mother's", hi: "माँ का"}}
+      - {w: समीपे, stem: samIpa, g: n, case: 7, num: 1, hint: {en: "near", hi: "पास"}}
+      - {w: शेते, dhatu: "02.0026", lakara: lat, person: 3, num: 1, hint: {en: "lies, lies asleep", hi: "सोता है, लेटा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-012
+    type: translate
+    sa: "भरतः शकुन्तलायाः पुत्रः अस्ति।"
+    joined: "भरतः शकुन्तलायाः पुत्रोऽस्ति।"
+    en: ["Bharata is Shakuntala's son.", "Bharata is Shakuntalas son.", "Bharata is Śakuntalā's son.", "Bharat is Shakuntala's son.", "Bharat is Shakuntalas son.", "Bharat is Śakuntalā's son.", "Bharata is the son of Shakuntala.", "Bharata is the son of Śakuntalā.", "Bharat is the son of Shakuntala.", "Bharat is the son of Śakuntalā."]
+    hi: ["भरत शकुन्तला का पुत्र है।", "भरत शकुन्तला का बेटा है।", "भरत शकुंतला का पुत्र है।", "भरत शकुंतला का बेटा है।"]
+    word_order: free
+    words:
+      - {w: भरतः, stem: Barata, g: m, case: 1, num: 1, hint: {en: "Bharata, Rāma's brother", hi: "भरत, राम के भाई"}}
+      - {w: शकुन्तलायाः, stem: SakuntalA, g: f, case: 6, num: 1, hint: {en: "Śakuntalā's", hi: "शकुन्तला का"}}
+      - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-013
+    type: translate
+    sa: "दुष्यन्तः वनं गच्छति।"
+    joined: "दुष्यन्तो वनं गच्छति।"
+    en: ["Dushyanta goes to the forest.", "Dushyanta is going to the forest.", "Duṣyanta goes to the forest.", "Duṣyanta is going to the forest."]
+    hi: ["दुष्यन्त वन जाता है।", "दुष्यन्त वन जा रहा है।", "दुष्यन्त जंगल जाता है।", "दुष्यन्त जंगल जा रहा है।", "दुष्यंत वन जाता है।", "दुष्यंत वन जा रहा है।", "दुष्यंत जंगल जाता है।", "दुष्यंत जंगल जा रहा है।"]
+    word_order: free
+    words:
+      - {w: दुष्यन्तः, stem: duzyanta, g: m, case: 1, num: 1, hint: {en: "Duṣyanta, a king", hi: "दुष्यन्त, एक राजा"}}
+      - {w: वनम्, stem: vana, g: n, case: 2, num: 1, hint: {en: "(to) the forest (goal)", hi: "वन (की ओर)"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-014
+    type: translate
+    sa: "वातायनम् उद्घाटय।"
+    joined: "वातायनमुद्घाटय।"
+    en: ["Open the window."]
+    hi: ["खिड़की खोलो।", "खिड़की खोल दो।"]
+    word_order: free
+    words:
+      - {w: वातायनम्, stem: vAtAyana, g: n, case: 2, num: 1, hint: {en: "window (object)", hi: "खिड़की (कर्म)"}}
+      - {w: उद्घाटय, pre: [ud], dhatu: "10.0248", lakara: lot, person: 2, num: 1, hint: {en: "open!", hi: "खोलो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-015
+    type: translate
+    sa: "अये, वृष्टिः आगच्छति!"
+    joined: "अये, वृष्टिरागच्छति!"
+    en: ["Oh, rain is coming!", "Oh, the rain is coming!", "Oh rain is coming!", "Oh the rain is coming!", "Ah, rain is coming!", "Ah, the rain is coming!", "Ah rain is coming!", "Ah the rain is coming!"]
+    hi: ["ओह, बारिश आ रही है!", "ओह, वर्षा आ रही है!", "ओह बारिश आ रही है!", "ओह वर्षा आ रही है!", "अरे, बारिश आ रही है!", "अरे, वर्षा आ रही है!", "अरे बारिश आ रही है!", "अरे वर्षा आ रही है!"]
+    word_order: free
+    words:
+      - {w: अये, ind: true, hint: {en: "oh! (surprise)", hi: "ओह! अरे! (आश्चर्य)"}}
+      - {w: वृष्टिः, stem: vfzwi, g: f, case: 1, num: 1, hint: {en: "rain", hi: "वर्षा, बारिश"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-016
+    type: translate
+    sa: "भोः, मार्गः कुत्र अस्ति?"
+    joined: "भोः, मार्गः कुत्रास्ति?"
+    en: ["Hey, where is the road?", "Hey, where is the path?", "Hey, where is the way?", "Hey where is the road?", "Hey where is the path?", "Hey where is the way?", "Hello, where is the road?", "Hello, where is the path?", "Hello, where is the way?", "Hello where is the road?", "Hello where is the path?", "Hello where is the way?"]
+    hi: ["अरे, रास्ता कहाँ है?", "अरे, मार्ग कहाँ है?", "अरे रास्ता कहाँ है?", "अरे मार्ग कहाँ है?", "ओ, रास्ता कहाँ है?", "ओ, मार्ग कहाँ है?", "ओ रास्ता कहाँ है?", "ओ मार्ग कहाँ है?"]
+    word_order: free
+    words:
+      - {w: भोः, ind: true, hint: {en: "hey!", hi: "अरे!"}}
+      - {w: मार्गः, stem: mArga, g: m, case: 1, num: 1, hint: {en: "road, way", hi: "रास्ता, सड़क"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-017
+    type: translate
+    sa: "सिंहशिशुः उच्चैः गर्जति।"
+    joined: "सिंहशिशुरुच्चैर्गर्जति।"
+    en: ["The lion cub roars loudly.", "The lion cub is roaring loudly."]
+    hi: ["सिंह का बच्चा ज़ोर से गरजता है।", "सिंह का बच्चा ज़ोर से गरज रहा है।", "सिंह का बच्चा ज़ोर से दहाड़ता है।", "सिंह का बच्चा ज़ोर से दहाड़ रहा है।", "शेर का बच्चा ज़ोर से गरजता है।", "शेर का बच्चा ज़ोर से गरज रहा है।", "शेर का बच्चा ज़ोर से दहाड़ता है।", "शेर का बच्चा ज़ोर से दहाड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: सिंहशिशुः, stem: siMhaSiSu, g: m, case: 1, num: 1, hint: {en: "lion cub", hi: "सिंह का बच्चा"}}
+      - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+      - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars", hi: "गरजता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-018
+    type: translate
+    sa: "वत्स, मा धाव।"
+    joined: "वत्स, मा धाव।"
+    en: ["Child, do not run.", "Child, don't run.", "Child do not run.", "Child don't run.", "Dear boy, do not run.", "Dear boy, don't run.", "Dear boy do not run.", "Dear boy don't run."]
+    hi: ["बेटा, मत दौड़ो।", "बेटा मत दौड़ो।", "वत्स, मत दौड़ो।", "वत्स मत दौड़ो।"]
+    word_order: free
+    words:
+      - {w: वत्स, stem: vatsa, g: m, case: 8, num: 1, hint: {en: "child! dear boy!", hi: "बेटा!"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: धाव, dhatu: "01.0685", lakara: lot, person: 2, num: 1, hint: {en: "run (to a friend)", hi: "दौड़ो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-019
+    type: translate
+    sa: "सैनिकः निर्भयः भवति।"
+    joined: "सैनिको निर्भयो भवति।"
+    en: ["A soldier is fearless.", "The soldier is fearless."]
+    hi: ["सैनिक निर्भय होता है।", "सैनिक निडर होता है।"]
+    word_order: free
+    words:
+      - {w: सैनिकः, stem: sEnika, g: m, case: 1, num: 1, hint: {en: "soldier", hi: "सैनिक"}}
+      - {w: निर्भयः, stem: nirBaya, g: m, case: 1, num: 1, hint: {en: "fearless", hi: "निर्भय, निडर"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-020
+    type: translate
+    sa: "अहं रूप्यकाणि गणयिष्यामि।"
+    joined: "अहं रूप्यकाणि गणयिष्यामि।"
+    en: ["I will count the rupees.", "I will count rupees.", "I shall count the rupees.", "I shall count rupees.", "I'll count the rupees.", "I'll count rupees."]
+    hi: ["मैं रुपये गिनूँगा।", "मैं रुपये गिनूँगी।", "मैं रुपए गिनूँगा।", "मैं रुपए गिनूँगी।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: रूप्यकाणि, stem: rUpyaka, g: n, case: 1, num: 3, hint: {en: "rupees", hi: "रुपये"}}
+      - {w: गणयिष्यामि, dhatu: "10.0391", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will count", hi: "मैं गिनूँगा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u67-021
+    type: translate
+    sa: "बालकस्य माता शकुन्तला अस्ति।"
+    joined: "बालकस्य माता शकुन्तलास्ति।"
+    en: ["The boy's mother is Shakuntala.", "The boy's mother is Śakuntalā.", "Shakuntala is the boy's mother.", "Śakuntalā is the boy's mother."]
+    hi: ["लड़के की माँ शकुन्तला है।", "लड़के की माँ शकुंतला है।", "बालक की माँ शकुन्तला है।", "बालक की माँ शकुंतला है।", "शकुन्तला लड़के की माँ है।", "शकुन्तला बालक की माँ है।", "शकुंतला लड़के की माँ है।", "शकुंतला बालक की माँ है।"]
+    word_order: free
+    words:
+      - {w: बालकस्य, stem: bAlaka, g: m, case: 6, num: 1, hint: {en: "the boy's", hi: "लड़के का"}}
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+      - {w: शकुन्तला, stem: SakuntalA, g: f, case: 1, num: 1, hint: {en: "Śakuntalā, a name", hi: "शकुन्तला, एक नाम"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Lion, open your mouth!", hi: "सिंह, मुँह खोलो!"}
+  lines:
+    - who: kabira
+      sa: "ततः प्रविशति बालकः, सिंहशिशुः च।"
+      joined: "ततः प्रविशति बालकः, सिंहशिशुश्च।"
+      en: "Then enter a boy and a lion cub."
+      hi: "तब एक बालक और सिंह का बच्चा प्रवेश करते हैं।"
+      words:
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: प्रविशति, pre: [pra], dhatu: "06.0160", lakara: lat, person: 3, num: 1, hint: {en: "enters", hi: "प्रवेश करता है"}}
+        - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+        - {w: सिंहशिशुः, stem: siMhaSiSu, g: m, case: 1, num: 1, hint: {en: "lion cub", hi: "सिंह का बच्चा"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - who: mira
+      sa: "सिंह, मुखम् उद्घाटय! अहं तव दन्तान् गणयिष्यामि! इति बालकः वदति।"
+      joined: "सिंह, मुखमुद्घाटय! अहं तव दन्तान् गणयिष्यामि! इति बालको वदति।"
+      en: "“Lion, open your mouth! I will count your teeth!” says the boy."
+      hi: "“सिंह, मुँह खोलो! मैं तुम्हारे दाँत गिनूँगा!” बालक कहता है।"
+      words:
+        - {w: सिंह, stem: siMha, g: m, case: 8, num: 1, hint: {en: "lion!", hi: "हे सिंह!"}}
+        - {w: मुखम्, stem: muKa, g: n, case: 2, num: 1, hint: {en: "mouth (object)", hi: "मुँह (कर्म)"}}
+        - {w: उद्घाटय, pre: [ud], dhatu: "10.0248", lakara: lot, person: 2, num: 1, hint: {en: "open!", hi: "खोलो!"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: दन्तान्, stem: danta, g: m, case: 2, num: 3, hint: {en: "teeth (object)", hi: "दाँत (कर्म)"}}
+        - {w: गणयिष्यामि, dhatu: "10.0391", lakara: lrt, person: 1, num: 1, hint: {en: "(I) will count", hi: "मैं गिनूँगा"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    - who: kabira
+      sa: "तापसी वदति, वत्स, सिंहशिशुं मुञ्च! बालकः हसति। अहं निर्भयः!"
+      joined: "तापसी वदति, वत्स, सिंहशिशुं मुञ्च! बालको हसति। अहं निर्भयः!"
+      en: "The ascetic says, “Child, let the lion cub go!” The boy laughs. “I am not afraid!”"
+      hi: "तापसी कहती है, “बेटा, सिंह के बच्चे को छोड़ो!” बालक हँसता है। “मैं निडर हूँ!”"
+      words:
+        - {w: तापसी, stem: tApasI, g: f, case: 1, num: 1, hint: {en: "woman who lives in an ashram", hi: "तापसी, आश्रम की साध्वी"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+        - {w: वत्स, stem: vatsa, g: m, case: 8, num: 1, hint: {en: "child! dear boy!", hi: "बेटा!"}}
+        - {w: सिंहशिशुम्, stem: siMhaSiSu, g: m, case: 2, num: 1, hint: {en: "lion cub (object)", hi: "सिंह के बच्चे को"}}
+        - {w: मुञ्च, dhatu: "06.0166", lakara: lot, person: 2, num: 1, hint: {en: "let go!", hi: "छोड़ो!"}}
+        - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसता है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: निर्भयः, stem: nirBaya, g: m, case: 1, num: 1, hint: {en: "fearless", hi: "निर्भय, निडर"}}
+    - who: mira
+      sa: "दुष्यन्तः आत्मगतं वदति, अये! कः एषः वीरः?"
+      joined: "दुष्यन्त आत्मगतं वदति, अये! क एष वीरः?"
+      en: "Duṣyanta says to himself, “Oh! Who is this hero?”"
+      hi: "दुष्यन्त मन ही मन कहता है, “ओह! यह वीर कौन है?”"
+      words:
+        - {w: दुष्यन्तः, stem: duzyanta, g: m, case: 1, num: 1, hint: {en: "Duṣyanta, a king", hi: "दुष्यन्त, एक राजा"}}
+        - {w: आत्मगतम्, ind: true, hint: {en: "to himself, aside", hi: "मन ही मन"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+        - {w: अये, ind: true, hint: {en: "oh! (surprise)", hi: "ओह! अरे! (आश्चर्य)"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: वीरः, stem: vIra, g: m, case: 1, num: 1, hint: {en: "brave, a hero", hi: "वीर"}}
+    - who: kabira
+      sa: "तापसी वदति, एषः शकुन्तलायाः पुत्रः।"
+      joined: "तापसी वदति, एष शकुन्तलायाः पुत्रः।"
+      en: "The ascetic says, “He is Śakuntalā's son.”"
+      hi: "तापसी कहती है, “यह शकुन्तला का पुत्र है।”"
+      words:
+        - {w: तापसी, stem: tApasI, g: f, case: 1, num: 1, hint: {en: "woman who lives in an ashram", hi: "तापसी, आश्रम की साध्वी"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: शकुन्तलायाः, stem: SakuntalA, g: f, case: 6, num: 1, hint: {en: "Śakuntalā's", hi: "शकुन्तला का"}}
+        - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+    - who: mira
+      sa: "राजा प्रसन्नः अभवत्। सः एव बालकस्य पिता आसीत्!"
+      joined: "राजा प्रसन्नोऽभवत्। स एव बालकस्य पितासीत्!"
+      en: "The king was glad. He himself was the boy's father!"
+      hi: "राजा प्रसन्न हुआ। वही बालक का पिता था!"
+      words:
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "प्रसन्न, खुश"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: बालकस्य, stem: bAlaka, g: m, case: 6, num: 1, hint: {en: "the boy's", hi: "लड़के का"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: shuka
+      sa: "भोः सिंह! अहम् अपि निर्भयः! किन्तु दूरे तिष्ठ!"
+      joined: "भोः सिंह! अहमपि निर्भयः! किन्तु दूरे तिष्ठ!"
+      en: "Hey, lion! I am fearless too! But stay far away!"
+      hi: "अरे सिंह! मैं भी निडर हूँ! पर दूर रहो!"
+      words:
+        - {w: भोः, ind: true, hint: {en: "hey!", hi: "अरे!"}}
+        - {w: सिंह, stem: siMha, g: m, case: 8, num: 1, hint: {en: "lion!", hi: "हे सिंह!"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: निर्भयः, stem: nirBaya, g: m, case: 1, num: 1, hint: {en: "fearless", hi: "निर्भय, निडर"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+        - {w: तिष्ठ, dhatu: "01.1077", lakara: lot, person: 2, num: 1, hint: {en: "stay (to a friend)", hi: "रहो, ठहरो"}}
+    - who: kabira
+      sa: "शुकः निष्क्रान्तः!"
+      joined: "शुको निष्क्रान्तः!"
+      en: "Exit Shuka!"
+      hi: "शुक निकल गया!"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: निष्क्रान्तः, pre: [nis], dhatu: "01.0545", krt: kta, g: m, case: 1, num: 1, hint: {en: "has gone out, exit", hi: "निकल गया, चला गया"}}
+  questions:
+    - q: {en: "What did the boy want to do?", hi: "बालक क्या करना चाहता था?"}
+      options: [{en: "Ride the lion", hi: "सिंह पर बैठना"}, {en: "Count its teeth", hi: "उसके दाँत गिनना"}, {en: "Feed it", hi: "उसे खिलाना"}]
+      answer: 1
+    - q: {en: "Who was the boy's father?", hi: "बालक का पिता कौन था?"}
+      options: [{en: "King Duṣyanta", hi: "राजा दुष्यन्त"}, {en: "A sage", hi: "एक मुनि"}, {en: "A hunter", hi: "एक व्याध"}]
+      answer: 0
+    - q: {en: "What does आत्मगतम् tell the actor?", hi: "आत्मगतम् अभिनेता को क्या बताता है?"}
+      options: [{en: "Leave the stage", hi: "मंच से जाओ"}, {en: "Speak loudly", hi: "ज़ोर से बोलो"}, {en: "Speak as if to yourself", hi: "मन ही मन बोलो"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सरसिजम् अनुविद्धं शैवलेन अपि रम्यं मलिनम् अपि हिमांशोः लक्ष्म लक्ष्मीं तनोति॥"
+  joined: "सरसिजमनुविद्धं शैवलेनापि रम्यं मलिनमपि हिमांशोर्लक्ष्म लक्ष्मीं तनोति॥"
+  source:
+    en: "Kālidāsa, Abhijñānaśākuntalam 1.19 (first half; 1.20 in some editions)"
+    hi: "कालिदास, अभिज्ञानशाकुन्तलम् 1.19 (पूर्वार्ध; कुछ संस्करणों में 1.20)"
+  en: "A lotus is lovely even when pond-weed clings to it. The moon's mark, dark as it is, adds to the moon's beauty."
+  hi: "कमल सेवार से घिरा होने पर भी सुंदर है। चंद्रमा का धब्बा मैला होकर भी उसकी शोभा बढ़ाता है।"
+  words:
+    - {w: सरसिजम्, stem: sarasija, g: n, case: 1, num: 1, hint: {en: "lotus (“lake-born”)", hi: "कमल (“सरोवर में जन्मा”)"}}
+    - {w: अनुविद्धम्, pre: [anu], dhatu: "04.0078", krt: kta, g: n, case: 1, num: 1, hint: {en: "tangled, covered", hi: "घिरा हुआ"}}
+    - {w: शैवलेन, stem: SEvala, g: n, case: 3, num: 1, hint: {en: "with pond-weed", hi: "सेवार से"}}
+    - {w: अपि, ind: true, hint: {en: "even", hi: "भी"}}
+    - {w: रम्यम्, stem: ramya, g: n, case: 1, num: 1, hint: {en: "lovely", hi: "सुंदर"}}
+    - {w: मलिनम्, stem: malina, g: n, case: 1, num: 1, hint: {en: "dark, unclean", hi: "मैला"}}
+    - {w: अपि, ind: true, hint: {en: "although", hi: "होकर भी"}}
+    - {w: हिमांशोः, stem: himAMSu, g: m, case: 6, num: 1, hint: {en: "of the moon (“cool-rayed”)", hi: "चंद्रमा का (“शीतल किरणों वाला”)"}}
+    - {w: लक्ष्म, stem: lakzman, g: n, case: 1, num: 1, hint: {en: "mark, spot", hi: "धब्बा, चिह्न"}}
+    - {w: लक्ष्मीम्, stem: lakzmI, g: f, case: 2, num: 1, hint: {en: "beauty (object)", hi: "शोभा को"}}
+    - {w: तनोति, dhatu: "08.0001", lakara: lat, person: 3, num: 1, hint: {en: "spreads, increases", hi: "फैलाता है, बढ़ाता है"}}

@@ -1,0 +1,481 @@
+unit: adult-u63
+course: adult
+section: 7
+order: 3
+title: {en: "The boat and the stars", hi: "नाव और तारे"}
+goal:
+  en: "Unlock short words like जलजम् 'water-born', and compare with यद्वत् … तद्वत्."
+  hi: "जलजम् जैसे छोटे शब्द खोलें, और यद्वत् … तद्वत् से तुलना करें।"
+tip:
+  en: "A root cut down to one syllable can close a word. -ज is 'born from': जलजम् 'born in water' and पङ्कजम् 'born from mud' are both names of the lotus. -स्थ is 'standing in': गृहस्थः 'one who lives in a house', नौस्थः 'one who sits in a boat'. -ग is 'going', and you have known one from the start: खगः, 'goer in the sky', a bird. यद्वत् … तद्वत् means 'just as … so'."
+  hi: "एक अक्षर तक छोटी की गई धातु शब्द के अंत में आती है। -ज यानी 'से जन्मा': जलजम् 'जल में जन्मा' और पङ्कजम् 'कीचड़ से जन्मा', दोनों कमल के नाम हैं। -स्थ यानी 'में रहने वाला': गृहस्थः, नौस्थः 'नाव में बैठा हुआ'। -ग यानी 'जाने वाला', और ऐसा एक शब्द आप शुरू से जानते हैं: खगः 'आकाश में जाने वाला', पक्षी। यद्वत् … तद्वत् यानी 'जैसे … वैसे'।"
+items:
+  - id: adult-u63-001
+    type: translate
+    sa: "जलजम्"
+    en: ["a lotus", "a water-born", "the lotus", "the water-born", "lotus", "water-born"]
+    hi: ["कमल", "जलज"]
+    word_order: free
+    words:
+      - {w: जलजम्, stem: jalaja, g: n, case: 1, num: 1, hint: {en: "lotus (“water-born”)", hi: "कमल (“जल में जन्मा”)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-002
+    type: translate
+    sa: "भूमिः भ्रमति।"
+    joined: "भूमिर्भ्रमति।"
+    en: ["The earth turns.", "The earth turns round.", "The earth spins.", "The earth is turning.", "The earth rotates."]
+    hi: ["पृथ्वी घूमती है।", "पृथ्वी घूम रही है।", "भूमि घूमती है।", "भूमि घूम रही है।", "धरती घूमती है।", "धरती घूम रही है।"]
+    word_order: free
+    words:
+      - {w: भूमिः, stem: BUmi, g: f, case: 1, num: 1, hint: {en: "the earth, ground", hi: "भूमि, पृथ्वी"}}
+      - {w: भ्रमति, dhatu: "01.0985", lakara: lat, person: 3, num: 1, hint: {en: "turns round, wanders", hi: "घूमता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-003
+    type: translate
+    sa: "पङ्कजं जले शोभते।"
+    joined: "पङ्कजं जले शोभते।"
+    en: ["The lotus is beautiful in the water.", "The lotus is beautiful on the water.", "The lotus looks beautiful in the water.", "The lotus looks beautiful on the water.", "The lotus shines in the water.", "The lotus shines on the water."]
+    hi: ["कमल जल में शोभता है।", "कमल जल में शोभा देता है।", "कमल जल में सुंदर लगता है।", "कमल पानी में शोभता है।", "कमल पानी में शोभा देता है।", "कमल पानी में सुंदर लगता है।"]
+    word_order: free
+    words:
+      - {w: पङ्कजम्, stem: paNkaja, g: n, case: 1, num: 1, hint: {en: "lotus (“mud-born”)", hi: "कमल (“कीचड़ से जन्मा”)"}}
+      - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water (place)", hi: "पानी में"}}
+      - {w: शोभते, dhatu: "01.0853", lakara: lat, person: 3, num: 1, hint: {en: "shines, looks beautiful", hi: "शोभा देता है, सुंदर लगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-004
+    type: translate
+    sa: "कमलं पङ्कात् जायते।"
+    joined: "कमलं पङ्काज्जायते।"
+    en: ["The lotus is born from mud.", "The lotus is born from the mud.", "The lotus grows from mud.", "The lotus grows from the mud.", "The lotus is born out of mud.", "The lotus is born out of the mud.", "The lotus comes from mud.", "The lotus comes from the mud.", "A lotus is born from mud.", "A lotus is born from the mud.", "A lotus grows from mud.", "A lotus grows from the mud.", "A lotus is born out of mud.", "A lotus is born out of the mud.", "A lotus comes from mud.", "A lotus comes from the mud."]
+    hi: ["कमल कीचड़ से जन्म लेता है।", "कमल कीचड़ से पैदा होता है।", "कमल कीचड़ से उगता है।", "कमल कीचड़ में जन्म लेता है।", "कमल कीचड़ में पैदा होता है।", "कमल कीचड़ में उगता है।"]
+    word_order: free
+    words:
+      - {w: कमलम्, stem: kamala, g: n, case: 1, num: 1, hint: {en: "lotus", hi: "कमल"}}
+      - {w: पङ्कात्, stem: paNka, g: m, case: 5, num: 1, hint: {en: "from mud", hi: "कीचड़ से"}}
+      - {w: जायते, dhatu: "04.0044", lakara: lat, person: 3, num: 1, hint: {en: "is born", hi: "जन्म लेता है, पैदा होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-005
+    type: translate
+    sa: "गृहस्थः गृहे वसति।"
+    joined: "गृहस्थो गृहे वसति।"
+    en: ["The householder lives in a house.", "The householder lives in the house.", "The householder lives at home.", "A householder lives in a house.", "A householder lives in the house.", "A householder lives at home."]
+    hi: ["गृहस्थ घर में रहता है।"]
+    word_order: free
+    words:
+      - {w: गृहस्थः, stem: gfhasTa, g: m, case: 1, num: 1, hint: {en: "householder, one who keeps a home", hi: "गृहस्थ"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home", hi: "घर पर, घर में"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-006
+    type: translate
+    sa: "नौस्थः नरः तीरं पश्यति।"
+    joined: "नौस्थो नरस्तीरं पश्यति।"
+    en: ["The man in the boat sees the shore.", "The man in the boat sees the bank.", "The man in the boat looks at the shore.", "The man in the boat looks at the bank.", "The man in the boat is looking at the shore.", "The man in the boat is looking at the bank.", "The man sitting in the boat sees the shore.", "The man sitting in the boat sees the bank.", "The man sitting in the boat looks at the shore.", "The man sitting in the boat looks at the bank."]
+    hi: ["नाव में बैठा आदमी किनारा देखता है।", "नाव में बैठा आदमी किनारे को देखता है।", "नाव में बैठा आदमी तट देखता है।", "नाव में बैठा नर किनारा देखता है।", "नाव में बैठा नर किनारे को देखता है।", "नाव में बैठा नर तट देखता है।", "नाव में बैठा मनुष्य किनारा देखता है।", "नाव में बैठा मनुष्य किनारे को देखता है।", "नाव में बैठा मनुष्य तट देखता है।"]
+    word_order: free
+    words:
+      - {w: नौस्थः, stem: nOsTa, g: m, case: 1, num: 1, hint: {en: "one sitting in a boat", hi: "नाव में बैठा हुआ"}}
+      - {w: नरः, stem: nara, g: m, case: 1, num: 1, hint: {en: "man", hi: "मनुष्य, नर"}}
+      - {w: तीरम्, stem: tIra, g: n, case: 2, num: 1, hint: {en: "shore, bank (object)", hi: "किनारा (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-007
+    type: translate
+    sa: "बालिका नौकायाम् उपविशति।"
+    joined: "बालिका नौकायामुपविशति।"
+    en: ["The girl sits in the boat.", "The girl sits down in the boat.", "The girl is sitting in the boat."]
+    hi: ["लड़की नाव में बैठती है।", "लड़की नाव में बैठ रही है।", "बालिका नाव में बैठती है।", "बालिका नाव में बैठ रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: नौकायाम्, stem: nOkA, g: f, case: 7, num: 1, hint: {en: "in the boat", hi: "नाव में"}}
+      - {w: उपविशति, pre: [upa], dhatu: "06.0160", lakara: lat, person: 3, num: 1, hint: {en: "sits down", hi: "बैठता है, बैठती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-008
+    type: translate
+    sa: "पर्वतः स्थिरः अस्ति।"
+    joined: "पर्वतः स्थिरोऽस्ति।"
+    en: ["The mountain is still.", "The mountain does not move.", "The mountain stands still."]
+    hi: ["पर्वत स्थिर है।", "पहाड़ स्थिर है।"]
+    word_order: free
+    words:
+      - {w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}
+      - {w: स्थिरः, stem: sTira, g: m, case: 1, num: 1, hint: {en: "still, not moving", hi: "स्थिर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-009
+    type: translate
+    sa: "वृक्षाः स्थिराः, नौका चलति।"
+    joined: "वृक्षाः स्थिराः, नौका चलति।"
+    en: ["The trees are still, the boat moves.", "The trees are still, the boat is moving.", "The trees are still, and the boat moves.", "The trees are still, and the boat is moving.", "The trees are still, but the boat moves.", "The trees are still, but the boat is moving.", "The trees are still the boat moves.", "The trees are still the boat is moving.", "The trees are still and the boat moves.", "The trees are still and the boat is moving.", "The trees are still but the boat moves.", "The trees are still but the boat is moving."]
+    hi: ["पेड़ स्थिर हैं, नाव चलती है।", "पेड़ स्थिर हैं, नाव चल रही है।", "पेड़ स्थिर हैं नाव चलती है।", "पेड़ स्थिर हैं नाव चल रही है।", "वृक्ष स्थिर हैं, नाव चलती है।", "वृक्ष स्थिर हैं, नाव चल रही है।", "वृक्ष स्थिर हैं नाव चलती है।", "वृक्ष स्थिर हैं नाव चल रही है।"]
+    word_order: free
+    words:
+      - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+      - {w: स्थिराः, stem: sTira, g: m, case: 1, num: 3, hint: {en: "still (more than one)", hi: "स्थिर (अनेक)"}}
+      - {w: नौका, stem: nOkA, g: f, case: 1, num: 1, hint: {en: "boat", hi: "नाव"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-010
+    type: translate
+    sa: "मेघाः चलन्ति।"
+    joined: "मेघाश्चलन्ति।"
+    en: ["The clouds move.", "The clouds are moving."]
+    hi: ["बादल चलते हैं।", "बादल चल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: मेघाः, stem: meGa, g: m, case: 1, num: 3, hint: {en: "clouds", hi: "बादल (बहुत)"}}
+      - {w: चलन्ति, dhatu: "01.0966", lakara: lat, person: 3, num: 3, hint: {en: "they move", hi: "वे चलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-011
+    type: translate
+    sa: "आर्यभटः नक्षत्राणि पश्यति।"
+    joined: "आर्यभटो नक्षत्राणि पश्यति।"
+    en: ["Aryabhata looks at the stars.", "Aryabhata is looking at the stars.", "Aryabhata watches the stars.", "Aryabhata sees the stars.", "Āryabhaṭa looks at the stars.", "Āryabhaṭa is looking at the stars.", "Āryabhaṭa watches the stars.", "Āryabhaṭa sees the stars."]
+    hi: ["आर्यभट तारे देखता है।", "आर्यभट तारे देखते हैं।", "आर्यभट तारे देख रहा है।", "आर्यभट तारे देख रहे हैं।", "आर्यभट नक्षत्र देखता है।", "आर्यभट नक्षत्र देखते हैं।", "आर्यभट नक्षत्र देख रहा है।", "आर्यभट नक्षत्र देख रहे हैं।", "आर्यभट तारों को देखता है।", "आर्यभट तारों को देखते हैं।", "आर्यभट तारों को देख रहा है।", "आर्यभट तारों को देख रहे हैं।", "आर्यभट नक्षत्रों को देखता है।", "आर्यभट नक्षत्रों को देखते हैं।", "आर्यभट नक्षत्रों को देख रहा है।", "आर्यभट नक्षत्रों को देख रहे हैं।"]
+    word_order: free
+    words:
+      - {w: आर्यभटः, stem: AryaBawa, g: m, case: 1, num: 1, hint: {en: "Āryabhaṭa, an astronomer", hi: "आर्यभट, एक खगोलज्ञ"}}
+      - {w: नक्षत्राणि, stem: nakzatra, g: n, case: 2, num: 3, hint: {en: "stars (object)", hi: "तारे (कर्म)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-012
+    type: translate
+    sa: "नक्षत्राणि स्थिराणि सन्ति।"
+    joined: "नक्षत्राणि स्थिराणि सन्ति।"
+    en: ["The stars are still.", "The stars do not move."]
+    hi: ["तारे स्थिर हैं।", "नक्षत्र स्थिर हैं।"]
+    word_order: free
+    words:
+      - {w: नक्षत्राणि, stem: nakzatra, g: n, case: 1, num: 3, hint: {en: "stars, constellations", hi: "नक्षत्र, तारे"}}
+      - {w: स्थिराणि, stem: sTira, g: n, case: 1, num: 3, hint: {en: "still (things)", hi: "स्थिर (वस्तुएँ)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-013
+    type: translate
+    sa: "यादृशः पिता, तादृशः पुत्रः।"
+    joined: "यादृशः पिता, तादृशः पुत्रः।"
+    en: ["Like father, like son.", "Like father, so the son.", "Like father like son.", "Like father so the son.", "As the father, like son.", "As the father, so the son.", "As the father like son.", "As the father so the son."]
+    hi: ["जैसा पिता, वैसा पुत्र।", "जैसा पिता, वैसा बेटा।", "जैसा पिता वैसा पुत्र।", "जैसा पिता वैसा बेटा।", "जैसा बाप, वैसा पुत्र।", "जैसा बाप, वैसा बेटा।", "जैसा बाप वैसा पुत्र।", "जैसा बाप वैसा बेटा।"]
+    word_order: free
+    words:
+      - {w: यादृशः, stem: yAdfSa, g: m, case: 1, num: 1, hint: {en: "of which kind, like which", hi: "जैसा"}}
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: तादृशः, stem: tAdfSa, g: m, case: 1, num: 1, hint: {en: "of that kind, like that", hi: "वैसा"}}
+      - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-014
+    type: translate
+    sa: "यद्वत् नदी चलति, तद्वत् समयः।"
+    joined: "यद्वन्नदी चलति, तद्वत् समयः।"
+    en: ["Just as a river flows, so does time.", "Just as a river flows so does time.", "Just as a river moves, so does time.", "Just as a river moves so does time.", "As a river flows, so does time.", "As a river flows so does time.", "As a river moves, so does time.", "As a river moves so does time.", "Just as the river flows, so does time.", "Just as the river flows so does time.", "Just as the river moves, so does time.", "Just as the river moves so does time.", "As the river flows, so does time.", "As the river flows so does time.", "As the river moves, so does time.", "As the river moves so does time."]
+    hi: ["जैसे नदी चलती है, वैसे ही समय चलता है।", "जैसे नदी चलती है, वैसे ही समय।", "जैसे नदी चलती है वैसे ही समय चलता है।", "जैसे नदी चलती है वैसे ही समय।", "जैसे नदी बहती है, वैसे ही समय चलता है।", "जैसे नदी बहती है, वैसे ही समय।", "जैसे नदी बहती है वैसे ही समय चलता है।", "जैसे नदी बहती है वैसे ही समय।"]
+    word_order: free
+    words:
+      - {w: यद्वत्, ind: true, hint: {en: "just as", hi: "जैसे"}}
+      - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+      - {w: तद्वत्, ind: true, hint: {en: "just so", hi: "वैसे ही"}}
+      - {w: समयः, stem: samaya, g: m, case: 1, num: 1, hint: {en: "time", hi: "समय"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-015
+    type: translate
+    sa: "खगः आकाशे भ्रमति।"
+    joined: "खग आकाशे भ्रमति।"
+    en: ["The bird wanders in the sky.", "The bird circles in the sky.", "The bird is circling in the sky.", "A bird wanders in the sky.", "A bird circles in the sky.", "A bird is circling in the sky."]
+    hi: ["पक्षी आकाश में घूमता है।", "पक्षी आकाश में घूम रहा है।", "पक्षी आकाश में घूमती है।", "पक्षी आकाश में घूम रही है।", "चिड़िया आकाश में घूमता है।", "चिड़िया आकाश में घूम रहा है।", "चिड़िया आकाश में घूमती है।", "चिड़िया आकाश में घूम रही है।"]
+    word_order: free
+    words:
+      - {w: खगः, stem: Kaga, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: भ्रमति, dhatu: "01.0985", lakara: lat, person: 3, num: 1, hint: {en: "turns round, wanders", hi: "घूमता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-016
+    type: translate
+    sa: "पर्वताः स्थिराः, मेघाः चलन्ति।"
+    joined: "पर्वताः स्थिराः, मेघाश्चलन्ति।"
+    en: ["The mountains are still, the clouds move.", "The mountains are still, the clouds are moving.", "The mountains are still, and the clouds move.", "The mountains are still, and the clouds are moving.", "The mountains are still, but the clouds move.", "The mountains are still, but the clouds are moving.", "The mountains are still the clouds move.", "The mountains are still the clouds are moving.", "The mountains are still and the clouds move.", "The mountains are still and the clouds are moving.", "The mountains are still but the clouds move.", "The mountains are still but the clouds are moving."]
+    hi: ["पर्वत स्थिर हैं, बादल चलते हैं।", "पर्वत स्थिर हैं, बादल चल रहे हैं।", "पर्वत स्थिर हैं बादल चलते हैं।", "पर्वत स्थिर हैं बादल चल रहे हैं।", "पहाड़ स्थिर हैं, बादल चलते हैं।", "पहाड़ स्थिर हैं, बादल चल रहे हैं।", "पहाड़ स्थिर हैं बादल चलते हैं।", "पहाड़ स्थिर हैं बादल चल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: पर्वताः, stem: parvata, g: m, case: 1, num: 3, hint: {en: "mountains", hi: "पर्वत (अनेक)"}}
+      - {w: स्थिराः, stem: sTira, g: m, case: 1, num: 3, hint: {en: "still (more than one)", hi: "स्थिर (अनेक)"}}
+      - {w: मेघाः, stem: meGa, g: m, case: 1, num: 3, hint: {en: "clouds", hi: "बादल (बहुत)"}}
+      - {w: चलन्ति, dhatu: "01.0966", lakara: lat, person: 3, num: 3, hint: {en: "they move", hi: "वे चलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-017
+    type: translate
+    sa: "भूमिः सूर्यात् दूरे अस्ति।"
+    joined: "भूमिः सूर्याद्दूरेऽस्ति।"
+    en: ["The earth is far from the sun.", "The earth is far away from the sun."]
+    hi: ["पृथ्वी सूर्य से दूर है।", "पृथ्वी सूरज से दूर है।", "भूमि सूर्य से दूर है।", "भूमि सूरज से दूर है।", "धरती सूर्य से दूर है।", "धरती सूरज से दूर है।"]
+    word_order: free
+    words:
+      - {w: भूमिः, stem: BUmi, g: f, case: 1, num: 1, hint: {en: "the earth, ground", hi: "भूमि, पृथ्वी"}}
+      - {w: सूर्यात्, stem: sUrya, g: m, case: 5, num: 1, hint: {en: "than the sun, from the sun", hi: "सूर्य से"}}
+      - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-018
+    type: translate
+    sa: "चन्द्रः आकाशे भ्रमति।"
+    joined: "चन्द्र आकाशे भ्रमति।"
+    en: ["The moon wanders in the sky.", "The moon moves round in the sky.", "The moon circles in the sky.", "The moon goes round in the sky."]
+    hi: ["चंद्रमा आकाश में घूमता है।", "चंद्रमा आकाश में घूम रहा है।", "चंद्रमा आसमान में घूमता है।", "चंद्रमा आसमान में घूम रहा है।", "चाँद आकाश में घूमता है।", "चाँद आकाश में घूम रहा है।", "चाँद आसमान में घूमता है।", "चाँद आसमान में घूम रहा है।", "चन्द्रमा आकाश में घूमता है।", "चन्द्रमा आकाश में घूम रहा है।", "चन्द्रमा आसमान में घूमता है।", "चन्द्रमा आसमान में घूम रहा है।"]
+    word_order: free
+    words:
+      - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky (place)", hi: "आकाश में"}}
+      - {w: भ्रमति, dhatu: "01.0985", lakara: lat, person: 3, num: 1, hint: {en: "turns round, wanders", hi: "घूमता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-019
+    type: translate
+    sa: "यादृशः गुरुः, तादृशः शिष्यः।"
+    joined: "यादृशो गुरुः, तादृशः शिष्यः।"
+    en: ["Like teacher, like student.", "Like teacher, like pupil.", "Like teacher, like disciple.", "Like teacher, so the student.", "Like teacher, so the pupil.", "Like teacher, so the disciple.", "Like teacher like student.", "Like teacher like pupil.", "Like teacher like disciple.", "Like teacher so the student.", "Like teacher so the pupil.", "Like teacher so the disciple.", "As the teacher, like student.", "As the teacher, like pupil.", "As the teacher, like disciple.", "As the teacher, so the student.", "As the teacher, so the pupil.", "As the teacher, so the disciple.", "As the teacher like student.", "As the teacher like pupil.", "As the teacher like disciple.", "As the teacher so the student.", "As the teacher so the pupil.", "As the teacher so the disciple."]
+    hi: ["जैसा गुरु, वैसा शिष्य।", "जैसा गुरु, वैसा चेला।", "जैसा गुरु वैसा शिष्य।", "जैसा गुरु वैसा चेला।"]
+    word_order: free
+    words:
+      - {w: यादृशः, stem: yAdfSa, g: m, case: 1, num: 1, hint: {en: "of which kind, like which", hi: "जैसा"}}
+      - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "teacher, guru", hi: "गुरु"}}
+      - {w: तादृशः, stem: tAdfSa, g: m, case: 1, num: 1, hint: {en: "of that kind, like that", hi: "वैसा"}}
+      - {w: शिष्यः, stem: Sizya, g: m, case: 1, num: 1, hint: {en: "pupil", hi: "शिष्य"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-020
+    type: translate
+    sa: "मेघात् वृष्टिः जायते।"
+    joined: "मेघाद्वृष्टिर्जायते।"
+    en: ["Rain is born from the cloud.", "Rain is born from a cloud.", "Rain comes from the cloud.", "Rain comes from a cloud."]
+    hi: ["बादल से वर्षा जन्म लेती है।", "बादल से वर्षा पैदा होती है।", "बादल से वर्षा होती है।", "बादल से बारिश जन्म लेती है।", "बादल से बारिश पैदा होती है।", "बादल से बारिश होती है।", "मेघ से वर्षा जन्म लेती है।", "मेघ से वर्षा पैदा होती है।", "मेघ से वर्षा होती है।", "मेघ से बारिश जन्म लेती है।", "मेघ से बारिश पैदा होती है।", "मेघ से बारिश होती है।"]
+    word_order: free
+    words:
+      - {w: मेघात्, stem: meGa, g: m, case: 5, num: 1, hint: {en: "from the cloud", hi: "बादल से"}}
+      - {w: वृष्टिः, stem: vfzwi, g: f, case: 1, num: 1, hint: {en: "rain", hi: "वर्षा, बारिश"}}
+      - {w: जायते, dhatu: "04.0044", lakara: lat, person: 3, num: 1, hint: {en: "is born", hi: "जन्म लेता है, पैदा होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-021
+    type: translate
+    sa: "नौकायां त्रयः जनाः सन्ति।"
+    joined: "नौकायां त्रयो जनाः सन्ति।"
+    en: ["There are three people in the boat.", "There are 3 people in the boat.", "Three people are in the boat.", "3 people are in the boat."]
+    hi: ["नाव में तीन लोग हैं।", "नाव में तीन आदमी हैं।", "नाव में तीन जन हैं।", "नाव में 3 लोग हैं।", "नाव में 3 आदमी हैं।", "नाव में 3 जन हैं।"]
+    word_order: free
+    words:
+      - {w: नौकायाम्, stem: nOkA, g: f, case: 7, num: 1, hint: {en: "in the boat", hi: "नाव में"}}
+      - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+      - {w: जनाः, stem: jana, g: m, case: 1, num: 3, hint: {en: "people", hi: "लोग"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u63-022
+    type: translate
+    sa: "जलजं श्वेतम् अस्ति।"
+    joined: "जलजं श्वेतमस्ति।"
+    en: ["The lotus is white."]
+    hi: ["कमल सफ़ेद है।", "कमल सफेद है।", "कमल श्वेत है।"]
+    word_order: free
+    words:
+      - {w: जलजम्, stem: jalaja, g: n, case: 1, num: 1, hint: {en: "lotus (“water-born”)", hi: "कमल (“जल में जन्मा”)"}}
+      - {w: श्वेतम्, stem: Sveta, g: n, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Are the trees running?", hi: "क्या पेड़ दौड़ रहे हैं?"}
+  lines:
+    - who: lata
+      sa: "रवे, पश्य! वृक्षाः चलन्ति!"
+      joined: "रवे, पश्य! वृक्षाश्चलन्ति!"
+      en: "Ravi, look! The trees are moving!"
+      hi: "रवि, देखो! पेड़ चल रहे हैं!"
+      words:
+        - {w: रवे, stem: ravi, g: m, case: 8, num: 1, hint: {en: "Ravi! (a name)", hi: "हे रवि! (नाम)"}}
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+        - {w: चलन्ति, dhatu: "01.0966", lakara: lat, person: 3, num: 3, hint: {en: "they move", hi: "वे चलते हैं"}}
+    - who: ravi
+      sa: "न, लते। वृक्षाः स्थिराः। अस्माकं नौका चलति।"
+      joined: "न, लते। वृक्षाः स्थिराः। अस्माकं नौका चलति।"
+      en: "No, Lata. The trees are still. Our boat is moving."
+      hi: "नहीं, लता। पेड़ स्थिर हैं। हमारी नाव चल रही है।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: लते, stem: latA, g: f, case: 8, num: 1, hint: {en: "Latā! (a name)", hi: "हे लता! (नाम)"}}
+        - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+        - {w: स्थिराः, stem: sTira, g: m, case: 1, num: 3, hint: {en: "still (more than one)", hi: "स्थिर (अनेक)"}}
+        - {w: अस्माकम्, stem: asmad, g: m, case: 6, num: 3, hint: {en: "our", hi: "हमारा"}}
+        - {w: नौका, stem: nOkA, g: f, case: 1, num: 1, hint: {en: "boat", hi: "नाव"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+    - who: lata
+      sa: "सत्यम्! नौकायां वयं चलामः, किन्तु वृक्षाः चलन्ति इव।"
+      joined: "सत्यम्! नौकायां वयं चलामः, किन्तु वृक्षाश्चलन्तीव।"
+      en: "True! In the boat it is we who move, yet the trees seem to."
+      hi: "सच! नाव में हम चलते हैं, पर लगता है पेड़ चल रहे हैं।"
+      words:
+        - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+        - {w: नौकायाम्, stem: nOkA, g: f, case: 7, num: 1, hint: {en: "in the boat", hi: "नाव में"}}
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: चलामः, dhatu: "01.0966", lakara: lat, person: 1, num: 3, hint: {en: "walk, move (we)", hi: "चलते हैं, चलती हैं (हम)"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: वृक्षाः, stem: vfkza, g: m, case: 1, num: 3, hint: {en: "trees (three or more)", hi: "पेड़ (बहुवचन)"}}
+        - {w: चलन्ति, dhatu: "01.0966", lakara: lat, person: 3, num: 3, hint: {en: "they move", hi: "वे चलते हैं"}}
+        - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+    - who: ravi
+      sa: "पुरा आर्यभटः अत्र अवसत्। सः रात्रौ नक्षत्राणि दृष्टवान्।"
+      joined: "पुरार्यभटोऽत्रावसत्। स रात्रौ नक्षत्राणि दृष्टवान्।"
+      en: "Long ago Āryabhaṭa lived here. He watched the stars at night."
+      hi: "बहुत पहले आर्यभट यहाँ रहते थे। वे रात को तारे देखते थे।"
+      words:
+        - {w: पुरा, ind: true, hint: {en: "long ago", hi: "बहुत पहले"}}
+        - {w: आर्यभटः, stem: AryaBawa, g: m, case: 1, num: 1, hint: {en: "Āryabhaṭa, an astronomer", hi: "आर्यभट, एक खगोलज्ञ"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: अवसत्, dhatu: "01.1160", lakara: lan, person: 3, num: 1, hint: {en: "lived", hi: "रहता था"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+        - {w: नक्षत्राणि, stem: nakzatra, g: n, case: 2, num: 3, hint: {en: "stars (object)", hi: "तारे (कर्म)"}}
+        - {w: दृष्टवान्, dhatu: "01.1143", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has seen (he)", hi: "देखा"}}
+    - who: lata
+      sa: "सः किम् उक्तवान्?"
+      joined: "स किमुक्तवान्?"
+      en: "What did he say?"
+      hi: "उन्होंने क्या कहा?"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: उक्तवान्, dhatu: "02.0058", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has said, told (he)", hi: "कहा"}}
+    - who: ravi
+      sa: "नक्षत्राणि स्थिराणि, भूमिः भ्रमति इति! यद्वत् नौका, तद्वत् भूमिः।"
+      joined: "नक्षत्राणि स्थिराणि, भूमिर्भ्रमतीति! यद्वन्नौका, तद्वद्भूमिः।"
+      en: "“The stars are still; it is the earth that turns!” The earth is just like the boat."
+      hi: "“तारे स्थिर हैं, पृथ्वी घूमती है!” जैसी नाव, वैसी ही पृथ्वी।"
+      words:
+        - {w: नक्षत्राणि, stem: nakzatra, g: n, case: 1, num: 3, hint: {en: "stars, constellations", hi: "नक्षत्र, तारे"}}
+        - {w: स्थिराणि, stem: sTira, g: n, case: 1, num: 3, hint: {en: "still (things)", hi: "स्थिर (वस्तुएँ)"}}
+        - {w: भूमिः, stem: BUmi, g: f, case: 1, num: 1, hint: {en: "the earth, ground", hi: "भूमि, पृथ्वी"}}
+        - {w: भ्रमति, dhatu: "01.0985", lakara: lat, person: 3, num: 1, hint: {en: "turns round, wanders", hi: "घूमता है"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: यद्वत्, ind: true, hint: {en: "just as", hi: "जैसे"}}
+        - {w: नौका, stem: nOkA, g: f, case: 1, num: 1, hint: {en: "boat", hi: "नाव"}}
+        - {w: तद्वत्, ind: true, hint: {en: "just so", hi: "वैसे ही"}}
+        - {w: भूमिः, stem: BUmi, g: f, case: 1, num: 1, hint: {en: "the earth, ground", hi: "भूमि, पृथ्वी"}}
+    - who: shuka
+      sa: "भूमिः भ्रमति? अतः अहं श्रान्तः!"
+      joined: "भूमिर्भ्रमति? अतोऽहं श्रान्तः!"
+      en: "The earth is turning? So that is why I am tired!"
+      hi: "पृथ्वी घूम रही है? इसीलिए मैं थका हूँ!"
+      words:
+        - {w: भूमिः, stem: BUmi, g: f, case: 1, num: 1, hint: {en: "the earth, ground", hi: "भूमि, पृथ्वी"}}
+        - {w: भ्रमति, dhatu: "01.0985", lakara: lat, person: 3, num: 1, hint: {en: "turns round, wanders", hi: "घूमता है"}}
+        - {w: अतः, ind: true, hint: {en: "so, therefore", hi: "इसलिए"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: श्रान्तः, stem: SrAnta, g: m, case: 1, num: 1, hint: {en: "tired", hi: "थका हुआ"}}
+    - who: lata
+      sa: "शुक, आर्यभटः चिन्तयति स्म, त्वं मोदकान् खादसि!"
+      joined: "शुक, आर्यभटश्चिन्तयति स्म, त्वं मोदकान् खादसि!"
+      en: "Shuka, Āryabhaṭa used to think. You eat modakas!"
+      hi: "शुक, आर्यभट सोचा करते थे, तुम तो मोदक खाते हो!"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (a name)", hi: "हे शुक! (नाम)"}}
+        - {w: आर्यभटः, stem: AryaBawa, g: m, case: 1, num: 1, hint: {en: "Āryabhaṭa, an astronomer", hi: "आर्यभट, एक खगोलज्ञ"}}
+        - {w: चिन्तयति, dhatu: "10.0002", lakara: lat, person: 3, num: 1, hint: {en: "thinks", hi: "सोचता है"}}
+        - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: मोदकान्, stem: modaka, g: m, case: 2, num: 3, hint: {en: "laddus (object)", hi: "लड्डू (बहुत, कर्म)"}}
+        - {w: खादसि, dhatu: "01.0051", lakara: lat, person: 2, num: 1, hint: {en: "(you) eat", hi: "खाते/खाती हो"}}
+  questions:
+    - q: {en: "Why did the trees seem to move?", hi: "पेड़ चलते हुए क्यों लगे?"}
+      options: [{en: "The wind was strong", hi: "हवा तेज़ थी"}, {en: "The boat was moving", hi: "नाव चल रही थी"}, {en: "It was dark", hi: "अँधेरा था"}]
+      answer: 1
+    - q: {en: "What did Āryabhaṭa say turns?", hi: "आर्यभट के अनुसार क्या घूमता है?"}
+      options: [{en: "The earth", hi: "पृथ्वी"}, {en: "The stars", hi: "तारे"}, {en: "The river", hi: "नदी"}]
+      answer: 0
+    - q: {en: "What does -ज mean in पङ्कजम्?", hi: "पङ्कजम् में -ज का अर्थ क्या है?"}
+      options: [{en: "Going in", hi: "में जाने वाला"}, {en: "Standing in", hi: "में रहने वाला"}, {en: "Born from", hi: "से जन्मा"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अनुलोमगतिः नौस्थः पश्यति अचलं विलोमगं यद्वत्। अचलानि भानि तद्वत् समपश्चिमगानि लङ्कायाम्॥"
+  joined: "अनुलोमगतिर्नौस्थः पश्यत्यचलं विलोमगं यद्वत्। अचलानि भानि तद्वत् समपश्चिमगानि लङ्कायाम्॥"
+  source:
+    en: "Āryabhaṭa, Āryabhaṭīya 4.9 (year 499)"
+    hi: "आर्यभट, आर्यभटीय 4.9 (सन् 499)"
+  en: "Just as a person in a boat going forward sees unmoving things going backward, so at Laṅkā (on the equator) the unmoving stars are seen going straight to the west."
+  hi: "जैसे आगे जाती नाव में बैठा व्यक्ति अचल वस्तुओं को पीछे जाते देखता है, वैसे ही लंका (भूमध्य रेखा) पर अचल तारे सीधे पश्चिम की ओर जाते दिखते हैं।"
+  words:
+    - {w: अनुलोमगतिः, stem: anulomagati, g: m, case: 1, num: 1, hint: {en: "going forward", hi: "आगे की ओर जाने वाला"}}
+    - {w: नौस्थः, stem: nOsTa, g: m, case: 1, num: 1, hint: {en: "one sitting in a boat", hi: "नाव में बैठा हुआ"}}
+    - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "sees", hi: "देखता है"}}
+    - {w: अचलम्, stem: acala, g: n, case: 2, num: 1, hint: {en: "what does not move (object)", hi: "अचल वस्तु को"}}
+    - {w: विलोमगम्, stem: vilomaga, g: n, case: 2, num: 1, hint: {en: "going backward", hi: "पीछे जाती हुई"}}
+    - {w: यद्वत्, ind: true, hint: {en: "just as", hi: "जैसे"}}
+    - {w: अचलानि, stem: acala, g: n, case: 1, num: 3, hint: {en: "unmoving", hi: "अचल (अनेक)"}}
+    - {w: भानि, stem: Ba, g: n, case: 1, num: 3, hint: {en: "stars", hi: "तारे"}}
+    - {w: तद्वत्, ind: true, hint: {en: "just so", hi: "वैसे ही"}}
+    - {w: समपश्चिमगानि, stem: samapaScimaga, g: n, case: 1, num: 3, hint: {en: "going straight west", hi: "सीधे पश्चिम जाने वाले"}}
+    - {w: लङ्कायाम्, stem: laNkA, g: f, case: 7, num: 1, hint: {en: "at Laṅkā", hi: "लंका में"}}
