@@ -1,0 +1,298 @@
+unit: kids-u29
+course: kids
+section: 1
+order: 29
+title: {en: "Come, sit, look!", hi: "आओ, बैठो, देखो!"}
+goal:
+  en: "Ask a friend to do something, and say thank you."
+  hi: "मित्र से कुछ करने को कहना, और धन्यवाद देना।"
+tip:
+  en: "These words are for a friend or a younger child: आगच्छ! 'Come!' To say 'don't', put मा in front: मा गच्छ! 'Don't go!' Say धन्यवादः for 'thank you'."
+  hi: "ये शब्द मित्र या छोटे बच्चे के लिए हैं: आगच्छ! 'आओ!' 'मत' कहने के लिए आगे मा लगाएँ: मा गच्छ! 'मत जाओ!' धन्यवाद देने के लिए कहें धन्यवादः।"
+items:
+  - id: kids-u29-001
+    type: picture_choice
+    picture: "👋"
+    sa: "आगच्छ"
+    en: ["come!", "come"]
+    hi: ["आओ", "आ", "आइए"]
+    words:
+      - {w: आगच्छ, pre: [AN], dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "come!, come", hi: "आओ, आ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-002
+    type: picture_choice
+    picture: "🪑"
+    sa: "उपविश"
+    en: ["sit!", "sit", "sit down"]
+    hi: ["बैठो", "बैठ", "बैठिए"]
+    words:
+      - {w: उपविश, pre: [upa], dhatu: "06.0160", lakara: lot, person: 2, num: 1, hint: {en: "sit!, sit", hi: "बैठो, बैठ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-003
+    type: picture_choice
+    picture: "🧍"
+    sa: "उत्तिष्ठ"
+    en: ["stand up!", "stand up", "get up"]
+    hi: ["उठो", "खड़े हो जाओ", "खड़े हो"]
+    words:
+      - {w: उत्तिष्ठ, pre: [ud], dhatu: "01.1077", lakara: lot, person: 2, num: 1, hint: {en: "stand up!, stand up", hi: "उठो, खड़े हो जाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-004
+    type: picture_choice
+    picture: "👀"
+    sa: "पश्य"
+    en: ["look!", "look", "see"]
+    hi: ["देखो", "देख", "देखिए"]
+    words:
+      - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look!, look", hi: "देखो, देख"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-005
+    type: picture_choice
+    picture: "👂"
+    sa: "शृणु"
+    en: ["listen!", "listen"]
+    hi: ["सुनो", "सुन", "सुनिए"]
+    words:
+      - {w: शृणु, dhatu: "01.1092", lakara: lot, person: 2, num: 1, hint: {en: "listen!, listen", hi: "सुनो, सुन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-006
+    type: picture_choice
+    picture: "🗣️"
+    sa: "वद"
+    en: ["speak!", "speak", "say"]
+    hi: ["बोलो", "बोल", "कहो"]
+    words:
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak!, speak", hi: "बोलो, बोल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-007
+    type: translate
+    sa: "अत्र आगच्छ!"
+    en: ["Come here!"]
+    hi: ["यहाँ आओ!", "यहाँ आ!", "यहाँ आइए!", "इधर आओ!", "इधर आ!", "इधर आइए!"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: आगच्छ, pre: [AN], dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "come!, come", hi: "आओ, आ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-008
+    type: translate
+    sa: "मा गच्छ!"
+    en: ["Don't go!", "Do not go!"]
+    hi: ["मत जाओ!", "मत जा!", "मत जाइए!"]
+    word_order: free
+    words:
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go!", hi: "जाओ!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-009
+    type: picture_choice
+    picture: "😋"
+    sa: "खाद"
+    en: ["eat!", "eat"]
+    hi: ["खाओ", "खा", "खाइए"]
+    words:
+      - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat!, eat", hi: "खाओ, खा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-010
+    type: picture_choice
+    picture: "🥤"
+    sa: "पिब"
+    en: ["drink!", "drink"]
+    hi: ["पियो", "पी", "पीजिए"]
+    words:
+      - {w: पिब, dhatu: "01.1074", lakara: lot, person: 2, num: 1, hint: {en: "drink!, drink", hi: "पियो, पी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-011
+    type: picture_choice
+    picture: "🤲"
+    sa: "देहि"
+    en: ["give!", "give"]
+    hi: ["दो", "दे", "दीजिए"]
+    words:
+      - {w: देहि, dhatu: "03.0010", lakara: lot, person: 2, num: 1, hint: {en: "give!, give", hi: "दो, दे"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-012
+    type: picture_choice
+    picture: "🙏"
+    sa: "धन्यवादः"
+    en: ["thank you", "thanks"]
+    hi: ["धन्यवाद", "शुक्रिया"]
+    words:
+      - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thank you, thanks", hi: "धन्यवाद, शुक्रिया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-013
+    type: translate
+    sa: "जलं पिब!"
+    en: ["Drink water!", "Drink the water!", "Drink some water!"]
+    hi: ["पानी पियो!", "पानी पी!", "पानी पीजिए!", "जल पियो!", "जल पी!", "जल पीजिए!"]
+    word_order: free
+    words:
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (what someone drinks)", hi: "पानी"}}
+      - {w: पिब, dhatu: "01.1074", lakara: lot, person: 2, num: 1, hint: {en: "drink!, drink", hi: "पियो, पी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-014
+    type: translate
+    sa: "फलं देहि!"
+    en: ["Give the fruit!", "Give a fruit!", "Give fruit!"]
+    hi: ["फल दो!", "फल दे!", "फल दीजिए!"]
+    word_order: free
+    words:
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (what someone eats)", hi: "फल"}}
+      - {w: देहि, dhatu: "03.0010", lakara: lot, person: 2, num: 1, hint: {en: "give!, give", hi: "दो, दे"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-015
+    type: translate
+    sa: "अत्र उपविश!"
+    en: ["Sit here!"]
+    hi: ["यहाँ बैठो!", "यहाँ बैठ!", "यहाँ बैठिए!", "इधर बैठो!", "इधर बैठ!", "इधर बैठिए!"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: उपविश, pre: [upa], dhatu: "06.0160", lakara: lot, person: 2, num: 1, hint: {en: "sit!, sit", hi: "बैठो, बैठ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u29-016
+    type: translate
+    sa: "शुक, वद!"
+    en: ["Parrot, speak!"]
+    hi: ["शुक, बोलो!", "शुक बोलो!", "तोते, बोलो!", "तोते बोलो!"]
+    word_order: free
+    words:
+      - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "parrot! (calling)", hi: "हे शुक!"}}
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak!, speak", hi: "बोलो, बोल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The parrot who says it all again", hi: "सब दोहराने वाला तोता"}
+  lines:
+    - picture: "👩 🦜"
+      sa: "माता वदति, शुक, आगच्छ! शुकः वदति, आगच्छ!"
+      en: "Mother says, parrot, come! The parrot says, come!"
+      hi: "माँ कहती है, शुक, आओ! तोता कहता है, आओ!"
+      words:
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "parrot! (calling)", hi: "हे शुक!"}}
+        - {w: आगच्छ, pre: [AN], dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "come!, come", hi: "आओ, आ"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: आगच्छ, pre: [AN], dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "come!, come", hi: "आओ, आ"}}
+    - picture: "👩 🪑"
+      sa: "माता वदति, अत्र उपविश! शुकः वदति, अत्र उपविश!"
+      en: "Mother says, sit here! The parrot says, sit here!"
+      hi: "माँ कहती है, यहाँ बैठो! तोता कहता है, यहाँ बैठो!"
+      words:
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: उपविश, pre: [upa], dhatu: "06.0160", lakara: lot, person: 2, num: 1, hint: {en: "sit!, sit", hi: "बैठो, बैठ"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: उपविश, pre: [upa], dhatu: "06.0160", lakara: lot, person: 2, num: 1, hint: {en: "sit!, sit", hi: "बैठो, बैठ"}}
+    - picture: "👩 😂"
+      sa: "माता हसति। शुकः अपि हसति।"
+      en: "Mother laughs. The parrot laughs too."
+      hi: "माँ हँसती है। तोता भी हँसता है।"
+      words:
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    - picture: "👩 🥭"
+      sa: "माता वदति, फलं खाद!"
+      en: "Mother says, eat the fruit!"
+      hi: "माँ कहती है, फल खाओ!"
+      words:
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (what someone eats)", hi: "फल"}}
+        - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat!, eat", hi: "खाओ, खा"}}
+    - picture: "🦜 🥭"
+      sa: "शुकः न वदति। सः फलं खादति!"
+      en: "The parrot does not speak. He eats the fruit!"
+      hi: "तोता कुछ नहीं बोलता। वह फल खाता है!"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that", hi: "वह (पुरुष)"}}
+        - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (what someone eats)", hi: "फल"}}
+        - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats, is eating", hi: "खाता है, खाती है"}}
+    - picture: "🦜 🙏"
+      sa: "शुकः वदति, धन्यवादः!"
+      en: "The parrot says, thank you!"
+      hi: "तोता कहता है, धन्यवाद!"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: धन्यवादः, stem: DanyavAda, g: m, case: 1, num: 1, hint: {en: "thank you, thanks", hi: "धन्यवाद, शुक्रिया"}}
+  questions:
+    - q: {en: "What does the parrot do again and again?", hi: "तोता बार-बार क्या करता है?"}
+      options: [{en: "He says what Mother says", hi: "जो माँ कहती है, वही कहता है", picture: "🗣️"}, {en: "He sleeps", hi: "वह सोता है", picture: "😴"}]
+      answer: 0
+    - q: {en: "What does the parrot say at the end?", hi: "अंत में तोता क्या कहता है?"}
+      options: [{en: "Good night!", hi: "शुभ रात्रि!", picture: "🌃"}, {en: "Thank you!", hi: "धन्यवाद!", picture: "🙏"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सत्यं वद। धर्मं चर।"
+  source:
+    en: "Taittirīya Upaniṣad 1.11.1: a teacher's advice to students leaving school"
+    hi: "तैत्तिरीय उपनिषद् 1.11.1: विदा होते छात्रों को गुरु की सीख"
+  en: "Speak the truth. Do what is right."
+  hi: "सत्य बोलो। धर्म का पालन करो।"
+  words:
+    - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "truth (object)", hi: "सत्य (कर्म)"}}
+    - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak!", hi: "बोलो"}}
+    - {w: धर्मम्, stem: Darma, g: m, case: 2, num: 1, hint: {en: "what is right, duty (object)", hi: "धर्म, कर्तव्य (कर्म)"}}
+    - {w: चर, dhatu: "01.0640", lakara: lot, person: 2, num: 1, hint: {en: "do, practise!", hi: "आचरण करो"}}

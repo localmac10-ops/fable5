@@ -153,7 +153,9 @@ Follows Section 1 on the path. Its checkpoint and Section 1's are both optional.
 
 ### Kids World: course `kids`, section 1
 
-Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app shows the same picture from one set on every device, so a new emoji must also be added with `app/scripts/build-art.mjs`), plus 3–5 short `translate` sentences (एषः/एषा …) per unit. 10–16 items per unit. Words in nominative singular unless the unit is about numbers.
+Units 1–12 are pictures and first words. Units 13–30 add short sentences, and each ends with a picture book of six pages. Each unit uses only words taught by then in Kids World.
+
+Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app shows the same picture from one set on every device, so a new emoji must also be added with `app/scripts/build-art.mjs`), plus 3–7 short `translate` sentences per unit. 10–19 items per unit. In units 1–12, words are in nominative singular unless the unit is about numbers.
 
 | Unit | File | Theme |
 |---|---|---|
@@ -169,12 +171,31 @@ Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app show
 | 10 | u10-in-the-kitchen | आलुकम्, पलाण्डुः, लवणम्, चमसः … |
 | 11 | u11-my-things | युतकम्, घटी, स्यूतः, उपनेत्रम् … with मम |
 | 12 | u12-going-places | कारयानम्, रेलयानम्, विमानम्, नौका … |
+| 13 | u13-run-jump-laugh | धावति, हसति, रोदिति, नृत्यति …; story: The rabbit and the tortoise |
+| 14 | u14-how-i-feel | प्रसन्नः / प्रसन्ना, दुःखितः, श्रान्तः …; story: Why is the baby crying? |
+| 15 | u15-wind-rain-rainbow | वायुः, विद्युत्, हिमम्; उष्णः, शीतः; story: The rainy day |
+| 16 | u16-in-the-forest | भल्लूकः, वृकः, लोमशा; "in": वने, जले; story: The clever rabbit |
+| 17 | u17-on-the-farm | अजः, मेषः, वृषभः; अपि "also"; story: The big carrot |
+| 18 | u18-in-the-garden | कमलम्, नीडः, बीजम्; कुत्र "where?"; story: The little seed |
+| 19 | u19-by-the-sea | तिमिः, कर्कटः, शङ्खः; अस्ति, न अस्ति; story: Where is the crab? |
+| 20 | u20-at-school | शिक्षिका, लेखनी, घण्टा; अहं पठामि, तव; story: Where is my pen? |
+| 21 | u21-who-is-it | वैद्यः, पाचकः, सैनिकः; कः एषः? का एषा?; story: Who is at the door? |
+| 22 | u22-big-and-small | विशालः, लघुः, शीघ्रः, मन्दः, गुरुः; story: The elephant and the mouse |
+| 23 | u23-yum | सूपः, पायसम्, काकः, घटः; अहं जलं पिबामि; story: The thirsty crow |
+| 24 | u24-festival-day | पटहः, वेणुः, माला; many: नृत्यन्ति, गायन्ति; story: The present |
+| 25 | u25-lets-play | पुत्तलिका, वृत्तम्, चक्रम्; क्रीडति / क्रीडामि / क्रीडन्ति; story: Hide and seek |
+| 26 | u26-in-my-house | दर्पणः, सम्मार्जनी, चषकः; सः, सा; story: The cat in the mirror |
+| 27 | u27-day-and-night | प्रभातम्, सन्ध्या, आकाशः; रात्रौ "at night"; story: Good night, everyone |
+| 28 | u28-king-and-queen | राज्ञी, दुर्गम्, मुकुटम्; ददाति; story: The king's crown |
+| 29 | u29-come-sit-look | आगच्छ, उपविश, पश्य; मा "don't"; धन्यवादः; story: The parrot who says it all again |
+| 30 | u30-where-shall-we-go | ग्रामः, नगरम्, आपणः; अहं ग्रामं गच्छामि; story: To the city and home again |
 
 ## Story and verse (once per unit)
 
 After its levels, a unit can have a conversation and one line from an old text. See `content/courses/adult/u01-greetings.yaml`.
 
-- `story`: a title, 8–12 `lines` and 2–4 `questions`. Each line has a `speaker` (one of the cast listed in `SPEAKERS` in `tools/content/validate.py`), the Sanskrit, translations and word analysis like any sentence. Use only words and forms taught up to this unit.
+- `story`: a title, 8–12 `lines` and 2–4 `questions`. Each line has a `who` (one of the cast listed in `SPEAKERS` in `tools/content/validate.py`), the Sanskrit, translations and word analysis like any sentence. Use only words and forms taught up to this unit.
+- A picture book (Kids World) has a `picture` on each line instead of a speaker: one to three emoji with spaces between them. The options of its questions may have a `picture` too.
 - `verse`: one short line from an out-of-copyright text, with translations, word analysis and its exact source.
 
 The validator checks both like normal items.

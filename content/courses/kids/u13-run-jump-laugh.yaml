@@ -1,0 +1,303 @@
+unit: kids-u13
+course: kids
+section: 1
+order: 13
+title: {en: "Run, dance, laugh", hi: "दौड़ो, नाचो, हँसो"}
+goal:
+  en: "Say what someone is doing."
+  hi: "कौन क्या कर रहा है, यह कहना।"
+tip:
+  en: "When one person or animal does something, the word ends in -ति: धावति 'runs', हसति 'laughs'. Say who first, then what: बालकः धावति। It is the same word for a boy and a girl."
+  hi: "जब कोई एक कुछ करता है, तो शब्द -ति पर ख़त्म होता है: धावति 'दौड़ता है', हसति 'हँसता है'। पहले कौन, फिर क्या: बालकः धावति। लड़के और लड़की, दोनों के लिए शब्द एक ही है।"
+items:
+  - id: kids-u13-001
+    type: picture_choice
+    picture: "🏃"
+    sa: "धावति"
+    en: ["runs", "is running"]
+    hi: ["दौड़ता है", "दौड़ती है", "दौड़ रहा है", "दौड़ रही है"]
+    words:
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs, is running", hi: "दौड़ता है, दौड़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-002
+    type: picture_choice
+    picture: "🚶"
+    sa: "चलति"
+    en: ["walks", "is walking", "moves"]
+    hi: ["चलता है", "चलती है", "चल रहा है", "चल रही है"]
+    words:
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-003
+    type: picture_choice
+    picture: "😴"
+    sa: "स्वपिति"
+    en: ["sleeps", "is sleeping"]
+    hi: ["सोता है", "सोती है", "सो रहा है", "सो रही है"]
+    words:
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-004
+    type: picture_choice
+    picture: "😂"
+    sa: "हसति"
+    en: ["laughs", "is laughing"]
+    hi: ["हँसता है", "हँसती है", "हँस रहा है", "हँस रही है"]
+    words:
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-005
+    type: translate
+    sa: "बालकः धावति।"
+    en: ["The boy runs.", "The boy is running.", "A boy runs.", "A boy is running."]
+    hi: ["लड़का दौड़ता है।", "लड़का दौड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs, is running", hi: "दौड़ता है, दौड़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-006
+    type: translate
+    sa: "बालिका हसति।"
+    en: ["The girl laughs.", "The girl is laughing.", "A girl laughs.", "A girl is laughing."]
+    hi: ["लड़की हँसती है।", "लड़की हँस रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-007
+    type: picture_choice
+    picture: "😭"
+    sa: "रोदिति"
+    en: ["cries", "is crying"]
+    hi: ["रोता है", "रोती है", "रो रहा है", "रो रही है"]
+    words:
+      - {w: रोदिति, dhatu: "02.0062", lakara: lat, person: 3, num: 1, hint: {en: "cries, is crying", hi: "रोता है, रोती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-008
+    type: picture_choice
+    picture: "💃"
+    sa: "नृत्यति"
+    en: ["dances", "is dancing"]
+    hi: ["नाचता है", "नाचती है", "नाच रहा है", "नाच रही है"]
+    words:
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances, is dancing", hi: "नाचता है, नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-009
+    type: picture_choice
+    picture: "🏊"
+    sa: "तरति"
+    en: ["swims", "is swimming"]
+    hi: ["तैरता है", "तैरती है", "तैर रहा है", "तैर रही है"]
+    words:
+      - {w: तरति, dhatu: "01.1124", lakara: lat, person: 3, num: 1, hint: {en: "swims, is swimming", hi: "तैरता है, तैरती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-010
+    type: picture_choice
+    picture: "🎤"
+    sa: "गायति"
+    en: ["sings", "is singing"]
+    hi: ["गाता है", "गाती है", "गा रहा है", "गा रही है"]
+    words:
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings, is singing", hi: "गाता है, गाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-011
+    type: translate
+    sa: "शिशुः रोदिति।"
+    en: ["The baby cries.", "The baby is crying."]
+    hi: ["बच्चा रोता है।", "बच्चा रो रहा है।", "शिशु रोता है।", "शिशु रो रहा है।"]
+    word_order: free
+    words:
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+      - {w: रोदिति, dhatu: "02.0062", lakara: lat, person: 3, num: 1, hint: {en: "cries, is crying", hi: "रोता है, रोती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-012
+    type: translate
+    sa: "मयूरः नृत्यति।"
+    en: ["The peacock dances.", "The peacock is dancing.", "A peacock dances.", "A peacock is dancing."]
+    hi: ["मोर नाचता है।", "मोर नाच रहा है।"]
+    word_order: free
+    words:
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances, is dancing", hi: "नाचता है, नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-013
+    type: picture_choice
+    picture: "✍️"
+    sa: "लिखति"
+    en: ["writes", "is writing"]
+    hi: ["लिखता है", "लिखती है", "लिख रहा है", "लिख रही है"]
+    words:
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes, is writing", hi: "लिखता है, लिखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-014
+    type: picture_choice
+    picture: "📚"
+    sa: "पठति"
+    en: ["reads", "is reading"]
+    hi: ["पढ़ता है", "पढ़ती है", "पढ़ रहा है", "पढ़ रही है"]
+    words:
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads, is reading", hi: "पढ़ता है, पढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-015
+    type: picture_choice
+    picture: "🧗"
+    sa: "आरोहति"
+    en: ["climbs", "is climbing"]
+    hi: ["चढ़ता है", "चढ़ती है", "चढ़ रहा है", "चढ़ रही है"]
+    words:
+      - {w: आरोहति, pre: [AN], dhatu: "01.0995", lakara: lat, person: 3, num: 1, hint: {en: "climbs, is climbing", hi: "चढ़ता है, चढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-016
+    type: picture_choice
+    picture: "🗣️"
+    sa: "वदति"
+    en: ["speaks", "says", "is speaking"]
+    hi: ["बोलता है", "बोलती है", "बोल रहा है", "बोल रही है"]
+    words:
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-017
+    type: picture_choice
+    picture: "🏆"
+    sa: "जयति"
+    en: ["wins", "is winning"]
+    hi: ["जीतता है", "जीतती है", "जीत रहा है", "जीत रही है"]
+    words:
+      - {w: जयति, dhatu: "01.0642", lakara: lat, person: 3, num: 1, hint: {en: "wins, is winning", hi: "जीतता है, जीतती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-018
+    type: translate
+    sa: "मत्स्यः तरति।"
+    en: ["The fish swims.", "The fish is swimming.", "A fish swims.", "A fish is swimming."]
+    hi: ["मछली तैरती है।", "मछली तैर रही है।"]
+    word_order: free
+    words:
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: तरति, dhatu: "01.1124", lakara: lat, person: 3, num: 1, hint: {en: "swims, is swimming", hi: "तैरता है, तैरती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u13-019
+    type: translate
+    sa: "भगिनी गायति।"
+    en: ["The sister sings.", "The sister is singing.", "Sister sings.", "Sister is singing."]
+    hi: ["बहन गाती है।", "बहन गा रही है।"]
+    word_order: free
+    words:
+      - {w: भगिनी, stem: BaginI, g: f, case: 1, num: 1, hint: {en: "sister", hi: "बहन"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings, is singing", hi: "गाता है, गाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The rabbit and the tortoise", hi: "ख़रगोश और कछुआ"}
+  lines:
+    - picture: "🐇 🐢"
+      sa: "एषः शशकः। एषः कूर्मः।"
+      en: "This is a rabbit. This is a tortoise."
+      hi: "यह ख़रगोश है। यह कछुआ है।"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: कूर्मः, stem: kUrma, g: m, case: 1, num: 1, hint: {en: "tortoise", hi: "कछुआ"}}
+    - picture: "🐇 🏃"
+      sa: "शशकः धावति!"
+      en: "The rabbit runs!"
+      hi: "ख़रगोश दौड़ता है!"
+      words:
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: धावति, dhatu: "01.0685", lakara: lat, person: 3, num: 1, hint: {en: "runs, is running", hi: "दौड़ता है, दौड़ती है"}}
+    - picture: "🐢"
+      sa: "कूर्मः चलति।"
+      en: "The tortoise walks."
+      hi: "कछुआ चलता है।"
+      words:
+        - {w: कूर्मः, stem: kUrma, g: m, case: 1, num: 1, hint: {en: "tortoise", hi: "कछुआ"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+    - picture: "🐇 😴"
+      sa: "शशकः स्वपिति।"
+      en: "The rabbit sleeps."
+      hi: "ख़रगोश सोता है।"
+      words:
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+    - picture: "🐢 🐢 🐢"
+      sa: "कूर्मः चलति, चलति, चलति।"
+      en: "The tortoise walks, and walks, and walks."
+      hi: "कछुआ चलता है, चलता है, चलता है।"
+      words:
+        - {w: कूर्मः, stem: kUrma, g: m, case: 1, num: 1, hint: {en: "tortoise", hi: "कछुआ"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+    - picture: "🐢 🏆"
+      sa: "कूर्मः जयति!"
+      en: "The tortoise wins!"
+      hi: "कछुआ जीतता है!"
+      words:
+        - {w: कूर्मः, stem: kUrma, g: m, case: 1, num: 1, hint: {en: "tortoise", hi: "कछुआ"}}
+        - {w: जयति, dhatu: "01.0642", lakara: lat, person: 3, num: 1, hint: {en: "wins, is winning", hi: "जीतता है, जीतती है"}}
+  questions:
+    - q: {en: "Who sleeps?", hi: "कौन सोता है?"}
+      options: [{en: "The rabbit", hi: "ख़रगोश", picture: "🐇"}, {en: "The tortoise", hi: "कछुआ", picture: "🐢"}]
+      answer: 0
+    - q: {en: "Who wins?", hi: "कौन जीतता है?"}
+      options: [{en: "The rabbit", hi: "ख़रगोश", picture: "🐇"}, {en: "The tortoise", hi: "कछुआ", picture: "🐢"}]
+      answer: 1

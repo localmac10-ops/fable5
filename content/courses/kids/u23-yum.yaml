@@ -1,0 +1,309 @@
+unit: kids-u23
+course: kids
+section: 1
+order: 23
+title: {en: "I eat, I drink", hi: "मैं खाता हूँ, मैं पीता हूँ"}
+goal:
+  en: "Say what you eat and drink."
+  hi: "आप क्या खाते और पीते हैं, यह कहना।"
+tip:
+  en: "What you eat or drink ends in -म्: अहं सूपं पिबामि 'I drink soup'. A word like जलम् ends in -म् already, so it stays the same: अहं जलं पिबामि."
+  hi: "जो खाते या पीते हैं, उसका अंत -म् होता है: अहं सूपं पिबामि 'मैं सूप पीता हूँ'। जलम् जैसे शब्द में -म् पहले से है, इसलिए वह नहीं बदलता: अहं जलं पिबामि।"
+items:
+  - id: kids-u23-001
+    type: picture_choice
+    picture: "😋"
+    sa: "खादति"
+    en: ["eats", "is eating"]
+    hi: ["खाता है", "खाती है", "खा रहा है", "खा रही है"]
+    words:
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats, is eating", hi: "खाता है, खाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-002
+    type: picture_choice
+    picture: "🥤"
+    sa: "पिबति"
+    en: ["drinks", "is drinking"]
+    hi: ["पीता है", "पीती है", "पी रहा है", "पी रही है"]
+    words:
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks, is drinking", hi: "पीता है, पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-003
+    type: picture_choice
+    picture: "🍬"
+    sa: "मिष्टान्नम्"
+    en: ["sweet", "sweets"]
+    hi: ["मिठाई", "मिष्ठान्न"]
+    words:
+      - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 1, num: 1, hint: {en: "sweet, sweets", hi: "मिठाई, मिष्ठान्न"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-004
+    type: picture_choice
+    picture: "🥣"
+    sa: "पायसम्"
+    en: ["rice pudding", "kheer"]
+    hi: ["खीर"]
+    words:
+      - {w: पायसम्, stem: pAyasa, g: n, case: 1, num: 1, hint: {en: "rice pudding, kheer", hi: "खीर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-005
+    type: picture_choice
+    picture: "🍵"
+    sa: "चायम्"
+    en: ["tea"]
+    hi: ["चाय"]
+    words:
+      - {w: चायम्, stem: cAya, g: n, case: 1, num: 1, hint: {en: "tea", hi: "चाय"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-006
+    type: picture_choice
+    picture: "🧈"
+    sa: "नवनीतम्"
+    en: ["butter"]
+    hi: ["मक्खन", "माखन"]
+    words:
+      - {w: नवनीतम्, stem: navanIta, g: n, case: 1, num: 1, hint: {en: "butter", hi: "मक्खन, माखन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-007
+    type: translate
+    sa: "अहं जलं पिबामि।"
+    en: ["I drink water.", "I am drinking water."]
+    hi: ["मैं पानी पीता हूँ।", "मैं पानी पीती हूँ।", "मैं पानी पी रहा हूँ।", "मैं पानी पी रही हूँ।", "मैं जल पीता हूँ।", "मैं जल पीती हूँ।", "मैं जल पी रहा हूँ।", "मैं जल पी रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (what someone drinks)", hi: "पानी"}}
+      - {w: पिबामि, dhatu: "01.1074", lakara: lat, person: 1, num: 1, hint: {en: "(I) drink", hi: "पीता हूँ, पीती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-008
+    type: translate
+    sa: "अहं फलं खादामि।"
+    en: ["I eat fruit.", "I eat a fruit.", "I am eating a fruit.", "I am eating fruit."]
+    hi: ["मैं फल खाता हूँ।", "मैं फल खाती हूँ।", "मैं फल खा रहा हूँ।", "मैं फल खा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: फलम्, stem: Pala, g: n, case: 2, num: 1, hint: {en: "fruit (what someone eats)", hi: "फल"}}
+      - {w: खादामि, dhatu: "01.0051", lakara: lat, person: 1, num: 1, hint: {en: "(I) eat", hi: "खाता हूँ, खाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-009
+    type: picture_choice
+    picture: "🍲"
+    sa: "सूपः"
+    en: ["soup", "dal"]
+    hi: ["सूप", "दाल"]
+    words:
+      - {w: सूपः, stem: sUpa, g: m, case: 1, num: 1, hint: {en: "soup, dal", hi: "सूप, दाल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-010
+    type: picture_choice
+    picture: "🧃"
+    sa: "फलरसः"
+    en: ["juice", "fruit juice"]
+    hi: ["फल का रस", "रस", "जूस"]
+    words:
+      - {w: फलरसः, stem: Palarasa, g: m, case: 1, num: 1, hint: {en: "juice, fruit juice", hi: "फल का रस, रस"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-011
+    type: picture_choice
+    picture: "🌶️"
+    sa: "मरीचम्"
+    en: ["pepper", "chilli"]
+    hi: ["मिर्च"]
+    words:
+      - {w: मरीचम्, stem: marIca, g: n, case: 1, num: 1, hint: {en: "pepper, chilli", hi: "मिर्च"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-012
+    type: picture_choice
+    picture: "🐦‍⬛"
+    sa: "काकः"
+    en: ["crow"]
+    hi: ["कौआ"]
+    words:
+      - {w: काकः, stem: kAka, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-013
+    type: picture_choice
+    picture: "🏺"
+    sa: "घटः"
+    en: ["pot", "jar"]
+    hi: ["घड़ा", "मटका"]
+    words:
+      - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot, jar", hi: "घड़ा, मटका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-014
+    type: translate
+    sa: "पिता सूपं पिबति।"
+    en: ["Father drinks soup.", "Father is drinking soup.", "The father drinks soup.", "The father is drinking soup."]
+    hi: ["पिता सूप पीता है।", "पिता सूप पीते हैं।", "पिता सूप पी रहे हैं।", "पिता सूप पी रहा है।", "पिताजी सूप पीता है।", "पिताजी सूप पीते हैं।", "पिताजी सूप पी रहे हैं।", "पिताजी सूप पी रहा है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: सूपम्, stem: sUpa, g: m, case: 2, num: 1, hint: {en: "soup (what someone drinks)", hi: "सूप, दाल"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks, is drinking", hi: "पीता है, पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-015
+    type: translate
+    sa: "बालिका पायसं खादति।"
+    en: ["The girl eats rice pudding.", "The girl eats kheer.", "The girl is eating rice pudding.", "The girl is eating kheer."]
+    hi: ["लड़की खीर खाती है।", "लड़की खीर खा रही है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: पायसम्, stem: pAyasa, g: n, case: 2, num: 1, hint: {en: "rice pudding (what someone eats)", hi: "खीर"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats, is eating", hi: "खाता है, खाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-016
+    type: translate
+    sa: "काकः तृषितः।"
+    en: ["The crow is thirsty."]
+    hi: ["कौआ प्यासा है।"]
+    word_order: free
+    words:
+      - {w: काकः, stem: kAka, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+      - {w: तृषितः, stem: tfzita, g: m, case: 1, num: 1, hint: {en: "thirsty", hi: "प्यासा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u23-017
+    type: translate
+    sa: "घटे जलम् अस्ति।"
+    en: ["There is water in the pot.", "There is water in the jar.", "The water is in the pot.", "The water is in the jar."]
+    hi: ["घड़े में पानी है।", "घड़े में जल है।", "मटके में पानी है।", "मटके में जल है।"]
+    word_order: free
+    words:
+      - {w: घटे, stem: Gawa, g: m, case: 7, num: 1, hint: {en: "in the pot", hi: "घड़े में"}}
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The thirsty crow", hi: "प्यासा कौआ"}
+  lines:
+    - picture: "🐦‍⬛ ☀️"
+      sa: "सूर्यः उष्णः। काकः तृषितः।"
+      en: "The sun is hot. The crow is thirsty."
+      hi: "सूरज गरम है। कौआ प्यासा है।"
+      words:
+        - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+        - {w: उष्णः, stem: uzRa, g: m, case: 1, num: 1, hint: {en: "hot, warm", hi: "गरम"}}
+        - {w: काकः, stem: kAka, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+        - {w: तृषितः, stem: tfzita, g: m, case: 1, num: 1, hint: {en: "thirsty", hi: "प्यासा"}}
+    - picture: "🏺"
+      sa: "तत्र घटः अस्ति। घटे जलम् अस्ति।"
+      en: "There is a pot there. There is water in the pot."
+      hi: "वहाँ घड़ा है। घड़े में पानी है।"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: घटः, stem: Gawa, g: m, case: 1, num: 1, hint: {en: "pot, jar", hi: "घड़ा, मटका"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: घटे, stem: Gawa, g: m, case: 7, num: 1, hint: {en: "in the pot", hi: "घड़े में"}}
+        - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🐦‍⬛ 😢"
+      sa: "जलं तत्र, काकः अत्र! काकः दुःखितः।"
+      en: "The water is there, the crow is here! The crow is sad."
+      hi: "पानी वहाँ, कौआ यहाँ! कौआ दुखी है।"
+      words:
+        - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: काकः, stem: kAka, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: काकः, stem: kAka, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+        - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad, unhappy", hi: "दुखी, उदास"}}
+    - picture: "🪨 🏺"
+      sa: "पाषाणः घटे पतति, पतति, पतति।"
+      en: "A stone falls into the pot, and another, and another."
+      hi: "घड़े में पत्थर गिरता है, गिरता है, गिरता है।"
+      words:
+        - {w: पाषाणः, stem: pAzARa, g: m, case: 1, num: 1, hint: {en: "stone, rock", hi: "पत्थर"}}
+        - {w: घटे, stem: Gawa, g: m, case: 7, num: 1, hint: {en: "in the pot", hi: "घड़े में"}}
+        - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls, is falling", hi: "गिरता है, गिरती है"}}
+        - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls, is falling", hi: "गिरता है, गिरती है"}}
+        - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls, is falling", hi: "गिरता है, गिरती है"}}
+    - picture: "🏺 💧"
+      sa: "जलम् आगच्छति!"
+      en: "The water comes up!"
+      hi: "पानी ऊपर आता है!"
+      words:
+        - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+    - picture: "🐦‍⬛ 😀"
+      sa: "काकः जलं पिबति। काकः प्रसन्नः।"
+      en: "The crow drinks the water. The crow is happy."
+      hi: "कौआ पानी पीता है। कौआ ख़ुश है।"
+      words:
+        - {w: काकः, stem: kAka, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+        - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (what someone drinks)", hi: "पानी"}}
+        - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks, is drinking", hi: "पीता है, पीती है"}}
+        - {w: काकः, stem: kAka, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+  questions:
+    - q: {en: "What does the crow drop into the pot?", hi: "कौआ घड़े में क्या डालता है?"}
+      options: [{en: "Stones", hi: "पत्थर", picture: "🪨"}, {en: "Flowers", hi: "फूल", picture: "🌺"}, {en: "Feathers", hi: "पंख", picture: "🪶"}]
+      answer: 0
+    - q: {en: "What does the crow drink?", hi: "कौआ क्या पीता है?"}
+      options: [{en: "Milk", hi: "दूध", picture: "🥛"}, {en: "Water", hi: "पानी", picture: "💧"}, {en: "Tea", hi: "चाय", picture: "🍵"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अन्नं न निन्द्यात्।"
+  source:
+    en: "Taittirīya Upaniṣad 3.7"
+    hi: "तैत्तिरीय उपनिषद् 3.7"
+  en: "One should not speak ill of food."
+  hi: "अन्न की निंदा नहीं करनी चाहिए।"
+  words:
+    - {w: अन्नम्, stem: anna, g: n, case: 2, num: 1, hint: {en: "food (object)", hi: "अन्न (कर्म)"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: निन्द्यात्, exception: nindyat, hint: {en: "(one) should speak ill of", hi: "निंदा करे"}}

@@ -6,7 +6,7 @@
 
 | Area | State |
 |---|---|
-| Content | **92 units, 2,479 items, about 1,000 different words**: Akṣara script path 10 units (165 items); Sanskrit for Everyone 70 units in seven sections (2,138 items); Kids World 12 units (176 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
+| Content | **110 units, 2,764 items, about 1,050 different words**: Akṣara script path 10 units (165 items); Sanskrit for Everyone 70 units in seven sections (2,138 items); Kids World 30 units (461 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
 | Base lexicon | 50,000 lemmas from the Digital Corpus of Sanskrit plus the Cologne dictionaries; small reviewed supplements for modern words |
 | App | Onboarding, Learn path (levels, test-out, unit challenge, checkpoint), lesson player (13 exercise kinds), FSRS review, Words list, quests and badges, profile stats, settings, Kids World with stickers, parent gate and dashboard, multiple profiles, local persistence. English and Hindi UI. |
 | Quality | Unit tests for engines, answer checking and builders; content validator tests; browser end-to-end runs of every flow (see the PR) |
@@ -43,6 +43,14 @@
 - **Reading help in the learner's own script**, for people who can't read Devanagari yet.
 - **One honest note** at the start and in settings says that no Sanskrit teacher has reviewed the course yet.
 - **Content fixes:** ॠ and ऌ added; obscure practice words replaced; Hindi wording made consistent.
+
+## Added on 2026-12-24
+
+- **Kids World grows from 12 to 30 units** (285 new items, 158 new pictures). Children now learn doing words, feelings, weather, "in" and "where?", "I" and "you", big and small, asking and thanking, and going to places. The first 12 units are unchanged.
+- **Eighteen picture books**, one at the end of each new unit: six pages with pictures, one or two short sentences and two questions with pictures. Some retell old fables in our own simple words (the rabbit and the tortoise, the lion and the rabbit, the thirsty crow); the others are our own. They use only words taught by then in Kids World.
+- **Nine old lines** close some of these books. They are lines the main course already uses, with the same sources.
+- **Kids home:** one big button opens the next level or story, and locked units take one short row each.
+- **Not checked:** no Sanskrit teacher or child has tried these units yet.
 
 ## Added on 2026-12-23
 
@@ -122,4 +130,9 @@ These come from the AI review passes. All items stay `draft` until a human appro
    - usage: भूमिः भ्रमति for "the earth turns", अनौषधम् for "what is not a medicine", उदकैः in the plural, जीवयिष्यामि for "I will bring back to life", रङ्गमञ्चः (a modern word);
    - यतः taught both as "where" and as "because";
    - Suśruta's definition of health: is the translation of दोष, अग्नि, धातु and मल plain and correct?
-13. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो, जयते, निन्द्यात्, विद्वान्, पूज्यते, बलवान्, श्रद्धावान्, यतति, मित्रवत्, महान्, ते (dative and genitive), एनम्, मा … अगमः / अवधीः / भूः / भूत्, अगच्छन् ("not going"), बहुतरी, विद्वांसः, अस्थीनि (accusative). Each needs a reviewer to confirm its derivation.
+13. **Kids World, units 13–30:**
+   - words for modern or everyday things: पाटलम् for a rose, आरक्षकः for a police officer, दूरवाणी for a phone, चतुरस्रम् for a square, शिशुमारः for a dolphin;
+   - मन्दः for "slow" (कूर्मः मन्दः): would a child hear "dull" instead?
+   - विशालः and लघुः for "big" and "small", and शीतः / उष्णः for weather and fire;
+   - speech without इति (माता वदति, अत्र उपविश!): is that acceptable in a first picture book?
+14. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो, जयते, निन्द्यात्, विद्वान्, पूज्यते, बलवान्, श्रद्धावान्, यतति, मित्रवत्, महान्, ते (dative and genitive), एनम्, मा … अगमः / अवधीः / भूः / भूत्, अगच्छन् ("not going"), बहुतरी, विद्वांसः, अस्थीनि (accusative). Each needs a reviewer to confirm its derivation.

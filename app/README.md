@@ -50,7 +50,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
   - a 7-day XP chart and a days-learned calendar.
 - **Settings:** language, reading help (Roman or another Indian script), daily goal, report history, reset, licenses.
 - **Kids World** (ages 5–10):
-  - a playful path of 12 units;
+  - a playful path of 30 units, with a picture book at the end of units 13–30;
   - a sticker for every level and a sticker book;
   - days learned instead of a streak number;
   - a break suggestion after 15 minutes;

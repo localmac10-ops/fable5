@@ -136,7 +136,8 @@ class ValidatorTest(unittest.TestCase):
     def test_story_and_verse(self):
         rama = {"w": "रामः", "stem": "rAma", "g": "m", "case": 1, "num": 1, "hint": {"en": "x", "hi": "x"}}
         text = {"en": "x", "hi": "x"}
-        good = {"story": {"title": text, "lines": [{"who": "ravi", "sa": "रामः।", "words": [rama], **text}],
+        good = {"story": {"title": text, "lines": [{"who": "ravi", "sa": "रामः।", "words": [rama], **text},
+                                                    {"picture": "🐘 🐁", "sa": "रामः।", "words": [rama], **text}],
                           "questions": [{"q": text, "options": [text, {"en": "y", "hi": "y"}], "answer": 1}]}}
         self.v.check_story("t", good)
         self.assertEqual(self.v.errors, [])
@@ -145,7 +146,7 @@ class ValidatorTest(unittest.TestCase):
                "verse": {"sa": "रामः।", "words": [rama], **text}}
         self.v.check_story("t", bad)
         found = "\n".join(self.v.errors)
-        for expected in ("who must be", "should be 'रामः'", "options are the same", "answer must be", "source.en missing"):
+        for expected in ("needs a picture, or who", "should be 'रामः'", "options are the same", "answer must be", "source.en missing"):
             self.assertIn(expected, found)
 
     def test_unit_and_answer_shapes(self):

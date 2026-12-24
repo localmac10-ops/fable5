@@ -1,0 +1,283 @@
+unit: kids-u21
+course: kids
+section: 1
+order: 21
+title: {en: "Who is it?", hi: "कौन है?"}
+goal:
+  en: "Name people by their work, and ask who someone is."
+  hi: "लोगों को उनके काम से पहचानना, और कौन है, यह पूछना।"
+tip:
+  en: "Ask कः एषः? about a man or boy and का एषा? about a woman or girl: 'Who is this?' Answer with एषः or एषा: एषः वैद्यः।"
+  hi: "पुरुष या लड़के के लिए पूछें कः एषः? और स्त्री या लड़की के लिए का एषा? 'यह कौन है?' उत्तर एषः या एषा से दें: एषः वैद्यः।"
+items:
+  - id: kids-u21-001
+    type: picture_choice
+    picture: "👨‍⚕️"
+    sa: "वैद्यः"
+    en: ["doctor"]
+    hi: ["वैद्य", "डॉक्टर", "चिकित्सक"]
+    words:
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-002
+    type: picture_choice
+    picture: "👨‍🍳"
+    sa: "पाचकः"
+    en: ["cook", "chef"]
+    hi: ["रसोइया"]
+    words:
+      - {w: पाचकः, stem: pAcaka, g: m, case: 1, num: 1, hint: {en: "cook, chef", hi: "रसोइया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-003
+    type: picture_choice
+    picture: "👮"
+    sa: "आरक्षकः"
+    en: ["police officer", "policeman", "watchman"]
+    hi: ["पुलिसवाला", "सिपाही", "पहरेदार"]
+    words:
+      - {w: आरक्षकः, stem: Arakzaka, g: m, case: 1, num: 1, hint: {en: "police officer, policeman", hi: "पुलिसवाला, सिपाही"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-004
+    type: picture_choice
+    picture: "👨‍🎨"
+    sa: "चित्रकारः"
+    en: ["painter", "artist"]
+    hi: ["चित्रकार"]
+    words:
+      - {w: चित्रकारः, stem: citrakAra, g: m, case: 1, num: 1, hint: {en: "painter, artist", hi: "चित्रकार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-005
+    type: picture_choice
+    picture: "👷"
+    sa: "कर्मकरः"
+    en: ["worker"]
+    hi: ["मज़दूर", "मजदूर", "कामगार"]
+    words:
+      - {w: कर्मकरः, stem: karmakara, g: m, case: 1, num: 1, hint: {en: "worker", hi: "मज़दूर, मजदूर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-006
+    type: translate
+    sa: "कः एषः?"
+    en: ["Who is this?", "Who is he?"]
+    hi: ["यह कौन है?"]
+    word_order: free
+    words:
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (a man or boy)", hi: "कौन? (पुरुष)"}}
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-007
+    type: translate
+    sa: "एषः वैद्यः।"
+    en: ["This is a doctor.", "This is the doctor."]
+    hi: ["यह वैद्य है।", "यह डॉक्टर है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-008
+    type: translate
+    sa: "का एषा?"
+    en: ["Who is this?", "Who is she?"]
+    hi: ["यह कौन है?"]
+    word_order: free
+    words:
+      - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "who? (a woman or girl)", hi: "कौन? (स्त्री)"}}
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-009
+    type: picture_choice
+    picture: "👩‍🎤"
+    sa: "गायिका"
+    en: ["singer", "woman singer"]
+    hi: ["गायिका"]
+    words:
+      - {w: गायिका, stem: gAyikA, g: f, case: 1, num: 1, hint: {en: "singer, woman singer", hi: "गायिका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-010
+    type: picture_choice
+    picture: "🧵"
+    sa: "सौचिकः"
+    en: ["tailor"]
+    hi: ["दर्ज़ी", "दर्जी"]
+    words:
+      - {w: सौचिकः, stem: sOcika, g: m, case: 1, num: 1, hint: {en: "tailor", hi: "दर्ज़ी, दर्जी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-011
+    type: picture_choice
+    picture: "🪖"
+    sa: "सैनिकः"
+    en: ["soldier"]
+    hi: ["सैनिक", "सिपाही"]
+    words:
+      - {w: सैनिकः, stem: sEnika, g: m, case: 1, num: 1, hint: {en: "soldier", hi: "सैनिक, सिपाही"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-012
+    type: picture_choice
+    picture: "🍳"
+    sa: "पचति"
+    en: ["cooks", "is cooking"]
+    hi: ["पकाता है", "पकाती है", "पका रहा है", "पका रही है"]
+    words:
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks, is cooking", hi: "पकाता है, पकाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-013
+    type: translate
+    sa: "एषा गायिका।"
+    en: ["This is a singer.", "This is the singer."]
+    hi: ["यह गायिका है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: गायिका, stem: gAyikA, g: f, case: 1, num: 1, hint: {en: "singer, woman singer", hi: "गायिका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-014
+    type: translate
+    sa: "पाचकः पचति।"
+    en: ["The cook cooks.", "The cook is cooking."]
+    hi: ["रसोइया पकाता है।", "रसोइया पका रहा है।"]
+    word_order: free
+    words:
+      - {w: पाचकः, stem: pAcaka, g: m, case: 1, num: 1, hint: {en: "cook, chef", hi: "रसोइया"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks, is cooking", hi: "पकाता है, पकाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-015
+    type: translate
+    sa: "आरक्षकः तिष्ठति।"
+    en: ["The police officer stands.", "The police officer is standing.", "The policeman stands.", "The policeman is standing.", "The watchman stands.", "The watchman is standing."]
+    hi: ["पुलिसवाला खड़ा है।", "पुलिसवाला खड़ा रहता है।", "सिपाही खड़ा है।", "सिपाही खड़ा रहता है।", "पहरेदार खड़ा है।", "पहरेदार खड़ा रहता है।"]
+    word_order: free
+    words:
+      - {w: आरक्षकः, stem: Arakzaka, g: m, case: 1, num: 1, hint: {en: "police officer, policeman", hi: "पुलिसवाला, सिपाही"}}
+      - {w: तिष्ठति, dhatu: "01.1077", lakara: lat, person: 3, num: 1, hint: {en: "stands", hi: "खड़ा है, खड़ी है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u21-016
+    type: translate
+    sa: "द्वारे कुक्कुरः अस्ति।"
+    en: ["There is a dog at the door.", "A dog is at the door.", "The dog is at the door."]
+    hi: ["दरवाज़े पर कुत्ता है।", "दरवाजे पर कुत्ता है।", "द्वार पर कुत्ता है।"]
+    word_order: free
+    words:
+      - {w: द्वारे, stem: dvAra, g: n, case: 7, num: 1, hint: {en: "at the door", hi: "दरवाज़े पर"}}
+      - {w: कुक्कुरः, stem: kukkura, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Who is at the door?", hi: "दरवाज़े पर कौन है?"}
+  lines:
+    - picture: "🚪 ❓"
+      sa: "द्वारे कः अस्ति?"
+      en: "Who is at the door?"
+      hi: "दरवाज़े पर कौन है?"
+      words:
+        - {w: द्वारे, stem: dvAra, g: n, case: 7, num: 1, hint: {en: "at the door", hi: "दरवाज़े पर"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (a man or boy)", hi: "कौन? (पुरुष)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "👨‍⚕️ ❓"
+      sa: "वैद्यः? न!"
+      en: "A doctor? No!"
+      hi: "वैद्य? नहीं!"
+      words:
+        - {w: वैद्यः, stem: vEdya, g: m, case: 1, num: 1, hint: {en: "doctor", hi: "वैद्य, डॉक्टर"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - picture: "👨‍🍳 ❓"
+      sa: "पाचकः? न!"
+      en: "A cook? No!"
+      hi: "रसोइया? नहीं!"
+      words:
+        - {w: पाचकः, stem: pAcaka, g: m, case: 1, num: 1, hint: {en: "cook, chef", hi: "रसोइया"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - picture: "👮 ❓"
+      sa: "आरक्षकः? न, न!"
+      en: "A police officer? No, no!"
+      hi: "पुलिसवाला? नहीं, नहीं!"
+      words:
+        - {w: आरक्षकः, stem: Arakzaka, g: m, case: 1, num: 1, hint: {en: "police officer, policeman", hi: "पुलिसवाला, सिपाही"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - picture: "🚪 🐘"
+      sa: "एषः गजः! गजः द्वारे तिष्ठति।"
+      en: "It is an elephant! An elephant stands at the door."
+      hi: "यह हाथी है! हाथी दरवाज़े पर खड़ा है।"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: द्वारे, stem: dvAra, g: n, case: 7, num: 1, hint: {en: "at the door", hi: "दरवाज़े पर"}}
+        - {w: तिष्ठति, dhatu: "01.1077", lakara: lat, person: 3, num: 1, hint: {en: "stands", hi: "खड़ा है, खड़ी है"}}
+    - picture: "🐘 🙏"
+      sa: "गजः वदति, नमः!"
+      en: "The elephant says, namaste!"
+      hi: "हाथी कहता है, नमस्ते!"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: नमः, stem: namas, g: n, case: 1, num: 1, hint: {en: "hello, namaste", hi: "नमस्ते"}}
+  questions:
+    - q: {en: "Who is at the door?", hi: "दरवाज़े पर कौन है?"}
+      options: [{en: "A doctor", hi: "वैद्य", picture: "👨‍⚕️"}, {en: "An elephant", hi: "हाथी", picture: "🐘"}, {en: "A cook", hi: "रसोइया", picture: "👨‍🍳"}]
+      answer: 1
+    - q: {en: "What does the elephant say?", hi: "हाथी क्या कहता है?"}
+      options: [{en: "Namaste!", hi: "नमस्ते!", picture: "🙏"}, {en: "Good night!", hi: "शुभ रात्रि!", picture: "🌃"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "अतिथिदेवो भव।"
+  source:
+    en: "Taittirīya Upaniṣad 1.11.2: a teacher's advice to students leaving school"
+    hi: "तैत्तिरीय उपनिषद् 1.11.2: विदा होते छात्रों को गुरु की सीख"
+  en: "Treat a guest as a god."
+  hi: "अतिथि को देवता मानो।"
+  words:
+    - {w: अतिथिदेवो, exception: atithidevo, hint: {en: "one whose god is the guest", hi: "जिसके लिए अतिथि देवता है"}}
+    - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "बनो"}}

@@ -576,7 +576,8 @@ export function buildStory(unit: Unit, lang: Lang): Exercise[] {
     { ...base, kind: 'story', story },
     ...story.questions.map((q, i): Exercise => {
       const options = q.options.map((o) => o[lang]);
-      return { ...base, kind: 'question', question: q.q[lang], options: shuffle(options, `${unit.unit}:q${i}`), correct: options[q.answer] };
+      const pictures = Object.fromEntries(q.options.flatMap((o) => (o.picture ? [[o[lang], o.picture]] : [])));
+      return { ...base, kind: 'question', question: q.q[lang], options: shuffle(options, `${unit.unit}:q${i}`), correct: options[q.answer], pictures };
     }),
     verse ? { ...base, kind: 'verse', verse } : null,
   ]);

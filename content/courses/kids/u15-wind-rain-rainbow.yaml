@@ -1,0 +1,262 @@
+unit: kids-u15
+course: kids
+section: 1
+order: 15
+title: {en: "Wind, rain, rainbow", hi: "हवा, बारिश, इंद्रधनुष"}
+goal:
+  en: "Name the weather and say what is hot and what is cold."
+  hi: "मौसम के नाम, और क्या गरम है, क्या ठंडा, यह कहना।"
+tip:
+  en: "उष्ण is 'hot' and शीत is 'cold'. The end copies the word you talk about: अग्निः उष्णः 'fire is hot', हिमं शीतम् 'snow is cold'."
+  hi: "उष्ण यानी 'गरम', शीत यानी 'ठंडा'। इनका अंत उस शब्द जैसा होता है जिसकी बात हो रही है: अग्निः उष्णः 'आग गरम है', हिमं शीतम् 'बर्फ़ ठंडी है'।"
+items:
+  - id: kids-u15-001
+    type: picture_choice
+    picture: "🌬️"
+    sa: "वायुः"
+    en: ["wind", "air"]
+    hi: ["हवा", "वायु"]
+    words:
+      - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा, वायु"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-002
+    type: picture_choice
+    picture: "⚡"
+    sa: "विद्युत्"
+    en: ["lightning"]
+    hi: ["बिजली"]
+    words:
+      - {w: विद्युत्, stem: vidyut, g: f, case: 1, num: 1, hint: {en: "lightning", hi: "बिजली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-003
+    type: picture_choice
+    picture: "🌈"
+    sa: "इन्द्रधनुः"
+    en: ["rainbow"]
+    hi: ["इंद्रधनुष", "इन्द्रधनुष"]
+    words:
+      - {w: इन्द्रधनुः, stem: indraDanus, g: n, case: 1, num: 1, hint: {en: "rainbow", hi: "इंद्रधनुष, इन्द्रधनुष"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-004
+    type: picture_choice
+    picture: "❄️"
+    sa: "हिमम्"
+    en: ["snow", "ice"]
+    hi: ["बर्फ़", "बर्फ", "हिम"]
+    words:
+      - {w: हिमम्, stem: hima, g: n, case: 1, num: 1, hint: {en: "snow, ice", hi: "बर्फ़, बर्फ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-005
+    type: picture_choice
+    picture: "🔥"
+    sa: "अग्निः"
+    en: ["fire"]
+    hi: ["आग", "अग्नि"]
+    words:
+      - {w: अग्निः, stem: agni, g: m, case: 1, num: 1, hint: {en: "fire", hi: "आग, अग्नि"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-006
+    type: picture_choice
+    picture: "🥵"
+    sa: "उष्णम्"
+    en: ["hot", "warm"]
+    hi: ["गरम", "गर्म"]
+    words:
+      - {w: उष्णम्, stem: uzRa, g: n, case: 1, num: 1, hint: {en: "hot, warm", hi: "गरम, गर्म"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-007
+    type: picture_choice
+    picture: "🥶"
+    sa: "शीतम्"
+    en: ["cold"]
+    hi: ["ठंडा", "शीतल"]
+    words:
+      - {w: शीतम्, stem: SIta, g: n, case: 1, num: 1, hint: {en: "cold", hi: "ठंडा, शीतल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-008
+    type: translate
+    sa: "अग्निः उष्णः।"
+    en: ["Fire is hot.", "The fire is hot."]
+    hi: ["आग गरम है।", "आग गर्म है।", "आग गरम होती है।", "आग गर्म होती है।"]
+    word_order: free
+    words:
+      - {w: अग्निः, stem: agni, g: m, case: 1, num: 1, hint: {en: "fire", hi: "आग, अग्नि"}}
+      - {w: उष्णः, stem: uzRa, g: m, case: 1, num: 1, hint: {en: "hot, warm", hi: "गरम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-009
+    type: translate
+    sa: "हिमं शीतम्।"
+    en: ["Snow is cold.", "The snow is cold.", "Ice is cold."]
+    hi: ["बर्फ़ ठंडी है।", "बर्फ़ ठंडी होती है।", "बर्फ ठंडी है।", "बर्फ ठंडी होती है।"]
+    word_order: free
+    words:
+      - {w: हिमम्, stem: hima, g: n, case: 1, num: 1, hint: {en: "snow, ice", hi: "बर्फ़, बर्फ"}}
+      - {w: शीतम्, stem: SIta, g: n, case: 1, num: 1, hint: {en: "cold", hi: "ठंडा, शीतल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-010
+    type: translate
+    sa: "वायुः शीतः।"
+    en: ["The wind is cold."]
+    hi: ["हवा ठंडी है।"]
+    word_order: free
+    words:
+      - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा, वायु"}}
+      - {w: शीतः, stem: SIta, g: m, case: 1, num: 1, hint: {en: "cold", hi: "ठंडा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-011
+    type: picture_choice
+    picture: "🍂"
+    sa: "पतति"
+    en: ["falls", "is falling"]
+    hi: ["गिरता है", "गिरती है", "गिर रहा है", "गिर रही है"]
+    words:
+      - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls, is falling", hi: "गिरता है, गिरती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-012
+    type: picture_choice
+    picture: "⛈️"
+    sa: "मेघः गर्जति।"
+    en: ["The cloud thunders.", "The cloud is thundering."]
+    hi: ["बादल गरजता है।", "बादल गरज रहा है।"]
+    words:
+      - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+      - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars, thunders", hi: "गरजता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-013
+    type: picture_choice
+    picture: "🌧️"
+    sa: "मेघः वर्षति।"
+    en: ["The cloud rains.", "The cloud is raining."]
+    hi: ["बादल बरसता है।", "बादल बरस रहा है।"]
+    words:
+      - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+      - {w: वर्षति, dhatu: "01.0803", lakara: lat, person: 3, num: 1, hint: {en: "rains", hi: "बरसता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-014
+    type: translate
+    sa: "पर्णं पतति।"
+    en: ["The leaf falls.", "The leaf is falling.", "A leaf falls.", "A leaf is falling."]
+    hi: ["पत्ता गिरता है।", "पत्ता गिर रहा है।"]
+    word_order: free
+    words:
+      - {w: पर्णम्, stem: parRa, g: n, case: 1, num: 1, hint: {en: "leaf", hi: "पत्ता"}}
+      - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls, is falling", hi: "गिरता है, गिरती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u15-015
+    type: translate
+    sa: "इन्द्रधनुः सुन्दरम्।"
+    en: ["The rainbow is beautiful."]
+    hi: ["इंद्रधनुष सुंदर है।", "इंद्रधनुष सुन्दर है।", "इन्द्रधनुष सुंदर है।", "इन्द्रधनुष सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: इन्द्रधनुः, stem: indraDanus, g: n, case: 1, num: 1, hint: {en: "rainbow", hi: "इंद्रधनुष, इन्द्रधनुष"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The rainy day", hi: "बारिश का दिन"}
+  lines:
+    - picture: "☁️"
+      sa: "एषः मेघः। मेघः कृष्णवर्णः।"
+      en: "This is a cloud. The cloud is black."
+      hi: "यह बादल है। बादल काला है।"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+        - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+        - {w: कृष्णवर्णः, stem: kfzRavarRa, g: m, case: 1, num: 1, hint: {en: "black", hi: "काला"}}
+    - picture: "⚡ 🐇"
+      sa: "मेघः गर्जति! शशकः भीतः।"
+      en: "The cloud thunders! The rabbit is afraid."
+      hi: "बादल गरजता है! ख़रगोश डर गया है।"
+      words:
+        - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+        - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars, thunders", hi: "गरजता है"}}
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: भीतः, stem: BIta, g: m, case: 1, num: 1, hint: {en: "afraid, scared", hi: "डरा हुआ, भयभीत"}}
+    - picture: "🌧️ 🐸"
+      sa: "मेघः वर्षति। मण्डूकः प्रसन्नः!"
+      en: "The cloud rains. The frog is happy!"
+      hi: "बादल बरसता है। मेंढक ख़ुश है!"
+      words:
+        - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+        - {w: वर्षति, dhatu: "01.0803", lakara: lat, person: 3, num: 1, hint: {en: "rains", hi: "बरसता है"}}
+        - {w: मण्डूकः, stem: maRqUka, g: m, case: 1, num: 1, hint: {en: "frog", hi: "मेंढक"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+    - picture: "🦚"
+      sa: "मयूरः नृत्यति।"
+      en: "The peacock dances."
+      hi: "मोर नाचता है।"
+      words:
+        - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+        - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances, is dancing", hi: "नाचता है, नाचती है"}}
+    - picture: "☀️ 🌈"
+      sa: "एषः सूर्यः। एतत् इन्द्रधनुः!"
+      en: "This is the sun. This is a rainbow!"
+      hi: "यह सूरज है। यह इंद्रधनुष है!"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: इन्द्रधनुः, stem: indraDanus, g: n, case: 1, num: 1, hint: {en: "rainbow", hi: "इंद्रधनुष, इन्द्रधनुष"}}
+    - picture: "🐇 😀"
+      sa: "इन्द्रधनुः सुन्दरम्। शशकः प्रसन्नः।"
+      en: "The rainbow is beautiful. The rabbit is happy."
+      hi: "इंद्रधनुष सुंदर है। ख़रगोश ख़ुश है।"
+      words:
+        - {w: इन्द्रधनुः, stem: indraDanus, g: n, case: 1, num: 1, hint: {en: "rainbow", hi: "इंद्रधनुष, इन्द्रधनुष"}}
+        - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+  questions:
+    - q: {en: "Who dances in the rain?", hi: "बारिश में कौन नाचता है?"}
+      options: [{en: "The rabbit", hi: "ख़रगोश", picture: "🐇"}, {en: "The peacock", hi: "मोर", picture: "🦚"}, {en: "The frog", hi: "मेंढक", picture: "🐸"}]
+      answer: 1
+    - q: {en: "What comes with the sun?", hi: "सूरज के साथ क्या आता है?"}
+      options: [{en: "A rainbow", hi: "इंद्रधनुष", picture: "🌈"}, {en: "Snow", hi: "बर्फ़", picture: "❄️"}, {en: "Fire", hi: "आग", picture: "🔥"}]
+      answer: 0
