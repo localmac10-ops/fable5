@@ -1,0 +1,499 @@
+unit: adult-u61
+course: adult
+section: 7
+order: 1
+title: {en: "Salt in the water", hi: "जल में नमक"}
+goal:
+  en: "Ask good questions, and name the wish to know: जिज्ञासा."
+  hi: "अच्छे प्रश्न पूछें, और जानने की इच्छा का नाम लें: जिज्ञासा।"
+tip:
+  en: "Sanskrit can build “the wish to do” out of a root, by saying its first sound twice. From ज्ञा 'know' comes जिज्ञासा 'the wish to know', from पा 'drink' पिपासा 'thirst', and from भुज् 'eat' बुभुक्षा 'hunger'. Put -उ at the end and you have the person: जिज्ञासुः 'one who wants to know', पिपासुः 'one who wants to drink'. The story here is about 2,500 years old. It is from the Chāndogya Upaniṣad, chapter 6."
+  hi: "संस्कृत धातु की पहली ध्वनि को दुहराकर 'करने की इच्छा' बनाती है। ज्ञा 'जानना' से जिज्ञासा 'जानने की इच्छा', पा 'पीना' से पिपासा 'प्यास', भुज् 'खाना' से बुभुक्षा 'भूख'। अंत में -उ लगे तो वह व्यक्ति: जिज्ञासुः 'जानना चाहने वाला', पिपासुः 'पीना चाहने वाला'। यहाँ की कथा लगभग 2,500 वर्ष पुरानी है: छान्दोग्य उपनिषद्, छठा अध्याय।"
+items:
+  - id: adult-u61-001
+    type: translate
+    sa: "जिज्ञासा"
+    en: ["curiosity", "the wish to know", "a wish to know", "wish to know"]
+    hi: ["जिज्ञासा", "जानने की इच्छा"]
+    word_order: free
+    words:
+      - {w: जिज्ञासा, stem: jijYAsA, g: f, case: 1, num: 1, hint: {en: "wish to know, curiosity", hi: "जिज्ञासा, जानने की इच्छा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-002
+    type: translate
+    sa: "उत्तरम्"
+    en: ["an answer", "the answer", "answer"]
+    hi: ["उत्तर", "जवाब"]
+    word_order: free
+    words:
+      - {w: उत्तरम्, stem: uttara, g: n, case: 1, num: 1, hint: {en: "answer", hi: "उत्तर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-003
+    type: translate
+    sa: "श्वेतकेतुः जिज्ञासुः अस्ति।"
+    joined: "श्वेतकेतुर्जिज्ञासुरस्ति।"
+    en: ["Shvetaketu is curious.", "Shvetaketu is eager to know.", "Svetaketu is curious.", "Svetaketu is eager to know.", "Śvetaketu is curious.", "Śvetaketu is eager to know."]
+    hi: ["श्वेतकेतु जिज्ञासु है।", "श्वेतकेतु जानना चाहता है।"]
+    word_order: free
+    words:
+      - {w: श्वेतकेतुः, stem: Svetaketu, g: m, case: 1, num: 1, hint: {en: "Śvetaketu, a name", hi: "श्वेतकेतु, एक नाम"}}
+      - {w: जिज्ञासुः, stem: jijYAsu, g: m, case: 1, num: 1, hint: {en: "eager to know, curious", hi: "जिज्ञासु, जानने का इच्छुक"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-004
+    type: translate
+    sa: "उष्ट्रः पिपासुः अस्ति।"
+    joined: "उष्ट्रः पिपासुरस्ति।"
+    en: ["The camel is thirsty.", "The camel wants to drink."]
+    hi: ["ऊँट प्यासा है।", "ऊँट पानी पीना चाहता है।"]
+    word_order: free
+    words:
+      - {w: उष्ट्रः, stem: uzwra, g: m, case: 1, num: 1, hint: {en: "camel", hi: "ऊँट"}}
+      - {w: पिपासुः, stem: pipAsu, g: m, case: 1, num: 1, hint: {en: "thirsty, wanting to drink", hi: "प्यासा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-005
+    type: translate
+    sa: "जिज्ञासा ज्ञानस्य मूलम् अस्ति।"
+    joined: "जिज्ञासा ज्ञानस्य मूलमस्ति।"
+    en: ["Curiosity is the root of knowledge.", "The wish to know is the root of knowledge.", "The root of knowledge is curiosity."]
+    hi: ["जिज्ञासा ज्ञान का मूल है।", "जिज्ञासा ज्ञान की जड़ है।", "जानने की इच्छा ज्ञान का मूल है।", "जानने की इच्छा ज्ञान की जड़ है।"]
+    word_order: free
+    words:
+      - {w: जिज्ञासा, stem: jijYAsA, g: f, case: 1, num: 1, hint: {en: "wish to know, curiosity", hi: "जिज्ञासा, जानने की इच्छा"}}
+      - {w: ज्ञानस्य, stem: jYAna, g: n, case: 6, num: 1, hint: {en: "of knowledge", hi: "ज्ञान का"}}
+      - {w: मूलम्, stem: mUla, g: n, case: 1, num: 1, hint: {en: "root", hi: "मूल, जड़"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-006
+    type: translate
+    sa: "गुरुं प्रश्नं पृच्छ।"
+    joined: "गुरुं प्रश्नं पृच्छ।"
+    en: ["Ask the teacher a question.", "Ask the teacher the question.", "Ask the guru a question.", "Ask the guru the question.", "Ask a question to the teacher.", "Ask a question to the guru.", "Ask the question to the teacher.", "Ask the question to the guru."]
+    hi: ["गुरु से प्रश्न पूछो।", "गुरु से प्रश्न पूछिए।", "गुरुजी से प्रश्न पूछो।", "गुरुजी से प्रश्न पूछिए।"]
+    word_order: free
+    words:
+      - {w: गुरुम्, stem: guru, g: m, case: 2, num: 1, hint: {en: "teacher, guru (object)", hi: "गुरु (कर्म)"}}
+      - {w: प्रश्नम्, stem: praSna, g: m, case: 2, num: 1, hint: {en: "question (object)", hi: "प्रश्न, सवाल (कर्म)"}}
+      - {w: पृच्छ, dhatu: "06.0149", lakara: lot, person: 2, num: 1, hint: {en: "ask!", hi: "पूछो!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-007
+    type: translate
+    sa: "तव प्रश्नः उत्तमः अस्ति।"
+    joined: "तव प्रश्न उत्तमोऽस्ति।"
+    en: ["Your question is excellent.", "Your question is very good.", "Your question is the best."]
+    hi: ["तुम्हारा प्रश्न उत्तम है।", "तुम्हारा प्रश्न बहुत अच्छा है।", "तुम्हारा प्रश्न सबसे अच्छा है।", "आपका प्रश्न उत्तम है।", "आपका प्रश्न बहुत अच्छा है।", "आपका प्रश्न सबसे अच्छा है।"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: प्रश्नः, stem: praSna, g: m, case: 1, num: 1, hint: {en: "question", hi: "प्रश्न"}}
+      - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-008
+    type: translate
+    sa: "बालकस्य बहवः प्रश्नाः सन्ति।"
+    joined: "बालकस्य बहवः प्रश्नाः सन्ति।"
+    en: ["The boy has many questions."]
+    hi: ["लड़के के बहुत प्रश्न हैं।", "लड़के के बहुत से प्रश्न हैं।", "लड़के के बहुत सारे प्रश्न हैं।", "लड़के के अनेक प्रश्न हैं।", "लड़के के कई प्रश्न हैं।", "बालक के बहुत प्रश्न हैं।", "बालक के बहुत से प्रश्न हैं।", "बालक के बहुत सारे प्रश्न हैं।", "बालक के अनेक प्रश्न हैं।", "बालक के कई प्रश्न हैं।"]
+    word_order: free
+    words:
+      - {w: बालकस्य, stem: bAlaka, g: m, case: 6, num: 1, hint: {en: "the boy's", hi: "लड़के का"}}
+      - {w: बहवः, stem: bahu, g: m, case: 1, num: 3, hint: {en: "many (masculine)", hi: "बहुत, अनेक"}}
+      - {w: प्रश्नाः, stem: praSna, g: m, case: 1, num: 3, hint: {en: "questions", hi: "प्रश्न (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-009
+    type: translate
+    sa: "अहम् उत्तरं न जानामि।"
+    joined: "अहमुत्तरं न जानामि।"
+    en: ["I do not know the answer.", "I don't know the answer."]
+    hi: ["मैं उत्तर नहीं जानता।", "मैं उत्तर नहीं जानती।", "मैं उत्तर नहीं जानता हूँ।", "मैं उत्तर नहीं जानती हूँ।", "मैं जवाब नहीं जानता।", "मैं जवाब नहीं जानती।", "मैं जवाब नहीं जानता हूँ।", "मैं जवाब नहीं जानती हूँ।", "मुझे उत्तर नहीं पता।", "मुझे जवाब नहीं पता।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: उत्तरम्, stem: uttara, g: n, case: 2, num: 1, hint: {en: "answer (object)", hi: "उत्तर को"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: जानामि, dhatu: "09.0043", lakara: lat, person: 1, num: 1, hint: {en: "(I) know", hi: "जानता/जानती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-010
+    type: translate
+    sa: "जले लवणं विलीनम्।"
+    joined: "जले लवणं विलीनम्।"
+    en: ["The salt has dissolved in the water.", "The salt dissolved in the water.", "The salt is dissolved in the water.", "Salt has dissolved in the water.", "Salt dissolved in the water.", "Salt is dissolved in the water.", "In the water the salt has dissolved.", "In the water the salt is dissolved."]
+    hi: ["जल में नमक घुल गया।", "जल में नमक घुल गया है।", "जल में नमक घुला हुआ है।", "जल में नमक घुला है।", "पानी में नमक घुल गया।", "पानी में नमक घुल गया है।", "पानी में नमक घुला हुआ है।", "पानी में नमक घुला है।", "नमक जल में घुल गया।", "नमक जल में घुल गया है।", "नमक जल में घुला हुआ है।", "नमक जल में घुला है।", "नमक पानी में घुल गया।", "नमक पानी में घुल गया है।", "नमक पानी में घुला हुआ है।", "नमक पानी में घुला है।"]
+    word_order: free
+    words:
+      - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water (place)", hi: "पानी में"}}
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+      - {w: विलीनम्, pre: [vi], dhatu: "04.0034", krt: kta, g: n, case: 1, num: 1, hint: {en: "dissolved", hi: "घुला हुआ, घुल गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-011
+    type: translate
+    sa: "मध्यात् जलं पिब।"
+    joined: "मध्याज्जलं पिब।"
+    en: ["Drink the water from the middle.", "Drink water from the middle.", "Drink some water from the middle."]
+    hi: ["बीच से जल पियो।", "बीच से जल पीओ।", "बीच से जल पीजिए।", "बीच से पानी पियो।", "बीच से पानी पीओ।", "बीच से पानी पीजिए।", "मध्य से जल पियो।", "मध्य से जल पीओ।", "मध्य से जल पीजिए।", "मध्य से पानी पियो।", "मध्य से पानी पीओ।", "मध्य से पानी पीजिए।"]
+    word_order: free
+    words:
+      - {w: मध्यात्, stem: maDya, g: n, case: 5, num: 1, hint: {en: "from the middle", hi: "बीच से"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिब, dhatu: "01.1074", lakara: lot, person: 2, num: 1, hint: {en: "drink (to a friend)", hi: "पियो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-012
+    type: translate
+    sa: "लवणं सर्वत्र विद्यते।"
+    joined: "लवणं सर्वत्र विद्यते।"
+    en: ["Salt is everywhere.", "The salt is everywhere.", "Salt is found everywhere.", "The salt is found everywhere.", "There is salt everywhere."]
+    hi: ["नमक सब जगह है।", "नमक सब जगह पाया जाता है।", "नमक सब जगह मिलता है।", "नमक हर जगह है।", "नमक हर जगह पाया जाता है।", "नमक हर जगह मिलता है।", "नमक सर्वत्र है।", "नमक सर्वत्र पाया जाता है।", "नमक सर्वत्र मिलता है।"]
+    word_order: free
+    words:
+      - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+      - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+      - {w: विद्यते, dhatu: "04.0067", lakara: lat, person: 3, num: 1, hint: {en: "is, is found", hi: "है, पाया जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-013
+    type: translate
+    sa: "पितः, वायुः कुतः आगच्छति?"
+    joined: "पितः, वायुः कुत आगच्छति?"
+    en: ["Father, where does the wind come from?", "Father where does the wind come from?", "Father, from where does the wind come?", "Father from where does the wind come?"]
+    hi: ["पिताजी, हवा कहाँ से आती है?", "पिताजी, वायु कहाँ से आती है?", "पिताजी हवा कहाँ से आती है?", "पिताजी वायु कहाँ से आती है?", "पिता जी, हवा कहाँ से आती है?", "पिता जी, वायु कहाँ से आती है?", "पिता जी हवा कहाँ से आती है?", "पिता जी वायु कहाँ से आती है?", "पिता, हवा कहाँ से आती है?", "पिता, वायु कहाँ से आती है?", "पिता हवा कहाँ से आती है?", "पिता वायु कहाँ से आती है?"]
+    word_order: free
+    words:
+      - {w: पितः, stem: pitf, g: m, case: 8, num: 1, hint: {en: "father!", hi: "पिताजी!"}}
+      - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+      - {w: कुतः, ind: true, hint: {en: "from where?", hi: "कहाँ से?"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-014
+    type: translate
+    sa: "तत्त्वं सूक्ष्मम् अस्ति।"
+    joined: "तत्त्वं सूक्ष्ममस्ति।"
+    en: ["The truth is subtle.", "The truth is too fine to see.", "The truth is fine.", "Truth is subtle."]
+    hi: ["तत्त्व सूक्ष्म है।", "तत्त्व बहुत बारीक है।", "तत्त्व बारीक है।"]
+    word_order: free
+    words:
+      - {w: तत्त्वम्, stem: tattva, g: n, case: 1, num: 1, hint: {en: "the truth, what a thing really is", hi: "तत्त्व, असली बात"}}
+      - {w: सूक्ष्मम्, stem: sUkzma, g: n, case: 1, num: 1, hint: {en: "subtle, too fine to see", hi: "सूक्ष्म, बहुत बारीक"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-015
+    type: translate
+    sa: "वायुः न दृश्यते, किन्तु सर्वत्र अस्ति।"
+    joined: "वायुर्न दृश्यते, किन्तु सर्वत्रास्ति।"
+    en: ["The wind is not seen, but is everywhere.", "The wind is not seen, but it is everywhere.", "The wind is not seen but is everywhere.", "The wind is not seen but it is everywhere.", "The wind isn't seen, but is everywhere.", "The wind isn't seen, but it is everywhere.", "The wind isn't seen but is everywhere.", "The wind isn't seen but it is everywhere.", "The wind cannot be seen, but is everywhere.", "The wind cannot be seen, but it is everywhere.", "The wind cannot be seen but is everywhere.", "The wind cannot be seen but it is everywhere.", "The wind can't be seen, but is everywhere.", "The wind can't be seen, but it is everywhere.", "The wind can't be seen but is everywhere.", "The wind can't be seen but it is everywhere."]
+    hi: ["हवा दिखाई नहीं देती, पर सब जगह है।", "हवा दिखाई नहीं देती, पर हर जगह है।", "हवा दिखाई नहीं देती, लेकिन सब जगह है।", "हवा दिखाई नहीं देती, लेकिन हर जगह है।", "हवा दिखाई नहीं देती पर सब जगह है।", "हवा दिखाई नहीं देती पर हर जगह है।", "हवा दिखाई नहीं देती लेकिन सब जगह है।", "हवा दिखाई नहीं देती लेकिन हर जगह है।", "हवा नहीं दिखती, पर सब जगह है।", "हवा नहीं दिखती, पर हर जगह है।", "हवा नहीं दिखती, लेकिन सब जगह है।", "हवा नहीं दिखती, लेकिन हर जगह है।", "हवा नहीं दिखती पर सब जगह है।", "हवा नहीं दिखती पर हर जगह है।", "हवा नहीं दिखती लेकिन सब जगह है।", "हवा नहीं दिखती लेकिन हर जगह है।", "वायु दिखाई नहीं देती, पर सब जगह है।", "वायु दिखाई नहीं देती, पर हर जगह है।", "वायु दिखाई नहीं देती, लेकिन सब जगह है।", "वायु दिखाई नहीं देती, लेकिन हर जगह है।", "वायु दिखाई नहीं देती पर सब जगह है।", "वायु दिखाई नहीं देती पर हर जगह है।", "वायु दिखाई नहीं देती लेकिन सब जगह है।", "वायु दिखाई नहीं देती लेकिन हर जगह है।"]
+    word_order: free
+    words:
+      - {w: वायुः, stem: vAyu, g: m, case: 1, num: 1, hint: {en: "wind, air", hi: "हवा"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+      - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+      - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-016
+    type: translate
+    sa: "शिष्यः सेवया ज्ञानं लभते।"
+    joined: "शिष्यः सेवया ज्ञानं लभते।"
+    en: ["The student gains knowledge through service.", "The student gains knowledge by service.", "The student gets knowledge through service.", "The student gets knowledge by service.", "The pupil gains knowledge through service.", "The pupil gains knowledge by service.", "The pupil gets knowledge through service.", "The pupil gets knowledge by service.", "The disciple gains knowledge through service.", "The disciple gains knowledge by service.", "The disciple gets knowledge through service.", "The disciple gets knowledge by service.", "Through service the student gains knowledge.", "Through service the student gets knowledge.", "Through service the pupil gains knowledge.", "Through service the pupil gets knowledge.", "Through service the disciple gains knowledge.", "Through service the disciple gets knowledge.", "By service the student gains knowledge.", "By service the student gets knowledge.", "By service the pupil gains knowledge.", "By service the pupil gets knowledge.", "By service the disciple gains knowledge.", "By service the disciple gets knowledge."]
+    hi: ["शिष्य सेवा से ज्ञान पाता है।", "शिष्य सेवा से ज्ञान प्राप्त करता है।", "सेवा से शिष्य ज्ञान पाता है।", "सेवा से शिष्य ज्ञान प्राप्त करता है।"]
+    word_order: free
+    words:
+      - {w: शिष्यः, stem: Sizya, g: m, case: 1, num: 1, hint: {en: "pupil", hi: "शिष्य"}}
+      - {w: सेवया, stem: sevA, g: f, case: 3, num: 1, hint: {en: "through service", hi: "सेवा से"}}
+      - {w: ज्ञानम्, stem: jYAna, g: n, case: 2, num: 1, hint: {en: "knowledge (object)", hi: "ज्ञान (कर्म)"}}
+      - {w: लभते, dhatu: "01.1130", lakara: lat, person: 3, num: 1, hint: {en: "gets", hi: "पाता है, पाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-017
+    type: translate
+    sa: "सः पितरम् अपृच्छत्।"
+    joined: "स पितरमपृच्छत्।"
+    en: ["He asked his father.", "He asked the father."]
+    hi: ["उसने पिता से पूछा।", "उसने पिताजी से पूछा।", "उसने अपने पिता से पूछा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: पितरम्, stem: pitf, g: m, case: 2, num: 1, hint: {en: "father (object)", hi: "पिता को"}}
+      - {w: अपृच्छत्, dhatu: "06.0149", lakara: lan, person: 3, num: 1, hint: {en: "asked", hi: "पूछा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-018
+    type: translate
+    sa: "जिज्ञासुः छात्रः गुरुं प्रश्नं पृच्छति।"
+    joined: "जिज्ञासुश्छात्रो गुरुं प्रश्नं पृच्छति।"
+    en: ["The curious student asks the teacher a question.", "The curious student asks the guru a question.", "The student asks the teacher a question.", "The student asks the guru a question."]
+    hi: ["जिज्ञासु छात्र गुरु से प्रश्न पूछता है।", "जिज्ञासु छात्र गुरु से प्रश्न पूछ रहा है।", "जिज्ञासु छात्र गुरुजी से प्रश्न पूछता है।", "जिज्ञासु छात्र गुरुजी से प्रश्न पूछ रहा है।", "जिज्ञासु विद्यार्थी गुरु से प्रश्न पूछता है।", "जिज्ञासु विद्यार्थी गुरु से प्रश्न पूछ रहा है।", "जिज्ञासु विद्यार्थी गुरुजी से प्रश्न पूछता है।", "जिज्ञासु विद्यार्थी गुरुजी से प्रश्न पूछ रहा है।"]
+    word_order: free
+    words:
+      - {w: जिज्ञासुः, stem: jijYAsu, g: m, case: 1, num: 1, hint: {en: "eager to know, curious", hi: "जिज्ञासु, जानने का इच्छुक"}}
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student", hi: "छात्र"}}
+      - {w: गुरुम्, stem: guru, g: m, case: 2, num: 1, hint: {en: "teacher, guru (object)", hi: "गुरु (कर्म)"}}
+      - {w: प्रश्नम्, stem: praSna, g: m, case: 2, num: 1, hint: {en: "question (object)", hi: "प्रश्न, सवाल (कर्म)"}}
+      - {w: पृच्छति, dhatu: "06.0149", lakara: lat, person: 3, num: 1, hint: {en: "asks", hi: "पूछता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-019
+    type: translate
+    sa: "वृक्षस्य मूलम् अधः अस्ति।"
+    joined: "वृक्षस्य मूलमधोऽस्ति।"
+    en: ["The root of the tree is below.", "The tree's root is below."]
+    hi: ["पेड़ की जड़ नीचे है।", "वृक्ष की जड़ नीचे है।", "पेड़ का मूल नीचे है।", "वृक्ष का मूल नीचे है।"]
+    word_order: free
+    words:
+      - {w: वृक्षस्य, stem: vfkza, g: m, case: 6, num: 1, hint: {en: "of the tree", hi: "पेड़ का"}}
+      - {w: मूलम्, stem: mUla, g: n, case: 1, num: 1, hint: {en: "root", hi: "मूल, जड़"}}
+      - {w: अधः, ind: true, hint: {en: "below, under", hi: "नीचे"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-020
+    type: translate
+    sa: "समुद्रस्य मध्यात् सूर्यः उदेति।"
+    joined: "समुद्रस्य मध्यात् सूर्य उदेति।"
+    en: ["The sun rises from the middle of the sea.", "The sun rises from the middle of the ocean.", "From the middle of the sea the sun rises.", "From the middle of the ocean the sun rises."]
+    hi: ["समुद्र के बीच से सूर्य उगता है।", "समुद्र के बीच से सूर्य निकलता है।", "समुद्र के बीच से सूरज उगता है।", "समुद्र के बीच से सूरज निकलता है।", "समुद्र के मध्य से सूर्य उगता है।", "समुद्र के मध्य से सूर्य निकलता है।", "समुद्र के मध्य से सूरज उगता है।", "समुद्र के मध्य से सूरज निकलता है।", "सागर के बीच से सूर्य उगता है।", "सागर के बीच से सूर्य निकलता है।", "सागर के बीच से सूरज उगता है।", "सागर के बीच से सूरज निकलता है।", "सागर के मध्य से सूर्य उगता है।", "सागर के मध्य से सूर्य निकलता है।", "सागर के मध्य से सूरज उगता है।", "सागर के मध्य से सूरज निकलता है।"]
+    word_order: free
+    words:
+      - {w: समुद्रस्य, stem: samudra, g: m, case: 6, num: 1, hint: {en: "of the sea", hi: "समुद्र का"}}
+      - {w: मध्यात्, stem: maDya, g: n, case: 5, num: 1, hint: {en: "from the middle", hi: "बीच से"}}
+      - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+      - {w: उदेति, pre: [ud], dhatu: "02.0040", lakara: lat, person: 3, num: 1, hint: {en: "rises", hi: "उगता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-021
+    type: translate
+    sa: "शान्तिः कुत्र विद्यते?"
+    joined: "शान्तिः कुत्र विद्यते?"
+    en: ["Where is peace found?", "Where is peace?", "Where is there peace?"]
+    hi: ["शांति कहाँ है?", "शांति कहाँ मिलती है?", "शांति कहाँ पाई जाती है?"]
+    word_order: free
+    words:
+      - {w: शान्तिः, stem: SAnti, g: f, case: 1, num: 1, hint: {en: "peace", hi: "शांति"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: विद्यते, dhatu: "04.0067", lakara: lat, person: 3, num: 1, hint: {en: "is, is found", hi: "है, पाया जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u61-022
+    type: translate
+    sa: "श्वेतकेतुः पितरं नमति।"
+    joined: "श्वेतकेतुः पितरं नमति।"
+    en: ["Shvetaketu bows to his father.", "Shvetaketu bows to the father.", "Shvetaketu greets his father.", "Shvetaketu greets the father.", "Svetaketu bows to his father.", "Svetaketu bows to the father.", "Svetaketu greets his father.", "Svetaketu greets the father.", "Śvetaketu bows to his father.", "Śvetaketu bows to the father.", "Śvetaketu greets his father.", "Śvetaketu greets the father."]
+    hi: ["श्वेतकेतु पिता को प्रणाम करता है।", "श्वेतकेतु पिता को नमन करता है।", "श्वेतकेतु पिता को नमस्कार करता है।", "श्वेतकेतु पिताजी को प्रणाम करता है।", "श्वेतकेतु पिताजी को नमन करता है।", "श्वेतकेतु पिताजी को नमस्कार करता है।", "श्वेतकेतु अपने पिता को प्रणाम करता है।", "श्वेतकेतु अपने पिता को नमन करता है।", "श्वेतकेतु अपने पिता को नमस्कार करता है।"]
+    word_order: free
+    words:
+      - {w: श्वेतकेतुः, stem: Svetaketu, g: m, case: 1, num: 1, hint: {en: "Śvetaketu, a name", hi: "श्वेतकेतु, एक नाम"}}
+      - {w: पितरम्, stem: pitf, g: m, case: 2, num: 1, hint: {en: "father (object)", hi: "पिता को"}}
+      - {w: नमति, dhatu: "01.1136", lakara: lat, person: 3, num: 1, hint: {en: "bows", hi: "झुकता है, नमन करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Bring me the salt", hi: "नमक ले आओ"}
+  lines:
+    - who: arjuna
+      sa: "श्वेतकेतुः जिज्ञासुः आसीत्। सः पितरम् अपृच्छत्, आत्मा कुत्र अस्ति? इति।"
+      joined: "श्वेतकेतुर्जिज्ञासुरासीत्। स पितरमपृच्छत्, आत्मा कुत्रास्ति? इति।"
+      en: "Śvetaketu was eager to know. He asked his father, “Where is the self?”"
+      hi: "श्वेतकेतु जानना चाहता था। उसने पिता से पूछा, “आत्मा कहाँ है?”"
+      words:
+        - {w: श्वेतकेतुः, stem: Svetaketu, g: m, case: 1, num: 1, hint: {en: "Śvetaketu, a name", hi: "श्वेतकेतु, एक नाम"}}
+        - {w: जिज्ञासुः, stem: jijYAsu, g: m, case: 1, num: 1, hint: {en: "eager to know, curious", hi: "जिज्ञासु, जानने का इच्छुक"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: पितरम्, stem: pitf, g: m, case: 2, num: 1, hint: {en: "father (object)", hi: "पिता को"}}
+        - {w: अपृच्छत्, dhatu: "06.0149", lakara: lan, person: 3, num: 1, hint: {en: "asked", hi: "पूछा"}}
+        - {w: आत्मा, stem: Atman, g: m, case: 1, num: 1, hint: {en: "self, soul", hi: "आत्मा"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: ravi
+      sa: "पिता अवदत्, लवणं जले क्षिपतु। श्वः प्रातः आगच्छतु।"
+      joined: "पितावदत्, लवणं जले क्षिपतु। श्वः प्रातरागच्छतु।"
+      en: "His father said, “Put salt in water. Come tomorrow morning.”"
+      hi: "पिता ने कहा, “नमक पानी में डालो। कल सुबह आना।”"
+      words:
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: लवणम्, stem: lavaRa, g: n, case: 2, num: 1, hint: {en: "salt (object)", hi: "नमक (कर्म)"}}
+        - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water (place)", hi: "पानी में"}}
+        - {w: क्षिपतु, dhatu: "06.0005", lakara: lot, person: 3, num: 1, hint: {en: "throw (please)", hi: "फेंकिए"}}
+        - {w: श्वः, ind: true, hint: {en: "tomorrow", hi: "कल (आने वाला)"}}
+        - {w: प्रातः, ind: true, hint: {en: "in the morning", hi: "सुबह"}}
+        - {w: आगच्छतु, pre: [AN], dhatu: "01.1137", lakara: lot, person: 3, num: 1, hint: {en: "please come", hi: "आइए"}}
+    - who: arjuna
+      sa: "प्रभाते पिता अवदत्, लवणम् आनय! किन्तु लवणं न दृश्यते।"
+      joined: "प्रभाते पितावदत्, लवणमानय! किन्तु लवणं न दृश्यते।"
+      en: "At dawn his father said, “Bring the salt!” But no salt could be seen."
+      hi: "सुबह पिता ने कहा, “नमक ले आओ!” पर नमक दिखाई नहीं दिया।"
+      words:
+        - {w: प्रभाते, stem: praBAta, g: n, case: 7, num: 1, hint: {en: "at dawn, in the early morning", hi: "भोर में, सवेरे"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: लवणम्, stem: lavaRa, g: n, case: 2, num: 1, hint: {en: "salt (object)", hi: "नमक (कर्म)"}}
+        - {w: आनय, pre: [AN], dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "bring (to a friend)", hi: "लाओ"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    - who: ravi
+      sa: "जले लवणं विलीनम्। पिता अवदत्, मध्यात् जलं पिब!"
+      joined: "जले लवणं विलीनम्। पितावदत्, मध्याज्जलं पिब!"
+      en: "The salt had dissolved in the water. His father said, “Drink from the middle!”"
+      hi: "नमक पानी में घुल गया था। पिता ने कहा, “बीच से पानी पियो!”"
+      words:
+        - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water (place)", hi: "पानी में"}}
+        - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+        - {w: विलीनम्, pre: [vi], dhatu: "04.0034", krt: kta, g: n, case: 1, num: 1, hint: {en: "dissolved", hi: "घुला हुआ, घुल गया"}}
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: मध्यात्, stem: maDya, g: n, case: 5, num: 1, hint: {en: "from the middle", hi: "बीच से"}}
+        - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+        - {w: पिब, dhatu: "01.1074", lakara: lot, person: 2, num: 1, hint: {en: "drink (to a friend)", hi: "पियो"}}
+    - who: arjuna
+      sa: "लवणं सर्वत्र विद्यते! इति श्वेतकेतुः अवदत्।"
+      joined: "लवणं सर्वत्र विद्यते! इति श्वेतकेतुरवदत्।"
+      en: "“The salt is everywhere!” said Śvetaketu."
+      hi: "“नमक तो सब जगह है!” श्वेतकेतु ने कहा।"
+      words:
+        - {w: लवणम्, stem: lavaRa, g: n, case: 1, num: 1, hint: {en: "salt", hi: "नमक"}}
+        - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+        - {w: विद्यते, dhatu: "04.0067", lakara: lat, person: 3, num: 1, hint: {en: "is, is found", hi: "है, पाया जाता है"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: श्वेतकेतुः, stem: Svetaketu, g: m, case: 1, num: 1, hint: {en: "Śvetaketu, a name", hi: "श्वेतकेतु, एक नाम"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+    - who: ravi
+      sa: "पिता अवदत्, त्वं लवणं न पश्यसि, किन्तु तत् अत्र एव अस्ति। आत्मा अपि तथा एव।"
+      joined: "पितावदत्, त्वं लवणं न पश्यसि, किन्तु तदत्रैवास्ति। आत्मापि तथैव।"
+      en: "His father said, “You do not see the salt, but it is right here. So it is with the self.”"
+      hi: "पिता ने कहा, “तुम नमक को नहीं देखते, पर वह यहीं है। आत्मा भी वैसी ही है।”"
+      words:
+        - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: लवणम्, stem: lavaRa, g: n, case: 2, num: 1, hint: {en: "salt (object)", hi: "नमक (कर्म)"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: पश्यसि, dhatu: "01.1143", lakara: lat, person: 2, num: 1, hint: {en: "(you) see", hi: "देखते/देखती हो"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: आत्मा, stem: Atman, g: m, case: 1, num: 1, hint: {en: "self, soul", hi: "आत्मा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: तथा, ind: true, hint: {en: "so, in that way", hi: "वैसा, वैसे"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+    - who: shuka
+      sa: "अहम् अपि जिज्ञासुः! मोदकः कुत्र विद्यते?"
+      joined: "अहमपि जिज्ञासुः! मोदकः कुत्र विद्यते?"
+      en: "I too am eager to know! Where is a modaka to be found?"
+      hi: "मैं भी जिज्ञासु हूँ! मोदक कहाँ मिलता है?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: जिज्ञासुः, stem: jijYAsu, g: m, case: 1, num: 1, hint: {en: "eager to know, curious", hi: "जिज्ञासु, जानने का इच्छुक"}}
+        - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: विद्यते, dhatu: "04.0067", lakara: lat, person: 3, num: 1, hint: {en: "is, is found", hi: "है, पाया जाता है"}}
+    - who: arjuna
+      sa: "उत्तमः प्रश्नः! उत्तरं पाकशालायाम् अस्ति।"
+      joined: "उत्तमः प्रश्नः! उत्तरं पाकशालायामस्ति।"
+      en: "An excellent question! The answer is in the kitchen."
+      hi: "बहुत अच्छा प्रश्न! उत्तर रसोई में है।"
+      words:
+        - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+        - {w: प्रश्नः, stem: praSna, g: m, case: 1, num: 1, hint: {en: "question", hi: "प्रश्न"}}
+        - {w: उत्तरम्, stem: uttara, g: n, case: 1, num: 1, hint: {en: "answer", hi: "उत्तर"}}
+        - {w: पाकशालायाम्, stem: pAkaSAlA, g: f, case: 7, num: 1, hint: {en: "in the kitchen (place)", hi: "रसोई में (स्थान)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+  questions:
+    - q: {en: "What happened to the salt?", hi: "नमक का क्या हुआ?"}
+      options: [{en: "A bird ate it", hi: "पक्षी खा गया"}, {en: "It dissolved in the water", hi: "पानी में घुल गया"}, {en: "It fell on the ground", hi: "ज़मीन पर गिर गया"}]
+      answer: 1
+    - q: {en: "How did Śvetaketu find the salt again?", hi: "श्वेतकेतु ने नमक को फिर कैसे पाया?"}
+      options: [{en: "He saw it", hi: "उसने देखा"}, {en: "He heard it", hi: "उसने सुना"}, {en: "He drank the water", hi: "उसने पानी पिया"}]
+      answer: 2
+    - q: {en: "What did his father want to show?", hi: "पिता क्या दिखाना चाहते थे?"}
+      options: [{en: "What cannot be seen can still be there", hi: "जो दिखता नहीं, वह भी होता है"}, {en: "Salt is good for health", hi: "नमक स्वास्थ्य के लिए अच्छा है"}, {en: "Water is precious", hi: "पानी अनमोल है"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "तत् विद्धि प्रणिपातेन परिप्रश्नेन सेवया। उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनः तत्त्वदर्शिनः॥"
+  joined: "तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया। उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः॥"
+  source:
+    en: "Bhagavad Gītā 4.34"
+    hi: "भगवद्गीता 4.34"
+  en: "Learn it by bowing down, by asking questions and by serving. Those who know, who see the truth, will teach you that knowledge."
+  hi: "उसे प्रणाम करके, प्रश्न पूछकर और सेवा करके जानो। तत्त्व को देखने वाले ज्ञानी तुम्हें वह ज्ञान सिखाएँगे।"
+  words:
+    - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "उसको"}}
+    - {w: विद्धि, dhatu: "02.0059", lakara: lot, person: 2, num: 1, hint: {en: "know! learn!", hi: "जानो"}}
+    - {w: प्रणिपातेन, stem: praRipAta, g: m, case: 3, num: 1, hint: {en: "by bowing down", hi: "प्रणाम करके"}}
+    - {w: परिप्रश्नेन, stem: paripraSna, g: m, case: 3, num: 1, hint: {en: "by asking questions", hi: "प्रश्न पूछकर"}}
+    - {w: सेवया, stem: sevA, g: f, case: 3, num: 1, hint: {en: "by serving", hi: "सेवा से"}}
+    - {w: उपदेक्ष्यन्ति, pre: [upa], dhatu: "06.0003", lakara: lrt, person: 3, num: 3, hint: {en: "they will teach", hi: "वे सिखाएँगे"}}
+    - {w: ते, exception: te_dative, hint: {en: "to you", hi: "तुम्हें"}}
+    - {w: ज्ञानम्, stem: jYAna, g: n, case: 2, num: 1, hint: {en: "knowledge (object)", hi: "ज्ञान को"}}
+    - {w: ज्ञानिनः, stem: jYAnin, g: m, case: 1, num: 3, hint: {en: "those who know", hi: "ज्ञानी (अनेक)"}}
+    - {w: तत्त्वदर्शिनः, stem: tattvadarSin, g: m, case: 1, num: 3, hint: {en: "who see the truth", hi: "तत्त्व को देखने वाले"}}

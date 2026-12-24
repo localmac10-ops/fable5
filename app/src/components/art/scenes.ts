@@ -62,7 +62,17 @@ export type PlaceId =
   | 'nashik'
   | 'bhopal'
   | 'madhubani'
-  | 'bhimbetka';
+  | 'bhimbetka'
+  | 'sambhar'
+  | 'vijayapura'
+  | 'patna'
+  | 'rajgir'
+  | 'paithan'
+  | 'ramtek'
+  | 'kotdwar'
+  | 'thrissur'
+  | 'nainital'
+  | 'spiti';
 
 const W = 680;
 const H = 280;
@@ -1392,6 +1402,199 @@ const bhimbetka = (() => {
   );
 })();
 
+const sambhar = (() => {
+  const heap = (x: number, y: number, k: number) => at(x, y, k, path('M-46 0 C-30 -14 -14 -44 0 -48 C14 -44 32 -14 46 0 Z', '#FFFFFF') + path('M0 -48 C14 -44 32 -14 46 0 H10 C14 -16 8 -34 0 -48 Z', '#DCE4F0'));
+  const flamingo = (x: number, y: number, k: number, flip = 1) =>
+    `<g transform="translate(${x} ${y}) scale(${k * flip} ${k})">${line('M-3 0 V-26 M5 0 L4 -14 L8 -26', '#E0708A', 2.2) + path('M-20 -34 C-14 -48 8 -48 16 -36 C10 -22 -10 -22 -20 -34 Z', '#F6A9B8') + path('M-22 -34 C-12 -40 0 -38 6 -30 C-4 -24 -16 -26 -22 -34 Z', '#E8778F') + line('M13 -38 C26 -44 8 -60 18 -70 C24 -76 30 -70 29 -64', '#F6A9B8', 4.4) + path('M26 -66 L34 -62 L30 -54 L26 -60 Z', '#3B3A4A')}</g>`;
+  return scene(
+    'sambhar',
+    '#F3A9A0',
+    '#FDE9D2',
+    sun(470, 92, 28) + cloud(110, 44, 1, '#FFFFFF', 0.5) + birds(220, 62) +
+      path('M0 158 C90 132 170 150 250 146 C350 140 420 120 520 140 C590 152 640 140 680 146 V180 H0 Z', '#C58FA0', 0.8) + rect(0, 168, 680, 112, '#EFC3C4') + path('M410 168 H530 L570 280 H370 Z', '#FFF3DD', 0.5) +
+      // Salt pans: shallow squares of water between low banks.
+      rep(5, (i) => path(`M${70 + i * 112} 184 H${168 + i * 112} L${160 + i * 118} 208 H${46 + i * 118} Z`, ['#E79AA8', '#F2B7B2', '#D98FA6', '#F0C0B4', '#E3A0AE'][i])) + line('M0 212 H680 M40 180 H650', '#FFFFFF', 3.4, 0.9) +
+      heap(120, 206, 0.7) + heap(196, 212, 1) + heap(562, 208, 0.9) + heap(626, 214, 0.7) +
+      flamingo(300, 238, 0.9) + flamingo(352, 230, 0.7, -1) + flamingo(410, 246, 1, -1) + ripples('#FFFFFF', [[250, 244, 60], [380, 254, 70], [470, 236, 50], [70, 250, 60]]) +
+      // A bowl of water and a hand of salt, as in the story.
+      at(252, 268, 1, path('M-34 -20 H34 C32 0 18 8 0 8 C-18 8 -32 0 -34 -20 Z', '#B9563A') + path('M-34 -20 C-20 -28 20 -28 34 -20 C20 -12 -20 -12 -34 -20 Z', '#8FD0E0') + circle(-8, -20, 2, '#FFFFFF') + circle(4, -22, 2, '#FFFFFF') + circle(12, -18, 1.8, '#FFFFFF')) +
+      path('M480 280 C520 254 600 250 680 256 V280 Z', '#E2C2A0') + path('M0 280 V262 C50 252 120 258 170 280 Z', '#E2C2A0') + rep(5, (i) => line(`M${612 + i * 9} 262 q${i * 2 - 4} -12 ${i * 4 - 8} -20`, '#A8865A', 2.4)),
+  );
+})();
+
+const vijayapura = (() => {
+  const wall = '#D9B078';
+  const shade = '#B98A54';
+  const minar = (x: number) => rect(x - 14, 96, 28, 110, shade, 2) + rep(6, (i) => rect(x - 11, 104 + i * 17, 22, 11, '#8A6238', 3) + rect(x - 11, 104 + i * 17, 10, 11, '#A87A48', 3)) + path(`M${x - 15} 97 C${x - 17} 74 ${x + 17} 74 ${x + 15} 97 Z`, wall) + line(`M${x} 78 V68`, '#7A4E32', 2.4);
+  const bee = (x: number, y: number, k: number, r = 0) => at(x, y, k, `<g transform="rotate(${r})">${path('M-2 -4 C-10 -18 2 -20 3 -5 Z M3 -4 C2 -18 14 -16 7 -3 Z', '#FFFFFF', 0.85) + path('M-11 0 C-10 -8 10 -8 12 0 C10 8 -10 8 -11 0 Z', '#2F2A3A') + line('M-3 -5 V5 M3 -5 V5', '#F2B53A', 2.6)}</g>`);
+  const flower = (x: number, y: number, k: number, c: string) => at(x, y, k, line('M0 0 V26', '#4E8F4E', 3) + rep(6, (i) => `<g transform="rotate(${i * 60})">${path('M0 0 C-7 -6 -6 -17 0 -19 C6 -17 7 -6 0 0 Z', c)}</g>`) + circle(0, 0, 5, '#F7C948'));
+  return scene(
+    'vijayapura',
+    '#7CC1E8',
+    '#FFF1D2',
+    sun(84, 62, 22) + cloud(500, 34, 1) + cloud(176, 40, 0.7) +
+      path('M0 196 C120 182 260 192 380 188 C500 184 600 194 680 186 V280 H0 Z', '#A9C66E') +
+      // The Gol Gumbaz, one of the widest old domes in the world.
+      rect(246, 118, 188, 88, wall) + rect(340, 118, 94, 88, shade, 0) + rect(238, 112, 204, 9, '#EACB98', 2) + rep(3, (i) => path(`M${264 + i * 56} 206 V152 C${264 + i * 56} 132 ${304 + i * 56} 132 ${304 + i * 56} 152 V206 Z`, '#8A6238')) + rep(14, (i) => rect(246 + i * 13.6, 104, 8, 8, wall, 1)) +
+      path('M262 104 C248 34 432 34 418 104 Z', '#E6C48E') + path('M344 52 C396 52 424 74 418 104 H372 C380 84 368 62 344 52 Z', '#C99A62') + rep(12, (i) => path(`M${264 + i * 12.8} 106 l6 -10 l6 10 Z`, '#F4DDB4')) + line('M340 52 V34', '#7A4E32', 3) + circle(340, 33, 4, '#F7C948') + minar(240) + minar(440) +
+      path('M0 226 C160 208 330 220 470 216 C560 214 630 222 680 216 V280 H0 Z', '#8DB95C') +
+      // The swarm: some to a tree, some to flowers, one alone in the air.
+      line('M104 238 C108 200 98 176 104 150', '#7A4E32', 10) + path('M46 160 C36 120 66 92 104 88 C146 90 170 122 160 158 C130 178 76 178 46 160 Z', '#4E8F4E') + path('M62 142 C58 118 78 100 104 98 C96 116 84 134 62 142 Z', '#6BAA5C') + rep(6, (i) => circle(68 + i * 16, 134 + (i % 2) * 16, 4.4, '#F7C948')) + bee(178, 128, 0.9, -20) + bee(196, 158, 0.8, 10) + bee(172, 184, 0.8, -10) +
+      flower(520, 232, 1, '#E0567A') + flower(552, 240, 1.15, '#F2A31B') + flower(588, 230, 1, '#E0567A') + flower(622, 242, 1.1, '#8E6BC0') + bee(500, 196, 0.9, 14) + bee(540, 200, 1, -8) + bee(576, 190, 0.8, 18) + bee(612, 204, 0.9) + bee(330, 240, 1.3, -12) +
+      line('M250 262 q18 -14 34 -4 q12 10 26 -8', '#FFFFFF', 2, 0.7),
+  );
+})();
+
+const patna = (() => {
+  const star = (x: number, y: number, r: number) => path(`M${x} ${y - r} L${x + r * 0.26} ${y - r * 0.26} L${x + r} ${y} L${x + r * 0.26} ${y + r * 0.26} L${x} ${y + r} L${x - r * 0.26} ${y + r * 0.26} L${x - r} ${y} L${x - r * 0.26} ${y - r * 0.26} Z`, '#FFF3C9');
+  const tree = (x: number, y: number, k: number) => at(x, y, k, line('M0 0 V-34', '#2C2747', 6) + path('M-28 -30 C-34 -56 -12 -70 0 -76 C14 -70 34 -56 28 -30 C12 -20 -12 -20 -28 -30 Z', '#2F4A66'));
+  return scene(
+    'patna',
+    '#1F2550',
+    '#6E6FA8',
+    rep(34, (i) => circle((i * 211 + (i % 5) * 37) % 680, 12 + ((i * 47 + (i % 3) * 19) % 128), i % 4 ? 1.4 : 2.2, '#FFF7DC', 0.9)) + star(120, 58, 9) + star(298, 36, 7) + star(404, 78, 8) + star(610, 46, 8) + line('M404 78 L456 52 L502 70 L540 40', '#FFF3C9', 1.2, 0.5) + star(456, 52, 6) + star(502, 70, 6) + star(540, 40, 6) +
+      // The long tracks the stars seem to draw to the west.
+      rep(4, (i) => line(`M${150 - i * 26} ${148 - i * 6} C${220 - i * 10} ${70 - i * 18} ${420 + i * 10} ${70 - i * 18} ${510 + i * 26} ${148 - i * 6}`, '#C9CCEE', 1.4, 0.28)) +
+      path('M0 170 C100 158 230 168 330 164 C450 158 560 170 680 160 V200 H0 Z', '#3A3F6E') + tree(60, 180, 0.9) + tree(104, 182, 0.7) + tree(600, 178, 0.9) + tree(640, 182, 1.1) +
+      // The Golghar.
+      path('M236 184 C236 120 270 96 300 92 C330 96 364 120 364 184 Z', '#C9B79E') + path('M306 92 C334 98 364 122 364 184 H330 C334 146 324 112 306 92 Z', '#9E8E86') + line('M240 176 C252 142 272 116 296 96', '#F3E6CF', 5) + path('M288 184 V164 C288 154 312 154 312 164 V184 Z', '#4A3F58') +
+      rect(0, 184, 680, 96, '#3E5C8C') + rep(4, (i) => rect(0, 184 + i * 5, 680, 5, ['#8A7A8E', '#75688A', '#8A7A8E', '#64608A'][i])) + ripples('#A9BCE0', [[60, 226, 60], [200, 246, 80], [430, 222, 60], [560, 252, 60], [320, 268, 50]]) + star(404, 240, 4) + star(520, 232, 3.4) + star(150, 262, 3.6) +
+      // Two friends in a boat with a lantern, one pointing up.
+      at(330, 248, 1.12, path('M-92 -14 C-60 -2 60 -2 98 -20 C82 12 50 20 -6 20 C-54 20 -80 8 -92 -14 Z', '#7A3B2A') + line('M-90 -12 C-58 0 60 0 96 -18', '#F7C948', 4) + path('M-44 -6 C-44 -34 -12 -34 -12 -6 Z', '#F2A31B') + circle(-28, -40, 10, '#8F5B3A') + path('M-39 -42 C-38 -54 -18 -54 -17 -42 C-24 -46 -32 -46 -39 -42 Z', '#23213A') + path('M16 -6 C16 -34 48 -34 48 -6 Z', '#FFFFFF') + circle(32, -40, 10, '#A86B45') + path('M21 -42 C22 -54 42 -54 43 -42 C36 -46 28 -46 21 -42 Z', '#23213A') + line('M44 -22 L66 -46', '#A86B45', 5) + line('M72 -12 V-34', '#C9B79E', 2.6) + circle(72, -38, 12, '#F7C948', 0.35) + rect(67, -44, 10, 12, '#F7C948', 3)),
+  );
+})();
+
+const rajgir = (() => {
+  const plant = (x: number, y: number, k: number, c: string, f: string) => at(x, y, k, line('M0 0 V-40 M0 -14 L-14 -28 M0 -22 L14 -36', '#4E7A3E', 3) + rep(3, (i) => path(`M0 ${-8 - i * 11} C-10 ${-20 - i * 11} -22 ${-18 - i * 11} -24 ${-10 - i * 11} C-16 ${-4 - i * 11} -6 ${-4 - i * 11} 0 ${-8 - i * 11} Z M0 ${-8 - i * 11} C10 ${-20 - i * 11} 22 ${-18 - i * 11} 24 ${-10 - i * 11} C16 ${-4 - i * 11} 6 ${-4 - i * 11} 0 ${-8 - i * 11} Z`, c)) + circle(0, -44, 5, f) + circle(-6, -38, 3.4, f) + circle(6, -38, 3.4, f));
+  const mango = (x: number, y: number, k: number) => at(x, y, k, line('M0 0 C4 -24 -4 -44 0 -62', '#6B4630', 10) + path('M-54 -58 C-62 -92 -34 -118 0 -122 C36 -118 62 -92 54 -58 C30 -42 -30 -42 -54 -58 Z', '#3F7F46') + path('M-40 -72 C-40 -94 -20 -108 0 -110 C-6 -92 -18 -78 -40 -72 Z', '#5F9E55') + rep(6, (i) => circle(-36 + i * 14, -62 + (i % 2) * -14, 4.6, '#F2B53A')));
+  return scene(
+    'rajgir',
+    '#8CCBE8',
+    '#FDF3D6',
+    sun(96, 54, 22) + cloud(232, 32, 0.9) + cloud(590, 60, 0.7) + birds(180, 78) +
+      path('M0 188 C70 130 130 116 200 138 C260 96 340 72 408 104 C470 84 560 100 610 140 C640 146 664 158 680 170 V280 H0 Z', '#8FAE78') + path('M200 138 C260 96 340 72 408 104 C440 94 470 92 500 96 C450 120 430 150 330 158 C270 160 230 154 200 138 Z', '#A9C48A') +
+      // The white stūpa on the hill.
+      at(404, 104, 0.8, rect(-42, -8, 84, 10, '#E9E2D2') + path('M-36 -8 C-36 -56 36 -56 36 -8 Z', '#FFFFFF') + path('M8 -44 C26 -40 36 -28 36 -8 H18 C22 -22 18 -36 8 -44 Z', '#DDE1EA') + rect(-8, -56, 16, 12, '#F2E2B8') + path('M-5 -56 L0 -82 L5 -56 Z', '#F2B53A')) + line('M330 158 C360 140 384 124 398 106', '#E9D6AE', 5) +
+      path('M0 212 C140 186 300 204 430 198 C540 194 620 206 680 196 V280 H0 Z', '#7FA95A') + mango(86, 232, 1) + mango(610, 230, 0.95) +
+      // Jīvaka among the plants, with his basket.
+      at(330, 252, 1.16, line('M-6 0 V-22 M7 0 V-22', '#8F5B3A', 5) + path('M-18 -18 C-18 -58 18 -58 18 -18 Z', '#F2E2C4') + path('M-16 -40 C-4 -34 8 -28 18 -20 L18 -30 C8 -38 -2 -46 -10 -52 Z', '#E0662B') + circle(0, -62, 11, '#8F5B3A') + path('M-12 -62 C-12 -78 12 -78 12 -62 C6 -68 -6 -68 -12 -62 Z', '#23213A') + circle(0, -76, 4.4, '#23213A') + line('M15 -42 L34 -34 L44 -46', '#8F5B3A', 5) + line('M45 -44 V-62', '#4E7A3E', 2.6) + path('M45 -54 C52 -62 58 -60 60 -56 C54 -50 50 -50 45 -54 Z M45 -60 C38 -68 32 -66 30 -62 C36 -56 40 -56 45 -60 Z', '#5F9E55') + path('M-46 -26 H-18 L-22 -4 H-42 Z', '#B98A54') + line('M-46 -26 C-42 -42 -22 -42 -18 -26', '#8A5A34', 3) + rep(4, (i) => circle(-42 + i * 7, -28, 4.4, i % 2 ? '#5F9E55' : '#8DB95C')) + line('M-15 -42 L-28 -36', '#8F5B3A', 5)) +
+      plant(196, 250, 1, '#6FA45B', '#8E6BC0') + plant(238, 266, 1.1, '#4E8F4E', '#F7C948') + plant(438, 254, 1, '#5F9A6A', '#E0567A') + plant(486, 266, 1.15, '#6FA45B', '#FFFFFF') + plant(534, 252, 0.9, '#4E8F4E', '#F2A31B') + plant(152, 270, 0.85, '#5F9A6A', '#E0567A'),
+  );
+})();
+
+const paithan = (() => {
+  const lotus = (x: number, y: number, k: number) => at(x, y, k, path('M0 0 C-8 -8 -6 -20 0 -24 C6 -20 8 -8 0 0 Z M0 0 C-14 -4 -18 -12 -18 -18 C-10 -18 -4 -10 0 0 Z M0 0 C14 -4 18 -12 18 -18 C10 -18 4 -10 0 0 Z', '#F08BA8') + path('M-20 0 C-10 -5 10 -5 20 0 C10 6 -10 6 -20 0 Z', '#4E9A6A'));
+  const pillar = (x: number) => rect(x - 6, 130, 12, 70, '#E3B071') + rect(x - 10, 124, 20, 8, '#C98C4B', 2) + rect(x - 10, 196, 20, 8, '#C98C4B', 2);
+  return scene(
+    'paithan',
+    '#F2B56E',
+    '#FFF0CC',
+    sun(560, 78, 26) + birds(470, 48) + cloud(84, 40, 0.9, '#FFFFFF', 0.6) + path('M0 180 C120 166 260 176 380 170 C500 166 600 178 680 168 V210 H0 Z', '#A9B86A') +
+      // A lakeside hall with a peacock-blue curtain, as on Paithani silk.
+      rect(96, 98, 250, 28, '#C8553A') + path('M84 100 L110 74 H332 L358 100 Z', '#A53F2B') + rep(9, (i) => circle(112 + i * 27, 112, 5, '#F7C948')) + rect(108, 126, 226, 76, '#7A2F4A') + rep(3, (i) => path(`M${122 + i * 72} 126 H${182 + i * 72} C${178 + i * 72} 156 ${150 + i * 72} 156 ${126 + i * 72} 180 Z`, ['#1F7A8C', '#2F9A8A', '#1F7A8C'][i])) + pillar(112) + pillar(184) + pillar(258) + pillar(330) +
+      tower(420, 200, 0.62, '#F0DFC0', '#D3BA92') + rep(4, (i) => rect(0, 200 + i * 7, 680, 7, ['#F3D9A8', '#E2BC80', '#EFCF98', '#D9AE70'][i])) +
+      rect(0, 226, 680, 54, '#3F8FA8') + ripples('#CDEBEE', [[60, 244, 60], [230, 262, 50], [520, 246, 70], [430, 268, 40]]) +
+      // King and queen in the water, and a pot of sweets on the step.
+      at(286, 252, 1.15, path('M-20 0 C-20 -28 16 -28 16 0 Z', '#E0567A') + circle(-2, -34, 10, '#A86B45') + path('M-14 -32 C-14 -50 10 -50 10 -34 C4 -40 -6 -40 -14 -32 Z', '#23213A') + circle(-12, -30, 6, '#23213A') + path('M-6 -46 L-2 -52 L2 -46 Z', '#F7C948') + line('M12 -16 L28 -26', '#A86B45', 5)) +
+      at(372, 252, 1.15, path('M-18 0 C-18 -30 20 -30 20 0 Z', '#F2A31B') + circle(0, -36, 10, '#8F5B3A') + path('M-11 -40 L-13 -56 L-6 -48 L0 -58 L6 -48 L13 -56 L11 -40 Z', '#F7C948') + line('M-14 -16 L-28 -30', '#8F5B3A', 5) + circle(-30, -34, 5.4, '#F2C56B')) + line('M318 214 q6 -10 12 0 M340 206 q6 -10 12 0', '#CDEBEE', 3) +
+      at(520, 224, 1, path('M-22 -26 H22 C30 -12 20 2 0 2 C-20 2 -30 -12 -22 -26 Z', '#B9563A') + rect(-24, -30, 48, 7, '#D9785A', 3) + rep(5, (i) => circle(-16 + i * 8, -34, 6, '#F2C56B')) + rep(4, (i) => circle(-12 + i * 8, -42, 6, '#F7D48A')) + circle(0, -49, 6, '#F2C56B')) +
+      lotus(120, 262, 1) + lotus(170, 250, 0.7) + lotus(600, 264, 1) + lotus(562, 272, 0.7),
+  );
+})();
+
+const ramtek = (() => {
+  const elephantCloud = path('M150 128 C120 126 116 96 142 90 C146 62 186 52 208 68 C230 40 286 42 304 66 C340 52 376 70 374 98 C392 104 396 124 380 132 C388 150 384 168 372 176 C364 180 358 172 364 164 C368 154 362 142 350 136 C320 148 280 146 262 138 C230 150 180 146 150 128 Z', '#5E6E92') + path('M168 116 C160 96 184 80 206 88 C226 66 272 66 288 86 C312 78 340 86 344 104 C320 96 300 104 290 112 C260 98 226 104 210 118 C196 112 180 112 168 116 Z', '#8492B4');
+  return scene(
+    'ramtek',
+    '#7E8FB5',
+    '#E3E4DC',
+    cloud(520, 30, 1.3, '#A9B4CE', 0.9) + cloud(40, 44, 1.1, '#A9B4CE', 0.8) + elephantCloud + circle(338, 100, 2.6, '#23213A') + line('M452 60 L440 84 L452 84 L438 112', '#FFF3C9', 3, 0.9) +
+      rep(16, (i) => line(`M${166 + i * 13} ${152 + (i % 3) * 6} l-5 14`, '#C9D6EC', 2, 0.7)) + line('M400 128 q12 -8 22 0 q12 -8 22 0', '#FFFFFF', 3) +
+      // Rāma's hill with its white temples.
+      path('M170 280 C250 236 300 190 372 172 C440 150 560 146 620 176 C650 190 668 206 690 214 V280 Z', '#5F8E55') + path('M372 172 C440 150 560 146 620 176 C560 178 520 196 470 194 C430 192 400 184 372 172 Z', '#7FAE66') + rect(430, 150, 176, 14, '#D8C7A6', 2) + rep(9, (i) => rect(434 + i * 20, 144, 11, 7, '#D8C7A6', 1)) + tower(474, 152, 0.62, '#FFFFFF', '#D6DBE6') + tower(524, 152, 0.8, '#FFFFFF', '#D6DBE6') + tower(570, 152, 0.56, '#FFFFFF', '#D6DBE6') +
+      path('M0 250 C80 222 190 232 300 244 C440 258 560 238 680 246 V280 H0 Z', '#4E8249') + rep(8, (i) => at(400 + i * 34, 238 + (i % 3) * 8, 0.8, path('M-22 0 C-24 -20 -8 -30 0 -32 C10 -30 24 -20 22 0 C10 8 -10 8 -22 0 Z', i % 2 ? '#3F7F46' : '#5C9A55'))) +
+      // The yakṣa, asking the cloud.
+      at(116, 256, 1.2, line('M-6 0 V-20 M6 0 V-20', '#A86B45', 5) + path('M-15 -14 C-15 -52 15 -52 15 -14 Z', '#F7C948') + path('M-15 -30 L15 -44 L15 -36 L-14 -20 Z', '#C8402F') + circle(0, -58, 10, '#A86B45') + path('M-11 -58 C-12 -74 12 -74 11 -60 C4 -66 -4 -66 -11 -58 Z', '#23213A') + path('M-7 -68 L0 -80 L7 -68 Z', '#F2B53A') + line('M12 -40 L26 -58 M-11 -40 L-2 -30 L20 -50', '#A86B45', 4.6) + circle(27, -62, 5, '#FFFFFF') + circle(33, -58, 4, '#FBEBB8') + circle(23, -56, 4, '#FFFFFF')) +
+      rep(6, (i) => line(`M${40 + i * 7} 274 q${i - 3} -16 ${i * 3 - 8} -28`, '#7FAE66', 3)),
+  );
+})();
+
+const kotdwar = (() => {
+  const sal = (x: number, y: number, k: number, c: string) => at(x, y, k, line('M0 0 V-74', '#6B4630', 8) + path('M-34 -60 C-44 -94 -20 -124 0 -136 C22 -124 46 -94 34 -60 C14 -46 -14 -46 -34 -60 Z', c) + path('M-22 -74 C-26 -98 -10 -114 0 -122 C2 -102 -8 -84 -22 -74 Z', '#8DB96A', 0.7));
+  const hut = (x: number, y: number, k: number) => at(x, y, k, rect(-30, -32, 60, 32, '#D9A868') + path('M-44 -30 L0 -68 L44 -30 C20 -36 -20 -36 -44 -30 Z', '#B98A3E') + line('M-30 -36 L0 -62 L30 -36', '#8F6A2C', 2, 0.7) + path('M-9 0 V-18 C-9 -26 9 -26 9 -18 V0 Z', '#6B4630'));
+  return scene(
+    'kotdwar',
+    '#94D0EA',
+    '#F7F6DC',
+    sun(590, 54, 22) + cloud(250, 30, 0.9) + path('M0 160 L90 96 L170 136 L268 74 L350 128 L440 88 L540 140 L620 104 L680 134 V210 H0 Z', '#8FB5C4') + path('M0 188 C110 146 220 170 330 160 C450 150 580 170 680 156 V280 H0 Z', '#7DAA72') +
+      sal(48, 224, 1, '#3F7F46') + sal(110, 214, 0.76, '#5C9A55') + sal(636, 222, 1, '#3F7F46') + sal(576, 212, 0.74, '#5C9A55') + hut(196, 214, 1) + hut(262, 204, 0.72) +
+      path('M0 220 C150 202 320 214 440 210 C560 206 630 214 680 208 V280 H0 Z', '#A9CB72') + path('M420 280 C452 256 520 240 580 236 L680 232 V280 Z', '#7FC3D2') + ripples('#E6F6F4', [[520, 256, 50], [590, 248, 40], [560, 272, 60]]) +
+      // The boy holds the cub's jaws open and counts.
+      at(300, 262, 1.24, path('M34 0 V-14 H42 V0 Z M66 0 V-14 H74 V0 Z', '#D9984A') + path('M28 -14 C28 -36 78 -38 80 -16 C76 -6 34 -4 28 -14 Z', '#E9AE5C') + line('M79 -20 C92 -24 90 -38 98 -40', '#D9984A', 4) + circle(100, -42, 4.4, '#8F5B2E') + circle(28, -32, 18, '#C98238') + circle(28, -32, 13, '#F0BC70') + circle(16, -46, 5, '#C98238') + circle(38, -48, 5, '#C98238') + circle(25, -37, 2, '#23213A') + circle(34, -36, 2, '#23213A') + path('M13 -32 L20 -36 L20 -20 L14 -22 Z', '#8E2F3A') + path('M14 -32 l3 4 l3 -5 Z M15 -22 l2 -4 l3 4 Z', '#FFFFFF')) +
+      at(292, 264, 1.2, line('M-6 0 V-16 M6 0 V-16', '#A86B45', 6) + path('M-13 -12 C-13 -42 13 -42 13 -12 Z', '#E0662B') + circle(0, -50, 12, '#A86B45') + path('M-13 -50 C-14 -68 14 -68 13 -52 C6 -58 -6 -58 -13 -50 Z', '#23213A') + circle(0, -66, 5, '#23213A') + circle(5, -49, 1.8, '#23213A') + line('M2 -43 q4 3 7 0', '#7A2F2A', 2) + line('M10 -32 L20 -40 M10 -26 L19 -24', '#A86B45', 5)) +
+      rep(7, (i) => circle(80 + i * 22, 256 + (i % 3) * 7, 4, ['#E0567A', '#FFFFFF', '#F7C948'][i % 3])) + rep(6, (i) => line(`M${30 + i * 8} 280 q${i - 3} -14 ${i * 3 - 8} -26`, '#6E9A4E', 3)),
+  );
+})();
+
+const thrissur = (() => {
+  const lamp = (x: number, y: number, k: number) => at(x, y, k, circle(0, -80, 26, '#F7C948', 0.22) + rect(-14, -6, 28, 6, '#B98A2E', 2) + line('M0 -6 V-66', '#D9A93E', 6) + circle(0, -34, 6, '#D9A93E') + path('M-16 -66 H16 C14 -56 -14 -56 -16 -66 Z', '#F2C24E') + rep(3, (i) => path(`M${-10 + i * 10} -66 C${-15 + i * 10} -74 ${-10 + i * 10} -80 ${-10 + i * 10} -86 C${-10 + i * 10} -80 ${-5 + i * 10} -74 ${-10 + i * 10} -66 Z`, '#FFB347')));
+  const head = (x: number, y: number, c: string, flower: string) => circle(x, y, 13, c) + path(`M${x - 24} 280 C${x - 24} ${y + 14} ${x + 24} ${y + 14} ${x + 24} 280 Z`, c) + (flower ? circle(x + 8, y - 9, 4.4, flower) + circle(x + 13, y - 4, 3.6, flower) : '');
+  return scene(
+    'thrissur',
+    '#3A1F2E',
+    '#7A3B2E',
+    // Inside the temple theatre: carved roof, pillars, one great lamp.
+    path('M0 0 H680 V46 L470 78 H210 L0 46 Z', '#5B2E22') + rep(17, (i) => line(`M${i * 42.5} 0 L${210 + i * 16.2} 78`, '#8A4A30', 4, 0.8)) + line('M0 46 L210 78 H470 L680 46', '#C98C4B', 6) + rect(196, 78, 288, 148, '#B5573A') + rect(208, 84, 264, 136, '#D98A4A') + path('M208 84 H262 C254 130 226 150 208 210 Z M472 84 H418 C426 130 454 150 472 210 Z', '#A52A2F') + rep(8, (i) => circle(214 + i * 36, 88, 5, '#F7C948')) +
+      rep(2, (i) => at(i ? 560 : 120, 226, 1, rect(-13, -168, 26, 168, '#7A4028') + rep(4, (j) => rect(-17, -160 + j * 46, 34, 9, '#C98C4B', 3)))) +
+      rect(150, 220, 380, 16, '#8A4A30', 3) + rect(150, 220, 380, 5, '#E3A868', 2) +
+      // The actor: tall crown, green face, wide skirt, hands in a gesture.
+      at(340, 220, 1.08, line('M-10 0 V-14 M10 0 V-14', '#F0E2C8', 5) + path('M-46 -12 C-44 -44 -20 -56 0 -56 C20 -56 44 -44 46 -12 C20 -4 -20 -4 -46 -12 Z', '#FFFFFF') + path('M-46 -12 C-20 -4 20 -4 46 -12 L45 -19 C20 -11 -20 -11 -45 -19 Z', '#C8402F') + rep(5, (i) => line(`M${-28 + i * 14} -14 L${-12 + i * 6} -50`, '#D9CDBA', 2)) + path('M-17 -50 C-20 -78 20 -78 17 -50 Z', '#C8402F') + path('M-12 -70 H12 L0 -52 Z', '#F7C948') + circle(0, -86, 13, '#3FA764') + path('M-14 -80 C-10 -66 10 -66 14 -80 C8 -74 -8 -74 -14 -80 Z', '#FFFFFF') + line('M-8 -89 h6 M2 -89 h6', '#23213A', 3) + circle(0, -80, 2, '#E0463A') + path('M-17 -92 C-16 -108 -8 -112 0 -128 C8 -112 16 -108 17 -92 C6 -98 -6 -98 -17 -92 Z', '#F2B53A') + circle(0, -106, 5, '#C8402F') + line('M-16 -62 L-40 -72 L-46 -92 M16 -62 L42 -58 L56 -76', '#C8402F', 7) + line('M-46 -92 l-6 -9 M-46 -92 l1 -11 M-46 -92 l7 -7 M56 -76 l-3 -10 M56 -76 l5 -9 M56 -76 l10 -3', '#F0E2C8', 3)) +
+      lamp(222, 238, 0.86) + lamp(458, 238, 0.86) +
+      head(70, 246, '#2A1626', '#FFFFFF') + head(138, 254, '#351B2C', '') + head(204, 260, '#2A1626', '#F2A31B') + head(276, 264, '#351B2C', '') + head(402, 264, '#351B2C', '#FFFFFF') + head(474, 260, '#2A1626', '') + head(544, 254, '#351B2C', '#F2A31B') + head(612, 246, '#2A1626', ''),
+  );
+})();
+
+const nainital = (() => {
+  const pine = (x: number, y: number, k: number, c: string) => at(x, y, k, rect(-3, -8, 6, 10, '#6B4630') + path('M0 -90 L13 -62 L6 -63 L22 -36 L12 -38 L30 -4 H-30 L-12 -38 L-22 -36 L-6 -63 L-13 -62 Z', c));
+  const cottage = (x: number, y: number, k: number, roof: string) => at(x, y, k, rect(-22, -22, 44, 22, '#FBF1E2') + path('M-28 -20 L0 -42 L28 -20 Z', roof) + rect(-15, -15, 9, 9, '#6B8FA8') + rect(6, -15, 9, 9, '#6B8FA8') + rect(-4, -14, 8, 14, '#8A5A34'));
+  const sail = (x: number, y: number, k: number, a: string, b: string) => at(x, y, k, path('M0 -58 C18 -40 24 -22 22 -6 H0 Z', a) + path('M-3 -50 C-16 -34 -18 -18 -18 -6 H-3 Z', b) + line('M-1 -62 V2', '#7A4E32', 2.6) + path('M-28 0 H30 C24 12 -18 12 -28 0 Z', '#8A4B2E'));
+  return scene(
+    'nainital',
+    '#79BEE6',
+    '#EAF4EC',
+    sun(110, 48, 20) + cloud(300, 24, 0.9) + cloud(560, 40, 1) +
+      path('M0 150 C70 90 130 62 190 92 C240 60 290 52 340 96 C390 48 460 40 520 84 C580 56 640 90 680 120 V210 H0 Z', '#6FA58A') + path('M0 176 C90 122 170 126 240 158 C320 130 400 120 470 152 C550 116 620 136 680 158 V214 H0 Z', '#4E8A66') +
+      cottage(116, 168, 0.8, '#C8553A') + cottage(168, 180, 0.7, '#3E6FA0') + cottage(566, 164, 0.8, '#C8553A') + cottage(520, 178, 0.66, '#7A9A4E') + cottage(612, 182, 0.7, '#3E6FA0') + rep(9, (i) => pine([56, 84, 208, 236, 440, 470, 640, 26, 660][i], [188, 194, 186, 192, 186, 192, 200, 204, 210][i], [0.7, 0.56, 0.6, 0.5, 0.6, 0.5, 0.7, 0.8, 0.8][i], i % 2 ? '#2F6B4C' : '#3B7D58')) +
+      // The lake, shaped like an eye.
+      path('M-20 232 C120 178 520 174 700 226 V300 H-20 Z', '#3F8FA0') + path('M80 214 C200 190 460 188 600 210 C480 224 220 228 80 214 Z', '#6FB9C0', 0.7) + ripples('#DDF3F0', [[150, 226, 60], [420, 214, 60], [300, 240, 70], [540, 238, 50], [200, 262, 60]]) + sail(250, 222, 0.8, '#F7C948', '#FFFFFF') + sail(452, 232, 0.94, '#E0567A', '#FFFFFF') + sail(372, 206, 0.5, '#FFFFFF', '#8FC7E8') +
+      // A white crane, the shape the yakṣa took.
+      path('M300 280 C330 262 400 260 440 280 Z', '#8DAE62') + at(366, 266, 1.1, line('M-3 0 V-24 M5 0 V-24', '#5B5A6A', 2.4) + path('M-24 -30 C-16 -50 10 -48 18 -34 C10 -18 -10 -18 -24 -30 Z', '#FFFFFF') + path('M-28 -28 C-14 -36 0 -34 8 -26 C-6 -20 -18 -20 -28 -28 Z', '#D6DBE6') + line('M14 -37 C28 -46 12 -58 22 -68', '#FFFFFF', 5.4) + circle(23, -69, 5, '#FFFFFF') + line('M27 -69 L42 -64', '#F2B53A', 3.4) + circle(24, -70, 1.3, '#23213A')) +
+      pine(30, 284, 1.1, '#28593F') + pine(84, 290, 0.9, '#2F6B4C') + pine(652, 286, 1.1, '#28593F') + pine(600, 290, 0.84, '#2F6B4C'),
+  );
+})();
+
+const spiti = (() => {
+  const block = (x: number, y: number, w: number, h: number) => rect(x, y - h, w, h, '#FBF3E4') + rect(x - 1, y - h, w + 2, 5, '#A53F2B') + rep(Math.max(1, Math.floor(w / 13)), (i) => rect(x + 4 + i * 13, y - h + 10, 6, 7, '#5B2E22', 1));
+  const flags = (x: number, y: number, w: number, d: number) => line(`M${x} ${y} Q${x + w / 2} ${y + d} ${x + w} ${y + 6}`, '#5B4A42', 1.6) + rep(9, (i) => { const t = (i + 0.8) / 10; const fy = (1 - t) * (1 - t) * y + 2 * t * (1 - t) * (y + d) + t * t * (y + 6); return rect(x + w * t - 5, fy, 11, 13, ['#2E6FB0', '#FFFFFF', '#C8402F', '#3FA764', '#F7C948'][i % 5]); });
+  const ant = (x: number, y: number, k: number) => at(x, y, k, line('M-8 -4 L-14 4 M-2 -4 L-4 5 M4 -4 L8 5 M12 -7 L19 -14 M10 -8 L13 -17', '#3A2320', 1.8) + path('M-18 -6 C-18 -13 -6 -13 -5 -6 C-6 0 -18 0 -18 -6 Z', '#5B2E22') + circle(0, -6, 4.4, '#6E3A2A') + circle(9, -7, 5, '#5B2E22'));
+  return scene(
+    'spiti',
+    '#3F7FC8',
+    '#D6E8F2',
+    sun(566, 56, 20) + cloud(80, 40, 0.8) +
+      path('M-10 170 L70 78 L128 120 L206 40 L290 116 L352 72 L430 126 L520 62 L600 118 L690 74 V210 H-10 Z', '#A58A86') + path('M206 40 L290 116 L262 108 L244 122 L222 98 L200 112 L176 90 L160 94 Z M520 62 L584 107 L556 104 L540 118 L516 98 L494 108 L474 96 Z M70 78 L112 108 L88 108 L70 122 L52 106 L36 114 Z M352 72 L396 103 L374 102 L358 114 L338 98 L322 98 Z', '#FFFFFF') +
+      // Garuḍa high above the peaks.
+      at(414, 44, 1, path('M0 0 C-12 -18 -40 -22 -62 -12 C-48 -8 -46 -2 -52 4 C-34 -2 -18 4 -4 10 Z M0 0 C12 -18 40 -22 62 -12 C48 -8 46 -2 52 4 C34 -2 18 4 4 10 Z', '#C98A3E') + path('M-7 -2 C-7 -12 7 -12 7 -2 L4 16 L10 26 H-10 L-4 16 Z', '#8A5A2E') + circle(0, -9, 5, '#FBF3E4') + path('M3 -9 L10 -6 L3 -5 Z', '#F2B53A')) +
+      path('M-10 206 C80 168 160 178 240 196 C330 160 420 158 500 190 C580 178 640 186 690 176 V280 H-10 Z', '#C9A68A') +
+      // The monastery, heaped on its cone of rock.
+      path('M226 236 C262 212 290 176 340 104 C392 172 424 208 462 236 Z', '#B58A6A') + path('M340 104 C392 172 424 208 462 236 H372 C376 190 364 146 340 104 Z', '#9A7056') + block(322, 126, 36, 22) + block(302, 150, 34, 24) + block(340, 152, 42, 26) + block(286, 176, 40, 24) + block(330, 180, 36, 26) + block(370, 176, 32, 22) + block(270, 204, 44, 26) + block(318, 208, 40, 26) + block(362, 206, 48, 28) + rect(334, 96, 12, 9, '#F2B53A', 1) + line('M340 96 V84', '#7A4E32', 2) +
+      flags(96, 150, 206, 34) + flags(378, 144, 200, 40) + line('M96 150 V206 M578 150 V200', '#7A4E32', 3) +
+      path('M-10 236 C120 214 300 232 440 226 C560 222 640 230 690 222 V280 H-10 Z', '#D9BE9A') + path('M190 280 C250 250 340 252 392 240 C420 232 400 226 372 224 L382 220 C430 224 450 236 420 248 C370 262 320 264 290 280 Z', '#F3E2C4') +
+      // Ants on the road, step by step, and an open book on the stone.
+      ant(236, 270, 1) + ant(282, 262, 0.92) + ant(326, 256, 0.84) + ant(366, 250, 0.72) + path('M478 280 C482 256 566 252 580 280 Z', '#A58A86') + at(530, 256, 1, path('M0 0 C-10 -8 -26 -9 -36 -5 V-24 C-26 -28 -10 -26 0 -18 C10 -26 26 -28 36 -24 V-5 C26 -9 10 -8 0 0 Z', '#FFFDF4') + line('M0 -18 V0 M-28 -18 q12 -3 21 3 M-28 -12 q12 -3 21 3 M28 -18 q-12 -3 -21 3 M28 -12 q-12 -3 -21 3', '#B98A54', 1.8) + line('M-36 -5 C-26 -9 -10 -8 0 0 C10 -8 26 -9 36 -5', '#C8402F', 3)),
+  );
+})();
+
 export const SCENES: Record<PlaceId, string> = {
   varanasi, jaipur, kutch, srinagar, punjab, hampi, konark, kaziranga, kerala, kanyakumari,
   madurai, mysuru, hyderabad, mumbai, ujjain, rishikesh, nalanda, darjeeling, kolkata, sundarbans,
@@ -1399,4 +1602,5 @@ export const SCENES: Record<PlaceId, string> = {
   santiniketan, amritsar, thanjavur, lucknow, agra, sriharikota, flowervalley, tawang, udaipur, chilika,
   sanchi, gangtok, kanchipuram, prayagraj, pune, gir, chitrakoot, rameswaram, bithoor, kurukshetra,
   bharatpur, gwalior, almora, nilgiri, surat, loktak, nashik, bhopal, madhubani, bhimbetka,
+  sambhar, vijayapura, patna, rajgir, paithan, ramtek, kotdwar, thrissur, nainital, spiti,
 };

@@ -1,12 +1,12 @@
 # v1 build status
 
-**Date:** 2026-12-24. Sections 1 to 3 came in with PR #1, Section 4 with PR #2, Section 5 with PR #3 and Section 6 with PR #4. The app is feature-complete for v1 (except the items marked not built below). All course content is AI-drafted and engine-checked, and waits for human review.
+**Date:** 2026-12-24. Sections 1 to 3 came in with PR #1, Section 4 with PR #2, Section 5 with PR #3, and Sections 6 and 7 with PR #4. The app is feature-complete for v1 (except the items marked not built below). All course content is AI-drafted and engine-checked, and waits for human review.
 
 ## What exists
 
 | Area | State |
 |---|---|
-| Content | **82 units, 2,258 items, about 900 different words**: Akṣara script path 10 units (165 items); Sanskrit for Everyone 60 units in six sections (1,917 items); Kids World 12 units (176 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
+| Content | **92 units, 2,479 items, about 1,000 different words**: Akṣara script path 10 units (165 items); Sanskrit for Everyone 70 units in seven sections (2,138 items); Kids World 12 units (176 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
 | Base lexicon | 50,000 lemmas from the Digital Corpus of Sanskrit plus the Cologne dictionaries; small reviewed supplements for modern words |
 | App | Onboarding, Learn path (levels, test-out, unit challenge, checkpoint), lesson player (13 exercise kinds), FSRS review, Words list, quests and badges, profile stats, settings, Kids World with stickers, parent gate and dashboard, multiple profiles, local persistence. English and Hindi UI. |
 | Quality | Unit tests for engines, answer checking and builders; content validator tests; browser end-to-end runs of every flow (see the PR) |
@@ -59,6 +59,9 @@
 - **Section 6 of the main course (units 51–60): ten old tales.** Each unit retells one tale from the Pañcatantra, the Hitopadeśa or a related collection, and teaches the grammar those books lean on: plural and dual in every case, राजन् and आत्मन्, words like मनः, "having" (बुद्धिमान्), telling a story in the passive, doers like वक्ता, the conditional ("would have"), and words like यथाशक्ति. Nothing in the older units changed. Ten new places are drawn for it, from Bharatpur to Bhimbetka.
 - **The tales are retold, not quoted.** They are shortened and told in words taught by then, so details differ from the old books.
 - **Section 6's old lines:** Hitopadeśa 1.36, 2.78 and मनस्येकं वचस्येकं; Pañcatantra 3.104, 5.95, 5.68 and 5.35; Rāmāyaṇa 3.37.2; the second half of Abhijñānaśākuntalam 7.4; and गुणी गुणं वेत्ति, whose author is unknown. Verse numbers differ by edition. The wording was checked against online editions, not printed ones.
+- **Section 7 of the main course (units 61–70): the library of old books.** Each unit opens one old book or art: the Chāndogya Upaniṣad, Bhāskara's Līlāvatī, Āryabhaṭa's astronomy, medicine, grammar, Kālidāsa's Meghadūta and Śākuntalam, the stage, and the Mahābhārata. It teaches जिज्ञासा words, fractions and sums, short closers like -ज and -स्थ, सु-/दुः-/अन्-, यद्यपि … तथापि, मा भूत्, यस्मिन्/येन/यम्, the stage directions of a play, and comparison with -तर. Ten new places are drawn for it, from Sambhar to Spiti.
+- **Section 7's stories are retold and shortened** from the books named in each unit's guide. The bees' riddle uses the sum of the Līlāvatī but simpler steps.
+- **Section 7's old lines:** Bhagavad Gītā 4.34; Āryabhaṭīya 2.2 and 4.9; Suśrutasaṃhitā, Sūtrasthāna 15; Meghadūta 2 and Abhijñānaśākuntalam 1.19 (half of each); Abhinayadarpaṇa यतो हस्तः; the Yakṣa's questions in the Mahābhārata (the reading of the common printed text, not of the critical edition); and two verses whose author is unknown, यद्यपि बहु नाधीषे and गच्छन् पिपीलको याति. The wording was compared with what online copies show in search results, not with printed editions.
 - **The grammar checker now derives** the conditional (लृङ्), doer nouns in -तृ, and "having" words in -मत् and -वत्; the "Why?" button explains all three.
 - **A line with a very long joined word is set one size smaller**, so it fits a small phone with enlarged text.
 
@@ -90,7 +93,7 @@ These come from the AI review passes. All items stay `draft` until a human appro
 3. **Genders:** ओदनः/ओदनम्, चायम्/चायः, नारिकेलम्/नारिकेलः.
 4. **Script path:** units 3–7 picture words carry ः/म् before unit 9 teaches the signs; reading drills use bare stems (गज, नगर). Some spellings use anusvāra (संतोष) where सन्तोष is the classical spelling.
 5. **Kids pictures:** brother/sister share the boy/girl pictures; is the river picture clear enough?
-6. **The sixty stories:** are the conversations natural Sanskrit, and are the forms of address right (an old man and a student; friends among themselves)? The old lines are shown word by word, before sandhi; is that right for the Ṛgveda line in unit 7?
+6. **The seventy stories:** are the conversations natural Sanskrit, and are the forms of address right (an old man and a student; friends among themselves)? The old lines are shown word by word, before sandhi; is that right for the Ṛgveda line in unit 7?
 7. **Section 2:**
    - modern words: रेलस्थानकम्, चलचित्रम्, कार्यालयः, युतकम्, ऊरुकम्, उपनेत्रम्, कारयानम्, त्रिचक्रिका;
    - usage: मम ज्वरः अस्ति, दूरे + ablative, चिन्तां मा करोतु, लेखितुम् beside लिखितुम्, कथाम् अवदत्;
@@ -114,4 +117,9 @@ These come from the AI review passes. All items stay `draft` until a human appro
    - usage: गृहीतः for "caught", मृतः इव अतिष्ठत् for "played dead", यथाकालम् for "on time", कवित्वम् for "the poet's gift", न्यायाधीशः (a modern word) in an old tale;
    - आगच्छतु after चेत्, and चेत् with the present for a future condition;
    - is मम पुत्रः भविष्यति right for "I shall have a son"?
-12. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो, जयते, निन्द्यात्, विद्वान्, पूज्यते, बलवान्, श्रद्धावान्, यतति, मित्रवत्, महान्, ते (dative and genitive), एनम्, मा … अगमः / अवधीः / भूः, विद्वांसः, अस्थीनि (accusative). Each needs a reviewer to confirm its derivation.
+12. **Section 7:**
+   - do the retold scenes stay fair to the Chāndogya Upaniṣad, the Śākuntalam and the Yakṣa's questions?
+   - usage: भूमिः भ्रमति for "the earth turns", अनौषधम् for "what is not a medicine", उदकैः in the plural, जीवयिष्यामि for "I will bring back to life", रङ्गमञ्चः (a modern word);
+   - यतः taught both as "where" and as "because";
+   - Suśruta's definition of health: is the translation of दोष, अग्नि, धातु and मल plain and correct?
+13. **Exceptions** (`content/exceptions/*.yaml`): भवान्, नमस्ते, क्षम्यताम्, आगमिष्यति, अतिथिदेवो, जयते, निन्द्यात्, विद्वान्, पूज्यते, बलवान्, श्रद्धावान्, यतति, मित्रवत्, महान्, ते (dative and genitive), एनम्, मा … अगमः / अवधीः / भूः / भूत्, अगच्छन् ("not going"), बहुतरी, विद्वांसः, अस्थीनि (accusative). Each needs a reviewer to confirm its derivation.

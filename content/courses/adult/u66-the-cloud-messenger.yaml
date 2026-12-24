@@ -1,0 +1,509 @@
+unit: adult-u66
+course: adult
+section: 7
+order: 6
+title: {en: "The cloud messenger", hi: "मेघ बना दूत"}
+goal:
+  en: "Say “in which”, “by which” and “whom”: यस्मिन्, येन, यम्."
+  hi: "“जिसमें”, “जिससे” और “जिसको” कहें: यस्मिन्, येन, यम्।"
+tip:
+  en: "You know यः … सः 'the one who … he'. Now the first half can stand in any case. यम् 'whom', येन 'by which', यस्मिन् 'in which' (masculine and neuter), यस्याम् 'in which' (feminine). The second half answers with सः, सा or तत्. Books are full of such pairs. The story is the beginning of Kālidāsa's poem Meghadūta, 'The cloud messenger', told in simple words."
+  hi: "आप यः … सः 'जो … वह' जानते हैं। अब पहला भाग किसी भी विभक्ति में आ सकता है। यम् 'जिसको', येन 'जिससे', यस्मिन् 'जिसमें' (पुंलिंग, नपुंसक), यस्याम् 'जिसमें' (स्त्रीलिंग)। दूसरा भाग सः, सा या तत् से उत्तर देता है। पुस्तकें ऐसे जोड़ों से भरी हैं। कथा कालिदास के काव्य मेघदूत का आरंभ है, सरल शब्दों में।"
+items:
+  - id: adult-u66-001
+    type: translate
+    sa: "दूतः"
+    en: ["a messenger", "the messenger", "messenger"]
+    hi: ["दूत"]
+    word_order: free
+    words:
+      - {w: दूतः, stem: dUta, g: m, case: 1, num: 1, hint: {en: "messenger", hi: "दूत"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-002
+    type: translate
+    sa: "सन्देशः"
+    en: ["a message", "the message", "message"]
+    hi: ["संदेश", "सन्देश"]
+    word_order: free
+    words:
+      - {w: सन्देशः, stem: sandeSa, g: m, case: 1, num: 1, hint: {en: "message", hi: "संदेश"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-003
+    type: translate
+    sa: "मेघः मम दूतः अस्ति।"
+    joined: "मेघो मम दूतोऽस्ति।"
+    en: ["The cloud is my messenger.", "My messenger is the cloud."]
+    hi: ["मेघ मेरा दूत है।", "बादल मेरा दूत है।"]
+    word_order: free
+    words:
+      - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: दूतः, stem: dUta, g: m, case: 1, num: 1, hint: {en: "messenger", hi: "दूत"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-004
+    type: translate
+    sa: "मेघ, मम सन्देशं नय।"
+    joined: "मेघ, मम सन्देशं नय।"
+    en: ["O cloud, take my message.", "O cloud, carry my message.", "O cloud take my message.", "O cloud carry my message.", "Cloud, take my message.", "Cloud, carry my message.", "Cloud take my message.", "Cloud carry my message."]
+    hi: ["हे मेघ, मेरा संदेश ले जाओ।", "हे मेघ, मेरा संदेश ले जा।", "हे मेघ, मेरा सन्देश ले जाओ।", "हे मेघ, मेरा सन्देश ले जा।", "हे मेघ मेरा संदेश ले जाओ।", "हे मेघ मेरा संदेश ले जा।", "हे मेघ मेरा सन्देश ले जाओ।", "हे मेघ मेरा सन्देश ले जा।", "मेघ, मेरा संदेश ले जाओ।", "मेघ, मेरा संदेश ले जा।", "मेघ, मेरा सन्देश ले जाओ।", "मेघ, मेरा सन्देश ले जा।", "मेघ मेरा संदेश ले जाओ।", "मेघ मेरा संदेश ले जा।", "मेघ मेरा सन्देश ले जाओ।", "मेघ मेरा सन्देश ले जा।"]
+    word_order: free
+    words:
+      - {w: मेघ, stem: meGa, g: m, case: 8, num: 1, hint: {en: "O cloud!", hi: "हे मेघ!"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: सन्देशम्, stem: sandeSa, g: m, case: 2, num: 1, hint: {en: "message (object)", hi: "संदेश को"}}
+      - {w: नय, dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "take! carry!", hi: "ले जाओ!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-005
+    type: translate
+    sa: "यं त्वं पश्यसि, सः मम भ्राता।"
+    joined: "यं त्वं पश्यसि, स मम भ्राता।"
+    en: ["The one whom you see is my brother.", "The one you see is my brother.", "The one that you see is my brother.", "The man you see is my brother."]
+    hi: ["जिसको तुम देखते हो, वह मेरा भाई है।", "जिसको तुम देखते हो वह मेरा भाई है।", "जिसको तुम देख रहे हो, वह मेरा भाई है।", "जिसको तुम देख रहे हो वह मेरा भाई है।", "जिसको तुम देखती हो, वह मेरा भाई है।", "जिसको तुम देखती हो वह मेरा भाई है।", "जिसे तुम देखते हो, वह मेरा भाई है।", "जिसे तुम देखते हो वह मेरा भाई है।", "जिसे तुम देख रहे हो, वह मेरा भाई है।", "जिसे तुम देख रहे हो वह मेरा भाई है।", "जिसे तुम देखती हो, वह मेरा भाई है।", "जिसे तुम देखती हो वह मेरा भाई है।"]
+    word_order: free
+    words:
+      - {w: यम्, stem: yad, g: m, case: 2, num: 1, hint: {en: "whom, which (object)", hi: "जिसको"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: पश्यसि, dhatu: "01.1143", lakara: lat, person: 2, num: 1, hint: {en: "(you) see", hi: "देखते/देखती हो"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-006
+    type: translate
+    sa: "यस्मिन् नगरे सः वसति, तत् प्राचीनम्।"
+    joined: "यस्मिन् नगरे स वसति, तत् प्राचीनम्।"
+    en: ["The city in which he lives is ancient.", "The city in which he lives is very old.", "The city he lives in is ancient.", "The city he lives in is very old.", "The city where he lives is ancient.", "The city where he lives is very old.", "The town in which he lives is ancient.", "The town in which he lives is very old.", "The town he lives in is ancient.", "The town he lives in is very old.", "The town where he lives is ancient.", "The town where he lives is very old."]
+    hi: ["जिस नगर में वह रहता है, वह प्राचीन है।", "जिस नगर में वह रहता है वह प्राचीन है।", "जिस शहर में वह रहता है, वह प्राचीन है।", "जिस शहर में वह रहता है वह प्राचीन है।"]
+    word_order: free
+    words:
+      - {w: यस्मिन्, stem: yad, g: n, case: 7, num: 1, hint: {en: "in which", hi: "जिसमें"}}
+      - {w: नगरे, stem: nagara, g: n, case: 7, num: 1, hint: {en: "in the city (place)", hi: "नगर में, शहर में (स्थान)"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: प्राचीनम्, stem: prAcIna, g: n, case: 1, num: 1, hint: {en: "ancient", hi: "प्राचीन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-007
+    type: translate
+    sa: "यस्यां नद्यां मकरः अस्ति, तत्र न गच्छ।"
+    joined: "यस्यां नद्यां मकरोऽस्ति, तत्र न गच्छ।"
+    en: ["Do not go to the river in which there is a crocodile.", "Don't go to the river in which there is a crocodile.", "Do not go to the river where there is a crocodile.", "Don't go to the river where there is a crocodile."]
+    hi: ["जिस नदी में मगर है, वहाँ मत जाओ।", "जिस नदी में मगर है वहाँ मत जाओ।", "जिस नदी में मगरमच्छ है, वहाँ मत जाओ।", "जिस नदी में मगरमच्छ है वहाँ मत जाओ।"]
+    word_order: free
+    words:
+      - {w: यस्याम्, stem: yad, g: f, case: 7, num: 1, hint: {en: "in which (feminine)", hi: "जिसमें (स्त्रीलिंग)"}}
+      - {w: नद्याम्, stem: nadI, g: f, case: 7, num: 1, hint: {en: "in the river (place)", hi: "नदी में (स्थान)"}}
+      - {w: मकरः, stem: makara, g: m, case: 1, num: 1, hint: {en: "crocodile", hi: "मगरमच्छ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go (to a friend)", hi: "जाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-008
+    type: translate
+    sa: "येन मार्गेण त्वं गच्छसि, सः दीर्घः।"
+    joined: "येन मार्गेण त्वं गच्छसि, स दीर्घः।"
+    en: ["The road by which you go is long.", "The road by which you are going is long.", "The path by which you go is long.", "The path by which you are going is long.", "The way by which you go is long.", "The way by which you are going is long.", "The road you take is long.", "The road you are taking is long.", "The path you take is long.", "The path you are taking is long.", "The way you take is long.", "The way you are taking is long."]
+    hi: ["जिस मार्ग से तुम जाते हो, वह लंबा है।", "जिस मार्ग से तुम जाते हो वह लंबा है।", "जिस मार्ग से तुम जा रहे हो, वह लंबा है।", "जिस मार्ग से तुम जा रहे हो वह लंबा है।", "जिस मार्ग से तुम जाती हो, वह लंबा है।", "जिस मार्ग से तुम जाती हो वह लंबा है।", "जिस रास्ते से तुम जाते हो, वह लंबा है।", "जिस रास्ते से तुम जाते हो वह लंबा है।", "जिस रास्ते से तुम जा रहे हो, वह लंबा है।", "जिस रास्ते से तुम जा रहे हो वह लंबा है।", "जिस रास्ते से तुम जाती हो, वह लंबा है।", "जिस रास्ते से तुम जाती हो वह लंबा है।"]
+    word_order: free
+    words:
+      - {w: येन, stem: yad, g: m, case: 3, num: 1, hint: {en: "by which, with which", hi: "जिससे"}}
+      - {w: मार्गेण, stem: mArga, g: m, case: 3, num: 1, hint: {en: "by a way, along a path", hi: "रास्ते से"}}
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते/जाती हो"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-009
+    type: translate
+    sa: "यक्षः प्रियां स्मरति।"
+    joined: "यक्षः प्रियां स्मरति।"
+    en: ["The yaksha remembers his beloved.", "The yaksha remembers the beloved.", "The yaksha thinks of his beloved.", "The yaksha thinks of the beloved.", "The yaksha misses his beloved.", "The yaksha misses the beloved.", "The yakṣa remembers his beloved.", "The yakṣa remembers the beloved.", "The yakṣa thinks of his beloved.", "The yakṣa thinks of the beloved.", "The yakṣa misses his beloved.", "The yakṣa misses the beloved."]
+    hi: ["यक्ष प्रिया को याद करता है।", "यक्ष अपनी प्रिया को याद करता है।"]
+    word_order: free
+    words:
+      - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+      - {w: प्रियाम्, stem: priyA, g: f, case: 2, num: 1, hint: {en: "beloved (object)", hi: "प्रिया को"}}
+      - {w: स्मरति, dhatu: "01.1082", lakara: lat, person: 3, num: 1, hint: {en: "remembers", hi: "याद करता है, याद करती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-010
+    type: translate
+    sa: "प्रिया अलकायां वसति।"
+    joined: "प्रियालकायां वसति।"
+    en: ["His beloved lives in Alaka.", "His beloved lives in Alakā.", "The beloved lives in Alaka.", "The beloved lives in Alakā."]
+    hi: ["प्रिया अलका में रहती है।", "उसकी प्रिया अलका में रहती है।"]
+    word_order: free
+    words:
+      - {w: प्रिया, stem: priyA, g: f, case: 1, num: 1, hint: {en: "beloved, dear wife", hi: "प्रिया"}}
+      - {w: अलकायाम्, stem: alakA, g: f, case: 7, num: 1, hint: {en: "in Alakā, the yakṣas' city", hi: "अलका में"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-011
+    type: translate
+    sa: "विरहः कठिनः अस्ति।"
+    joined: "विरहः कठिनोऽस्ति।"
+    en: ["Separation is hard.", "Separation is difficult.", "Being apart is hard.", "Being apart is difficult."]
+    hi: ["विरह कठिन है।", "विरह मुश्किल है।", "बिछोह कठिन है।", "बिछोह मुश्किल है।"]
+    word_order: free
+    words:
+      - {w: विरहः, stem: viraha, g: m, case: 1, num: 1, hint: {en: "being apart, separation", hi: "विरह, बिछोह"}}
+      - {w: कठिनः, stem: kaWina, g: m, case: 1, num: 1, hint: {en: "hard, difficult", hi: "कठिन"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-012
+    type: translate
+    sa: "यक्षः मेघं पश्यति।"
+    joined: "यक्षो मेघं पश्यति।"
+    en: ["The yaksha sees the cloud.", "The yaksha sees a cloud.", "The yaksha looks at the cloud.", "The yaksha looks at a cloud.", "The yaksha is looking at the cloud.", "The yaksha is looking at a cloud.", "The yakṣa sees the cloud.", "The yakṣa sees a cloud.", "The yakṣa looks at the cloud.", "The yakṣa looks at a cloud.", "The yakṣa is looking at the cloud.", "The yakṣa is looking at a cloud."]
+    hi: ["यक्ष बादल देखता है।", "यक्ष बादल देख रहा है।", "यक्ष मेघ देखता है।", "यक्ष मेघ देख रहा है।", "यक्ष बादल को देखता है।", "यक्ष बादल को देख रहा है।", "यक्ष मेघ को देखता है।", "यक्ष मेघ को देख रहा है।"]
+    word_order: free
+    words:
+      - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+      - {w: मेघम्, stem: meGa, g: m, case: 2, num: 1, hint: {en: "cloud (object)", hi: "बादल को"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-013
+    type: translate
+    sa: "उज्जयिनी सुन्दरी अस्ति।"
+    joined: "उज्जयिनी सुन्दर्यस्ति।"
+    en: ["Ujjayini is beautiful.", "Ujjayinī is beautiful.", "Ujjain is beautiful."]
+    hi: ["उज्जयिनी सुंदर है।", "उज्जयिनी सुन्दर है।", "उज्जैन सुंदर है।", "उज्जैन सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: उज्जयिनी, stem: ujjayinI, g: f, case: 1, num: 1, hint: {en: "Ujjayinī (Ujjain)", hi: "उज्जयिनी"}}
+      - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-014
+    type: translate
+    sa: "दूतः सन्देशं नयति।"
+    joined: "दूतः सन्देशं नयति।"
+    en: ["The messenger takes the message.", "The messenger takes a message.", "The messenger carries the message.", "The messenger carries a message.", "The messenger is taking the message.", "The messenger is taking a message.", "The messenger is carrying the message.", "The messenger is carrying a message."]
+    hi: ["दूत संदेश ले जाता है।", "दूत संदेश ले जा रहा है।", "दूत सन्देश ले जाता है।", "दूत सन्देश ले जा रहा है।"]
+    word_order: free
+    words:
+      - {w: दूतः, stem: dUta, g: m, case: 1, num: 1, hint: {en: "messenger", hi: "दूत"}}
+      - {w: सन्देशम्, stem: sandeSa, g: m, case: 2, num: 1, hint: {en: "message (object)", hi: "संदेश को"}}
+      - {w: नयति, dhatu: "01.1049", lakara: lat, person: 3, num: 1, hint: {en: "takes, leads", hi: "ले जाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-015
+    type: translate
+    sa: "यक्षस्य गृहं दूरे अस्ति।"
+    joined: "यक्षस्य गृहं दूरेऽस्ति।"
+    en: ["The yaksha's house is far away.", "The yaksha's house is far.", "The yaksha's home is far away.", "The yaksha's home is far.", "The yakshas house is far away.", "The yakshas house is far.", "The yakshas home is far away.", "The yakshas home is far.", "The yakṣa's house is far away.", "The yakṣa's house is far.", "The yakṣa's home is far away.", "The yakṣa's home is far."]
+    hi: ["यक्ष का घर दूर है।"]
+    word_order: free
+    words:
+      - {w: यक्षस्य, stem: yakza, g: m, case: 6, num: 1, hint: {en: "the yakṣa's", hi: "यक्ष का"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+      - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-016
+    type: translate
+    sa: "एषः मेघः गजः इव अस्ति।"
+    joined: "एष मेघो गज इवास्ति।"
+    en: ["This cloud is like an elephant.", "This cloud looks like an elephant."]
+    hi: ["यह बादल हाथी जैसा है।", "यह बादल हाथी की तरह है।", "यह बादल हाथी के समान है।", "यह मेघ हाथी जैसा है।", "यह मेघ हाथी की तरह है।", "यह मेघ हाथी के समान है।"]
+    word_order: free
+    words:
+      - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+      - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-017
+    type: translate
+    sa: "यस्मिन् वने सिंहः वसति, तत्र न गच्छामि।"
+    joined: "यस्मिन् वने सिंहो वसति, तत्र न गच्छामि।"
+    en: ["I do not go to the forest in which the lion lives.", "I do not go to the forest where the lion lives.", "I don't go to the forest in which the lion lives.", "I don't go to the forest where the lion lives."]
+    hi: ["जिस वन में सिंह रहता है, वहाँ मैं नहीं जाता।", "जिस वन में सिंह रहता है, वहाँ मैं नहीं जाती।", "जिस वन में सिंह रहता है वहाँ मैं नहीं जाता।", "जिस वन में सिंह रहता है वहाँ मैं नहीं जाती।", "जिस वन में शेर रहता है, वहाँ मैं नहीं जाता।", "जिस वन में शेर रहता है, वहाँ मैं नहीं जाती।", "जिस वन में शेर रहता है वहाँ मैं नहीं जाता।", "जिस वन में शेर रहता है वहाँ मैं नहीं जाती।", "जिस जंगल में सिंह रहता है, वहाँ मैं नहीं जाता।", "जिस जंगल में सिंह रहता है, वहाँ मैं नहीं जाती।", "जिस जंगल में सिंह रहता है वहाँ मैं नहीं जाता।", "जिस जंगल में सिंह रहता है वहाँ मैं नहीं जाती।", "जिस जंगल में शेर रहता है, वहाँ मैं नहीं जाता।", "जिस जंगल में शेर रहता है, वहाँ मैं नहीं जाती।", "जिस जंगल में शेर रहता है वहाँ मैं नहीं जाता।", "जिस जंगल में शेर रहता है वहाँ मैं नहीं जाती।"]
+    word_order: free
+    words:
+      - {w: यस्मिन्, stem: yad, g: n, case: 7, num: 1, hint: {en: "in which", hi: "जिसमें"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-018
+    type: translate
+    sa: "यस्यां गुहायाम् अन्धकारः अस्ति, तत्र दीपं नय।"
+    joined: "यस्यां गुहायामन्धकारोऽस्ति, तत्र दीपं नय।"
+    en: ["Take a lamp to the cave in which there is darkness.", "Take a lamp to the cave where there is darkness.", "Take a lamp to the cave where it is dark.", "Take the lamp to the cave in which there is darkness.", "Take the lamp to the cave where there is darkness.", "Take the lamp to the cave where it is dark."]
+    hi: ["जिस गुफा में अँधेरा है, वहाँ दीप ले जाओ।", "जिस गुफा में अँधेरा है, वहाँ दीपक ले जाओ।", "जिस गुफा में अँधेरा है, वहाँ दीया ले जाओ।", "जिस गुफा में अँधेरा है वहाँ दीप ले जाओ।", "जिस गुफा में अँधेरा है वहाँ दीपक ले जाओ।", "जिस गुफा में अँधेरा है वहाँ दीया ले जाओ।", "जिस गुफा में अंधकार है, वहाँ दीप ले जाओ।", "जिस गुफा में अंधकार है, वहाँ दीपक ले जाओ।", "जिस गुफा में अंधकार है, वहाँ दीया ले जाओ।", "जिस गुफा में अंधकार है वहाँ दीप ले जाओ।", "जिस गुफा में अंधकार है वहाँ दीपक ले जाओ।", "जिस गुफा में अंधकार है वहाँ दीया ले जाओ।"]
+    word_order: free
+    words:
+      - {w: यस्याम्, stem: yad, g: f, case: 7, num: 1, hint: {en: "in which (feminine)", hi: "जिसमें (स्त्रीलिंग)"}}
+      - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+      - {w: अन्धकारः, stem: anDakAra, g: m, case: 1, num: 1, hint: {en: "darkness", hi: "अँधेरा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: दीपम्, stem: dIpa, g: m, case: 2, num: 1, hint: {en: "lamp (object)", hi: "दीया (कर्म)"}}
+      - {w: नय, dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "take! carry!", hi: "ले जाओ!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-019
+    type: translate
+    sa: "मातुः सन्देशः आगच्छत्।"
+    joined: "मातुः सन्देश आगच्छत्।"
+    en: ["Mother's message came.", "A message from mother came.", "The message from mother came."]
+    hi: ["माँ का संदेश आया।", "माँ का संदेश आ गया।", "माँ का सन्देश आया।", "माँ का सन्देश आ गया।", "माता का संदेश आया।", "माता का संदेश आ गया।", "माता का सन्देश आया।", "माता का सन्देश आ गया।"]
+    word_order: free
+    words:
+      - {w: मातुः, stem: mAtf, g: f, case: 6, num: 1, hint: {en: "mother's", hi: "माँ का"}}
+      - {w: सन्देशः, stem: sandeSa, g: m, case: 1, num: 1, hint: {en: "message", hi: "संदेश"}}
+      - {w: आगच्छत्, pre: [AN], dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "came", hi: "आया, आई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-020
+    type: translate
+    sa: "यक्षः एकाकी पर्वते वसति।"
+    joined: "यक्ष एकाकी पर्वते वसति।"
+    en: ["The yaksha lives alone on the mountain.", "The yaksha lives alone on a mountain.", "The yakṣa lives alone on the mountain.", "The yakṣa lives alone on a mountain."]
+    hi: ["यक्ष अकेला पर्वत पर रहता है।", "यक्ष अकेला पहाड़ पर रहता है।", "यक्ष पर्वत पर अकेला रहता है।", "यक्ष पहाड़ पर अकेला रहता है।"]
+    word_order: free
+    words:
+      - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+      - {w: एकाकी, stem: ekAkin, g: m, case: 1, num: 1, hint: {en: "alone", hi: "अकेला"}}
+      - {w: पर्वते, stem: parvata, g: m, case: 7, num: 1, hint: {en: "on the mountain (place)", hi: "पहाड़ पर"}}
+      - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-021
+    type: translate
+    sa: "एतत् पुस्तकं गृहं नय।"
+    joined: "एतत् पुस्तकं गृहं नय।"
+    en: ["Take this book home."]
+    hi: ["यह पुस्तक घर ले जाओ।", "यह किताब घर ले जाओ।", "इस पुस्तक को घर ले जाओ।", "इस किताब को घर ले जाओ।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 2, num: 1, hint: {en: "this (object)", hi: "यह, इसे"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 2, num: 1, hint: {en: "book (object)", hi: "पुस्तक, किताब (कर्म)"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+      - {w: नय, dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "take! carry!", hi: "ले जाओ!"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u66-022
+    type: translate
+    sa: "उज्जयिनी नद्याः तीरे अस्ति।"
+    joined: "उज्जयिनी नद्यास्तीरेऽस्ति।"
+    en: ["Ujjayini is on the bank of the river.", "Ujjayini is on the river bank.", "Ujjayini is on the riverbank.", "Ujjayini is on the bank of a river.", "Ujjayinī is on the bank of the river.", "Ujjayinī is on the river bank.", "Ujjayinī is on the riverbank.", "Ujjayinī is on the bank of a river.", "Ujjain is on the bank of the river.", "Ujjain is on the river bank.", "Ujjain is on the riverbank.", "Ujjain is on the bank of a river."]
+    hi: ["उज्जयिनी नदी के किनारे है।", "उज्जयिनी नदी के तट पर है।", "उज्जैन नदी के किनारे है।", "उज्जैन नदी के तट पर है।"]
+    word_order: free
+    words:
+      - {w: उज्जयिनी, stem: ujjayinI, g: f, case: 1, num: 1, hint: {en: "Ujjayinī (Ujjain)", hi: "उज्जयिनी"}}
+      - {w: नद्याः, stem: nadI, g: f, case: 5, num: 1, hint: {en: "from the river", hi: "नदी से"}}
+      - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Go, cloud, and tell her", hi: "जाओ मेघ, उससे कहो"}
+  lines:
+    - who: ravi
+      sa: "पुरा एकः यक्षः पर्वते अवसत्। तस्य प्रिया दूरे अलकायाम् आसीत्।"
+      joined: "पुरैको यक्षः पर्वतेऽवसत्। तस्य प्रिया दूरेऽलकायामासीत्।"
+      en: "Long ago a yakṣa lived on a mountain. His beloved was far away, in Alakā."
+      hi: "बहुत पहले एक यक्ष पर्वत पर रहता था। उसकी प्रिया दूर अलका में थी।"
+      words:
+        - {w: पुरा, ind: true, hint: {en: "long ago", hi: "बहुत पहले"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+        - {w: पर्वते, stem: parvata, g: m, case: 7, num: 1, hint: {en: "on the mountain (place)", hi: "पहाड़ पर"}}
+        - {w: अवसत्, dhatu: "01.1160", lakara: lan, person: 3, num: 1, hint: {en: "lived", hi: "रहता था"}}
+        - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+        - {w: प्रिया, stem: priyA, g: f, case: 1, num: 1, hint: {en: "beloved, dear wife", hi: "प्रिया"}}
+        - {w: दूरे, stem: dUra, g: n, case: 7, num: 1, hint: {en: "far, at a distance", hi: "दूर"}}
+        - {w: अलकायाम्, stem: alakA, g: f, case: 7, num: 1, hint: {en: "in Alakā, the yakṣas' city", hi: "अलका में"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    - who: mira
+      sa: "एकदा सः पर्वतस्य उपरि मेघं दृष्टवान्।"
+      joined: "एकदा स पर्वतस्योपरि मेघं दृष्टवान्।"
+      en: "One day he saw a cloud above the mountain."
+      hi: "एक दिन उसने पर्वत के ऊपर एक मेघ देखा।"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: पर्वतस्य, stem: parvata, g: m, case: 6, num: 1, hint: {en: "of the mountain", hi: "पहाड़ का, पहाड़ की"}}
+        - {w: उपरि, ind: true, hint: {en: "above, on top (of)", hi: "ऊपर"}}
+        - {w: मेघम्, stem: meGa, g: m, case: 2, num: 1, hint: {en: "cloud (object)", hi: "बादल को"}}
+        - {w: दृष्टवान्, dhatu: "01.1143", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has seen (he)", hi: "देखा"}}
+    - who: ravi
+      sa: "सः अवदत्, मेघ! त्वं मम दूतः भव। मम सन्देशं प्रियां प्रति नय।"
+      joined: "सोऽवदत्, मेघ! त्वं मम दूतो भव। मम सन्देशं प्रियां प्रति नय।"
+      en: "He said, “O cloud! Be my messenger. Take my message to my beloved.”"
+      hi: "उसने कहा, “हे मेघ! तुम मेरे दूत बनो। मेरा संदेश मेरी प्रिया के पास ले जाओ।”"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: मेघ, stem: meGa, g: m, case: 8, num: 1, hint: {en: "O cloud!", hi: "हे मेघ!"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: दूतः, stem: dUta, g: m, case: 1, num: 1, hint: {en: "messenger", hi: "दूत"}}
+        - {w: भव, dhatu: "01.0001", lakara: lot, person: 2, num: 1, hint: {en: "be!", hi: "हो, बनो"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: सन्देशम्, stem: sandeSa, g: m, case: 2, num: 1, hint: {en: "message (object)", hi: "संदेश को"}}
+        - {w: प्रियाम्, stem: priyA, g: f, case: 2, num: 1, hint: {en: "beloved (object)", hi: "प्रिया को"}}
+        - {w: प्रति, ind: true, hint: {en: "towards", hi: "की ओर"}}
+        - {w: नय, dhatu: "01.1049", lakara: lot, person: 2, num: 1, hint: {en: "take! carry!", hi: "ले जाओ!"}}
+    - who: mira
+      sa: "मार्गे उज्जयिनी अस्ति। तत्र विश्रामं कुरु।"
+      joined: "मार्ग उज्जयिन्यस्ति। तत्र विश्रामं कुरु।"
+      en: "“On the way is Ujjayinī. Rest there.”"
+      hi: "“रास्ते में उज्जयिनी है। वहाँ विश्राम करना।”"
+      words:
+        - {w: मार्गे, stem: mArga, g: m, case: 7, num: 1, hint: {en: "on the road (place)", hi: "सड़क पर"}}
+        - {w: उज्जयिनी, stem: ujjayinI, g: f, case: 1, num: 1, hint: {en: "Ujjayinī (Ujjain)", hi: "उज्जयिनी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: विश्रामम्, stem: viSrAma, g: m, case: 2, num: 1, hint: {en: "rest (object)", hi: "आराम (कर्म)"}}
+        - {w: कुरु, dhatu: "08.0010", lakara: lot, person: 2, num: 1, hint: {en: "do, make (to a friend)", hi: "करो"}}
+    - who: ravi
+      sa: "यस्मिन् गृहे सा गायति, तत् मम गृहम्।"
+      joined: "यस्मिन् गृहे सा गायति, तन्मम गृहम्।"
+      en: "“The house in which she is singing is my house.”"
+      hi: "“जिस घर में वह गा रही हो, वही मेरा घर है।”"
+      words:
+        - {w: यस्मिन्, stem: yad, g: n, case: 7, num: 1, hint: {en: "in which", hi: "जिसमें"}}
+        - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home", hi: "घर पर, घर में"}}
+        - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+    - who: mira
+      sa: "वद, यक्षः कुशली अस्ति। विरहः चिरं न भविष्यति।"
+      joined: "वद, यक्षः कुशल्यस्ति। विरहश्चिरं न भविष्यति।"
+      en: "“Tell her: the yakṣa is well. We shall not be apart for long.”"
+      hi: "“कहना: यक्ष कुशल है। विरह देर तक नहीं रहेगा।”"
+      words:
+        - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+        - {w: यक्षः, stem: yakza, g: m, case: 1, num: 1, hint: {en: "yakṣa, a spirit of the mountains", hi: "यक्ष"}}
+        - {w: कुशली, stem: kuSalin, g: m, case: 1, num: 1, hint: {en: "well, fine (said by a man)", hi: "कुशल, ठीक (पुरुष)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: विरहः, stem: viraha, g: m, case: 1, num: 1, hint: {en: "being apart, separation", hi: "विरह, बिछोह"}}
+        - {w: चिरम्, ind: true, hint: {en: "for a long time", hi: "चिरकाल तक, लंबे समय तक"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: भविष्यति, dhatu: "01.0001", lakara: lrt, person: 3, num: 1, hint: {en: "will be, will happen", hi: "होगी"}}
+    - who: shuka
+      sa: "मेघः वक्तुं न शक्नोति! अहं दूतः भविष्यामि!"
+      joined: "मेघो वक्तुं न शक्नोति! अहं दूतो भविष्यामि!"
+      en: "A cloud cannot speak! I shall be the messenger!"
+      hi: "मेघ बोल नहीं सकता! दूत मैं बनूँगा!"
+      words:
+        - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+        - {w: वक्तुम्, dhatu: "02.0058", krt: tumun, hint: {en: "to speak", hi: "बोलना"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: शक्नोति, dhatu: "05.0017", lakara: lat, person: 3, num: 1, hint: {en: "can", hi: "सकता है, सकती है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: दूतः, stem: dUta, g: m, case: 1, num: 1, hint: {en: "messenger", hi: "दूत"}}
+        - {w: भविष्यामि, dhatu: "01.0001", lakara: lrt, person: 1, num: 1, hint: {en: "(I) shall be", hi: "मैं होऊँगा, बनूँगा"}}
+    - who: ravi
+      sa: "किन्तु यस्मिन् गृहे मोदकाः सन्ति, ततः त्वं न गच्छसि!"
+      joined: "किन्तु यस्मिन् गृहे मोदकाः सन्ति, ततस्त्वं न गच्छसि!"
+      en: "But you never leave a house that has modakas in it!"
+      hi: "पर जिस घर में मोदक हों, वहाँ से तुम जाते ही नहीं!"
+      words:
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: यस्मिन्, stem: yad, g: n, case: 7, num: 1, hint: {en: "in which", hi: "जिसमें"}}
+        - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home", hi: "घर पर, घर में"}}
+        - {w: मोदकाः, stem: modaka, g: m, case: 1, num: 3, hint: {en: "laddus, sweets", hi: "लड्डू (अनेक)"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते/जाती हो"}}
+  questions:
+    - q: {en: "Whom did the yakṣa ask for help?", hi: "यक्ष ने किससे सहायता माँगी?"}
+      options: [{en: "A bird", hi: "एक पक्षी से"}, {en: "A cloud", hi: "एक मेघ से"}, {en: "A king", hi: "एक राजा से"}]
+      answer: 1
+    - q: {en: "Where was his beloved?", hi: "उसकी प्रिया कहाँ थी?"}
+      options: [{en: "In Alakā", hi: "अलका में"}, {en: "In Ujjayinī", hi: "उज्जयिनी में"}, {en: "On the same mountain", hi: "उसी पर्वत पर"}]
+      answer: 0
+    - q: {en: "What was the message?", hi: "संदेश क्या था?"}
+      options: [{en: "Come here soon", hi: "जल्दी यहाँ आओ"}, {en: "Send me food", hi: "मुझे भोजन भेजो"}, {en: "I am well, and we shall not be apart for long", hi: "मैं कुशल हूँ, विरह देर तक नहीं रहेगा"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "आषाढस्य प्रथमदिवसे मेघम् आश्लिष्टसानुं वप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श॥"
+  joined: "आषाढस्य प्रथमदिवसे मेघमाश्लिष्टसानुं वप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श॥"
+  source:
+    en: "Kālidāsa, Meghadūta 2 (second half)"
+    hi: "कालिदास, मेघदूत 2 (उत्तरार्ध)"
+  en: "On the first day of Āṣāḍha he saw a cloud hugging the hilltop, lovely as an elephant that bends down to butt a river bank in play."
+  hi: "आषाढ़ के पहले दिन उसने पर्वत की चोटी से लिपटा हुआ मेघ देखा, जो खेल में झुककर टीले से टक्कर मारते हाथी जैसा सुंदर था।"
+  words:
+    - {w: आषाढस्य, stem: AzAQa, g: m, case: 6, num: 1, hint: {en: "of Āṣāḍha (June and July)", hi: "आषाढ़ का"}}
+    - {w: प्रथमदिवसे, stem: praTamadivasa, g: m, case: 7, num: 1, hint: {en: "on the first day", hi: "पहले दिन"}}
+    - {w: मेघम्, stem: meGa, g: m, case: 2, num: 1, hint: {en: "a cloud (object)", hi: "मेघ को"}}
+    - {w: आश्लिष्टसानुम्, stem: ASlizwasAnu, g: m, case: 2, num: 1, hint: {en: "hugging the hilltop", hi: "चोटी से लिपटे हुए"}}
+    - {w: वप्रक्रीडापरिणतगजप्रेक्षणीयम्, stem: vaprakrIqApariRatagajaprekzaRIya, g: m, case: 2, num: 1, hint: {en: "lovely as an elephant bending to butt a bank in play", hi: "खेल में टीले पर झुके हाथी जैसा सुंदर"}}
+    - {w: ददर्श, dhatu: "01.1143", lakara: lit, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}

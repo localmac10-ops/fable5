@@ -24,7 +24,7 @@ One codebase (`app/`, Expo) makes the web app and the Android app. No iOS releas
 | Script | Sanskrit in Devanagari. Reading help in the learner's own script. |
 | Design | The maintainer has left style choices to the builder: pick one good way and go on. |
 | Voice | No audio yet. A computer voice may be added only after a Sanskrit speaker has approved it. |
-| Order of work | Sections 5 and 6 (built), then Section 7 (old books: science, grammar, poetry, drama), then Kids World, then Punjabi, Telugu, Bengali and Marathi. Sections 6 and 7 are the reading shelves. |
+| Order of work | Sections 5, 6 and 7 (built), then Kids World, then Punjabi, Telugu, Bengali and Marathi. Sections 6 and 7 are the reading shelves. |
 
 ## Rules that must not be broken
 
@@ -51,6 +51,7 @@ One codebase (`app/`, Expo) makes the web app and the Android app. No iOS releas
 | 4 | 31–40 | "Used to", causatives, "someone", "if I could", compounds, good wishes; the tortoise who talked |
 | 5 | 41–50 | Reading real Sanskrit: joined words, the old story past, how a verse works, Gītā 2.47 |
 | 6 | 51–60 | Ten old tales: plural and dual in every case, राजन् and आत्मन्, words like मनः, "having" (बुद्धिमान्), doers (वक्ता), "would have" (अभविष्यत्), यथाशक्ति |
+| 7 | 61–70 | The library of old books: जिज्ञासा, numbers and शून्यम्, -ज and -स्थ, सु-/दुः-/अन्-, यद्यपि … तथापि, मा भूत्, यस्मिन्/येन, reading a play, comparing with -तर |
 | Kids World | 12 | Pictures and first words (needs growth) |
 
 Counts and what is unchecked: `docs/v1-status.md`.
@@ -67,6 +68,8 @@ Counts and what is unchecked: `docs/v1-status.md`.
 ## Old lines already used
 
 Do not repeat one as a unit's closing verse.
+Section 7: Gītā 4.34 · Āryabhaṭīya 2.2, 4.9 · Suśruta समदोषः समाग्निश्च · यद्यपि बहु नाधीषे · Meghadūta 2 · Śākuntalam 1.19 ·
+यतो हस्तस्ततो दृष्टिः · माता गुरुतरा भूमेः · गच्छन् पिपीलको याति.
 Section 6: Hitopadeśa अल्पानामपि वस्तूनां, मनस्येकं वचस्येकं, बालादपि ग्रहीतव्यं · Pañcatantra 3.104, 5.35, 5.68,
 5.95 · गुणी गुणं वेत्ति · Rāmāyaṇa 3.37.2 · Śākuntalam 7.4.
 Section 5: Manusmṛti 3.56, 8.15 · Gītā 2.10, 2.23, 2.47 · Rāmāyaṇa 1.2.15 · Pañcatantra 4.1 ·

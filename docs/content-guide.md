@@ -134,6 +134,23 @@ Follows Section 1 on the path. Its checkpoint and Section 1's are both optional.
 | 59 | u59-pot-of-flour | Madhubani | the father of Somaśarman | यथाशक्ति, यथाकालम्, प्रतिवर्षम्; the future |
 | 60 | u60-lion-makers | Bhimbetka | the four friends and the lion | review of the section |
 
+### Sanskrit for Everyone: course `adult`, section 7 (A2, the library of old books)
+
+21–24 items, a story and a verse per unit. Each unit opens one old book or art; the story retells a scene from it in words taught by then, and the closing verse comes from the same field.
+
+| Unit | File | Place | Book or art | Grammar |
+|---|---|---|---|---|
+| 61 | u61-salt-in-water | Sambhar Salt Lake | Chāndogya Upaniṣad: Śvetaketu and the salt | "the wish to": जिज्ञासा, जिज्ञासुः, पिपासुः |
+| 62 | u62-bees-and-zero | Vijayapura | Bhāskara's Līlāvatī | numbers, fractions, sums, शून्यम् |
+| 63 | u63-the-boat-and-the-stars | Patna | Āryabhaṭa's astronomy | short closers -ज, -स्थ, -ग; यद्वत् … तद्वत् |
+| 64 | u64-not-a-medicine | Rajgir | medicine: Jīvaka's test | सु-, दुः-, निः-, अन्- |
+| 65 | u65-the-king-and-the-sweets | Paithan | grammar: मोदकैः मां ताडय | यद्यपि … तथापि; मा भूत् |
+| 66 | u66-the-cloud-messenger | Ramtek | Kālidāsa's Meghadūta | यम्, येन, यस्मिन्, यस्याम् |
+| 67 | u67-the-boy-and-the-lion-cub | Kotdwar | Kālidāsa's Śākuntalam, act 7 | how a play is written: निष्क्रान्तः, आत्मगतम् |
+| 68 | u68-eight-flavours | Thrissur | the stage and its rasas | feelings; यतः … ततः and यतः "because" |
+| 69 | u69-the-questions-at-the-lake | Nainital | Mahābhārata: the Yakṣa's questions | comparing: वातात् शीघ्रतरम् |
+| 70 | u70-the-ant-and-the-eagle | Spiti Valley | review | गच्छन् and अगच्छन् |
+
 ### Kids World: course `kids`, section 1
 
 Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app shows the same picture from one set on every device, so a new emoji must also be added with `app/scripts/build-art.mjs`), plus 3–5 short `translate` sentences (एषः/एषा …) per unit. 10–16 items per unit. Words in nominative singular unless the unit is about numbers.

@@ -1,0 +1,489 @@
+unit: adult-u68
+course: adult
+section: 7
+order: 8
+title: {en: "The eight flavours", hi: "आठ रस"}
+goal:
+  en: "Name feelings on the stage, and join two thoughts with यतः."
+  hi: "मंच के भावों के नाम लें, और यतः से दो बातें जोड़ें।"
+tip:
+  en: "रसः is 'juice' and also 'flavour'. The old book on the stage, the Nāṭyaśāstra, says that a play gives its audience a taste of eight flavours; later writers add a ninth, peace. यतः has two uses. With ततः it means 'where … there': यतः धूमः, ततः अग्निः. Between two sentences it means 'because'."
+  hi: "रसः यानी फल का रस, और काव्य का 'स्वाद' भी। नाट्यकला का पुराना ग्रंथ नाट्यशास्त्र कहता है कि नाटक दर्शकों को आठ रसों का स्वाद देता है; बाद के लेखक नौवाँ, शांत रस, जोड़ते हैं। यतः के दो काम हैं। ततः के साथ 'जहाँ … वहाँ': यतः धूमः, ततः अग्निः। दो वाक्यों के बीच 'क्योंकि'।"
+items:
+  - id: adult-u68-001
+    type: translate
+    sa: "रङ्गमञ्चः"
+    en: ["a stage", "the stage", "stage"]
+    hi: ["रंगमंच", "रङ्गमञ्च", "मंच"]
+    word_order: free
+    words:
+      - {w: रङ्गमञ्चः, stem: raNgamaYca, g: m, case: 1, num: 1, hint: {en: "stage", hi: "रंगमंच"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-002
+    type: translate
+    sa: "नाट्यम्"
+    en: ["a drama", "a dance-drama", "the drama", "the dance-drama", "drama", "dance-drama"]
+    hi: ["नाट्य", "नाटक"]
+    word_order: free
+    words:
+      - {w: नाट्यम्, stem: nAwya, g: n, case: 1, num: 1, hint: {en: "drama, dance-drama", hi: "नाट्य"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-003
+    type: translate
+    sa: "नटः रङ्गमञ्चे नृत्यति।"
+    joined: "नटो रङ्गमञ्चे नृत्यति।"
+    en: ["The actor dances on the stage.", "The actor is dancing on the stage."]
+    hi: ["नट रंगमंच पर नाचता है।", "नट रंगमंच पर नाच रहा है।", "नट मंच पर नाचता है।", "नट मंच पर नाच रहा है।", "अभिनेता रंगमंच पर नाचता है।", "अभिनेता रंगमंच पर नाच रहा है।", "अभिनेता मंच पर नाचता है।", "अभिनेता मंच पर नाच रहा है।"]
+    word_order: free
+    words:
+      - {w: नटः, stem: nawa, g: m, case: 1, num: 1, hint: {en: "actor", hi: "नट, अभिनेता"}}
+      - {w: रङ्गमञ्चे, stem: raNgamaYca, g: m, case: 7, num: 1, hint: {en: "on the stage", hi: "रंगमंच पर"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-004
+    type: translate
+    sa: "प्रेक्षकाः हसन्ति।"
+    joined: "प्रेक्षका हसन्ति।"
+    en: ["The audience laugh.", "The audience are laughing.", "The audience laughs.", "The audience is laughing.", "The spectators laugh.", "The spectators are laughing.", "The spectators laughs.", "The spectators is laughing."]
+    hi: ["दर्शक हँसते हैं।", "दर्शक हँस रहे हैं।"]
+    word_order: free
+    words:
+      - {w: प्रेक्षकाः, stem: prekzaka, g: m, case: 1, num: 3, hint: {en: "spectators, audience", hi: "दर्शक (अनेक)"}}
+      - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-005
+    type: translate
+    sa: "प्रेक्षकाः नाट्यं पश्यन्ति।"
+    joined: "प्रेक्षका नाट्यं पश्यन्ति।"
+    en: ["The audience watch the drama.", "The audience watch the play.", "The audience are watching the drama.", "The audience are watching the play.", "The audience see the drama.", "The audience see the play.", "The spectators watch the drama.", "The spectators watch the play.", "The spectators are watching the drama.", "The spectators are watching the play.", "The spectators see the drama.", "The spectators see the play."]
+    hi: ["दर्शक नाट्य देखते हैं।", "दर्शक नाट्य देख रहे हैं।", "दर्शक नाटक देखते हैं।", "दर्शक नाटक देख रहे हैं।"]
+    word_order: free
+    words:
+      - {w: प्रेक्षकाः, stem: prekzaka, g: m, case: 1, num: 3, hint: {en: "spectators, audience", hi: "दर्शक (अनेक)"}}
+      - {w: नाट्यम्, stem: nAwya, g: n, case: 2, num: 1, hint: {en: "drama (object)", hi: "नाट्य को"}}
+      - {w: पश्यन्ति, dhatu: "01.1143", lakara: lat, person: 3, num: 3, hint: {en: "(they) see, look", hi: "देखते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-006
+    type: translate
+    sa: "अभिनयः उत्तमः आसीत्।"
+    joined: "अभिनय उत्तम आसीत्।"
+    en: ["The acting was excellent.", "The acting was very good."]
+    hi: ["अभिनय उत्तम था।", "अभिनय बहुत अच्छा था।"]
+    word_order: free
+    words:
+      - {w: अभिनयः, stem: aBinaya, g: m, case: 1, num: 1, hint: {en: "acting", hi: "अभिनय"}}
+      - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-007
+    type: translate
+    sa: "अष्ट रसाः सन्ति।"
+    joined: "अष्ट रसाः सन्ति।"
+    en: ["There are eight flavours.", "There are eight flavors.", "There are eight rasas.", "There are eight moods.", "There are 8 flavours.", "There are 8 flavors.", "There are 8 rasas.", "There are 8 moods."]
+    hi: ["आठ रस हैं।", "8 रस हैं।"]
+    word_order: free
+    words:
+      - {w: अष्ट, stem: azwan, g: n, case: 1, num: 3, hint: {en: "eight", hi: "आठ"}}
+      - {w: रसाः, stem: rasa, g: m, case: 1, num: 3, hint: {en: "flavours, moods", hi: "रस (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-008
+    type: translate
+    sa: "हास्यः रसः मम प्रियः अस्ति।"
+    joined: "हास्यो रसो मम प्रियोऽस्ति।"
+    en: ["The comic rasa is my favourite.", "The comic flavour is my favourite.", "The comic flavor is my favourite.", "The comic mood is my favourite.", "The funny rasa is my favourite.", "The funny flavour is my favourite.", "The funny flavor is my favourite.", "The funny mood is my favourite.", "My favourite rasa is the comic one.", "My favourite rasa is the funny one.", "My favourite flavour is the comic one.", "My favourite flavour is the funny one.", "My favourite flavor is the comic one.", "My favourite flavor is the funny one.", "My favourite mood is the comic one.", "My favourite mood is the funny one."]
+    hi: ["हास्य रस मेरा प्रिय है।", "हास्य रस मेरा प्रिय रस है।", "हास्य रस मुझे प्रिय है।"]
+    word_order: free
+    words:
+      - {w: हास्यः, stem: hAsya, g: m, case: 1, num: 1, hint: {en: "comic, funny", hi: "हास्य"}}
+      - {w: रसः, stem: rasa, g: m, case: 1, num: 1, hint: {en: "juice, taste", hi: "रस"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: प्रियः, stem: priya, g: m, case: 1, num: 1, hint: {en: "favourite, dear", hi: "प्रिय"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-009
+    type: translate
+    sa: "करुणः रसः दुःखे जायते।"
+    joined: "करुणो रसो दुःखे जायते।"
+    en: ["The sorrowful rasa is born in sorrow.", "The sorrowful rasa is born in sadness.", "The sorrowful flavour is born in sorrow.", "The sorrowful flavour is born in sadness.", "The sorrowful flavor is born in sorrow.", "The sorrowful flavor is born in sadness.", "The sorrowful mood is born in sorrow.", "The sorrowful mood is born in sadness."]
+    hi: ["करुण रस दुख में जन्म लेता है।", "करुण रस दुख में पैदा होता है।", "करुण रस दुःख में जन्म लेता है।", "करुण रस दुःख में पैदा होता है।"]
+    word_order: free
+    words:
+      - {w: करुणः, stem: karuRa, g: m, case: 1, num: 1, hint: {en: "sorrowful, touching", hi: "करुण"}}
+      - {w: रसः, stem: rasa, g: m, case: 1, num: 1, hint: {en: "juice, taste", hi: "रस"}}
+      - {w: दुःखे, stem: duHKa, g: n, case: 7, num: 1, hint: {en: "in sorrow, in hard times", hi: "दुख में"}}
+      - {w: जायते, dhatu: "04.0044", lakara: lat, person: 3, num: 1, hint: {en: "is born", hi: "जन्म लेता है, पैदा होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-010
+    type: translate
+    sa: "उत्सवः अद्भुतः आसीत्।"
+    joined: "उत्सवोऽद्भुत आसीत्।"
+    en: ["The festival was wonderful."]
+    hi: ["उत्सव अद्भुत था।"]
+    word_order: free
+    words:
+      - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival", hi: "उत्सव, त्योहार"}}
+      - {w: अद्भुतः, stem: adButa, g: m, case: 1, num: 1, hint: {en: "wonderful", hi: "अद्भुत"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-011
+    type: translate
+    sa: "गुहायां भयानकः शब्दः अस्ति।"
+    joined: "गुहायां भयानकः शब्दोऽस्ति।"
+    en: ["There is a frightening sound in the cave.", "There is a frightening noise in the cave.", "There is a scary sound in the cave.", "There is a scary noise in the cave."]
+    hi: ["गुफा में भयानक आवाज़ है।", "गुफा में डरावनी आवाज़ है।", "गुफा में भयानक शब्द है।"]
+    word_order: free
+    words:
+      - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+      - {w: भयानकः, stem: BayAnaka, g: m, case: 1, num: 1, hint: {en: "frightening", hi: "भयानक"}}
+      - {w: शब्दः, stem: Sabda, g: m, case: 1, num: 1, hint: {en: "sound, word", hi: "आवाज़, शब्द"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-012
+    type: translate
+    sa: "भावः मुखे दृश्यते।"
+    joined: "भावो मुखे दृश्यते।"
+    en: ["Feeling is seen on the face.", "Feeling is seen in the face.", "Feeling shows on the face.", "Feeling shows in the face.", "Feeling can be seen on the face.", "Feeling can be seen in the face.", "The feeling is seen on the face.", "The feeling is seen in the face.", "The feeling shows on the face.", "The feeling shows in the face.", "The feeling can be seen on the face.", "The feeling can be seen in the face."]
+    hi: ["भाव चेहरे पर दिखता है।", "भाव चेहरे पर दिखाई देता है।", "भाव मुख पर दिखता है।", "भाव मुख पर दिखाई देता है।"]
+    word_order: free
+    words:
+      - {w: भावः, stem: BAva, g: m, case: 1, num: 1, hint: {en: "feeling", hi: "भाव"}}
+      - {w: मुखे, stem: muKa, g: n, case: 1, num: 2, hint: {en: "two mouths, two faces", hi: "दो मुँह"}}
+      - {w: दृश्यते, dhatu: "01.1143", lakara: lat, person: 3, num: 1, passive: true, hint: {en: "is seen", hi: "देखा जाता है, दिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-013
+    type: translate
+    sa: "नर्तकी मुद्रां दर्शयति।"
+    joined: "नर्तकी मुद्रां दर्शयति।"
+    en: ["The dancer shows a hand gesture.", "The dancer shows a gesture.", "The dancer shows a mudra.", "The dancer is showing a hand gesture.", "The dancer is showing a gesture.", "The dancer is showing a mudra."]
+    hi: ["नर्तकी मुद्रा दिखाती है।", "नर्तकी मुद्रा दिखा रही है।", "नृत्यांगना मुद्रा दिखाती है।", "नृत्यांगना मुद्रा दिखा रही है।"]
+    word_order: free
+    words:
+      - {w: नर्तकी, stem: nartakI, g: f, case: 1, num: 1, hint: {en: "dancer", hi: "नर्तकी"}}
+      - {w: मुद्राम्, stem: mudrA, g: f, case: 2, num: 1, hint: {en: "hand gesture (object)", hi: "हाथ की मुद्रा को"}}
+      - {w: दर्शयति, dhatu: "01.1143", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "shows (makes see)", hi: "दिखाता है, दिखाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-014
+    type: translate
+    sa: "यतः धूमः, ततः अग्निः।"
+    joined: "यतो धूमः, ततोऽग्निः।"
+    en: ["Where there is smoke, there is fire.", "Where there is smoke there is fire.", "Where there's smoke, there's fire.", "Where there's smoke there's fire."]
+    hi: ["जहाँ धुआँ, वहाँ आग।", "जहाँ धुआँ, वहाँ अग्नि।", "जहाँ धुआँ, वहाँ आग है।", "जहाँ धुआँ वहाँ आग।", "जहाँ धुआँ वहाँ अग्नि।", "जहाँ धुआँ वहाँ आग है।", "जहाँ धुआँ है, वहाँ आग।", "जहाँ धुआँ है, वहाँ अग्नि।", "जहाँ धुआँ है, वहाँ आग है।", "जहाँ धुआँ है वहाँ आग।", "जहाँ धुआँ है वहाँ अग्नि।", "जहाँ धुआँ है वहाँ आग है।"]
+    word_order: free
+    words:
+      - {w: यतः, ind: true, hint: {en: "where, from where; because", hi: "जहाँ, जहाँ से; क्योंकि"}}
+      - {w: धूमः, stem: DUma, g: m, case: 1, num: 1, hint: {en: "smoke", hi: "धुआँ"}}
+      - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+      - {w: अग्निः, stem: agni, g: m, case: 1, num: 1, hint: {en: "fire", hi: "आग, अग्नि"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-015
+    type: translate
+    sa: "सः न आगच्छत्, यतः वृष्टिः अभवत्।"
+    joined: "स नागच्छत्, यतो वृष्टिरभवत्।"
+    en: ["He did not come, because it rained.", "He did not come, because there was rain.", "He did not come because it rained.", "He did not come because there was rain.", "He didn't come, because it rained.", "He didn't come, because there was rain.", "He didn't come because it rained.", "He didn't come because there was rain."]
+    hi: ["वह नहीं आया, क्योंकि बारिश हुई।", "वह नहीं आया, क्योंकि बारिश हुई थी।", "वह नहीं आया, क्योंकि वर्षा हुई।", "वह नहीं आया, क्योंकि वर्षा हुई थी।", "वह नहीं आया क्योंकि बारिश हुई।", "वह नहीं आया क्योंकि बारिश हुई थी।", "वह नहीं आया क्योंकि वर्षा हुई।", "वह नहीं आया क्योंकि वर्षा हुई थी।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: आगच्छत्, pre: [AN], dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "came", hi: "आया, आई"}}
+      - {w: यतः, ind: true, hint: {en: "where, from where; because", hi: "जहाँ, जहाँ से; क्योंकि"}}
+      - {w: वृष्टिः, stem: vfzwi, g: f, case: 1, num: 1, hint: {en: "rain", hi: "वर्षा, बारिश"}}
+      - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-016
+    type: translate
+    sa: "तस्याः दृष्टिः पुस्तके अस्ति।"
+    joined: "तस्या दृष्टिः पुस्तके अस्ति।"
+    en: ["Her eyes are on the book.", "Her gaze is on the book.", "Her look is on the book."]
+    hi: ["उसकी दृष्टि पुस्तक पर है।", "उसकी दृष्टि किताब पर है।", "उसकी नज़र पुस्तक पर है।", "उसकी नज़र किताब पर है।"]
+    word_order: free
+    words:
+      - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+      - {w: दृष्टिः, stem: dfzwi, g: f, case: 1, num: 1, hint: {en: "look, gaze, the eye", hi: "दृष्टि, नज़र"}}
+      - {w: पुस्तके, stem: pustaka, g: n, case: 1, num: 2, hint: {en: "two books", hi: "दो पुस्तकें"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-017
+    type: translate
+    sa: "नटः प्रसन्नः अस्ति, यतः प्रेक्षकाः हसन्ति।"
+    joined: "नटः प्रसन्नोऽस्ति, यतः प्रेक्षका हसन्ति।"
+    en: ["The actor is happy, because the audience is laughing.", "The actor is happy, because the audience laughs.", "The actor is happy because the audience is laughing.", "The actor is happy because the audience laughs.", "The actor is pleased, because the audience is laughing.", "The actor is pleased, because the audience laughs.", "The actor is pleased because the audience is laughing.", "The actor is pleased because the audience laughs.", "The actor is glad, because the audience is laughing.", "The actor is glad, because the audience laughs.", "The actor is glad because the audience is laughing.", "The actor is glad because the audience laughs.", "The actor is happy because the spectators are laughing.", "The actor is pleased because the spectators are laughing.", "The actor is glad because the spectators are laughing."]
+    hi: ["नट प्रसन्न है, क्योंकि दर्शक हँस रहे हैं।", "नट प्रसन्न है, क्योंकि दर्शक हँसते हैं।", "नट प्रसन्न है क्योंकि दर्शक हँस रहे हैं।", "नट प्रसन्न है क्योंकि दर्शक हँसते हैं।", "नट खुश है, क्योंकि दर्शक हँस रहे हैं।", "नट खुश है, क्योंकि दर्शक हँसते हैं।", "नट खुश है क्योंकि दर्शक हँस रहे हैं।", "नट खुश है क्योंकि दर्शक हँसते हैं।", "अभिनेता प्रसन्न है, क्योंकि दर्शक हँस रहे हैं।", "अभिनेता प्रसन्न है, क्योंकि दर्शक हँसते हैं।", "अभिनेता प्रसन्न है क्योंकि दर्शक हँस रहे हैं।", "अभिनेता प्रसन्न है क्योंकि दर्शक हँसते हैं।", "अभिनेता खुश है, क्योंकि दर्शक हँस रहे हैं।", "अभिनेता खुश है, क्योंकि दर्शक हँसते हैं।", "अभिनेता खुश है क्योंकि दर्शक हँस रहे हैं।", "अभिनेता खुश है क्योंकि दर्शक हँसते हैं।"]
+    word_order: free
+    words:
+      - {w: नटः, stem: nawa, g: m, case: 1, num: 1, hint: {en: "actor", hi: "नट, अभिनेता"}}
+      - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "प्रसन्न, खुश"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: यतः, ind: true, hint: {en: "where, from where; because", hi: "जहाँ, जहाँ से; क्योंकि"}}
+      - {w: प्रेक्षकाः, stem: prekzaka, g: m, case: 1, num: 3, hint: {en: "spectators, audience", hi: "दर्शक (अनेक)"}}
+      - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-018
+    type: translate
+    sa: "अद्भुतः मयूरः नृत्यति।"
+    joined: "अद्भुतो मयूरो नृत्यति।"
+    en: ["A wonderful peacock dances.", "A wonderful peacock is dancing.", "The wonderful peacock dances.", "The wonderful peacock is dancing."]
+    hi: ["अद्भुत मोर नाचता है।", "अद्भुत मोर नाच रहा है।"]
+    word_order: free
+    words:
+      - {w: अद्भुतः, stem: adButa, g: m, case: 1, num: 1, hint: {en: "wonderful", hi: "अद्भुत"}}
+      - {w: मयूरः, stem: mayUra, g: m, case: 1, num: 1, hint: {en: "peacock", hi: "मोर"}}
+      - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances", hi: "नाचती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-019
+    type: translate
+    sa: "भयानकः व्याघ्रः गर्जति।"
+    joined: "भयानको व्याघ्रो गर्जति।"
+    en: ["A frightening tiger roars.", "A frightening tiger is roaring.", "A scary tiger roars.", "A scary tiger is roaring.", "The frightening tiger roars.", "The frightening tiger is roaring.", "The scary tiger roars.", "The scary tiger is roaring."]
+    hi: ["भयानक बाघ गरजता है।", "भयानक बाघ गरज रहा है।", "भयानक बाघ दहाड़ता है।", "भयानक बाघ दहाड़ रहा है।", "डरावना बाघ गरजता है।", "डरावना बाघ गरज रहा है।", "डरावना बाघ दहाड़ता है।", "डरावना बाघ दहाड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: भयानकः, stem: BayAnaka, g: m, case: 1, num: 1, hint: {en: "frightening", hi: "भयानक"}}
+      - {w: व्याघ्रः, stem: vyAGra, g: m, case: 1, num: 1, hint: {en: "tiger", hi: "बाघ"}}
+      - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars", hi: "गरजता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-020
+    type: translate
+    sa: "रङ्गमञ्चे दीपाः सन्ति।"
+    joined: "रङ्गमञ्चे दीपाः सन्ति।"
+    en: ["There are lamps on the stage.", "The lamps are on the stage."]
+    hi: ["रंगमंच पर दीप हैं।", "रंगमंच पर दीपक हैं।", "रंगमंच पर दीये हैं।", "मंच पर दीप हैं।", "मंच पर दीपक हैं।", "मंच पर दीये हैं।"]
+    word_order: free
+    words:
+      - {w: रङ्गमञ्चे, stem: raNgamaYca, g: m, case: 7, num: 1, hint: {en: "on the stage", hi: "रंगमंच पर"}}
+      - {w: दीपाः, stem: dIpa, g: m, case: 1, num: 3, hint: {en: "lamps", hi: "दीये"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-021
+    type: translate
+    sa: "नटः गायकः अपि अस्ति।"
+    joined: "नटो गायकोऽप्यस्ति।"
+    en: ["The actor is also a singer.", "The actor is a singer too."]
+    hi: ["नट गायक भी है।", "अभिनेता गायक भी है।"]
+    word_order: free
+    words:
+      - {w: नटः, stem: nawa, g: m, case: 1, num: 1, hint: {en: "actor", hi: "नट, अभिनेता"}}
+      - {w: गायकः, stem: gAyaka, g: m, case: 1, num: 1, hint: {en: "singer (man)", hi: "गायक"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u68-022
+    type: translate
+    sa: "मम प्रियः उत्सवः दीपावली अस्ति।"
+    joined: "मम प्रिय उत्सवो दीपावल्यस्ति।"
+    en: ["My favourite festival is Diwali.", "My favourite festival is Dipavali.", "My favourite festival is Dīpāvalī.", "Diwali is my favourite festival.", "Dipavali is my favourite festival.", "Dīpāvalī is my favourite festival."]
+    hi: ["मेरा प्रिय उत्सव दीपावली है।", "मेरा प्रिय उत्सव दिवाली है।", "मेरा प्रिय त्योहार दीपावली है।", "मेरा प्रिय त्योहार दिवाली है।", "दीपावली मेरा प्रिय उत्सव है।", "दीपावली मेरा प्रिय त्योहार है।", "दिवाली मेरा प्रिय उत्सव है।", "दिवाली मेरा प्रिय त्योहार है।"]
+    word_order: free
+    words:
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: प्रियः, stem: priya, g: m, case: 1, num: 1, hint: {en: "favourite, dear", hi: "प्रिय"}}
+      - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival", hi: "उत्सव, त्योहार"}}
+      - {w: दीपावली, stem: dIpAvalI, g: f, case: 1, num: 1, hint: {en: "Dīpāvalī, Diwali", hi: "दीपावली, दिवाली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The hands tell the story", hi: "हाथ कथा कहते हैं"}
+  lines:
+    - who: lata
+      sa: "अद्य रङ्गमञ्चे नाट्यम् अस्ति। प्रेक्षकाः उपविशन्ति।"
+      joined: "अद्य रङ्गमञ्चे नाट्यमस्ति। प्रेक्षका उपविशन्ति।"
+      en: "Today there is a dance-drama on the stage. The audience is sitting down."
+      hi: "आज मंच पर नाट्य है। दर्शक बैठ रहे हैं।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: रङ्गमञ्चे, stem: raNgamaYca, g: m, case: 7, num: 1, hint: {en: "on the stage", hi: "रंगमंच पर"}}
+        - {w: नाट्यम्, stem: nAwya, g: n, case: 1, num: 1, hint: {en: "drama, dance-drama", hi: "नाट्य"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: प्रेक्षकाः, stem: prekzaka, g: m, case: 1, num: 3, hint: {en: "spectators, audience", hi: "दर्शक (अनेक)"}}
+        - {w: उपविशन्ति, pre: [upa], dhatu: "06.0160", lakara: lat, person: 3, num: 3, hint: {en: "sit down (they)", hi: "बैठते हैं, बैठती हैं"}}
+    - who: arjuna
+      sa: "नटः न वदति, किन्तु हस्ताभ्यां कथां श्रावयति।"
+      joined: "नटो न वदति, किन्तु हस्ताभ्यां कथां श्रावयति।"
+      en: "The actor does not speak, but tells the story with two hands."
+      hi: "नट बोलता नहीं, पर दोनों हाथों से कथा सुनाता है।"
+      words:
+        - {w: नटः, stem: nawa, g: m, case: 1, num: 1, hint: {en: "actor", hi: "नट, अभिनेता"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: हस्ताभ्याम्, stem: hasta, g: m, case: 3, num: 2, hint: {en: "with both hands", hi: "दोनों हाथों से"}}
+        - {w: कथाम्, stem: kaTA, g: f, case: 2, num: 1, hint: {en: "story (object)", hi: "कहानी (कर्म)"}}
+        - {w: श्रावयति, dhatu: "01.1092", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "tells, sings to (makes hear)", hi: "सुनाता है, सुनाती है"}}
+    - who: lata
+      sa: "प्रथमं हास्यः रसः। सर्वे हसन्ति!"
+      joined: "प्रथमं हास्यो रसः। सर्वे हसन्ति!"
+      en: "First comes the comic flavour. Everyone laughs!"
+      hi: "पहले हास्य रस। सब हँसते हैं!"
+      words:
+        - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+        - {w: हास्यः, stem: hAsya, g: m, case: 1, num: 1, hint: {en: "comic, funny", hi: "हास्य"}}
+        - {w: रसः, stem: rasa, g: m, case: 1, num: 1, hint: {en: "juice, taste", hi: "रस"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+    - who: arjuna
+      sa: "ततः करुणः। माता पुत्रं न पश्यति। अहम् अपि दुःखितः।"
+      joined: "ततः करुणः। माता पुत्रं न पश्यति। अहमपि दुःखितः।"
+      en: "Then the sorrowful one. A mother cannot see her son. I am sad too."
+      hi: "फिर करुण। माँ को पुत्र दिखाई नहीं देता। मैं भी दुखी हूँ।"
+      words:
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: करुणः, stem: karuRa, g: m, case: 1, num: 1, hint: {en: "sorrowful, touching", hi: "करुण"}}
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ, माता"}}
+        - {w: पुत्रम्, stem: putra, g: m, case: 2, num: 1, hint: {en: "son (object)", hi: "पुत्र को"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad", hi: "दुखी"}}
+    - who: lata
+      sa: "इदानीं भयानकः! नटः व्याघ्रः इव गर्जति!"
+      joined: "इदानीं भयानकः! नटो व्याघ्र इव गर्जति!"
+      en: "Now the frightening one! The actor roars like a tiger!"
+      hi: "अब भयानक! नट बाघ की तरह गरजता है!"
+      words:
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: भयानकः, stem: BayAnaka, g: m, case: 1, num: 1, hint: {en: "frightening", hi: "भयानक"}}
+        - {w: नटः, stem: nawa, g: m, case: 1, num: 1, hint: {en: "actor", hi: "नट, अभिनेता"}}
+        - {w: व्याघ्रः, stem: vyAGra, g: m, case: 1, num: 1, hint: {en: "tiger", hi: "बाघ"}}
+        - {w: इव, ind: true, hint: {en: "like, as if", hi: "जैसा, की तरह"}}
+        - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars", hi: "गरजता है"}}
+    - who: arjuna
+      sa: "पश्य, यतः हस्तः, ततः दृष्टिः। अद्भुतः अभिनयः!"
+      joined: "पश्य, यतो हस्तः, ततो दृष्टिः। अद्भुतोऽभिनयः!"
+      en: "Look, where the hand goes, the eye goes. What wonderful acting!"
+      hi: "देखो, जहाँ हाथ, वहाँ दृष्टि। अद्भुत अभिनय!"
+      words:
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: यतः, ind: true, hint: {en: "where, from where; because", hi: "जहाँ, जहाँ से; क्योंकि"}}
+        - {w: हस्तः, stem: hasta, g: m, case: 1, num: 1, hint: {en: "hand", hi: "हाथ"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: दृष्टिः, stem: dfzwi, g: f, case: 1, num: 1, hint: {en: "look, gaze, the eye", hi: "दृष्टि, नज़र"}}
+        - {w: अद्भुतः, stem: adButa, g: m, case: 1, num: 1, hint: {en: "wonderful", hi: "अद्भुत"}}
+        - {w: अभिनयः, stem: aBinaya, g: m, case: 1, num: 1, hint: {en: "acting", hi: "अभिनय"}}
+    - who: shuka
+      sa: "मम प्रियः रसः कः? फलरसः!"
+      joined: "मम प्रियो रसः कः? फलरसः!"
+      en: "What is my favourite rasa? Fruit juice!"
+      hi: "मेरा प्रिय रस कौन-सा है? फलों का रस!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: प्रियः, stem: priya, g: m, case: 1, num: 1, hint: {en: "favourite, dear", hi: "प्रिय"}}
+        - {w: रसः, stem: rasa, g: m, case: 1, num: 1, hint: {en: "juice, taste", hi: "रस"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+        - {w: फलरसः, stem: Palarasa, g: m, case: 1, num: 1, hint: {en: "fruit juice", hi: "फलों का रस"}}
+    - who: lata
+      sa: "शुक, एषः अपि हास्यः रसः!"
+      joined: "शुक, एषोऽपि हास्यो रसः!"
+      en: "Shuka, that too is the comic flavour!"
+      hi: "शुक, यह भी हास्य रस है!"
+      words:
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (a name)", hi: "हे शुक! (नाम)"}}
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this (masculine)", hi: "यह (पुं.)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: हास्यः, stem: hAsya, g: m, case: 1, num: 1, hint: {en: "comic, funny", hi: "हास्य"}}
+        - {w: रसः, stem: rasa, g: m, case: 1, num: 1, hint: {en: "juice, taste", hi: "रस"}}
+  questions:
+    - q: {en: "How did the actor tell the story?", hi: "नट ने कथा कैसे सुनाई?"}
+      options: [{en: "With a song", hi: "गीत से"}, {en: "With his hands", hi: "हाथों से"}, {en: "With pictures", hi: "चित्रों से"}]
+      answer: 1
+    - q: {en: "Which flavour came when the mother could not see her son?", hi: "जब माँ को पुत्र नहीं दिखा, तब कौन-सा रस था?"}
+      options: [{en: "करुणः", hi: "करुणः"}, {en: "हास्यः", hi: "हास्यः"}, {en: "अद्भुतः", hi: "अद्भुतः"}]
+      answer: 0
+    - q: {en: "Why is Shuka's answer funny?", hi: "शुक का उत्तर मज़ेदार क्यों है?"}
+      options: [{en: "He does not like juice", hi: "उसे रस पसंद नहीं"}, {en: "He is asleep", hi: "वह सो रहा है"}, {en: "रसः means both 'flavour' and 'juice'", hi: "रसः के दो अर्थ हैं"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "यतः हस्तः ततः दृष्टिः यतः दृष्टिः ततः मनः। यतः मनः ततः भावः यतः भावः ततः रसः॥"
+  joined: "यतो हस्तस्ततो दृष्टिर्यतो दृष्टिस्ततो मनः। यतो मनस्ततो भावो यतो भावस्ततो रसः॥"
+  source:
+    en: "Nandikeśvara, Abhinayadarpaṇa (the verse number differs by edition)"
+    hi: "नन्दिकेश्वर, अभिनयदर्पण (श्लोक संख्या संस्करण के अनुसार अलग है)"
+  en: "Where the hand goes, there goes the eye; where the eye goes, there goes the mind; where the mind goes, there is feeling; and where there is feeling, there is rasa."
+  hi: "जहाँ हाथ, वहाँ दृष्टि; जहाँ दृष्टि, वहाँ मन; जहाँ मन, वहाँ भाव; और जहाँ भाव, वहाँ रस।"
+  words:
+    - {w: यतः, ind: true, hint: {en: "where", hi: "जहाँ"}}
+    - {w: हस्तः, stem: hasta, g: m, case: 1, num: 1, hint: {en: "the hand", hi: "हाथ"}}
+    - {w: ततः, ind: true, hint: {en: "there", hi: "वहाँ"}}
+    - {w: दृष्टिः, stem: dfzwi, g: f, case: 1, num: 1, hint: {en: "the eye, the gaze", hi: "दृष्टि"}}
+    - {w: यतः, ind: true, hint: {en: "where", hi: "जहाँ"}}
+    - {w: दृष्टिः, stem: dfzwi, g: f, case: 1, num: 1, hint: {en: "the eye, the gaze", hi: "दृष्टि"}}
+    - {w: ततः, ind: true, hint: {en: "there", hi: "वहाँ"}}
+    - {w: मनः, stem: manas, g: n, case: 1, num: 1, hint: {en: "the mind", hi: "मन"}}
+    - {w: यतः, ind: true, hint: {en: "where", hi: "जहाँ"}}
+    - {w: मनः, stem: manas, g: n, case: 1, num: 1, hint: {en: "the mind", hi: "मन"}}
+    - {w: ततः, ind: true, hint: {en: "there", hi: "वहाँ"}}
+    - {w: भावः, stem: BAva, g: m, case: 1, num: 1, hint: {en: "feeling", hi: "भाव"}}
+    - {w: यतः, ind: true, hint: {en: "where", hi: "जहाँ"}}
+    - {w: भावः, stem: BAva, g: m, case: 1, num: 1, hint: {en: "feeling", hi: "भाव"}}
+    - {w: ततः, ind: true, hint: {en: "there", hi: "वहाँ"}}
+    - {w: रसः, stem: rasa, g: m, case: 1, num: 1, hint: {en: "flavour, rasa", hi: "रस"}}
