@@ -1,0 +1,538 @@
+unit: adult-u50
+course: adult
+section: 5
+order: 10
+title: {en: "Your right is the work", hi: "तुम्हारा अधिकार कर्म में है"}
+goal:
+  en: "Read Bhagavad Gītā 2.47 by yourself, word by word."
+  hi: "भगवद्गीता 2.47 स्वयं पढ़ें, शब्द-शब्द समझकर।"
+tip:
+  en: "You are ready for one of the best-known verses in Sanskrit. Every join in it is one you know: कर्मण्येव is कर्मणि + एव, अधिकारस्ते is अधिकारः + ते 'your', सङ्गोऽस्त्वकर्मणि is सङ्गः + अस्तु + अकर्मणि. मा with भूः or अस्तु means 'let it not be'. कर्म-फल-हेतुः, read from the end, is 'one whose reason is the fruit of the work'. Work through the phrases first; then read the whole verse at the end."
+  hi: "अब आप संस्कृत के सबसे प्रसिद्ध श्लोकों में से एक के लिए तैयार हैं। इसकी हर सन्धि आप जानते हैं: कर्मण्येव = कर्मणि + एव, अधिकारस्ते = अधिकारः + ते 'तुम्हारा', सङ्गोऽस्त्वकर्मणि = सङ्गः + अस्तु + अकर्मणि। भूः या अस्तु के साथ मा का अर्थ है 'न हो'। कर्म-फल-हेतुः को अंत से पढ़ें: 'जिसका कारण कर्म का फल है'। पहले वाक्यांश पढ़ें, फिर अंत में पूरा श्लोक।"
+items:
+  - id: adult-u50-001
+    type: translate
+    sa: "शृगालः"
+    en: ["a jackal", "the jackal", "jackal"]
+    hi: ["सियार", "गीदड़"]
+    word_order: free
+    words:
+      - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-002
+    type: translate
+    sa: "कर्म कुरु।"
+    joined: "कर्म कुरु।"
+    en: ["Do work.", "Do the work.", "Do your work.", "Act."]
+    hi: ["कर्म करो।", "काम करो।", "अपना काम करो।", "अपना कर्म करो।"]
+    word_order: free
+    words:
+      - {w: कर्म, stem: karman, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "कर्म को"}}
+      - {w: कुरु, dhatu: "08.0010", lakara: lot, person: 2, num: 1, hint: {en: "do, make (to a friend)", hi: "करो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-003
+    type: translate
+    sa: "कर्मणि तव अधिकारः अस्ति।"
+    joined: "कर्मणि तवाधिकारोऽस्ति।"
+    en: ["You have a right to the work.", "You have a right to the action.", "You have a right to work.", "You have a right to action.", "Your right is in the work.", "Your right is in the action.", "Your right is in work.", "Your right is in action.", "You have the right to the work.", "You have the right to the action.", "You have the right to work.", "You have the right to action."]
+    hi: ["कर्म में तुम्हारा अधिकार है।", "काम में तुम्हारा अधिकार है।", "कर्म पर तुम्हारा अधिकार है।", "काम पर तुम्हारा अधिकार है।"]
+    word_order: free
+    words:
+      - {w: कर्मणि, stem: karman, g: n, case: 7, num: 1, hint: {en: "in action, in work", hi: "कर्म में"}}
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: अधिकारः, stem: aDikAra, g: m, case: 1, num: 1, hint: {en: "right, what is yours to do", hi: "अधिकार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-004
+    type: translate
+    sa: "कर्मणि एव तव अधिकारः।"
+    joined: "कर्मण्येव तवाधिकारः।"
+    en: ["Your right is only in the work.", "Your right is only in work.", "Your right is only in action.", "Your right is in the work alone.", "Your right is in the work only.", "Your right is in work alone.", "Your right is in work only.", "Your right is in action alone.", "Your right is in action only.", "You have a right only to the work.", "You have a right only to work.", "You have a right only to action.", "Your right is only to the work.", "Your right is only to work.", "Your right is only to action."]
+    hi: ["कर्म में ही तुम्हारा अधिकार है।", "कर्म पर ही तुम्हारा अधिकार है।", "काम में ही तुम्हारा अधिकार है।", "काम पर ही तुम्हारा अधिकार है।", "तुम्हारा अधिकार कर्म में ही है।", "तुम्हारा अधिकार काम में ही है।"]
+    word_order: free
+    words:
+      - {w: कर्मणि, stem: karman, g: n, case: 7, num: 1, hint: {en: "in action, in work", hi: "कर्म में"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: अधिकारः, stem: aDikAra, g: m, case: 1, num: 1, hint: {en: "right, what is yours to do", hi: "अधिकार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-005
+    type: translate
+    sa: "फलेषु तव अधिकारः न अस्ति।"
+    joined: "फलेषु तवाधिकारो नास्ति।"
+    en: ["You have no right to the fruits.", "You have no right to the results.", "Your right is not in the fruits.", "Your right is not in the results.", "You do not have a right to the fruits.", "You do not have a right to the results."]
+    hi: ["फलों में तुम्हारा अधिकार नहीं है।", "फलों पर तुम्हारा अधिकार नहीं है।", "फल पर तुम्हारा अधिकार नहीं है।"]
+    word_order: free
+    words:
+      - {w: फलेषु, stem: Pala, g: n, case: 7, num: 3, hint: {en: "in the fruits, in the results", hi: "फलों में"}}
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: अधिकारः, stem: aDikAra, g: m, case: 1, num: 1, hint: {en: "right, what is yours to do", hi: "अधिकार"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-006
+    type: translate
+    sa: "फलेषु सङ्गः मा अस्तु।"
+    joined: "फलेषु सङ्गो मास्तु।"
+    en: ["Let there be no attachment to the fruits.", "Let there be no attachment to the results.", "Let there be no clinging to the fruits.", "Let there be no clinging to the results.", "May there be no attachment to the fruits.", "May there be no attachment to the results.", "May there be no clinging to the fruits.", "May there be no clinging to the results."]
+    hi: ["फलों में आसक्ति न हो।", "फलों में आसक्ति न रहे।", "फलों में लगाव न हो।", "फलों में लगाव न रहे।", "फलों में मोह न हो।", "फलों में मोह न रहे।", "फलों से आसक्ति न हो।", "फलों से आसक्ति न रहे।", "फलों से लगाव न हो।", "फलों से लगाव न रहे।", "फलों से मोह न हो।", "फलों से मोह न रहे।"]
+    word_order: free
+    words:
+      - {w: फलेषु, stem: Pala, g: n, case: 7, num: 3, hint: {en: "in the fruits, in the results", hi: "फलों में"}}
+      - {w: सङ्गः, stem: saNga, g: m, case: 1, num: 1, hint: {en: "clinging, attachment", hi: "आसक्ति, लगाव"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "OK, all right (lit. 'let it be')", hi: "ठीक है (शब्दशः 'ऐसा हो')"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-007
+    type: translate
+    sa: "अकर्मणि सुखं न अस्ति।"
+    joined: "अकर्मणि सुखं नास्ति।"
+    en: ["There is no happiness in inaction.", "There is no happiness in doing nothing."]
+    hi: ["कर्म न करने में सुख नहीं है।", "अकर्म में सुख नहीं है।", "काम न करने में सुख नहीं है।"]
+    word_order: free
+    words:
+      - {w: अकर्मणि, stem: akarman, g: n, case: 7, num: 1, hint: {en: "in inaction, in doing nothing", hi: "कर्म न करने में"}}
+      - {w: सुखम्, stem: suKa, g: n, case: 1, num: 1, hint: {en: "happiness", hi: "सुख"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-008
+    type: translate
+    sa: "यः कर्म करोति, सः एव वीरः।"
+    joined: "यः कर्म करोति, स एव वीरः।"
+    en: ["He who does the work is the true hero.", "He who does the work is the hero.", "He who works is the true hero.", "He who works is the hero.", "He who acts is the true hero.", "He who acts is the hero.", "One who does the work is the true hero.", "One who does the work is the hero.", "One who works is the true hero.", "One who works is the hero.", "One who acts is the true hero.", "One who acts is the hero.", "Whoever does the work is the true hero.", "Whoever does the work is the hero.", "Whoever works is the true hero.", "Whoever works is the hero.", "Whoever acts is the true hero.", "Whoever acts is the hero.", "Only he who does the work is a hero.", "Only he who works is a hero.", "Only he who acts is a hero.", "Only one who does the work is a hero.", "Only one who works is a hero.", "Only one who acts is a hero."]
+    hi: ["जो कर्म करता है, वही वीर है।", "जो काम करता है, वही वीर है।"]
+    word_order: free
+    words:
+      - {w: यः, stem: yad, g: m, case: 1, num: 1, hint: {en: "who, the one who (man)", hi: "जो (पु.)"}}
+      - {w: कर्म, stem: karman, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "कर्म को"}}
+      - {w: करोति, dhatu: "08.0010", lakara: lat, person: 3, num: 1, hint: {en: "do (with भवती)", hi: "करती हैं (भवती के साथ)"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: वीरः, stem: vIra, g: m, case: 1, num: 1, hint: {en: "brave, a hero", hi: "वीर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-009
+    type: translate
+    sa: "अहं कदाचन असत्यं न वदामि।"
+    joined: "अहं कदाचनासत्यं न वदामि।"
+    en: ["I never tell a lie.", "I never tell lies.", "I never lie.", "I never speak untruth."]
+    hi: ["मैं कभी झूठ नहीं बोलता।", "मैं कभी झूठ नहीं बोलती।", "मैं कभी असत्य नहीं बोलता।", "मैं कभी असत्य नहीं बोलती।", "मैं कभी झूठ नहीं बोलता हूँ।", "मैं कभी झूठ नहीं बोलती हूँ।", "मैं कभी असत्य नहीं बोलता हूँ।", "मैं कभी असत्य नहीं बोलती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: कदाचन, ind: true, hint: {en: "ever (with न, मा: never)", hi: "कभी (न, मा के साथ: कभी नहीं)"}}
+      - {w: असत्यम्, stem: asatya, g: n, case: 2, num: 1, hint: {en: "a lie, untruth (object)", hi: "झूठ (कर्म)"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: वदामि, dhatu: "01.1164", lakara: lat, person: 1, num: 1, hint: {en: "(I) speak, say", hi: "बोलता/बोलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-010
+    type: translate
+    sa: "एकः शृगालः नगरम् अगच्छत्।"
+    joined: "एकः शृगालो नगरमगच्छत्।"
+    en: ["A jackal went to the city.", "A jackal went to the town.", "A jackal went to a city.", "A jackal went to a town.", "One jackal went to the city.", "One jackal went to the town.", "One jackal went to a city.", "One jackal went to a town."]
+    hi: ["एक सियार नगर गया।", "एक सियार नगर में गया।", "एक सियार नगर को गया।", "एक सियार शहर गया।", "एक सियार शहर में गया।", "एक सियार शहर को गया।", "एक गीदड़ नगर गया।", "एक गीदड़ नगर में गया।", "एक गीदड़ नगर को गया।", "एक गीदड़ शहर गया।", "एक गीदड़ शहर में गया।", "एक गीदड़ शहर को गया।"]
+    word_order: free
+    words:
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+      - {w: नगरम्, stem: nagara, g: n, case: 2, num: 1, hint: {en: "(to) the city (goal)", hi: "शहर (की ओर)"}}
+      - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-011
+    type: translate
+    sa: "शुनकाः तम् अपश्यन्।"
+    joined: "शुनकास्तमपश्यन्।"
+    en: ["The dogs saw him.", "Dogs saw him."]
+    hi: ["कुत्तों ने उसे देखा।", "कुत्तों ने उसको देखा।"]
+    word_order: free
+    words:
+      - {w: शुनकाः, stem: Sunaka, g: m, case: 1, num: 3, hint: {en: "dogs", hi: "कुत्ते"}}
+      - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+      - {w: अपश्यन्, dhatu: "01.1143", lakara: lan, person: 3, num: 3, hint: {en: "(they) saw", hi: "(उन्होंने) देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-012
+    type: translate
+    sa: "भीतः शृगालः अधावत्।"
+    joined: "भीतः शृगालोऽधावत्।"
+    en: ["The frightened jackal ran.", "The scared jackal ran.", "Afraid, the jackal ran.", "Afraid the jackal ran."]
+    hi: ["डरा हुआ सियार दौड़ा।", "डरा हुआ सियार भागा।", "डरा हुआ गीदड़ दौड़ा।", "डरा हुआ गीदड़ भागा।"]
+    word_order: free
+    words:
+      - {w: भीतः, stem: BIta, g: m, case: 1, num: 1, hint: {en: "afraid", hi: "डरा हुआ"}}
+      - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+      - {w: अधावत्, dhatu: "01.0685", lakara: lan, person: 3, num: 1, hint: {en: "ran", hi: "दौड़ा, भागा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-013
+    type: translate
+    sa: "सः नीलीपात्रे अपतत्।"
+    joined: "स नीलीपात्रेऽपतत्।"
+    en: ["He fell into a vat of indigo.", "He fell into a indigo vat.", "He fell into a vat of blue dye.", "He fell into the vat of indigo.", "He fell into the indigo vat.", "He fell into the vat of blue dye.", "He fell in a vat of indigo.", "He fell in a indigo vat.", "He fell in the vat of indigo.", "He fell in the indigo vat."]
+    hi: ["वह नील के बर्तन में गिरा।", "वह नील के बर्तन में गिर गया।", "वह नील के बर्तन में गिर पड़ा।", "वह नील के पात्र में गिरा।", "वह नील के पात्र में गिर गया।", "वह नील के पात्र में गिर पड़ा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: नीलीपात्रे, stem: nIlIpAtra, g: n, case: 7, num: 1, hint: {en: "in an indigo vat (blue dye)", hi: "नील के बर्तन में"}}
+      - {w: अपतत्, dhatu: "01.0979", lakara: lan, person: 3, num: 1, hint: {en: "fell", hi: "गिरा, गिरी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-014
+    type: translate
+    sa: "सः नीलः अभवत्।"
+    joined: "स नीलोऽभवत्।"
+    en: ["He became blue.", "He turned blue."]
+    hi: ["वह नीला हो गया।", "वह नीला हुआ।", "वह नीला बन गया।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: नीलः, stem: nIla, g: m, case: 1, num: 1, hint: {en: "blue", hi: "नीला"}}
+      - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-015
+    type: translate
+    sa: "सर्वे पशवः तम् अनमन्।"
+    joined: "सर्वे पशवस्तमनमन्।"
+    en: ["All the animals bowed to him.", "All animals bowed to him."]
+    hi: ["सब पशुओं ने उसे प्रणाम किया।", "सब पशुओं ने उसे नमस्कार किया।", "सब जानवरों ने उसे प्रणाम किया।", "सब जानवरों ने उसे नमस्कार किया।", "सभी पशुओं ने उसे प्रणाम किया।", "सभी पशुओं ने उसे नमस्कार किया।", "सभी जानवरों ने उसे प्रणाम किया।", "सभी जानवरों ने उसे नमस्कार किया।", "सारे पशुओं ने उसे प्रणाम किया।", "सारे पशुओं ने उसे नमस्कार किया।", "सारे जानवरों ने उसे प्रणाम किया।", "सारे जानवरों ने उसे नमस्कार किया।"]
+    word_order: free
+    words:
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+      - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+      - {w: अनमन्, dhatu: "01.1136", lakara: lan, person: 3, num: 3, hint: {en: "bowed to (they)", hi: "प्रणाम किया (उन्होंने)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-016
+    type: translate
+    sa: "अहं युष्माकं नृपः अस्मि।"
+    joined: "अहं युष्माकं नृपोऽस्मि।"
+    en: ["I am your king."]
+    hi: ["मैं तुम्हारा राजा हूँ।", "मैं तुम सबका राजा हूँ।", "मैं आपका राजा हूँ।", "मैं आप सबका राजा हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: युष्माकम्, stem: yuzmad, g: m, case: 6, num: 3, hint: {en: "of you all, your", hi: "तुम सबका"}}
+      - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-017
+    type: translate
+    sa: "सिंहः अपि तस्य सेवकः अभवत्।"
+    joined: "सिंहोऽपि तस्य सेवकोऽभवत्।"
+    en: ["Even the lion became his servant.", "The lion too became his servant."]
+    hi: ["सिंह भी उसका सेवक बन गया।", "सिंह भी उसका सेवक बना।", "सिंह भी उसका सेवक हो गया।", "शेर भी उसका सेवक बन गया।", "शेर भी उसका सेवक बना।", "शेर भी उसका सेवक हो गया।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: सेवकः, stem: sevaka, g: m, case: 1, num: 1, hint: {en: "servant", hi: "सेवक"}}
+      - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-018
+    type: translate
+    sa: "एकदा शृगालाः उच्चैः अक्रन्दन्।"
+    joined: "एकदा शृगाला उच्चैरक्रन्दन्।"
+    en: ["Once the jackals howled loudly.", "Once the jackals cried loudly.", "One day the jackals howled loudly.", "One day the jackals cried loudly.", "Once jackals howled loudly.", "One day jackals howled loudly."]
+    hi: ["एक बार सियार ज़ोर से चिल्लाए।", "एक बार सियार ज़ोर से चीखे।", "एक बार गीदड़ ज़ोर से चिल्लाए।", "एक बार गीदड़ ज़ोर से चीखे।", "एक दिन सियार ज़ोर से चिल्लाए।", "एक दिन सियार ज़ोर से चीखे।", "एक दिन गीदड़ ज़ोर से चिल्लाए।", "एक दिन गीदड़ ज़ोर से चीखे।"]
+    word_order: free
+    words:
+      - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+      - {w: शृगालाः, stem: SfgAla, g: m, case: 1, num: 3, hint: {en: "jackals", hi: "सियार (अनेक)"}}
+      - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+      - {w: अक्रन्दन्, dhatu: "01.0074", lakara: lan, person: 3, num: 3, hint: {en: "howled, cried out (they)", hi: "चिल्लाए, हुआँ-हुआँ की"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-019
+    type: translate
+    sa: "सः अपि उच्चैः अक्रन्दत्।"
+    joined: "सोऽप्युच्चैरक्रन्दत्।"
+    en: ["He too howled loudly.", "He too cried loudly.", "He howled loudly too.", "He cried loudly too.", "He also howled loudly.", "He also cried loudly."]
+    hi: ["वह भी ज़ोर से चिल्लाया।", "वह भी ज़ोर से चीखा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+      - {w: अक्रन्दत्, dhatu: "01.0074", lakara: lan, person: 3, num: 1, hint: {en: "howled, cried out", hi: "चिल्लाया, हुआँ-हुआँ की"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-020
+    type: translate
+    sa: "अयं शृगालः एव अस्ति।"
+    joined: "अयं शृगाल एवास्ति।"
+    en: ["This is only a jackal.", "This is just a jackal.", "He is only a jackal.", "He is just a jackal.", "It is only a jackal.", "It is just a jackal."]
+    hi: ["यह तो सियार ही है।", "यह तो गीदड़ ही है।", "यह सियार ही है।", "यह गीदड़ ही है।"]
+    word_order: free
+    words:
+      - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+      - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-021
+    type: translate
+    sa: "स्वभावः न गच्छति।"
+    joined: "स्वभावो न गच्छति।"
+    en: ["One's nature does not go.", "One's nature does not go away.", "One's nature does not leave.", "Nature does not go.", "Nature does not go away.", "Your nature does not go.", "Your nature does not go away."]
+    hi: ["स्वभाव नहीं जाता।", "स्वभाव नहीं बदलता।"]
+    word_order: free
+    words:
+      - {w: स्वभावः, stem: svaBAva, g: m, case: 1, num: 1, hint: {en: "one's own nature", hi: "स्वभाव"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u50-022
+    type: translate
+    sa: "यः मित्राणि त्यजति, सः एकाकी भवति।"
+    joined: "यो मित्राणि त्यजति, स एकाकी भवति।"
+    en: ["He who leaves friends becomes alone.", "He who leaves friends is alone.", "He who abandons friends becomes alone.", "He who abandons friends is alone.", "He who gives up friends becomes alone.", "He who gives up friends is alone.", "Whoever leaves friends becomes alone.", "Whoever leaves friends is alone.", "Whoever abandons friends becomes alone.", "Whoever abandons friends is alone.", "Whoever gives up friends becomes alone.", "Whoever gives up friends is alone.", "One who leaves friends becomes alone.", "One who leaves friends is alone.", "One who abandons friends becomes alone.", "One who abandons friends is alone.", "One who gives up friends becomes alone.", "One who gives up friends is alone."]
+    hi: ["जो मित्रों को छोड़ता है, वह अकेला हो जाता है।", "जो मित्रों को छोड़ता है, वह अकेला होता है।", "जो मित्रों को छोड़ता है, वह अकेला रह जाता है।", "जो दोस्तों को छोड़ता है, वह अकेला हो जाता है।", "जो दोस्तों को छोड़ता है, वह अकेला होता है।", "जो दोस्तों को छोड़ता है, वह अकेला रह जाता है।"]
+    word_order: free
+    words:
+      - {w: यः, stem: yad, g: m, case: 1, num: 1, hint: {en: "who, the one who (man)", hi: "जो (पु.)"}}
+      - {w: मित्राणि, stem: mitra, g: n, case: 2, num: 3, hint: {en: "friends (object)", hi: "मित्रों को"}}
+      - {w: त्यजति, dhatu: "01.1141", lakara: lat, person: 3, num: 1, hint: {en: "leaves, gives up", hi: "छोड़ता है"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: एकाकी, stem: ekAkin, g: m, case: 1, num: 1, hint: {en: "alone", hi: "अकेला"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The blue jackal", hi: "नीला सियार"}
+  lines:
+    - who: kabira
+      sa: "एकदा एकः शृगालः नगरम् अगच्छत्। शुनकाः तम् अपश्यन्।"
+      joined: "एकदैकः शृगालो नगरमगच्छत्। शुनकास्तमपश्यन्।"
+      en: "Once a jackal went into a city. The dogs saw him."
+      hi: "एक बार एक सियार नगर में गया। कुत्तों ने उसे देखा।"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: नगरम्, stem: nagara, g: n, case: 2, num: 1, hint: {en: "(to) the city (goal)", hi: "शहर (की ओर)"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+        - {w: शुनकाः, stem: Sunaka, g: m, case: 1, num: 3, hint: {en: "dogs", hi: "कुत्ते"}}
+        - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+        - {w: अपश्यन्, dhatu: "01.1143", lakara: lan, person: 3, num: 3, hint: {en: "(they) saw", hi: "(उन्होंने) देखा"}}
+    - who: lata
+      sa: "भीतः शृगालः अधावत्। सः नीलीपात्रे अपतत्, नीलः च अभवत्।"
+      joined: "भीतः शृगालोऽधावत्। स नीलीपात्रेऽपतत्, नीलश्चाभवत्।"
+      en: "The frightened jackal ran. He fell into a vat of indigo and turned blue."
+      hi: "डरा हुआ सियार भागा। वह नील के बर्तन में गिरा और नीला हो गया।"
+      words:
+        - {w: भीतः, stem: BIta, g: m, case: 1, num: 1, hint: {en: "afraid", hi: "डरा हुआ"}}
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: अधावत्, dhatu: "01.0685", lakara: lan, person: 3, num: 1, hint: {en: "ran", hi: "दौड़ा, भागा"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: नीलीपात्रे, stem: nIlIpAtra, g: n, case: 7, num: 1, hint: {en: "in an indigo vat (blue dye)", hi: "नील के बर्तन में"}}
+        - {w: अपतत्, dhatu: "01.0979", lakara: lan, person: 3, num: 1, hint: {en: "fell", hi: "गिरा, गिरी"}}
+        - {w: नीलः, stem: nIla, g: m, case: 1, num: 1, hint: {en: "blue", hi: "नीला"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    - who: kabira
+      sa: "सः वनम् अगच्छत्। सर्वे पशवः तं दृष्ट्वा भीताः अभवन्।"
+      joined: "स वनमगच्छत्। सर्वे पशवस्तं दृष्ट्वा भीता अभवन्।"
+      en: "He went to the forest. All the animals were afraid when they saw him."
+      hi: "वह वन में गया। सब पशु उसे देखकर डर गए।"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: वनम्, stem: vana, g: n, case: 2, num: 1, hint: {en: "(to) the forest (goal)", hi: "वन (की ओर)"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+        - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+        - {w: दृष्ट्वा, dhatu: "01.1143", krt: ktvA, hint: {en: "having seen", hi: "देखकर"}}
+        - {w: भीताः, stem: BIta, g: m, case: 1, num: 3, hint: {en: "afraid (many)", hi: "डरे हुए"}}
+        - {w: अभवन्, dhatu: "01.0001", lakara: lan, person: 3, num: 3, hint: {en: "(they) became", hi: "हुए, हो गए"}}
+    - who: lata
+      sa: "अहं युष्माकं नृपः अस्मि इति शृगालः उवाच।"
+      joined: "अहं युष्माकं नृपोऽस्मीति शृगाल उवाच।"
+      en: "“I am your king,” said the jackal."
+      hi: "“मैं तुम्हारा राजा हूँ,” सियार बोला।"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: युष्माकम्, stem: yuzmad, g: m, case: 6, num: 3, hint: {en: "of you all, your", hi: "तुम सबका"}}
+        - {w: नृपः, stem: nfpa, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: उवाच, dhatu: "02.0058", lakara: lit, person: 3, num: 1, hint: {en: "said, spoke (long ago)", hi: "बोला, कहा"}}
+    - who: kabira
+      sa: "सर्वे पशवः तम् अनमन्। सिंहः अपि तस्य सेवकः अभवत्।"
+      joined: "सर्वे पशवस्तमनमन्। सिंहोऽपि तस्य सेवकोऽभवत्।"
+      en: "All the animals bowed to him. Even the lion became his servant."
+      hi: "सब पशुओं ने उसे प्रणाम किया। सिंह भी उसका सेवक बन गया।"
+      words:
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+        - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+        - {w: अनमन्, dhatu: "01.1136", lakara: lan, person: 3, num: 3, hint: {en: "bowed to (they)", hi: "प्रणाम किया (उन्होंने)"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "सिंह, शेर"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+        - {w: सेवकः, stem: sevaka, g: m, case: 1, num: 1, hint: {en: "servant", hi: "सेवक"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    - who: lata
+      sa: "एकदा रात्रौ शृगालाः उच्चैः अक्रन्दन्।"
+      joined: "एकदा रात्रौ शृगाला उच्चैरक्रन्दन्।"
+      en: "One night the jackals howled loudly."
+      hi: "एक रात सियार ज़ोर से हुआँ-हुआँ करने लगे।"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+        - {w: शृगालाः, stem: SfgAla, g: m, case: 1, num: 3, hint: {en: "jackals", hi: "सियार (अनेक)"}}
+        - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+        - {w: अक्रन्दन्, dhatu: "01.0074", lakara: lan, person: 3, num: 3, hint: {en: "howled, cried out (they)", hi: "चिल्लाए, हुआँ-हुआँ की"}}
+    - who: kabira
+      sa: "तत् श्रुत्वा सः अपि उच्चैः अक्रन्दत्!"
+      joined: "तच्छ्रुत्वा सोऽप्युच्चैरक्रन्दत्!"
+      en: "Hearing that, he too howled loudly!"
+      hi: "यह सुनकर वह भी ज़ोर से हुआँ-हुआँ कर उठा!"
+      words:
+        - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+        - {w: श्रुत्वा, dhatu: "01.1092", krt: ktvA, hint: {en: "having heard", hi: "सुनकर"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+        - {w: अक्रन्दत्, dhatu: "01.0074", lakara: lan, person: 3, num: 1, hint: {en: "howled, cried out", hi: "चिल्लाया, हुआँ-हुआँ की"}}
+    - who: lata
+      sa: "अयं शृगालः एव अस्ति इति पशवः अवदन्। शृगालः वनात् अधावत्।"
+      joined: "अयं शृगाल एवास्तीति पशवोऽवदन्। शृगालो वनादधावत्।"
+      en: "“This is only a jackal!” said the animals. The jackal ran from the forest."
+      hi: "“यह तो सियार ही है!” पशु बोले। सियार वन से भाग गया।"
+      words:
+        - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: पशवः, stem: paSu, g: m, case: 1, num: 3, hint: {en: "animals", hi: "पशु (अनेक)"}}
+        - {w: अवदन्, dhatu: "01.1164", lakara: lan, person: 3, num: 3, hint: {en: "said (they)", hi: "बोले (वे)"}}
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: वनात्, stem: vana, g: n, case: 5, num: 1, hint: {en: "from the forest", hi: "वन से"}}
+        - {w: अधावत्, dhatu: "01.0685", lakara: lan, person: 3, num: 1, hint: {en: "ran", hi: "दौड़ा, भागा"}}
+    - who: shuka
+      sa: "अहं नीलः न अस्मि। अहं हरितः शुकः एव अस्मि!"
+      joined: "अहं नीलो नास्मि। अहं हरितः शुक एवास्मि!"
+      en: "I am not blue. I am just a green parrot!"
+      hi: "मैं नीला नहीं हूँ। मैं तो हरा तोता ही हूँ!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: नीलः, stem: nIla, g: m, case: 1, num: 1, hint: {en: "blue", hi: "नीला"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: हरितः, stem: harita, g: m, case: 1, num: 1, hint: {en: "green", hi: "हरा"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: अस्मि, dhatu: "02.0060", lakara: lat, person: 1, num: 1, hint: {en: "(I) am", hi: "हूँ"}}
+    - who: kabira
+      sa: "सत्यम्, शुक! इदानीम् एकं श्लोकं पठ।"
+      joined: "सत्यम्, शुक! इदानीमेकं श्लोकं पठ।"
+      en: "True, Shuka! Now read a verse."
+      hi: "सच है, शुक! अब एक श्लोक पढ़ो।"
+      words:
+        - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+        - {w: शुक, stem: Suka, g: m, case: 8, num: 1, hint: {en: "Shuka! (a name)", hi: "हे शुक! (नाम)"}}
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: श्लोकम्, stem: Sloka, g: m, case: 2, num: 1, hint: {en: "verse (object)", hi: "श्लोक को"}}
+        - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+  questions:
+    - q: {en: "How did the jackal turn blue?", hi: "सियार नीला कैसे हुआ?"}
+      options: [{en: "He ate a fruit", hi: "उसने फल खाया"}, {en: "He fell into indigo dye", hi: "वह नील में गिर गया"}, {en: "It was cold", hi: "ठंड थी"}]
+      answer: 1
+    - q: {en: "How did the animals find out?", hi: "पशुओं को कैसे पता चला?"}
+      options: [{en: "Rain washed him", hi: "वर्षा से रंग धुल गया"}, {en: "A dog told them", hi: "कुत्ते ने बताया"}, {en: "He howled like a jackal", hi: "वह सियार की तरह चिल्लाया"}]
+      answer: 2
+    - q: {en: "What is the tale about?", hi: "कथा किस बारे में है?"}
+      options: [{en: "One's nature shows itself", hi: "स्वभाव छिपता नहीं"}, {en: "Blue is the best colour", hi: "नीला सबसे अच्छा रंग है"}, {en: "Lions are weak", hi: "सिंह कमज़ोर होते हैं"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "कर्मणि एव अधिकारः ते मा फलेषु कदाचन। मा कर्मफलहेतुः भूः मा ते सङ्गः अस्तु अकर्मणि॥"
+  joined: "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥"
+  source:
+    en: "Bhagavad Gītā 2.47"
+    hi: "भगवद्गीता 2.47"
+  en: "Your right is to the work alone, never to its fruits. Do not let the fruit of the work be your reason, and do not cling to doing nothing."
+  hi: "तुम्हारा अधिकार केवल कर्म में है, फलों में कभी नहीं। कर्म के फल को अपना कारण मत बनाओ, और कर्म न करने में भी तुम्हारी आसक्ति न हो।"
+  words:
+    - {w: कर्मणि, stem: karman, g: n, case: 7, num: 1, hint: {en: "in the work", hi: "कर्म में"}}
+    - {w: एव, ind: true, hint: {en: "only, alone", hi: "ही"}}
+    - {w: अधिकारः, stem: aDikAra, g: m, case: 1, num: 1, hint: {en: "right", hi: "अधिकार"}}
+    - {w: ते, exception: te_genitive, hint: {en: "your", hi: "तुम्हारा"}}
+    - {w: मा, ind: true, hint: {en: "not, let it not be", hi: "मत, न"}}
+    - {w: फलेषु, stem: Pala, g: n, case: 7, num: 3, hint: {en: "in the fruits", hi: "फलों में"}}
+    - {w: कदाचन, ind: true, hint: {en: "ever", hi: "कभी"}}
+    - {w: मा, ind: true, hint: {en: "do not", hi: "मत"}}
+    - {w: कर्मफलहेतुः, stem: karmaPalahetu, g: m, case: 1, num: 1, hint: {en: "one whose reason is the fruit of action", hi: "कर्म का फल जिसका कारण हो"}}
+    - {w: भूः, exception: bhuh, hint: {en: "be, become", hi: "बनो"}}
+    - {w: मा, ind: true, hint: {en: "let … not", hi: "न"}}
+    - {w: ते, exception: te_genitive, hint: {en: "your", hi: "तुम्हारी"}}
+    - {w: सङ्गः, stem: saNga, g: m, case: 1, num: 1, hint: {en: "clinging", hi: "आसक्ति"}}
+    - {w: अस्तु, dhatu: "02.0060", lakara: lot, person: 3, num: 1, hint: {en: "let there be", hi: "हो"}}
+    - {w: अकर्मणि, stem: akarman, g: n, case: 7, num: 1, hint: {en: "in not acting", hi: "कर्म न करने में"}}

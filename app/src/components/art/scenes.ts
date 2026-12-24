@@ -42,7 +42,17 @@ export type PlaceId =
   | 'flowervalley'
   | 'tawang'
   | 'udaipur'
-  | 'chilika';
+  | 'chilika'
+  | 'sanchi'
+  | 'gangtok'
+  | 'kanchipuram'
+  | 'prayagraj'
+  | 'pune'
+  | 'gir'
+  | 'chitrakoot'
+  | 'rameswaram'
+  | 'bithoor'
+  | 'kurukshetra';
 
 const W = 680;
 const H = 280;
@@ -926,9 +936,232 @@ const chilika = (() => {
   );
 })();
 
+const sanchi = (() => {
+  const stone = '#E9CFA0';
+  const shade = '#CBA56E';
+  const deep = '#A97F4C';
+  const rail = (x: number, y: number, w: number, h: number, n: number) => rep(n, (i) => rect(+(x + (i * (w - 5)) / (n - 1)).toFixed(1), y - h, 5, h, stone)) + rep(3, (i) => rect(x, y - h + 3 + (i * h) / 3.2, w, 3, shade, 1)) + rect(x - 3, y - h - 4, w + 6, 5, stone, 2);
+  const beam = (y: number) => path(`M-74 ${y} C-40 ${y - 8} 40 ${y - 8} 74 ${y} L74 ${y + 11} C40 ${y + 3} -40 ${y + 3} -74 ${y + 11} Z`, stone) + circle(-70, y + 5, 8, stone) + circle(70, y + 5, 8, stone) + circle(-70, y + 5, 4, shade) + circle(70, y + 5, 4, shade) + rep(9, (i) => circle(-40 + i * 10, y + 1, 2.2, deep));
+  const wheel = (x: number, y: number, r: number) => circle(x, y, r, deep) + circle(x, y, r * 0.72, stone) + rep(4, (i) => line(`M${(x - Math.cos((i * Math.PI) / 4) * r * 0.8).toFixed(1)} ${(y - Math.sin((i * Math.PI) / 4) * r * 0.8).toFixed(1)} L${(x + Math.cos((i * Math.PI) / 4) * r * 0.8).toFixed(1)} ${(y + Math.sin((i * Math.PI) / 4) * r * 0.8).toFixed(1)}`, deep, 2.4)) + circle(x, y, r * 0.22, deep);
+  const tuskers = (x: number) => path(`M${x - 13} -104 C${x - 15} -124 ${x + 15} -124 ${x + 13} -104 Z`, shade) + path(`M${x - 13} -112 q-7 4 -4 13 M${x + 13} -112 q7 4 4 13`, 'none') + line(`M${x - 11} -112 q-7 5 -4 13 M${x + 11} -112 q7 5 4 13`, shade, 5) + circle(x - 5, -113, 1.6, '#5B3420') + circle(x + 5, -113, 1.6, '#5B3420');
+  const tree = (x: number, y: number, k: number, c: string) => at(x, y, k, line('M0 0 V-40', '#7A4E32', 8) + circle(0, -62, 30, c) + circle(-24, -46, 20, c) + circle(24, -48, 22, c));
+  return scene(
+    'sanchi',
+    '#7DBFE3',
+    '#FFF0D2',
+    sun(584, 60, 24) + cloud(70, 40, 1.1) + cloud(470, 30, 0.8) + birds(200, 60) +
+      path('M0 196 C100 168 220 176 340 178 C470 180 580 164 680 188 V280 H0 Z', '#A9C67E') + tree(58, 206, 0.9, '#4E8F55') + tree(636, 206, 1, '#5C9C5A') + tree(590, 210, 0.7, '#4E8F55') +
+      // The great dome with its railing and three stone umbrellas.
+      path('M196 196 C190 74 490 74 484 196 Z', stone) + path('M372 105 C440 114 486 150 484 196 H420 C424 156 408 124 372 105 Z', shade, 0.75) + rep(4, (i) => line(`M${226 + i * 5} ${170 - i * 22} C${280} ${162 - i * 22} ${400} ${162 - i * 22} ${454 - i * 5} ${170 - i * 22}`, shade, 1.6, 0.5)) +
+      rail(306, 108, 68, 20, 7) + rect(337, 50, 6, 44, deep) + path('M318 84 H362 L356 78 H324 Z M322 70 H358 L352 63 H328 Z M327 57 H353 L340 46 Z', stone) + path('M340 84 H362 L356 78 H340 Z M340 70 H358 L352 63 H340 Z M340 57 H353 L340 46 Z', shade) +
+      path('M172 222 V194 H508 V222 Z', stone) + rect(420, 194, 88, 28, shade) + rail(168, 198, 344, 18, 30) + rail(130, 244, 420, 26, 32) + path('M0 240 H680 V280 H0 Z', '#C9D79A') + path('M286 280 L318 238 H362 L394 280 Z', '#F3E3BE') +
+      // The gateway: a wheel above, elephants on the pillars, three carved beams.
+      at(340, 262, 1.02, rect(-50, -106, 18, 106, stone) + rect(32, -106, 18, 106, stone) + rect(-38, -106, 6, 106, shade) + rect(44, -106, 6, 106, shade) + rep(4, (i) => rect(-47, -96 + i * 24, 12, 14, shade, 2) + rect(35, -96 + i * 24, 12, 14, shade, 2)) + tuskers(-41) + tuskers(41) + beam(-138) + beam(-162) + beam(-186) + rep(3, (i) => rect(-22 + i * 19, -154, 6, 14, shade) + rect(-22 + i * 19, -178, 6, 14, shade)) + wheel(0, -202, 14) + path('M-44 -186 l5 -14 l5 14 Z M34 -186 l5 -14 l5 14 Z', stone)) +
+      rep(9, (i) => circle(30 + i * 28, 262 + ((i * 7) % 12), 3, ['#F7C948', '#FFFFFF', '#E0567A'][i % 3])) + rep(8, (i) => circle(430 + i * 29, 260 + ((i * 11) % 14), 3, ['#E0567A', '#F7C948', '#FFFFFF'][i % 3])),
+  );
+})();
+
+const gangtok = (() => {
+  const flag = (x: number, y: number, k: number, c: string) => at(x, y, k, line('M0 0 V-104', '#7A4E32', 3.4) + path('M2 -102 C12 -98 14 -104 22 -100 V-30 C14 -34 12 -28 2 -32 Z', c) + rep(5, (i) => line(`M7 ${-90 + i * 11} h9`, c === '#FFFFFF' ? '#8E9DC4' : '#FFFFFF', 2, 0.7)) + circle(0, -106, 4, '#F7C948'));
+  const house = (x: number, y: number, w: number, h: number, wall: string, roof: string) => rect(x, y - h, w, h, wall) + path(`M${x - 5} ${y - h} L${x + w / 2} ${y - h - 13} L${x + w + 5} ${y - h} Z`, roof) + rep(Math.floor(w / 13), (i) => rect(x + 5 + i * 12, y - h + 7, 6, 8, '#3F5A7A', 1));
+  const pine = (x: number, y: number, k: number, c: string) => at(x, y, k, path('M0 -90 L14 -58 H8 L22 -32 H12 L28 0 H-28 L-12 -32 H-22 L-8 -58 H-14 Z', c));
+  const mist = (y: number, o: number, dx: number) => path(`M${dx} ${y} C${dx + 90} ${y - 26} ${dx + 170} ${y - 8} ${dx + 240} ${y - 14} C${dx + 330} ${y - 34} ${dx + 420} ${y - 4} ${dx + 520} ${y - 10} C${dx + 600} ${y - 12} ${dx + 640} ${y + 6} ${dx + 600} ${y + 14} C${dx + 420} ${y + 26} ${dx + 180} ${y + 26} ${dx} ${y + 14} C${dx - 20} ${y + 10} ${dx - 14} ${y + 2} ${dx} ${y} Z`, '#FFFFFF', o);
+  return scene(
+    'gangtok',
+    '#7FA8DC',
+    '#FDE8E4',
+    sun(112, 74, 22, '#FFF1C9') + birds(196, 46, '#4A4A7A') +
+      // The mountain, half inside the mist.
+      path('M-20 190 L90 122 L170 150 L262 88 L330 34 L372 62 L410 48 L486 112 L560 92 L640 138 L700 120 V220 H-20 Z', '#A9B6DE') + path('M330 34 L372 62 L410 48 L446 78 L470 104 L440 96 L424 112 L400 84 L380 104 L356 80 L330 112 L312 88 L284 98 L262 88 Z M560 92 L590 110 L604 124 L578 116 L560 126 L544 110 L520 104 Z M90 122 L118 134 L100 138 L84 146 L66 138 Z', '#FFFFFF') +
+      mist(136, 0.75, 20) + mist(168, 0.85, 120) +
+      path('M0 204 C120 172 230 190 330 204 C440 218 560 178 680 184 V280 H0 Z', '#6FA07E') + mist(192, 0.6, -60) +
+      // Houses stepping down the slope.
+      rep(9, (i) => house([26, 66, 108, 152, 40, 92, 140, 190, 70][i], [214, 208, 212, 220, 240, 238, 244, 246, 262][i], [30, 34, 34, 30, 40, 36, 38, 34, 44][i], [20, 24, 20, 22, 22, 24, 22, 22, 22][i], ['#FBE3C0', '#BFE0E8', '#F6C6B8', '#E9E2F4', '#CDE6C6', '#FBE3C0', '#F6D27A', '#BFE0E8', '#F6C6B8'][i], ['#C8553A', '#2E7D6F', '#5C6BC0', '#C8553A', '#5C6BC0', '#C8553A', '#2E7D6F', '#C8553A', '#2E7D6F'][i])) +
+      // The monastery.
+      path('M330 280 C360 222 440 206 520 208 C600 210 650 226 680 236 V280 Z', '#4F8763') + rect(412, 164, 156, 54, '#FFF6E6') + rect(520, 164, 48, 54, '#E3D3BC') + path('M396 166 C420 158 426 150 432 140 H548 C554 150 560 158 584 166 Z', '#D99A2B') + rect(396, 164, 188, 5, '#8E3A20', 1) + rect(446, 116, 88, 26, '#C8402F') + path('M434 118 C452 110 456 104 462 94 H518 C524 104 528 110 546 118 Z', '#F2B53A') + path('M482 94 L490 74 L498 94 Z', '#F7C948') + circle(490, 72, 4, '#F7C948') + rep(5, (i) => rect(424 + i * 30, 180, 14, 18, '#8E3A20', 1) + rect(421 + i * 30, 177, 20, 4, '#F2B53A')) + rect(478, 192, 24, 26, '#8E3A20', 2) + rep(4, (i) => rect(456 + i * 20, 123, 9, 11, '#FBE3C0', 1)) +
+      // The ropeway.
+      line('M0 96 L680 150', '#5A5A7A', 2.2) + at(236, 116, 1, line('M0 0 V14', '#5A5A7A', 3) + rect(-20, 13, 40, 26, '#E0567A', 7) + rect(-15, 18, 13, 11, '#EAF4FB', 2) + rect(2, 18, 13, 11, '#EAF4FB', 2)) +
+      flag(352, 262, 0.92, '#C8402F') + flag(384, 256, 0.92, '#FFFFFF') + flag(600, 256, 0.92, '#2E5FA8') + flag(632, 262, 0.92, '#F2B53A') + mist(258, 0.42, 160) + pine(306, 282, 0.6, '#2F5E45') + pine(660, 286, 0.7, '#28523C') + pine(10, 286, 0.66, '#2F5E45'),
+  );
+})();
+
+const kanchipuram = (() => {
+  const tiers = [[118, 196, '#E8B45E'], [102, 164, '#D9925A'], [88, 136, '#EFC777'], [74, 110, '#D9925A'], [60, 87, '#E8B45E'], [47, 67, '#EFC777']] as const;
+  const figure = (x: number, y: number, c: string) => circle(x, y - 10, 3.2, c) + rect(x - 3, y - 8, 6, 8, c, 2);
+  const silk = (x: number, w: number, c: string, d: string, drop: number) => path(`M${x} 122 H${x + w} V${122 + drop} C${x + w * 0.7} ${130 + drop} ${x + w * 0.3} ${114 + drop} ${x} ${122 + drop} Z`, c) + rect(x, 122, 7, drop, d) + rect(x + w - 7, 122, 7, drop - 1, d) + rep(3, (r) => rep(2, (i) => path(`M${x + w * 0.36 + i * w * 0.28} ${138 + r * 24} l4 5 l-4 5 l-4 -5 Z`, '#F7D27A'))) + rect(x, 122 + drop - 14, w, 5, d);
+  return scene(
+    'kanchipuram',
+    '#74BDE0',
+    '#FFE9C6',
+    sun(330, 56, 22) + cloud(396, 34, 1) + cloud(32, 60, 0.9) + birds(278, 104) +
+      palm(262, 214, 0.86, '#3F8A55') + palm(24, 214, 0.8, '#3F7F4E') + path('M0 206 C160 192 420 194 680 204 V280 H0 Z', '#E7C48C') +
+      // The gate tower.
+      rect(82, 196, 128, 40, '#C98A4E') + path('M130 236 V212 C130 202 162 202 162 212 V236 Z', '#5B3420') + tiers.map(([w, y, c], t) => rect(146 - w / 2, y - 4, w, t < 5 ? 34 : 24, c) + rect(146 - w / 2 - 4, y - 6, w + 8, 5, '#A85F3A', 2) + rep(Math.round(w / 15), (i) => figure(146 - w / 2 + 9 + (i * (w - 18)) / (Math.round(w / 15) - 1), y + 17, ['#C8402F', '#2E7D6F', '#2E5FA8', '#8E3A7A'][(i + t) % 4]))).reverse().join('') + path('M120 62 C120 36 172 36 172 62 Z', '#D9925A') + rep(5, (i) => line(`M${126 + i * 10} 44 v-10`, '#F7C948', 3) + circle(126 + i * 10, 33, 3, '#F7C948')) +
+      // The weaver's shed: silk on the line, a loom, coloured thread.
+      path('M296 118 L330 92 H650 L676 118 Z', '#B9583C') + rep(14, (i) => line(`M${330 + i * 24} 94 L${308 + i * 27} 116`, '#8E3A20', 2, 0.5)) + rect(312, 116, 8, 122, '#7A4E32') + rect(652, 116, 8, 122, '#7A4E32') + silk(330, 58, '#C2185B', '#F2B53A', 74) + silk(396, 52, '#1F7A5C', '#F2B53A', 60) + silk(592, 52, '#4A3A9A', '#F2B53A', 76) +
+      rect(452, 196, 8, 56, '#6B3F24') + rect(570, 196, 8, 56, '#6B3F24') + rect(446, 150, 8, 50, '#6B3F24') + rect(576, 150, 8, 50, '#6B3F24') + rect(440, 146, 150, 8, '#8A5A34', 3) + rep(23, (i) => line(`M${462 + i * 4.8} 156 V214`, i % 2 ? '#F7D27A' : '#E0567A', 1.6)) + rect(456, 212, 118, 26, '#C2185B') + rep(7, (i) => path(`M${468 + i * 15.6} 219 l5 6 l-5 6 l-5 -6 Z`, '#F7D27A')) + rect(448, 176, 134, 7, '#8A5A34', 3) + rect(444, 236, 142, 8, '#8A5A34', 3) + path('M500 192 L540 192 L532 199 H508 Z', '#E9C48A') +
+      // The weaver, seen from behind his work.
+      circle(516, 128, 0, '#000000') + rep(4, (i) => at([350, 384, 418, 628][i], 252, 1, circle(0, 0, 13, ['#E0567A', '#F2B53A', '#2E7D6F', '#C8402F'][i]) + line('M-9 -5 q9 7 18 0 M-11 2 q11 8 22 0', '#FFFFFF', 1.8, 0.7))) + line('M362 254 q30 18 60 4 q40 -14 80 -14', '#E0567A', 2.4),
+  );
+})();
+
+const prayagraj = (() => {
+  const gull = (x: number, y: number, k: number) => at(x, y, k, path('M0 0 C-10 -14 -26 -18 -40 -10 C-26 -10 -14 -4 -6 6 C4 10 14 8 20 2 C12 0 6 -2 0 0 Z M2 0 C8 -16 22 -24 38 -20 C24 -14 16 -6 10 4 Z', '#FFFFFF') + path('M20 2 l9 2 l-9 3 Z', '#F2A31B') + circle(15, 1, 1.6, '#23213A'));
+  const boat = (x: number, y: number, k: number, hull: string, c: string) => at(x, y, k, path('M-70 -16 C-44 -6 44 -6 76 -22 C60 10 38 16 -2 16 C-40 16 -60 6 -70 -16 Z', hull) + line('M-68 -14 C-42 -4 44 -4 74 -20', '#F7C948', 4) + rep(3, (i) => circle(-26 + i * 24, -34, 8, ['#8F5B3A', '#A8683F', '#7A4A30'][i]) + path(`M${-37 + i * 24} -8 C${-37 + i * 24} -30 ${-15 + i * 24} -30 ${-15 + i * 24} -8 Z`, [c, '#FFFFFF', '#F2A31B'][i])) + line('M46 -34 L66 20', '#7A4E32', 4));
+  return scene(
+    'prayagraj',
+    '#F3A46C',
+    '#FDE9C4',
+    sun(330, 92, 28) + cloud(100, 34, 1.1, '#FFFFFF', 0.55) + cloud(500, 44, 1, '#FFFFFF', 0.5) +
+      path('M0 128 C120 116 260 122 380 122 C500 122 600 118 680 122 V160 H0 Z', '#B59A6E') +
+      // The old fort above the Yamuna.
+      rect(452, 82, 228, 52, '#C4714E') + rep(16, (i) => rect(452 + i * 14.5, 74, 9, 10, '#C4714E', 2)) + rep(3, (i) => path(`M${470 + i * 86} 134 V74 C${470 + i * 86} 60 ${506 + i * 86} 60 ${506 + i * 86} 74 V134 Z`, '#D98962') + rep(4, (j) => rect(471 + i * 86 + j * 9, 58, 6, 9, '#D98962', 1)) + rect(484 + i * 86, 88, 8, 16, '#8E3B34', 4)) + rect(452, 104, 228, 4, '#8E3B34', 1) +
+      rep(7, (i) => path(`M${26 + i * 44} 134 L${44 + i * 44} ${104 - (i % 3) * 6} L${62 + i * 44} 134 Z`, ['#FFFFFF', '#F2A31B', '#E0662B'][i % 3]) + line(`M${44 + i * 44} ${104 - (i % 3) * 6} v-14`, '#7A4E32', 2) + path(`M${44 + i * 44} ${90 - (i % 3) * 6} l13 5 l-13 5 Z`, '#C8402F')) +
+      // Two rivers of two colours, and one river after them.
+      path('M0 134 H680 V280 H0 Z', '#D8CDB0') + path('M0 144 C140 142 250 154 344 178 C372 200 380 240 384 280 H0 Z', '#E4EAD9') + path('M680 144 C560 142 450 152 344 178 C326 204 318 240 314 280 H680 Z', '#3F8F9A') + path('M344 178 C326 204 318 240 314 280 H384 C380 240 372 200 344 178 Z', '#8FC0B8') + line('M344 180 C340 204 352 226 346 250 C342 262 348 272 346 280', '#FFFFFF', 4, 0.8) +
+      ripples('#B9C9B0', [[40, 160, 60], [150, 172, 60], [20, 214, 60], [230, 232, 50], [120, 262, 70]]) + ripples('#8CC6CB', [[560, 160, 70], [440, 176, 60], [600, 206, 50], [420, 238, 60], [560, 266, 80]]) +
+      boat(170, 206, 0.8, '#2E5FA8', '#C8402F') + boat(468, 220, 0.86, '#7A3B2A', '#2E7D4F') + gull(286, 146, 0.8) + gull(390, 132, 0.62) + gull(232, 170, 0.55) + gull(408, 176, 0.6) +
+      rep(5, (i) => at([84, 262, 330, 446, 392][i], [252, 262, 230, 262, 256][i], 0.8, path('M-12 0 C-8 9 8 9 12 0 Z', '#5E8A48') + circle(-4, -3, 4, '#F2A31B') + circle(4, -3, 4, '#E0567A') + path('M0 -16 C5 -10 4 -5 0 -5 C-4 -5 -5 -10 0 -16 Z', '#FFD35C'))),
+  );
+})();
+
+const pune = (() => {
+  const bundle = (x: number, y: number, w: number, c: string) => rect(x, y - 13, w, 13, c, 4) + rect(x + w * 0.24, y - 13, 4, 13, '#F7E3B0') + rect(x + w * 0.68, y - 13, 4, 13, '#F7E3B0');
+  const shelf = (x: number) => rect(x, 26, 168, 196, '#7A4A2C') + rect(x + 8, 34, 152, 184, '#5B3420') + rep(4, (r) => rect(x + 4, 76 + r * 46, 160, 7, '#8F5B36') + rep(3, (i) => bundle(x + 14 + i * 49, 76 + r * 46, 44, ['#C8402F', '#B4532E', '#D98A2B', '#9A3324'][(i + r) % 4]) + ((i + r) % 4 !== 3 ? bundle(x + 17 + i * 49, 62 + r * 46, 38, ['#D98A2B', '#9A3324', '#C8402F'][(i + r) % 3]) : '')));
+  const leaf = (x: number, y: number, r: number) => `<g transform="translate(${x} ${y}) rotate(${r})">` + rect(-112, -13, 224, 26, '#C99B55', 5) + rect(-112, -15, 224, 25, '#F0D79C', 5) + rep(4, (i) => line(`M-102 ${-9 + i * 5} H-40 M-26 ${-9 + i * 5} H26 M40 ${-9 + i * 5} H102`, '#6B4A2A', 1.7, 0.85)) + circle(-33, -2, 3.4, '#8A5A34') + circle(33, -2, 3.4, '#8A5A34') + '</g>';
+  return scene(
+    'pune',
+    '#F0DDBB',
+    '#E8CBA0',
+    shelf(24) + shelf(488) +
+      // The window: an old palace gate and the hills.
+      rect(222, 26, 236, 166, '#7A4A2C', 8) + rect(232, 36, 216, 146, '#9AD0EA') + cloud(262, 52, 0.7) + path('M232 128 C262 96 290 112 316 102 C350 86 392 110 448 92 V182 H232 Z', '#7FA886') + path('M232 150 C300 138 380 142 448 146 V182 H232 Z', '#A9C67E') +
+      path('M296 160 V96 H384 V160 Z', '#C9A574') + path('M284 162 V104 C284 92 312 92 312 104 V162 Z M368 162 V104 C368 92 396 92 396 104 V162 Z', '#B98F5E') + rect(296, 86, 88, 14, '#8A5A34') + rep(6, (i) => rect(300 + i * 14, 88, 8, 10, '#F0D79C', 1)) + path('M322 162 V126 C322 110 358 110 358 126 V162 Z', '#5B3420') + rep(3, (i) => rep(3, (j) => circle(330 + j * 10, 130 + i * 11, 1.8, '#C99B55'))) + line('M340 86 V62', '#7A4E32', 2.6) + path('M340 62 L366 70 L340 78 Z', '#F28A3C') + rect(338, 36, 5, 146, '#7A4A2C') + rect(222, 184, 236, 10, '#8F5B36', 3) +
+      // The table, with a palm-leaf book under the lamp.
+      path('M60 222 H620 L668 280 H12 Z', '#A86B3C') + rect(60, 218, 560, 7, '#C2834C', 2) + leaf(334, 244, -3) + leaf(352, 262, 2) + line('M301 243 C286 224 262 236 246 230', '#C8402F', 2.6) +
+      at(160, 238, 1, rect(-16, -4, 32, 7, '#C98A2B', 3) + rect(-4, -34, 8, 32, '#E3A93C') + path('M-26 -34 C-18 -20 18 -20 26 -34 Z', '#E3A93C') + path('M0 -62 C11 -48 8 -36 0 -36 C-8 -36 -11 -48 0 -62 Z', '#FFD35C') + circle(0, -48, 30, '#FFD35C', 0.22)) +
+      at(536, 240, 1, path('M-20 0 L-15 -30 H15 L20 0 Z', '#2E5FA8') + rect(-17, -34, 34, 6, '#4C7FD0', 3) + line('M4 -34 L22 -78', '#F7E3B0', 4) + path('M22 -78 C30 -92 40 -98 48 -100 C44 -84 34 -72 24 -70 Z', '#3F9A5A')) +
+      bundle(222, 236, 0, '#C8402F'),
+  );
+})();
+
+const gir = (() => {
+  const teak = (x: number, y: number, k: number, c: string) => at(x, y, k, line('M0 0 C2 -30 -4 -50 0 -84 M0 -48 L-22 -74 M0 -56 L22 -80', '#7A5A3C', 8) + circle(0, -100, 28, c) + circle(-28, -84, 21, c) + circle(28, -88, 23, c));
+  const grass = (x: number, y: number, k: number, c: string) => at(x, y, k, path('M-20 0 C-18 -20 -24 -30 -30 -36 C-16 -30 -10 -18 -8 -4 C-8 -26 -6 -40 -2 -48 C2 -36 2 -18 0 -4 C4 -22 12 -34 24 -38 C16 -26 12 -14 12 0 Z', c));
+  return scene(
+    'gir',
+    '#F7B65E',
+    '#FFEFC4',
+    sun(556, 70, 30) + birds(470, 46) + cloud(120, 30, 1.1, '#FFF6E0', 0.6) +
+      path('M0 170 C90 120 170 144 250 132 C340 116 420 150 500 134 C580 120 640 134 680 128 V210 H0 Z', '#C59A5C') + rep(9, (i) => teak(30 + i * 78, 184 + (i % 2) * 6, 0.62, ['#9FA84A', '#C98A3A', '#8A9A44'][i % 3])) +
+      path('M0 188 C160 174 420 176 680 186 V280 H0 Z', '#E3B75E') + path('M0 236 C200 216 460 224 680 230 V280 H0 Z', '#D3A24A') + teak(66, 238, 1.08, '#B98A3A') + teak(628, 236, 1.02, '#8A9A44') +
+      // The well.
+      `<ellipse cx="402" cy="214" rx="78" ry="17" fill="#8D8478"/>` + `<ellipse cx="402" cy="212" rx="60" ry="11" fill="#23344A"/>` + `<ellipse cx="396" cy="215" rx="36" ry="5" fill="#4C7FA8"/>` + path('M324 214 C326 236 332 252 338 258 H466 C472 252 478 236 480 214 C462 236 342 236 324 214 Z', '#A79C8C') + line('M334 238 C370 250 434 250 470 238 M356 232 V246 M388 236 V256 M420 236 V256 M450 230 V246 M372 248 V258 M404 250 V258 M436 248 V258', '#7C7264', 2.4) +
+      // The lion, looking in.
+      at(240, 254, 1.06, line('M-76 -58 C-104 -62 -108 -92 -96 -104', '#C98A3A', 7) + circle(-96, -106, 8, '#7A4524') + path('M-80 -62 C-70 -84 -20 -84 24 -82 L34 -40 C10 -30 -50 -26 -70 -32 C-82 -38 -86 -50 -80 -62 Z', '#E0A24A') + path('M-76 -46 L-80 0 H-62 L-54 -34 Z M-54 -36 L-54 0 H-38 L-36 -34 Z M8 -44 L8 0 H26 L30 -42 Z M28 -50 L38 0 H54 L46 -56 Z', '#D3923C') + path('M-80 0 h-6 q0 -7 8 -7 h16 v7 Z M8 0 h-6 q0 -7 8 -7 h16 v7 Z M38 0 h-4 q0 -7 8 -7 h12 v7 Z', '#E0A24A') +
+        circle(48, -84, 37, '#8A4B22') + rep(12, (i) => circle(+(48 + Math.cos((i * Math.PI) / 6) * 34).toFixed(1), +(-84 + Math.sin((i * Math.PI) / 6) * 34).toFixed(1), 9.5, i % 2 ? '#8A4B22' : '#7A3F1C')) + circle(58, -82, 24, '#EDB45C') + circle(42, -105, 7, '#E0A24A') + circle(74, -103, 7, '#E0A24A') + `<ellipse cx="68" cy="-72" rx="14" ry="10.5" fill="#FBE3B4"/>` + path('M63 -80 H77 L70 -72 Z', '#5B2F1C') + line('M70 -72 V-67 q-5 5 -9 1 M70 -67 q5 5 9 1', '#5B2F1C', 2.2) + circle(54, -88, 2.9, '#2B1A12') + circle(72, -88, 2.9, '#2B1A12')) +
+      // The hare, very calm.
+      at(526, 256, 0.98, circle(-22, -12, 7, '#FFFFFF') + `<ellipse cx="0" cy="-20" rx="22" ry="20" fill="#CDB79C"/>` + circle(-2, -48, 14, '#D9C6AE') + path('M-10 -58 C-20 -88 -14 -100 -8 -98 C-2 -96 -2 -76 -3 -60 Z M0 -60 C2 -88 10 -100 15 -96 C20 -90 12 -72 7 -57 Z', '#D9C6AE') + path('M-9 -64 C-14 -82 -11 -92 -8 -91 C-5 -90 -5 -76 -6 -64 Z', '#F2B8B0') + circle(-8, -50, 2.4, '#2B1A12') + circle(4, -50, 2.4, '#2B1A12') + path('M-5 -44 h6 l-3 4 Z', '#C8605A') + `<ellipse cx="-4" cy="-16" rx="12" ry="13" fill="#F2E6D6"/>` + `<ellipse cx="-12" cy="-2" rx="10" ry="5" fill="#D9C6AE"/><ellipse cx="10" cy="-2" rx="10" ry="5" fill="#D9C6AE"/>` + line('M-14 -26 L-34 -34', '#D9C6AE', 7)) +
+      grass(130, 272, 0.8, '#B98A34') + grass(320, 280, 0.6, '#C99A3E') + grass(596, 278, 0.9, '#B98A34') + grass(474, 280, 0.6, '#B98A34') + grass(30, 276, 0.9, '#C99A3E'),
+  );
+})();
+
+const chitrakoot = (() => {
+  const wall = '#FFF1DC';
+  const temple = (x: number, y: number, k: number, c: string) => at(x, y, k, rect(-22, -34, 44, 34, wall) + path('M-24 -34 C-20 -60 -8 -74 0 -84 C8 -74 20 -60 24 -34 Z', c) + path('M4 -34 C10 -60 4 -76 0 -84 C8 -74 20 -60 24 -34 Z', '#23213A', 0.14) + path('M-8 0 V-16 C-8 -26 8 -26 8 -16 V0 Z', '#8E3B34') + line('M0 -84 V-104', '#7A4E32', 2.4) + path('M0 -104 L18 -98 L0 -92 Z', '#E0662B'));
+  const tree = (x: number, y: number, k: number, c: string, d: string) => at(x, y, k, path('M-7 0 C-3 -30 -8 -50 -4 -70 H6 C8 -50 4 -30 9 0 Z', '#7A4E32') + circle(0, -98, 36, c) + circle(-32, -78, 26, c) + circle(32, -80, 28, c) + circle(10, -106, 20, d) + circle(-24, -88, 14, d) + circle(36, -90, 12, d));
+  return scene(
+    'chitrakoot',
+    '#83C6DE',
+    '#EFF7E2',
+    sun(110, 56, 22) + cloud(200, 28, 1) + cloud(520, 36, 1.1) + birds(420, 70) +
+      path('M-20 190 C40 90 130 80 200 128 C260 60 380 56 440 126 C500 96 600 90 700 170 V210 H-20 Z', '#6DA878') + path('M200 128 C260 60 380 56 440 126 C420 150 260 170 200 128 Z', '#5A9A6C') + rep(16, (i) => circle(20 + i * 42, 168 + ((i * 13) % 16), 18, i % 2 ? '#4F8F60' : '#5FA06C')) +
+      path('M380 206 C480 190 600 188 680 192 V280 H380 Z', '#E9CF9E') + temple(476, 198, 0.86, '#E8A15A') + temple(532, 196, 1.04, '#F0C27B') + temple(592, 198, 0.86, '#D9775A') + temple(646, 198, 0.96, '#E8A15A') + rep(4, (i) => rect(428 - i * 10, 198 + i * 8, 260 + i * 10, 8, ['#F3DDB4', '#DDBB85', '#F0D5A6', '#D3AE78'][i])) +
+      // The Mandākinī.
+      path('M0 212 C150 200 260 206 380 214 C470 226 580 228 680 230 V252 C520 250 440 256 330 250 C200 242 110 236 0 246 Z', '#4F9FB4') + ripples('#CDE9EE', [[80, 222, 50], [240, 226, 60], [430, 238, 60], [580, 240, 50], [350, 234, 30]]) + rowboat(520, 238, 0.62, '#7A3B2A', '#F7C948') +
+      path('M0 242 C110 232 200 240 330 252 C440 262 560 252 680 254 V280 H0 Z', '#8CBF66') + tree(40, 262, 0.94, '#3F8A55', '#5FA86A') +
+      // The leaf hut.
+      at(168, 256, 1.02, rect(-50, -52, 100, 52, '#C99B5E') + rep(9, (i) => line(`M${-44 + i * 11} -50 V-2`, '#A97A42', 2.4)) + path('M-74 -44 L-16 -100 H18 L76 -44 C40 -52 -40 -52 -74 -44 Z', '#7FA04E') + rep(8, (i) => line(`M${-12 + i * 4} -98 L${-62 + i * 18} -50`, '#5E8238', 2.6)) + path('M-14 0 V-30 C-14 -42 16 -42 16 -30 V0 Z', '#5B3420') + circle(40, -14, 9, '#C8703A') + rect(33, -24, 14, 4, '#A9562A', 2)) +
+      // The sandals, on a flat stone.
+      at(338, 262, 1, path('M-58 4 C-54 -16 54 -16 58 4 C50 14 -50 14 -58 4 Z', '#B8AFA0') + path('M-50 -2 C-40 -14 40 -14 50 -2 C36 4 -36 4 -50 -2 Z', '#D3CABB') + rep(2, (i) => at(-15 + i * 31, -8 - i * 2, 0.96, path('M-15 5 C-19 -5 -11 -11 -1 -9 C9 -7 17 -3 18 3 C16 9 -11 11 -15 5 Z', '#A9622E') + path('M-15 5 C-11 10 16 9 18 3 L18 7 C16 13 -11 15 -15 9 Z', '#7A4220') + line('M9 -3 V-10', '#E3A93C', 3.6) + circle(9, -13, 3.8, '#F7C948')))) + rep(4, (i) => circle(286 + i * 34, 268 + (i % 2) * 4, 3, i % 2 ? '#F7C948' : '#FFFFFF')) +
+      // A deer comes to see.
+      at(426, 262, 0.82, path('M-34 -44 C-24 -56 14 -54 24 -46 L36 -74 L48 -70 L38 -34 C28 -24 -16 -24 -32 -28 Z', '#C98A52') + path('M-32 -32 L-34 0 H-28 L-22 -28 Z M-18 -28 L-18 0 H-12 L-10 -28 Z M16 -30 L18 0 H24 L26 -30 Z M28 -36 L32 0 H38 L36 -38 Z', '#A96C3A') + path('M36 -76 C38 -88 54 -90 66 -80 C70 -76 64 -70 56 -70 L42 -66 Z', '#C98A52') + path('M38 -82 L26 -92 L42 -88 Z', '#C98A52') + line('M44 -86 C40 -100 46 -108 44 -116 M42 -100 L34 -108 M50 -86 C52 -100 60 -106 58 -114 M53 -98 L62 -102', '#7A4E32', 2.8) + circle(54, -80, 2, '#23213A') + circle(67, -78, 2.2, '#23213A') + rep(6, (i) => circle(-22 + i * 9, -44 + (i % 2) * 7, 2.2, '#FBE9CE'))),
+  );
+})();
+
+const rameswaram = (() => {
+  const coach = (x: number, c: string) => rect(x, 118, 62, 22, c, 4) + rect(x, 131, 62, 4, '#F7C948') + rep(5, (i) => rect(x + 6 + i * 11, 122, 7, 7, '#EAF6FB', 1));
+  return scene(
+    'rameswaram',
+    '#59B4DE',
+    '#FFF1D0',
+    sun(320, 52, 24) + cloud(200, 34, 1) + cloud(420, 60, 0.9) + birds(236, 92) +
+      rect(0, 172, 680, 108, '#1F9FB8') + path('M0 172 H680 V196 C500 206 200 190 0 204 Z', '#3FB6C6') + path('M288 172 H352 L392 280 H248 Z', '#FFF3C9', 0.3) +
+      // The island and its temple tower.
+      path('M520 186 C560 164 640 160 680 162 V200 C620 206 560 202 520 186 Z', '#E9CF9E') + rep(5, (i) => rect(592 + i * 4, 150 - i * 15, 66 - i * 8, 16, i % 2 ? '#F0D9A8' : '#E3BE7E') + rect(589 + i * 4, 149 - i * 15, 72 - i * 8, 3, '#B9803E')) + path('M607 88 C607 72 643 72 643 88 Z', '#E3BE7E') + rep(3, (i) => line(`M${616 + i * 9} 77 v-7`, '#F7C948', 3)) + rect(618, 150, 14, 18, '#7A4524', 3) + palm(562, 184, 0.5, '#3F8A55') + palm(674, 178, 0.56, '#3F7F4E') +
+      // The long bridge, with the part that opens for ships.
+      line('M0 144 H560', '#5F6878', 7) + rep(20, (i) => rect(8 + i * 28, 146, 9, 44, '#C9CED6') + rect(5 + i * 28, 144, 15, 6, '#AEB5C0', 1) + rect(5 + i * 28, 188, 15, 5, '#E6F2F4', 1)) + rep(28, (i) => line(`M${i * 20} 140 v-5`, '#7B8494', 2)) +
+      rect(396, 70, 9, 76, '#7B8494') + rect(472, 70, 9, 76, '#7B8494') + rect(390, 64, 97, 8, '#5F6878', 2) + line('M400 72 L476 110 M476 72 L400 110', '#7B8494', 3) + rect(384, 108, 108, 6, '#5F6878', 2) + line('M392 114 L410 138 L428 114 L446 138 L464 114 L482 138', '#7B8494', 3) +
+      // The train.
+      path('M330 140 V124 C330 118 334 116 340 116 H352 C366 116 374 128 376 140 Z', '#C8402F') + path('M350 121 H356 C363 122 367 127 369 131 H350 Z', '#EAF6FB') + coach(264, '#2E5FA8') + coach(198, '#2E5FA8') + coach(132, '#2E5FA8') + coach(66, '#2E5FA8') + coach(0, '#2E5FA8') +
+      ripples('#BCE9EE', [[40, 218, 60], [180, 232, 70], [430, 214, 60], [560, 226, 70], [330, 262, 60], [60, 262, 50]]) +
+      // Fishing boats, and shells on the sand.
+      at(176, 246, 0.9, path('M-60 -12 C-40 -2 40 -2 64 -20 C52 8 34 14 -4 14 C-36 14 -52 6 -60 -12 Z', '#F2A31B') + line('M-58 -10 C-38 0 40 0 62 -18', '#C8402F', 4) + line('M0 -6 V-66', '#7A4E32', 4) + path('M4 -64 C34 -50 40 -28 34 -14 L4 -12 Z', '#FFFFFF') + path('M-4 -58 C-22 -44 -26 -28 -24 -14 L-4 -12 Z', '#FBE3C0')) +
+      path('M400 280 C460 246 590 236 680 238 V280 Z', '#F3DDB0') + at(560, 262, 0.72, path('M-30 0 C-34 -22 -8 -34 14 -24 C32 -16 34 0 22 6 C6 14 -24 14 -30 0 Z', '#FFF6E6') + line('M-22 0 C-22 -14 0 -20 12 -12 C20 -6 14 2 4 0 C-4 -2 0 -10 6 -8', '#E0A48A', 3.4)) + at(628, 268, 0.6, path('M0 0 L-20 -18 C-14 -32 14 -32 20 -18 Z', '#F2B8A0') + line('M0 0 L-10 -24 M0 0 V-28 M0 0 L10 -24', '#D9826A', 2.4)) + circle(500, 268, 3, '#D9826A') + circle(594, 254, 2.6, '#C99B5E'),
+  );
+})();
+
+const bithoor = (() => {
+  // A sarus crane facing right, standing on y = 0.
+  const crane = (x: number, y: number, k: number, flip: number, bow: boolean) =>
+    `<g transform="translate(${x} ${y}) scale(${k * flip} ${k})">` + line('M-4 -56 L-8 0 M8 -56 L10 0 M-8 0 h9 M10 0 h9', '#B0605A', 4) + path('M-46 -58 C-40 -84 0 -92 24 -78 C32 -70 22 -54 4 -50 C-16 -46 -36 -48 -46 -58 Z', '#B9C0CC') + path('M-52 -50 C-46 -70 -20 -76 2 -70 C-10 -54 -34 -48 -52 -50 Z', '#8E97A8') +
+    (bow ? line('M18 -74 C42 -92 34 -118 52 -124', '#D8DDE5', 9) + circle(54, -126, 8.5, '#C8402F') + path('M59 -132 L86 -122 L58 -120 Z', '#6B7358') + circle(57, -128, 1.8, '#23213A') : line('M18 -74 C44 -96 14 -122 24 -146', '#D8DDE5', 9) + circle(26, -150, 8.5, '#C8402F') + path('M31 -156 L58 -152 L31 -144 Z', '#6B7358') + circle(29, -152, 1.8, '#23213A')) +
+    '</g>';
+  const reeds = (x: number, y: number, n: number, k: number) => rep(n, (i) => line(`M${x + i * 11} ${y} q${i % 2 ? 5 : -5} ${-24 * k} ${i % 2 ? 9 : -7} ${(-46 - (i % 3) * 10) * k}`, i % 2 ? '#5E8A48' : '#7A9A4E', 4)) + rep(Math.floor(n / 3), (i) => rect(x + 8 + i * 34, y - 62 * k + (i % 2) * 8, 7, 20, '#8A5A34', 3));
+  return scene(
+    'bithoor',
+    '#E9836B',
+    '#FFE3A8',
+    sun(430, 116, 34, '#FFF0B8') + cloud(90, 36, 1.1, '#FFE3CE', 0.7) + cloud(530, 40, 1, '#FFE3CE', 0.6) + birds(300, 56, '#5A2A4A') +
+      path('M0 160 C100 140 220 150 340 152 C470 154 580 140 680 146 V180 H0 Z', '#8E7A7E') + rep(14, (i) => circle(260 + i * 32, 154 - (i % 3) * 3, 12, '#6E7A6A')) +
+      rect(0, 168, 680, 112, '#C98A7A') + rect(0, 168, 680, 60, '#E3A78A', 0) + path('M392 168 H470 L520 280 H344 Z', '#FFF0B8', 0.55) + ripples('#FFDCC0', [[300, 184, 60], [500, 192, 80], [240, 214, 60], [560, 226, 70], [300, 250, 40]]) +
+      // The hermitage under its tree.
+      path('M0 280 V188 C70 176 170 182 226 214 C254 232 262 262 270 280 Z', '#8CA85A') + path('M46 206 C52 160 40 130 50 96 H68 C74 130 64 160 76 206 Z', '#7A4E32') + rep(7, (i) => circle([14, 48, 90, 126, 34, 76, 112][i], [86, 58, 62, 92, 104, 98, 108][i], [36, 38, 38, 30, 30, 34, 26][i], i % 2 ? '#5C8A4A' : '#4C7A42')) + line('M20 120 V168 M104 122 V160 M126 116 V146', '#7A5A3C', 3) +
+      at(150, 214, 0.86, rect(-34, -38, 68, 38, '#C99B5E') + path('M-50 -34 L0 -76 L50 -34 Z', '#A97A42') + rep(6, (i) => line(`M${-4 + i * 2} -72 L${-40 + i * 16} -38`, '#8A5F30', 2.4)) + path('M-10 0 V-22 C-10 -32 10 -32 10 -22 V0 Z', '#5B3420')) +
+      // The poet, with a leaf and a pen.
+      at(214, 262, 0.98, path('M-30 0 C-34 -14 34 -14 30 0 Z', '#E3862E') + path('M-17 -8 C-20 -46 20 -46 17 -8 Z', '#F2A03C') + circle(0, -54, 13, '#A8683F') + path('M-13 -56 C-14 -74 14 -74 13 -56 C8 -64 -8 -64 -13 -56 Z', '#F4F0E8') + circle(0, -74, 6, '#F4F0E8') + path('M-10 -50 C-10 -26 10 -26 10 -50 C6 -44 -6 -44 -10 -50 Z', '#F4F0E8') + circle(-5, -56, 1.6, '#23213A') + circle(5, -56, 1.6, '#23213A') + rect(-20, -18, 44, 8, '#F7E3B0', 2) + line('M12 -28 L22 -14', '#5B3420', 3)) +
+      // The pair of cranes.
+      path('M330 280 C400 252 560 246 680 250 V280 Z', '#A9B25E') + crane(440, 266, 0.98, 1, true) + crane(574, 264, 0.98, -1, false) + reeds(626, 280, 5, 1) + reeds(342, 282, 5, 0.8),
+  );
+})();
+
+const kurukshetra = (() => {
+  const horse = (x: number, y: number, k: number, c: string, d: string) =>
+    at(x, y, k, path('M-48 -52 C-30 -64 10 -62 26 -58 C34 -74 42 -90 56 -98 L60 -108 L66 -98 C78 -92 88 -82 90 -76 C88 -70 80 -70 72 -74 C66 -70 60 -56 54 -44 C48 -34 30 -30 8 -32 C-14 -30 -40 -32 -48 -42 Z', c) + path('M26 -58 C34 -78 42 -92 56 -98 C48 -84 44 -66 42 -54 Z', d) + line('M-46 -50 C-64 -48 -62 -28 -70 -20', d, 7) + line('M-40 -38 L-52 -20 L-46 0 M-26 -34 L-30 -16 L-22 0 M34 -36 L54 -30 L50 -14 M44 -40 L70 -40 L72 -26', c, 9) + circle(72, -86, 2.4, '#23213A') + line('M60 -86 L76 -74 M40 -58 L8 -50 L-46 -48', '#C8402F', 3) + circle(50, -52, 4, '#F7C948'));
+  const wheel = (x: number, y: number, r: number) => circle(x, y, r, '#8E3A20') + circle(x, y, r * 0.78, '#F7E3B0') + rep(6, (i) => line(`M${(x - Math.cos((i * Math.PI) / 6) * r * 0.8).toFixed(1)} ${(y - Math.sin((i * Math.PI) / 6) * r * 0.8).toFixed(1)} L${(x + Math.cos((i * Math.PI) / 6) * r * 0.8).toFixed(1)} ${(y + Math.sin((i * Math.PI) / 6) * r * 0.8).toFixed(1)}`, '#8E3A20', 3)) + circle(x, y, r * 0.24, '#F2B53A');
+  return scene(
+    'kurukshetra',
+    '#F59A5C',
+    '#FFEBC0',
+    sun(340, 92, 40, '#FFF3C4') + rep(11, (i) => { const a = Math.PI + ((i + 0.5) * Math.PI) / 11; return line(`M${(340 + Math.cos(a) * 80).toFixed(1)} ${(100 + Math.sin(a) * 80).toFixed(1)} L${(340 + Math.cos(a) * 98).toFixed(1)} ${(100 + Math.sin(a) * 98).toFixed(1)}`, '#FFF3C4', 5, 0.8); }) + cloud(110, 34, 1.1, '#FFF1DE', 0.7) + cloud(500, 30, 1, '#FFF1DE', 0.7) + birds(216, 84, '#6B3420') +
+      path('M0 176 C140 160 300 168 440 164 C540 162 620 168 680 164 V220 H0 Z', '#C98F5A') + rect(0, 190, 680, 90, '#B8C274') +
+      // The great tank with its arches.
+      path('M0 206 H680 V236 H0 Z', '#4F93B4') + ripples('#CFE6EF', [[70, 218, 50], [200, 226, 60], [420, 218, 60], [560, 226, 60]]) + rep(12, (i) => path(`M${8 + i * 58} 206 V188 C${8 + i * 58} 178 ${44 + i * 58} 178 ${44 + i * 58} 188 V206 H${38 + i * 58} V190 C${38 + i * 58} 184 ${14 + i * 58} 184 ${14 + i * 58} 190 V206 Z`, '#F3DDB4')) + rect(0, 204, 680, 5, '#E3BE7E') + path('M0 234 C200 224 480 228 680 234 V280 H0 Z', '#93B25C') +
+      // The banyan, and someone blue by the road.
+      path('M582 252 C590 200 574 170 588 128 H614 C624 170 610 200 626 252 Z', '#7A4E32') + rep(8, (i) => circle([540, 572, 610, 648, 676, 560, 600, 640][i], [110, 82, 72, 84, 112, 126, 116, 124][i], [30, 34, 36, 36, 32, 26, 34, 30][i], i % 2 ? '#4C8A4E' : '#3F7A46')) + line('M556 146 V196 M570 148 V214 M638 146 V210 M652 142 V188', '#7A5A3C', 3) +
+      at(74, 262, 0.92, line('M34 -26 C54 -28 58 -44 54 -56', '#3E63B0', 10) + path('M-14 -40 C0 -48 28 -44 38 -34 C42 -20 34 -14 20 -14 H-8 C-18 -20 -20 -32 -14 -40 Z', '#4C78CC') + path('M-10 -18 V0 H-3 L0 -16 Z M4 -16 V0 H11 L12 -16 Z M22 -16 V0 H29 L32 -18 Z', '#3E63B0') + path('M-36 -52 L-32 -72 L-22 -60 H-14 L-6 -72 L-2 -52 C-2 -40 -12 -34 -19 -30 C-26 -34 -36 -40 -36 -52 Z', '#4C78CC') + path('M-27 -44 C-24 -34 -14 -34 -11 -44 L-19 -30 Z', '#DCE8FA') + circle(-26, -51, 2.6, '#1B1B2E') + circle(-12, -51, 2.6, '#1B1B2E') + circle(-19, -34, 3, '#1B1B2E')) +
+      // The chariot.
+      at(300, 0, 1, rect(-170, 252, 330, 12, '#D9B98A', 3) + rect(-184, 262, 358, 18, '#C4A06E', 3)) + at(12, 0, 1, horse(330, 252, 0.92, '#E4DCCF', '#B9AE9E') + horse(316, 254, 0.98, '#FFFFFF', '#D3CABB') + line('M196 224 L356 212', '#8E3A20', 6) + path('M122 226 C122 200 130 190 142 188 H214 C222 196 224 212 222 228 Z', '#C8402F') + path('M126 220 H222 V228 H124 Z', '#F2B53A') + rep(5, (i) => circle(142 + i * 17, 206, 4, '#F7C948')) + line('M140 188 V126 M206 188 V126', '#8E3A20', 4) + path('M124 128 C140 96 206 96 222 128 Z', '#F2B53A') + path('M173 104 C196 104 214 114 222 128 H173 Z', '#D9922B') + rep(7, (i) => path(`M${126 + i * 13.7} 127 h13 l-6.5 11 Z`, i % 2 ? '#C8402F' : '#FFFFFF')) + line('M173 104 V54', '#7A4E32', 3.4) + path('M173 54 C190 48 198 62 218 56 L210 66 L218 76 C198 82 190 68 173 74 Z', '#E0662B') +
+        circle(160, 158, 9, '#A8683F') + path('M147 188 C147 166 173 166 173 188 Z', '#F7E3B0') + path('M150 154 C152 144 168 144 170 154 Z', '#F2B53A') + circle(192, 160, 9, '#5C7FB8') + path('M180 190 C180 168 206 168 206 190 Z', '#F2C53A') + path('M183 156 C184 146 200 146 201 156 Z', '#F2B53A') + line('M197 150 q8 -10 5 -16', '#2E7D6F', 3.6) + line('M202 176 L238 206', '#5C7FB8', 5) + wheel(150, 230, 24) + wheel(206, 230, 24)) +
+      // A conch in the grass.
+      at(478, 266, 0.7, path('M-34 2 C-30 -22 2 -30 26 -18 C40 -10 40 2 28 8 C8 16 -24 14 -34 2 Z', '#FFFFFF') + line('M-26 2 C-20 -12 2 -18 16 -10 C24 -4 18 4 8 2', '#E6A98A', 3.4) + path('M26 -18 L46 -26 L38 -6 Z', '#F2D9C4')),
+  );
+})();
+
 export const SCENES: Record<PlaceId, string> = {
   varanasi, jaipur, kutch, srinagar, punjab, hampi, konark, kaziranga, kerala, kanyakumari,
   madurai, mysuru, hyderabad, mumbai, ujjain, rishikesh, nalanda, darjeeling, kolkata, sundarbans,
   puri, mahabalipuram, goa, ajanta, jaisalmer, delhi, ladakh, shimla, meghalaya, narmada,
   santiniketan, amritsar, thanjavur, lucknow, agra, sriharikota, flowervalley, tawang, udaipur, chilika,
+  sanchi, gangtok, kanchipuram, prayagraj, pune, gir, chitrakoot, rameswaram, bithoor, kurukshetra,
 };

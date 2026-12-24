@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import pack from '../../content/pack.json' with { type: 'json' };
-import { explainSentence, findWord, grammar, role, sentenceWords, whyForm } from '../explain.ts';
+import { explainSentence, findWord, grammar, joinRule, role, sentenceWords, whyForm } from '../explain.ts';
 import { lexeme } from '../kc.ts';
 import type { Pack, SentenceItem } from '../types.ts';
 
@@ -36,8 +36,23 @@ test('"why" walks from the role to the form', () => {
 test('tap-a-word: sentence words line up with their analysis even when spelled ं vs म्', () => {
   const words = sentenceWords(sentence('adult-u01-009')); // अहं छात्रः अस्मि। (analysed as अहम्)
   assert.deepEqual(words.map((w) => w.text), ['अहं', 'छात्रः', 'अस्मि']);
-  assert.equal(words[0].word?.w, 'अहम्');
+  assert.equal(words[0].words[0]?.w, 'अहम्');
   assert.equal(findWord('अहं', [sentence('adult-u01-009')])?.w, 'अहम्');
+});
+
+test('joined text: one written word shows the words inside it', () => {
+  const [ravi, , na] = sentenceWords(
+    { sa: 'रविः अस्ति। न अहम्।', words: ['रविः', 'अस्ति', 'न', 'अहम्'].map((w) => ({ w, iast: '' })), joined: 'रविरस्ति। नाहम्।', chunks: [[0, 1], [2, 3]] },
+    true,
+  );
+  assert.deepEqual([ravi.text, ravi.after, ravi.words.map((w) => w.w)], ['रविरस्ति', '।', ['रविः', 'अस्ति']]);
+  assert.equal(na, undefined);
+});
+
+test('every joining rule used in the course is explained in both languages', () => {
+  const pairs = items.flatMap((i) => ('pairs' in i ? (i.pairs ?? []) : []));
+  assert.ok(Object.keys(joinRule).length >= 19);
+  for (const p of pairs) for (const lang of ['en', 'hi'] as const) assert.ok(joinRule[p.rule]?.[lang], p.rule);
 });
 
 test('sentence words keep the punctuation that follows them', () => {

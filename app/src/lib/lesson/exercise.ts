@@ -2,7 +2,7 @@
 // (components/lesson) shows them; check.ts grades the learner's answer.
 
 import type { SanskritTarget } from '../answer.ts';
-import type { ContrastItem, LetterItem, SentenceItem, Story, SyllableItem, Verse, Word } from '../types.ts';
+import type { ContrastItem, JoinedPair, LetterItem, SentenceItem, Story, SyllableItem, Verse, Word } from '../types.ts';
 
 export type ExerciseKind =
   | 'tip'
@@ -17,6 +17,8 @@ export type ExerciseKind =
   | 'type_lang'
   | 'type_sanskrit'
   | 'fill_ending'
+  | 'split'
+  | 'join'
   | 'match_pairs'
   | 'story'
   | 'question'
@@ -64,6 +66,10 @@ export type Exercise = Base &
     | { kind: 'type_sanskrit'; item: SentenceItem | LetterItem | SyllableItem; answer: string; free: boolean; alternates?: SanskritTarget[] }
     /** One word of the sentence is blank (`token` = its index in tokens(sa)); pick its form. */
     | { kind: 'fill_ending'; item: SentenceItem; token: number; word: Word; options: string[] }
+    /** Read the sentence as books print it; build its separate words from tiles (joined ones are traps). */
+    | { kind: 'split'; item: SentenceItem; tiles: string[] }
+    /** Two neighbouring words of the sentence: pick how they are written together. */
+    | { kind: 'join'; item: SentenceItem; pair: JoinedPair; options: string[] }
     /** Tap matching pairs. `order` is the display order of the right-hand column. */
     | { kind: 'match_pairs'; pairs: MatchPair[]; right: 'meaning' | 'picture' | 'roman'; order: number[] }
     | { kind: 'story'; story: Story }

@@ -14,7 +14,7 @@ import { type Answer, type Exercise, isTyping } from './exercise.ts';
 
 const units = (pack as Pack).units;
 const LANGS: Lang[] = ['en', 'hi'];
-const PRODUCTION = new Set(['to_sanskrit', 'type_lang', 'type_sanskrit', 'fill_ending', 'syllable_build']);
+const PRODUCTION = new Set(['to_sanskrit', 'type_lang', 'type_sanskrit', 'fill_ending', 'split', 'join', 'syllable_build']);
 
 /** The answer a perfect learner would give. */
 function rightAnswer(ex: Exercise, lang: Lang): Answer | null {
@@ -45,6 +45,10 @@ function rightAnswer(ex: Exercise, lang: Lang): Answer | null {
       return { type: 'text', value: ex.answer };
     case 'fill_ending':
       return { type: 'choice', value: ex.word.w };
+    case 'split':
+      return { type: 'tiles', value: tokens(ex.item.sa) };
+    case 'join':
+      return { type: 'choice', value: ex.pair.right };
     case 'match_pairs':
       return { type: 'match', missed: false };
   }
@@ -85,6 +89,17 @@ function assertValid(ex: Exercise, lang: Lang, where: string) {
       assert.ok(ex.token >= 0 && ex.token < tokens(ex.item.sa).length, at);
       break;
     }
+    case 'split':
+      assert.ok(tokens(ex.item.sa).every((t) => ex.tiles.includes(t)), at);
+      assert.equal(new Set(ex.tiles.map(saNormalize)).size, ex.tiles.length, `${at}: duplicate tiles`);
+      assert.equal(checkAnswer(ex, { type: 'tiles', value: tokens(ex.item.joined!) }, lang).verdict, 'wrong', `${at}: copying the joined line is not an answer`);
+      break;
+    case 'join':
+      assert.ok(ex.options.length >= 3 && ex.options.length <= 4 && ex.options.includes(ex.pair.right), at);
+      assert.equal(new Set(ex.options).size, ex.options.length, at);
+      // Only the outer ends may differ: the words before and after can change them again.
+      assert.ok(ex.item.joined!.includes(ex.pair.right.slice(1, -2)), `${at}: the pair is in the line`);
+      break;
     case 'match_pairs':
       assert.ok(ex.pairs.length >= 4 && ex.pairs.length <= 5, at);
       assert.equal(new Set(ex.pairs.map((p) => saNormalize(p.sa))).size, ex.pairs.length, at);
@@ -100,7 +115,7 @@ function assertSession(list: Exercise[], lang: Lang, where: string, kid: boolean
     assertValid(ex, lang, where);
     if (kid) {
       assert.ok(!isTyping(ex), `${where}: kids never type (${ex.id})`);
-      assert.ok(ex.kind !== 'fill_ending' && ex.kind !== 'to_sanskrit', `${where}: kids ${ex.id}`);
+      assert.ok(!['fill_ending', 'to_sanskrit', 'split', 'join'].includes(ex.kind), `${where}: kids ${ex.id}`);
     }
   }
 }
@@ -227,7 +242,7 @@ test('test-out ~10 and challenge ~12, production-heavy; challenge is typing and 
         // Sentence units: mostly production. Letter units: letters are typed in a good share.
         const share = unit.course === 'adult' ? 0.6 : 0.3;
         assert.ok(out.filter((e) => PRODUCTION.has(e.kind)).length / out.length >= share, `${unit.unit} testout production`);
-        if (unit.course === 'adult') assert.ok(ch.every((e) => isTyping(e) || e.kind === 'fill_ending'), `${unit.unit} challenge kinds`);
+        if (unit.course === 'adult') assert.ok(ch.every((e) => isTyping(e) || ['fill_ending', 'join', 'split'].includes(e.kind)), `${unit.unit} challenge kinds`);
         else assert.ok(ch.filter(isTyping).length >= ch.length / 2, `${unit.unit} challenge typing`);
       }
     }

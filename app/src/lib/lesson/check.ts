@@ -63,13 +63,19 @@ export function checkAnswer(ex: Exercise, a: Answer, lang: Lang): Feedback {
       const r = checkWithAlternates((t) => checkSanskritTiles(given, t), sentenceTarget(ex.item), ex.alternates);
       return withRoman(r, ex.item.sa, ex.item.sa_iast);
     }
+    case 'split':
+      return withRoman(checkSanskritTiles(tiles(a), { sa: ex.item.sa, word_order: 'fixed' }), ex.item.sa, ex.item.sa_iast);
+    case 'join':
+      return { ...ok(choice(a) === ex.pair.right), answer: ex.pair.right, answerRoman: '' };
     case 'type_sanskrit': {
       const item = ex.item;
       if (item.type === 'letter' || item.type === 'syllable') {
         return withRoman(checkTypedSanskrit(text(a), { sa: ex.answer }), ex.answer, item.iast);
       }
       const typed = text(a);
-      const r = checkWithAlternates((t) => checkTypedSanskrit(typed, t), sentenceTarget(item), ex.alternates);
+      // Typed the way books print it: right too.
+      const joined = item.joined ? [{ sa: item.joined }] : [];
+      const r = checkWithAlternates((t) => checkTypedSanskrit(typed, t), sentenceTarget(item), [...joined, ...(ex.alternates ?? [])]);
       return withRoman(r, item.sa, item.sa_iast);
     }
     case 'fill_ending':

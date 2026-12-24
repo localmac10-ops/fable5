@@ -29,12 +29,28 @@ export type Word = {
   distractors?: string[]; // other forms of the same stem/root (engine-generated), wrong in this sentence
 };
 
+/** A pair of neighbouring words that changes when written together: रामः + गच्छति → रामो गच्छति. */
+export type JoinedPair = {
+  at: number; // index of the first word
+  rule: string; // a key of joinRule (explain.ts)
+  right: string;
+  wrong: string[]; // empty when the pair is not asked (another spelling is allowed too)
+};
+
+/** The sentence as books print it, with its words joined. Absent where the course does not join yet. */
+export type Joined = {
+  joined?: string;
+  joined_iast?: string;
+  chunks?: number[][]; // for each written word of `joined`, the words inside it
+  pairs?: JoinedPair[];
+};
+
 type Common = { id: string; source: string; status: 'draft' | 'reviewed' | 'approved' };
 
 export type LetterItem = Common & { type: 'letter'; letter: string; iast: string; en: string; hi: string };
 export type ContrastItem = Common & { type: 'sound_contrast'; pair: [string, string]; en: string; hi: string };
 export type SyllableItem = Common & { type: 'syllable'; parts: string[]; sa: string; iast: string; en?: string; hi?: string };
-export type SentenceItem = Common & {
+export type SentenceItem = Common & Joined & {
   type: 'translate' | 'picture_choice';
   sa: string;
   sa_iast: string;

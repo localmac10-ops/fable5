@@ -1,0 +1,681 @@
+unit: adult-u45
+course: adult
+section: 5
+order: 5
+title: {en: "Words on palm leaves", hi: "ताड़पत्रों के शब्द"}
+goal:
+  en: "Read final consonants that change: तदेव, तन्न, तच्च, गायन्नागच्छति."
+  hi: "अंत के बदलते व्यंजन पढ़ें: तदेव, तन्न, तच्च, गायन्नागच्छति।"
+tip:
+  en: "A hard final consonant softens before a soft sound: तत् एव is तदेव, सम्यक् अस्ति is सम्यगस्ति. Before न or म it becomes a nasal: तत् न is तन्न. त् copies the consonant after it: तत् च is तच्च, तत् लिख is तल्लिख. A final न् after a short vowel doubles before a vowel: गायन् आगच्छति is गायन्नागच्छति. Before च or त, न् becomes ंश् or ंस्: वृक्षान् च is वृक्षांश्च."
+  hi: "अंत का कठोर व्यंजन कोमल ध्वनि से पहले कोमल हो जाता है: तत् एव = तदेव, सम्यक् अस्ति = सम्यगस्ति। न या म से पहले वह अनुनासिक बनता है: तत् न = तन्न। त् अपने बाद वाले व्यंजन जैसा हो जाता है: तत् च = तच्च, तत् लिख = तल्लिख। ह्रस्व स्वर के बाद का न् स्वर से पहले दो बार आता है: गायन् आगच्छति = गायन्नागच्छति। च या त से पहले न् का ंश् या ंस् हो जाता है: वृक्षान् च = वृक्षांश्च।"
+# Joining rules taught here (tools/content/sandhi.py).
+joins: [stop_soft, stop_nasal, t_like, n_double, n_vowel, n_s, n_like]
+items:
+  - id: adult-u45-001
+    type: translate
+    sa: "पाण्डुलिपिः"
+    en: ["a manuscript", "the manuscript", "manuscript"]
+    hi: ["पांडुलिपि", "हस्तलिखित पोथी"]
+    word_order: free
+    words:
+      - {w: पाण्डुलिपिः, stem: pARqulipi, g: f, case: 1, num: 1, hint: {en: "manuscript", hi: "पांडुलिपि, हाथ की लिखी पोथी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-002
+    type: translate
+    sa: "पण्डितः"
+    en: ["a scholar", "a learned man", "a pandit", "the scholar", "the learned man", "the pandit", "scholar", "learned man", "pandit"]
+    hi: ["पंडित", "विद्वान"]
+    word_order: free
+    words:
+      - {w: पण्डितः, stem: paRqita, g: m, case: 1, num: 1, hint: {en: "scholar", hi: "पंडित, विद्वान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-003
+    type: translate
+    sa: "तत् एव पुस्तकम् अस्ति।"
+    joined: "तदेव पुस्तकमस्ति।"
+    en: ["That is the very book.", "That very book is there.", "It is that very book.", "That is that very book."]
+    hi: ["वही पुस्तक है।", "वही किताब है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-004
+    type: translate
+    sa: "तत् गृहं मम अस्ति।"
+    joined: "तद्गृहं ममास्ति।"
+    en: ["That house is mine.", "That home is mine."]
+    hi: ["वह घर मेरा है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-005
+    type: translate
+    sa: "एतत् न जानामि।"
+    joined: "एतन्न जानामि।"
+    en: ["I do not know this.", "I don't know this."]
+    hi: ["यह नहीं जानता।", "यह नहीं जानती।", "मैं यह नहीं जानता।", "मैं यह नहीं जानती।", "यह नहीं जानता हूँ।", "यह नहीं जानती हूँ।", "मैं यह नहीं जानता हूँ।", "मैं यह नहीं जानती हूँ।"]
+    word_order: free
+    words:
+      - {w: एतत्, stem: etad, g: n, case: 2, num: 1, hint: {en: "this (object)", hi: "यह, इसे"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: जानामि, dhatu: "09.0043", lakara: lat, person: 1, num: 1, hint: {en: "(I) know", hi: "जानता/जानती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-006
+    type: translate
+    sa: "तत् मम पुस्तकम् अस्ति।"
+    joined: "तन्मम पुस्तकमस्ति।"
+    en: ["That is my book."]
+    hi: ["वह मेरी पुस्तक है।", "वह मेरी किताब है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-007
+    type: translate
+    sa: "तत् च सत्यम् अस्ति।"
+    joined: "तच्च सत्यमस्ति।"
+    en: ["And that is true.", "And that is the truth.", "That is true too.", "That is the truth too.", "That too is true.", "That too is the truth.", "That is also true.", "That is also the truth."]
+    hi: ["और वह सच है।", "और वह सत्य है।", "वह भी सच है।", "वह भी सत्य है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-008
+    type: translate
+    sa: "तत् चित्रं पश्य।"
+    joined: "तच्चित्रं पश्य।"
+    en: ["Look at that picture.", "See that picture."]
+    hi: ["वह चित्र देखो।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+      - {w: चित्रम्, stem: citra, g: n, case: 2, num: 1, hint: {en: "picture (object)", hi: "चित्र, तस्वीर (कर्म)"}}
+      - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-009
+    type: translate
+    sa: "तत् जलं पिब।"
+    joined: "तज्जलं पिब।"
+    en: ["Drink that water."]
+    hi: ["वह पानी पियो।", "वह पानी पीओ।", "वह जल पियो।", "वह जल पीओ।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+      - {w: जलम्, stem: jala, g: n, case: 2, num: 1, hint: {en: "water (object)", hi: "पानी (कर्म)"}}
+      - {w: पिब, dhatu: "01.1074", lakara: lot, person: 2, num: 1, hint: {en: "drink (to a friend)", hi: "पियो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-010
+    type: translate
+    sa: "तत् श्रुत्वा सः अहसत्।"
+    joined: "तच्छ्रुत्वा सोऽहसत्।"
+    en: ["Having heard that, he laughed.", "Having heard that he laughed.", "On hearing that, he laughed.", "On hearing that he laughed.", "Hearing that, he laughed.", "Hearing that he laughed.", "He heard that and laughed.", "He laughed on hearing that.", "He laughed after hearing that."]
+    hi: ["वह सुनकर वह हँसा।", "यह सुनकर वह हँसा।", "वह वह सुनकर हँसा।", "वह यह सुनकर हँसा।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+      - {w: श्रुत्वा, dhatu: "01.1092", krt: ktvA, hint: {en: "having heard", hi: "सुनकर"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अहसत्, dhatu: "01.0822", lakara: lan, person: 3, num: 1, hint: {en: "laughed", hi: "हँसा, हँसी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-011
+    type: translate
+    sa: "तत् लिख।"
+    joined: "तल्लिख।"
+    en: ["Write that."]
+    hi: ["वह लिखो।", "उसे लिखो।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+      - {w: लिख, dhatu: "06.0092", lakara: lot, person: 2, num: 1, hint: {en: "write (to a friend)", hi: "लिखो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-012
+    type: translate
+    sa: "सम्यक् अस्ति।"
+    joined: "सम्यगस्ति।"
+    en: ["It is good.", "It is fine.", "It is all right.", "It is right.", "It's good.", "It's fine.", "It's all right.", "It's right."]
+    hi: ["ठीक है।", "अच्छा है।"]
+    word_order: free
+    words:
+      - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-013
+    type: translate
+    sa: "वाक् मधुरा अस्ति।"
+    joined: "वाङ्मधुरास्ति।"
+    en: ["Speech is sweet.", "The speech is sweet.", "The voice is sweet."]
+    hi: ["वाणी मीठी है।", "वाणी मधुर है।", "बोली मीठी है।", "बोली मधुर है।"]
+    word_order: free
+    words:
+      - {w: वाक्, stem: vAc, g: f, case: 1, num: 1, hint: {en: "speech", hi: "वाणी, बोली"}}
+      - {w: मधुरा, stem: maDurA, g: f, case: 1, num: 1, hint: {en: "sweet", hi: "मीठी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-014
+    type: translate
+    sa: "जगत् विशालम् अस्ति।"
+    joined: "जगद्विशालमस्ति।"
+    en: ["The world is vast.", "The world is huge.", "The world is big."]
+    hi: ["जगत विशाल है।", "संसार विशाल है।", "दुनिया विशाल है।"]
+    word_order: free
+    words:
+      - {w: जगत्, stem: jagat, g: n, case: 1, num: 1, hint: {en: "the world", hi: "जगत, संसार"}}
+      - {w: विशालम्, stem: viSAla, g: n, case: 1, num: 1, hint: {en: "big, vast", hi: "विशाल, बड़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-015
+    type: translate
+    sa: "जगत् एव कुटुम्बम् अस्ति।"
+    joined: "जगदेव कुटुम्बमस्ति।"
+    en: ["The whole world is a family.", "The whole world is one family.", "The whole world is family.", "The world itself is a family.", "The world itself is one family.", "The world itself is family.", "The very world is a family.", "The very world is one family.", "The very world is family.", "The world is a family.", "The world is one family.", "The world is family."]
+    hi: ["जगत ही परिवार है।", "जगत ही कुटुंब है।", "संसार ही परिवार है।", "संसार ही कुटुंब है।", "दुनिया ही परिवार है।", "दुनिया ही कुटुंब है।"]
+    word_order: free
+    words:
+      - {w: जगत्, stem: jagat, g: n, case: 1, num: 1, hint: {en: "the world", hi: "जगत, संसार"}}
+      - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+      - {w: कुटुम्बम्, stem: kuwumba, g: n, case: 1, num: 1, hint: {en: "family", hi: "परिवार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-016
+    type: translate
+    sa: "कश्चित् नरः आगच्छत्।"
+    joined: "कश्चिन्नर आगच्छत्।"
+    en: ["Some man came.", "A certain man came.", "A man came.", "Someone came."]
+    hi: ["कोई मनुष्य आया।", "कोई नर आया।", "कोई आदमी आया।"]
+    word_order: free
+    words:
+      - {w: कश्चित्, stem: kim, cit: true, g: m, case: 1, num: 1, hint: {en: "someone, a certain (man)", hi: "कोई (पु.)"}}
+      - {w: नरः, stem: nara, g: m, case: 1, num: 1, hint: {en: "man", hi: "मनुष्य, नर"}}
+      - {w: आगच्छत्, pre: [AN], dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "came", hi: "आया, आई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-017
+    type: translate
+    sa: "बालकः हसन् आगच्छति।"
+    joined: "बालको हसन्नागच्छति।"
+    en: ["The boy comes laughing.", "The boy is coming, laughing.", "The boy is coming laughing."]
+    hi: ["लड़का हँसता हुआ आता है।", "लड़का हँसता हुआ आ रहा है।", "बालक हँसता हुआ आता है।", "बालक हँसता हुआ आ रहा है।", "लड़का हँसते हुए आता है।", "लड़का हँसते हुए आ रहा है।", "बालक हँसते हुए आता है।", "बालक हँसते हुए आ रहा है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: हसन्, dhatu: "01.0822", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while laughing (he)", hi: "हँसते हुए (पु.)"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-018
+    type: translate
+    sa: "सः गायन् अगच्छत्।"
+    joined: "स गायन्नगच्छत्।"
+    en: ["He went, singing.", "He went singing.", "He went along singing."]
+    hi: ["वह गाता हुआ गया।", "वह गाते हुए गया।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: गायन्, dhatu: "01.1065", krt: Satf, g: m, case: 1, num: 1, hint: {en: "while singing (he)", hi: "गाते हुए (पु.)"}}
+      - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-019
+    type: translate
+    sa: "अहं तान् अपश्यम्।"
+    joined: "अहं तानपश्यम्।"
+    en: ["I saw them."]
+    hi: ["मैंने उन्हें देखा।", "मैंने उनको देखा।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: तान्, stem: tad, g: m, case: 2, num: 3, hint: {en: "them", hi: "उन्हें"}}
+      - {w: अपश्यम्, dhatu: "01.1143", lakara: lan, person: 1, num: 1, hint: {en: "(I) saw", hi: "(मैंने) देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-020
+    type: translate
+    sa: "सः तान् तत्र अपश्यत्।"
+    joined: "स तांस्तत्रापश्यत्।"
+    en: ["He saw them there."]
+    hi: ["उसने उन्हें वहाँ देखा।", "उसने उनको वहाँ देखा।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: तान्, stem: tad, g: m, case: 2, num: 3, hint: {en: "them", hi: "उन्हें"}}
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: अपश्यत्, dhatu: "01.1143", lakara: lan, person: 3, num: 1, hint: {en: "saw", hi: "देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-021
+    type: translate
+    sa: "वृक्षान् पर्वतान् च पश्य।"
+    joined: "वृक्षान् पर्वतांश्च पश्य।"
+    en: ["Look at the trees and the mountains.", "Look at the trees and mountains.", "See the trees and the mountains.", "See the trees and mountains."]
+    hi: ["पेड़ों और पर्वतों को देखो।", "पेड़ों और पहाड़ों को देखो।", "वृक्षों और पर्वतों को देखो।", "वृक्षों और पहाड़ों को देखो।", "पेड़ और पर्वत देखो।", "पेड़ और पहाड़ देखो।", "वृक्ष और पर्वत देखो।", "वृक्ष और पहाड़ देखो।"]
+    word_order: free
+    words:
+      - {w: वृक्षान्, stem: vfkza, g: m, case: 2, num: 3, hint: {en: "trees (object)", hi: "पेड़ों को"}}
+      - {w: पर्वतान्, stem: parvata, g: m, case: 2, num: 3, hint: {en: "mountains (object)", hi: "पहाड़ (कर्म)"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-022
+    type: translate
+    sa: "तान् जनान् पश्य।"
+    joined: "ताञ्जनान् पश्य।"
+    en: ["Look at those people.", "See those people."]
+    hi: ["उन लोगों को देखो।"]
+    word_order: free
+    words:
+      - {w: तान्, stem: tad, g: m, case: 2, num: 3, hint: {en: "them", hi: "उन्हें"}}
+      - {w: जनान्, stem: jana, g: m, case: 2, num: 3, hint: {en: "people (object)", hi: "लोगों को"}}
+      - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-023
+    type: translate
+    sa: "सः ग्रामात् आगच्छति।"
+    joined: "स ग्रामादागच्छति।"
+    en: ["He comes from the village.", "He is coming from the village."]
+    hi: ["वह गाँव से आता है।", "वह गाँव से आ रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: ग्रामात्, stem: grAma, g: m, case: 5, num: 1, hint: {en: "from the village", hi: "गाँव से"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes, is coming", hi: "आता है, आ रहा है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-024
+    type: translate
+    sa: "गृहात् बहिः गच्छ।"
+    joined: "गृहाद्बहिर्गच्छ।"
+    en: ["Go out of the house.", "Get out of the house.", "Go outside the house."]
+    hi: ["घर से बाहर जाओ।"]
+    word_order: free
+    words:
+      - {w: गृहात्, stem: gfha, g: n, case: 5, num: 1, hint: {en: "from home, from the house", hi: "घर से"}}
+      - {w: बहिः, ind: true, hint: {en: "outside", hi: "बाहर"}}
+      - {w: गच्छ, dhatu: "01.1137", lakara: lot, person: 2, num: 1, hint: {en: "go (to a friend)", hi: "जाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-025
+    type: translate
+    sa: "वर्षा अस्ति, तस्मात् अत्र तिष्ठ।"
+    joined: "वर्षास्ति, तस्मादत्र तिष्ठ।"
+    en: ["It is raining, so stay here.", "It is raining, so stand here.", "It is raining, so wait here.", "It is raining, therefore stay here.", "It is raining, therefore stand here.", "It is raining, therefore wait here.", "There is rain, so stay here.", "There is rain, so stand here.", "There is rain, so wait here.", "There is rain, therefore stay here.", "There is rain, therefore stand here.", "There is rain, therefore wait here."]
+    hi: ["बारिश है, इसलिए यहाँ रहो।", "बारिश है, इसलिए यहाँ ठहरो।", "बारिश है, इसलिए यहाँ रुको।", "वर्षा है, इसलिए यहाँ रहो।", "वर्षा है, इसलिए यहाँ ठहरो।", "वर्षा है, इसलिए यहाँ रुको।", "बारिश हो रही है, इसलिए यहाँ रहो।", "बारिश हो रही है, इसलिए यहाँ ठहरो।", "बारिश हो रही है, इसलिए यहाँ रुको।", "वर्षा हो रही है, इसलिए यहाँ रहो।", "वर्षा हो रही है, इसलिए यहाँ ठहरो।", "वर्षा हो रही है, इसलिए यहाँ रुको।"]
+    word_order: free
+    words:
+      - {w: वर्षा, stem: varzA, g: f, case: 1, num: 1, hint: {en: "rain", hi: "बारिश, वर्षा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: तस्मात्, stem: tad, g: n, case: 5, num: 1, hint: {en: "therefore, from that", hi: "इसलिए, उससे"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: तिष्ठ, dhatu: "01.1077", lakara: lot, person: 2, num: 1, hint: {en: "stay (to a friend)", hi: "रहो, ठहरो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-026
+    type: translate
+    sa: "पण्डितः लिपिं जानाति।"
+    joined: "पण्डितो लिपिं जानाति।"
+    en: ["The scholar knows the script.", "The learned man knows the script.", "The pandit knows the script."]
+    hi: ["पंडित लिपि जानता है।", "पंडित लिपि जानते हैं।", "विद्वान लिपि जानता है।", "विद्वान लिपि जानते हैं।"]
+    word_order: free
+    words:
+      - {w: पण्डितः, stem: paRqita, g: m, case: 1, num: 1, hint: {en: "scholar", hi: "पंडित, विद्वान"}}
+      - {w: लिपिम्, stem: lipi, g: f, case: 2, num: 1, hint: {en: "script (object)", hi: "लिपि को"}}
+      - {w: जानाति, dhatu: "09.0043", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-027
+    type: translate
+    sa: "लिपिः प्राचीना अस्ति।"
+    joined: "लिपिः प्राचीनास्ति।"
+    en: ["The script is ancient.", "The script is old."]
+    hi: ["लिपि प्राचीन है।", "लिपि पुरानी है।"]
+    word_order: free
+    words:
+      - {w: लिपिः, stem: lipi, g: f, case: 1, num: 1, hint: {en: "script, writing", hi: "लिपि"}}
+      - {w: प्राचीना, stem: prAcIna, g: f, case: 1, num: 1, hint: {en: "ancient", hi: "प्राचीन"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-028
+    type: translate
+    sa: "यत् लिखितम् अस्ति, तत् पठ।"
+    joined: "यल्लिखितमस्ति, तत् पठ।"
+    en: ["Read what is written.", "Read that which is written."]
+    hi: ["जो लिखा है, वह पढ़ो।", "जो लिखा है, उसे पढ़ो।", "जो लिखा हुआ है, वह पढ़ो।", "जो लिखा हुआ है, उसे पढ़ो।"]
+    word_order: free
+    words:
+      - {w: यत्, stem: yad, g: n, case: 1, num: 1, hint: {en: "which, what", hi: "जो"}}
+      - {w: लिखितम्, dhatu: "06.0092", krt: kta, g: n, case: 1, num: 1, hint: {en: "was written", hi: "लिखा गया"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+      - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-029
+    type: translate
+    sa: "मधुरं वचनं वद।"
+    joined: "मधुरं वचनं वद।"
+    en: ["Speak sweet words.", "Speak a sweet word.", "Speak sweetly.", "Say sweet words.", "Say a sweet word.", "Say sweetly."]
+    hi: ["मीठे वचन बोलो।", "मीठे बोल बोलो।", "मधुर वचन बोलो।", "मधुर बोल बोलो।", "मीठा बोलो।", "मधुर बोलो।"]
+    word_order: free
+    words:
+      - {w: मधुरम्, stem: maDura, g: n, case: 2, num: 1, hint: {en: "sweet (with the object)", hi: "मीठा (कर्म के साथ)"}}
+      - {w: वचनम्, stem: vacana, g: n, case: 2, num: 1, hint: {en: "words, what is said (object)", hi: "वचन, बात (कर्म)"}}
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-030
+    type: translate
+    sa: "तस्मात् न वदामि।"
+    joined: "तस्मान्न वदामि।"
+    en: ["Therefore I do not speak.", "So I do not speak.", "That is why I do not speak.", "Therefore I don't speak.", "So I don't speak.", "That is why I don't speak."]
+    hi: ["इसलिए मैं नहीं बोलता।", "इसलिए मैं नहीं बोलती।", "इसलिए नहीं बोलता।", "इसलिए नहीं बोलती।", "इसलिए मैं नहीं बोलता हूँ।", "इसलिए मैं नहीं बोलती हूँ।", "इसलिए नहीं बोलता हूँ।", "इसलिए नहीं बोलती हूँ।"]
+    word_order: free
+    words:
+      - {w: तस्मात्, stem: tad, g: n, case: 5, num: 1, hint: {en: "therefore, from that", hi: "इसलिए, उससे"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: वदामि, dhatu: "01.1164", lakara: lat, person: 1, num: 1, hint: {en: "(I) speak, say", hi: "बोलता/बोलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-031
+    type: translate
+    sa: "दरिद्रता कठिना अस्ति।"
+    joined: "दरिद्रता कठिनास्ति।"
+    en: ["Poverty is hard.", "Poverty is difficult."]
+    hi: ["गरीबी कठिन है।", "दरिद्रता कठिन है।"]
+    word_order: free
+    words:
+      - {w: दरिद्रता, stem: daridratA, g: f, case: 1, num: 1, hint: {en: "poverty", hi: "गरीबी, दरिद्रता"}}
+      - {w: कठिना, stem: kaWinA, g: f, case: 1, num: 1, hint: {en: "hard", hi: "कठोर, कड़ी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-032
+    type: translate
+    sa: "शब्दाः मिलन्ति।"
+    joined: "शब्दा मिलन्ति।"
+    en: ["The words meet.", "The words join.", "The words are joining.", "Words meet.", "Words join.", "Words are joining."]
+    hi: ["शब्द मिलते हैं।", "शब्द मिल रहे हैं।", "शब्द जुड़ते हैं।"]
+    word_order: free
+    words:
+      - {w: शब्दाः, stem: Sabda, g: m, case: 1, num: 3, hint: {en: "words", hi: "शब्द (अनेक)"}}
+      - {w: मिलन्ति, dhatu: "06.0091", lakara: lat, person: 3, num: 3, hint: {en: "meet, join (they)", hi: "मिलते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-033
+    type: translate
+    sa: "पाण्डुलिपयः अत्र सन्ति।"
+    joined: "पाण्डुलिपयोऽत्र सन्ति।"
+    en: ["The manuscripts are here.", "There are manuscripts here.", "Here are the manuscripts."]
+    hi: ["पांडुलिपियाँ यहाँ हैं।", "यहाँ पांडुलिपियाँ हैं।"]
+    word_order: free
+    words:
+      - {w: पाण्डुलिपयः, stem: pARqulipi, g: f, case: 1, num: 3, hint: {en: "manuscripts", hi: "पांडुलिपियाँ"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-034
+    type: translate
+    sa: "तत् प्राचीनं तोरणम् अस्ति।"
+    joined: "तत् प्राचीनं तोरणमस्ति।"
+    en: ["That is an ancient gateway.", "That is an old gateway."]
+    hi: ["वह प्राचीन तोरण है।", "वह प्राचीन द्वार है।", "वह पुराना तोरण है।", "वह पुराना द्वार है।"]
+    word_order: free
+    words:
+      - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+      - {w: प्राचीनम्, stem: prAcIna, g: n, case: 1, num: 1, hint: {en: "ancient", hi: "प्राचीन"}}
+      - {w: तोरणम्, stem: toraRa, g: n, case: 1, num: 1, hint: {en: "gateway", hi: "तोरण, द्वार"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u45-035
+    type: translate
+    sa: "सः तालपत्रे लिखति।"
+    joined: "स तालपत्रे लिखति।"
+    en: ["He writes on a palm leaf.", "He writes on palm leaf.", "He writes on the palm leaf.", "He is writing on a palm leaf.", "He is writing on palm leaf.", "He is writing on the palm leaf."]
+    hi: ["वह ताड़पत्र पर लिखता है।", "वह ताड़पत्र पर लिख रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: तालपत्रे, stem: tAlapatra, g: n, case: 7, num: 1, hint: {en: "on a palm leaf", hi: "ताड़पत्र पर"}}
+      - {w: लिखति, dhatu: "06.0092", lakara: lat, person: 3, num: 1, hint: {en: "writes", hi: "लिखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The oldest books", hi: "सबसे पुरानी पोथियाँ"}
+  lines:
+    - who: kabira
+      sa: "अत्र पुरातन्यः पाण्डुलिपयः सन्ति।"
+      joined: "अत्र पुरातन्यः पाण्डुलिपयः सन्ति।"
+      en: "There are old manuscripts here."
+      hi: "यहाँ पुरानी पांडुलिपियाँ हैं।"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: पुरातन्यः, stem: purAtanI, g: f, case: 1, num: 3, hint: {en: "ancient (many)", hi: "पुरानी (अनेक)"}}
+        - {w: पाण्डुलिपयः, stem: pARqulipi, g: f, case: 1, num: 3, hint: {en: "manuscripts", hi: "पांडुलिपियाँ"}}
+        - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    - who: arjuna
+      sa: "तत् किम् अस्ति?"
+      joined: "तत् किमस्ति?"
+      en: "What is that?"
+      hi: "वह क्या है?"
+      words:
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "तत् प्राचीनं पुस्तकम् अस्ति। तत् तालपत्रे लिखितम् अस्ति।"
+      joined: "तत् प्राचीनं पुस्तकमस्ति। तत् तालपत्रे लिखितमस्ति।"
+      en: "That is an ancient book. It is written on palm leaf."
+      hi: "वह प्राचीन पुस्तक है। वह ताड़पत्र पर लिखी है।"
+      words:
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+        - {w: प्राचीनम्, stem: prAcIna, g: n, case: 1, num: 1, hint: {en: "ancient", hi: "प्राचीन"}}
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "पुस्तक"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that, it (neuter)", hi: "वह (नपुं.)"}}
+        - {w: तालपत्रे, stem: tAlapatra, g: n, case: 7, num: 1, hint: {en: "on a palm leaf", hi: "ताड़पत्र पर"}}
+        - {w: लिखितम्, dhatu: "06.0092", krt: kta, g: n, case: 1, num: 1, hint: {en: "was written", hi: "लिखा गया"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: arjuna
+      sa: "अहं तत् पठितुं न शक्नोमि। शब्दाः मिलन्ति!"
+      joined: "अहं तत् पठितुं न शक्नोमि। शब्दा मिलन्ति!"
+      en: "I cannot read it. The words run together!"
+      hi: "मैं उसे नहीं पढ़ सकता। शब्द मिले हुए हैं!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+        - {w: पठितुम्, dhatu: "01.0381", krt: tumun, hint: {en: "to read, to study", hi: "पढ़ना (चाहना, सकना)"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: शक्नोमि, dhatu: "05.0017", lakara: lat, person: 1, num: 1, hint: {en: "(I) can", hi: "सकता/सकती हूँ"}}
+        - {w: शब्दाः, stem: Sabda, g: m, case: 1, num: 3, hint: {en: "words", hi: "शब्द (अनेक)"}}
+        - {w: मिलन्ति, dhatu: "06.0091", lakara: lat, person: 3, num: 3, hint: {en: "meet, join (they)", hi: "मिलते हैं"}}
+    - who: kabira
+      sa: "शनैः पठ। शब्दान् एकम् एकं पश्य।"
+      joined: "शनैः पठ। शब्दानेकमेकं पश्य।"
+      en: "Read slowly. Look at the words one by one."
+      hi: "धीरे पढ़ो। शब्दों को एक-एक करके देखो।"
+      words:
+        - {w: शनैः, ind: true, hint: {en: "slowly", hi: "धीरे"}}
+        - {w: पठ, dhatu: "01.0381", lakara: lot, person: 2, num: 1, hint: {en: "read, study (to a friend)", hi: "पढ़ो"}}
+        - {w: शब्दान्, stem: Sabda, g: m, case: 2, num: 3, hint: {en: "words (object)", hi: "शब्द (कर्म)"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: एकम्, stem: eka, g: m, case: 2, num: 1, hint: {en: "one, a (with the object)", hi: "एक (कर्म के साथ)"}}
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+    - who: arjuna
+      sa: "एतत् अहं जानामि! जगत् एव कुटुम्बम् अस्ति।"
+      joined: "एतदहं जानामि! जगदेव कुटुम्बमस्ति।"
+      en: "I know this! “The whole world is a family.”"
+      hi: "यह मैं जानता हूँ! “सारा संसार ही परिवार है।”"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 2, num: 1, hint: {en: "this (object)", hi: "यह, इसे"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: जानामि, dhatu: "09.0043", lakara: lat, person: 1, num: 1, hint: {en: "(I) know", hi: "जानता/जानती हूँ"}}
+        - {w: जगत्, stem: jagat, g: n, case: 1, num: 1, hint: {en: "the world", hi: "जगत, संसार"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: कुटुम्बम्, stem: kuwumba, g: n, case: 1, num: 1, hint: {en: "family", hi: "परिवार"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "उत्तमम्! त्वं सम्यक् पठसि।"
+      joined: "उत्तमम्! त्वं सम्यक् पठसि।"
+      en: "Excellent! You read well."
+      hi: "बहुत अच्छा! तुम ठीक पढ़ते हो।"
+      words:
+        - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: सम्यक्, ind: true, hint: {en: "well, correctly", hi: "ठीक, सही"}}
+        - {w: पठसि, dhatu: "01.0381", lakara: lat, person: 2, num: 1, hint: {en: "(you) read", hi: "पढ़ते/पढ़ती हो"}}
+    - who: shuka
+      sa: "अहं तालपत्रे मम नाम लिखामि। किन्तु पत्रं मधुरम् अस्ति!"
+      joined: "अहं तालपत्रे मम नाम लिखामि। किन्तु पत्रं मधुरमस्ति!"
+      en: "I am writing my name on a palm leaf. But the leaf is tasty!"
+      hi: "मैं ताड़पत्र पर अपना नाम लिखता हूँ। लेकिन पत्ता मीठा है!"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: तालपत्रे, stem: tAlapatra, g: n, case: 7, num: 1, hint: {en: "on a palm leaf", hi: "ताड़पत्र पर"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: नाम, stem: nAman, g: n, case: 1, num: 1, hint: {en: "name", hi: "नाम"}}
+        - {w: लिखामि, dhatu: "06.0092", lakara: lat, person: 1, num: 1, hint: {en: "(I) write", hi: "लिखता/लिखती हूँ"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: पत्रम्, stem: patra, g: n, case: 1, num: 1, hint: {en: "letter", hi: "पत्र"}}
+        - {w: मधुरम्, stem: maDura, g: n, case: 1, num: 1, hint: {en: "sweet", hi: "मीठा"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    - who: kabira
+      sa: "हन्त! तत् मा खाद!"
+      joined: "हन्त! तन्मा खाद!"
+      en: "Oh no! Do not eat that!"
+      hi: "हाय! उसे मत खाओ!"
+      words:
+        - {w: हन्त, ind: true, hint: {en: "alas!", hi: "हाय!"}}
+        - {w: तत्, stem: tad, g: n, case: 2, num: 1, hint: {en: "that, it (object)", hi: "वह (कर्म)"}}
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+  questions:
+    - q: {en: "What is the old book written on?", hi: "पुरानी पुस्तक किस पर लिखी है?"}
+      options: [{en: "Stone", hi: "पत्थर पर"}, {en: "Palm leaf", hi: "ताड़पत्र पर"}, {en: "Cloth", hi: "कपड़े पर"}]
+      answer: 1
+    - q: {en: "Why can Arjuna not read it at first?", hi: "अर्जुन पहले क्यों नहीं पढ़ पाता?"}
+      options: [{en: "It is dark", hi: "अंधेरा है"}, {en: "It is wet", hi: "वह गीला है"}, {en: "The words run together", hi: "शब्द मिले हुए हैं"}]
+      answer: 2
+    - q: {en: "What does Shuka find out about the leaf?", hi: "शुक को पत्ते के बारे में क्या पता चलता है?"}
+      options: [{en: "It is sweet", hi: "वह मीठा है"}, {en: "It is old", hi: "वह पुराना है"}, {en: "It is blue", hi: "वह नीला है"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "तस्मात् तत् एव वक्तव्यं वचने का दरिद्रता॥"
+  joined: "तस्मात् तदेव वक्तव्यं वचने का दरिद्रता॥"
+  source:
+    en: "Cāṇakya Nīti 16.17, second half (verse number differs by edition)"
+    hi: "चाणक्य नीति 16.17, उत्तरार्ध (संस्करणों में संख्या अलग है)"
+  en: "So speak only that (kind words, which please everyone): why be poor in speech?"
+  hi: "इसलिए वही (सबको प्रसन्न करने वाला प्रिय वचन) बोलना चाहिए: बोलने में गरीबी कैसी?"
+  words:
+    - {w: तस्मात्, stem: tad, g: n, case: 5, num: 1, hint: {en: "therefore", hi: "इसलिए"}}
+    - {w: तत्, stem: tad, g: n, case: 1, num: 1, hint: {en: "that", hi: "वह"}}
+    - {w: एव, ind: true, hint: {en: "only", hi: "ही"}}
+    - {w: वक्तव्यम्, dhatu: "02.0058", krt: tavya, g: n, case: 1, num: 1, hint: {en: "is to be said", hi: "बोलना चाहिए"}}
+    - {w: वचने, stem: vacana, g: n, case: 7, num: 1, hint: {en: "in speaking", hi: "बोलने में"}}
+    - {w: का, stem: kim, g: f, case: 1, num: 1, hint: {en: "what", hi: "कैसी, क्या"}}
+    - {w: दरिद्रता, stem: daridratA, g: f, case: 1, num: 1, hint: {en: "poverty", hi: "गरीबी"}}

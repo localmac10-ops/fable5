@@ -1,7 +1,7 @@
 // "Explain my answer" (PRD §6.6.6): plain-language grammar for each word, from its analysis.
 
 import { alignWords, sameSanskrit, tokens } from './answer.ts';
-import type { Lang, SentenceItem, Word } from './types.ts';
+import type { Joined, Lang, SentenceItem, Word } from './types.ts';
 
 const L = {
   en: {
@@ -13,7 +13,7 @@ const L = {
       'the one being called'],
     num: ['', 'singular', 'dual', 'plural'],
     person: ['', '1st person (I/we)', '2nd person (you)', '3rd person (he/she/it/they)'],
-    lakara: { lat: 'present', lrt: 'future', lot: 'imperative', lan: 'past', vidhilin: 'optative (should, would, may)' } as Record<string, string>,
+    lakara: { lat: 'present', lrt: 'future', lot: 'imperative', lan: 'past', lit: 'old-story past', vidhilin: 'optative (should, would, may)' } as Record<string, string>,
     krt: {
       tumun: 'infinitive (to do)', ktvA: 'absolutive (having done)', kta: 'past passive participle (done)',
       ktavatu: 'past active participle (has done)', Satf: 'present participle (doing)', tavya: 'gerundive (to be done)',
@@ -41,7 +41,7 @@ const L = {
       'जहाँ से (अपादान)', 'किसका (सम्बन्ध)', 'जहाँ या जब (अधिकरण)', 'जिसे पुकारा जाए (सम्बोधन)'],
     num: ['', 'एकवचन', 'द्विवचन', 'बहुवचन'],
     person: ['', 'उत्तम पुरुष (मैं/हम)', 'मध्यम पुरुष (तुम)', 'प्रथम पुरुष (वह/वे)'],
-    lakara: { lat: 'लट् (वर्तमान)', lrt: 'लृट् (भविष्य)', lot: 'लोट् (आज्ञा)', lan: 'लङ् (भूत)', vidhilin: 'विधिलिङ् (चाहिए, करे, हो सकता है)' } as Record<string, string>,
+    lakara: { lat: 'लट् (वर्तमान)', lrt: 'लृट् (भविष्य)', lot: 'लोट् (आज्ञा)', lan: 'लङ् (भूत)', lit: 'लिट् (पुरानी कथाओं का भूत)', vidhilin: 'विधिलिङ् (चाहिए, करे, हो सकता है)' } as Record<string, string>,
     krt: {
       tumun: 'तुमुन् (करने के लिए)', ktvA: 'क्त्वा/ल्यप् (करके)', kta: 'क्त (किया हुआ)', ktavatu: 'क्तवतु (किया)',
       Satf: 'शतृ (करता हुआ)', tavya: 'तव्यत् (करना है)', anIyar: 'अनीयर् (करने योग्य)',
@@ -121,16 +121,45 @@ export function explainSentence(item: SentenceItem, lang: Lang): WordNote[] {
   return item.words.map((w) => wordNote(w, lang));
 }
 
-/** The sentence split into displayable words, each with its analysis when known (tap a word) and the punctuation after it. */
-export function sentenceWords(item: Pick<SentenceItem, 'sa' | 'words'>): { text: string; word?: Word; after: string }[] {
+/**
+ * The sentence split into displayable words, each with its analysis when known (tap a word) and the
+ * punctuation after it. As books print it (`joined`), one written word can hold several: नास्ति = न + अस्ति.
+ */
+export function sentenceWords(item: Pick<SentenceItem, 'sa' | 'words'> & Joined, joined = false): { text: string; words: Word[]; after: string }[] {
+  const chunks = joined ? item.chunks : undefined;
   const words = alignWords(item);
-  const sa = item.sa.normalize('NFC');
+  const sa = (chunks ? item.joined! : item.sa).normalize('NFC');
   let at = 0;
   return tokens(sa).map((text, i) => {
     at = sa.indexOf(text, at) + text.length;
-    return { text, word: words[i], after: /^\s*([।॥?!,]*)/.exec(sa.slice(at))![1] };
+    const inside = (chunks ? chunks[i] : [i]).map((k) => words[k]).filter((w) => w !== undefined);
+    return { text, words: inside, after: /^\s*([।॥?!,]*)/.exec(sa.slice(at))![1] };
   });
 }
+
+/** What happens where two words meet, by the rule keys of tools/content/sandhi.py. */
+export const joinRule: Record<string, Record<Lang, string>> = {
+  m_vowel: { en: 'म् stays before a vowel, and the two are written as one', hi: 'स्वर से पहले म् बना रहता है और दोनों साथ लिखे जाते हैं' },
+  visarga_o: { en: 'अः becomes ओ before a soft consonant (ग, ज, द, ब, न, म, य, र, ल, व, ह …)', hi: 'मृदु व्यंजन (ग, ज, द, ब, न, म, य, र, ल, व, ह …) से पहले अः का ओ हो जाता है' },
+  visarga_avagraha: { en: 'अः + अ becomes ओऽ; the sign ऽ marks the lost अ', hi: 'अः + अ का ओऽ हो जाता है; ऽ लुप्त अ का चिह्न है' },
+  visarga_gone: { en: 'the visarga (ः) disappears here, and the words stay apart', hi: 'यहाँ विसर्ग (ः) लुप्त हो जाता है और शब्द अलग रहते हैं' },
+  sa: { en: 'सः and एषः lose their visarga before every sound except अ', hi: 'सः और एषः का विसर्ग अ को छोड़ हर ध्वनि से पहले लुप्त होता है' },
+  visarga_r: { en: 'the visarga becomes र् before a vowel or a soft consonant', hi: 'स्वर या मृदु व्यंजन से पहले विसर्ग का र् हो जाता है' },
+  visarga_s: { en: 'the visarga becomes श् before च/छ, and स् before त/थ', hi: 'च/छ से पहले विसर्ग का श् और त/थ से पहले स् हो जाता है' },
+  vowels_a: { en: 'अ or आ melts into the next vowel: अ+अ = आ, अ+इ = ए, अ+उ = ओ, अ+ए = ऐ', hi: 'अ या आ अगले स्वर में मिल जाता है: अ+अ = आ, अ+इ = ए, अ+उ = ओ, अ+ए = ऐ' },
+  vowels_same: { en: 'two of the same vowel become one long vowel', hi: 'दो समान स्वर मिलकर एक दीर्घ स्वर बनते हैं' },
+  vowels_glide: { en: 'before a different vowel, इ becomes य् and उ becomes व्', hi: 'भिन्न स्वर से पहले इ का य् और उ का व् हो जाता है' },
+  e_avagraha: { en: 'after ए or ओ, a starting अ is dropped and marked with ऽ', hi: 'ए या ओ के बाद शब्द के आरंभ का अ लुप्त होता है; उसका चिह्न ऽ है' },
+  e_vowel: { en: 'before any other vowel, ए becomes अ', hi: 'दूसरे स्वर से पहले ए का अ हो जाता है' },
+  au: { en: 'औ becomes आव् before a vowel', hi: 'स्वर से पहले औ का आव् हो जाता है' },
+  stop_soft: { en: 'a final त् or क् softens to द् or ग् before a vowel or a soft consonant', hi: 'स्वर या मृदु व्यंजन से पहले अंतिम त्, क् का द्, ग् हो जाता है' },
+  stop_nasal: { en: 'before न or म, a final त् becomes न्', hi: 'न या म से पहले अंतिम त् का न् हो जाता है' },
+  t_like: { en: 'a final त् becomes like the next sound: च्, ज् or ल् (and त् + श = च्छ)', hi: 'अंतिम त् अगली ध्वनि जैसा हो जाता है: च्, ज् या ल् (और त् + श = च्छ)' },
+  n_double: { en: 'after a short vowel, a final न् doubles before a vowel', hi: 'ह्रस्व स्वर के बाद अंतिम न् स्वर से पहले दो बार आता है' },
+  n_vowel: { en: 'न् stays, and the two are written as one', hi: 'न् बना रहता है और दोनों साथ लिखे जाते हैं' },
+  n_s: { en: 'between न् and च or त, a श् or स् slips in, and न् becomes ं', hi: 'न् और च या त के बीच श् या स् आ जाता है और न् का ं हो जाता है' },
+  n_like: { en: 'before ज, a final न् becomes ञ्', hi: 'ज से पहले अंतिम न् का ञ् हो जाता है' },
+};
 
 /** Finds the analysis of a Sanskrit word form anywhere in the given items (म्/ं-insensitive). */
 export function findWord(form: string, items: SentenceItem[]): Word | undefined {
