@@ -99,6 +99,13 @@ class ValidatorTest(unittest.TestCase):
         self.assertEqual(len(self.word(w="गतवती", g="m", **have_gone)), 1)
         self.assertIn("गतवती", self.v.distractors({"w": "गतवान्", "g": "m", **have_gone}))
 
+    def test_having_doer_and_conditional(self):
+        self.assertEqual(self.word(w="बुद्धिमान्", stem="budDi", matup=True, g="m", case=1, num=1), [])
+        self.assertEqual(self.word(w="बलवन्तः", stem="bala", matup=True, g="m", case=1, num=3), [])
+        self.assertEqual(self.word(w="वक्तारः", dhatu="02.0058", krt="tfc", g="m", case=1, num=3), [])
+        self.assertEqual(self.word(w="अभविष्यत्", dhatu="01.0001", lakara="lrn", person=3, num=1), [])
+        self.assertTrue(self.word(w="बुद्धिमान्", stem="budDi", g="m", case=1, num=1))
+
     def test_causative(self):
         teaches = {"w": "पाठयति", "dhatu": "01.0381", "lakara": "lat", "person": 3, "num": 1}
         self.assertEqual(self.word(**teaches, causative=True), [])

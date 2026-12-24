@@ -13,20 +13,21 @@ const L = {
       'the one being called'],
     num: ['', 'singular', 'dual', 'plural'],
     person: ['', '1st person (I/we)', '2nd person (you)', '3rd person (he/she/it/they)'],
-    lakara: { lat: 'present', lrt: 'future', lot: 'imperative', lan: 'past', lit: 'old-story past', vidhilin: 'optative (should, would, may)' } as Record<string, string>,
+    lakara: { lat: 'present', lrt: 'future', lot: 'imperative', lan: 'past', lit: 'old-story past', vidhilin: 'optative (should, would, may)', lrn: 'conditional (would have)' } as Record<string, string>,
     krt: {
       tumun: 'infinitive (to do)', ktvA: 'absolutive (having done)', kta: 'past passive participle (done)',
       ktavatu: 'past active participle (has done)', Satf: 'present participle (doing)', tavya: 'gerundive (to be done)',
-      anIyar: 'gerundive (to be done)',
+      anIyar: 'gerundive (to be done)', tfc: 'the doer (one who does)',
     },
     krtRole: {
       tumun: 'what is wanted, possible, or the purpose', ktvA: 'the action that comes first', kta: 'agrees with what was done',
       ktavatu: 'agrees with the one who did it', Satf: 'agrees with the one doing it at that time', tavya: 'agrees with what must be done',
-      anIyar: 'agrees with what must be done',
+      anIyar: 'agrees with what must be done', tfc: 'names the one who does it',
     },
     passive: 'passive',
     causative: 'causative (has it done)',
     cit: 'with चित् (some-)',
+    matup: 'with -मत्/-वत् (having)',
     passiveRole: 'the verb agrees with what is done, not with the doer',
     ind: 'indeclinable (never changes)',
     fixed: 'fixed form',
@@ -41,19 +42,20 @@ const L = {
       'जहाँ से (अपादान)', 'किसका (सम्बन्ध)', 'जहाँ या जब (अधिकरण)', 'जिसे पुकारा जाए (सम्बोधन)'],
     num: ['', 'एकवचन', 'द्विवचन', 'बहुवचन'],
     person: ['', 'उत्तम पुरुष (मैं/हम)', 'मध्यम पुरुष (तुम)', 'प्रथम पुरुष (वह/वे)'],
-    lakara: { lat: 'लट् (वर्तमान)', lrt: 'लृट् (भविष्य)', lot: 'लोट् (आज्ञा)', lan: 'लङ् (भूत)', lit: 'लिट् (पुरानी कथाओं का भूत)', vidhilin: 'विधिलिङ् (चाहिए, करे, हो सकता है)' } as Record<string, string>,
+    lakara: { lat: 'लट् (वर्तमान)', lrt: 'लृट् (भविष्य)', lot: 'लोट् (आज्ञा)', lan: 'लङ् (भूत)', lit: 'लिट् (पुरानी कथाओं का भूत)', vidhilin: 'विधिलिङ् (चाहिए, करे, हो सकता है)', lrn: 'लृङ् (किया होता)' } as Record<string, string>,
     krt: {
       tumun: 'तुमुन् (करने के लिए)', ktvA: 'क्त्वा/ल्यप् (करके)', kta: 'क्त (किया हुआ)', ktavatu: 'क्तवतु (किया)',
-      Satf: 'शतृ (करता हुआ)', tavya: 'तव्यत् (करना है)', anIyar: 'अनीयर् (करने योग्य)',
+      Satf: 'शतृ (करता हुआ)', tavya: 'तव्यत् (करना है)', anIyar: 'अनीयर् (करने योग्य)', tfc: 'तृच् (करने वाला)',
     },
     krtRole: {
       tumun: 'जो करना चाहें या कर सकें, या जिसके लिए', ktvA: 'पहले होने वाला काम', kta: 'जो किया गया, उसके अनुसार बदलता है',
       ktavatu: 'जिसने किया, उसके अनुसार बदलता है', Satf: 'जो उस समय कर रहा है, उसके अनुसार बदलता है',
-      tavya: 'जो करना है, उसके अनुसार बदलता है', anIyar: 'जो करना है, उसके अनुसार बदलता है',
+      tavya: 'जो करना है, उसके अनुसार बदलता है', anIyar: 'जो करना है, उसके अनुसार बदलता है', tfc: 'काम करने वाले का नाम',
     },
     passive: 'कर्मवाच्य',
     causative: 'णिजन्त (करवाना)',
     cit: 'चित् के साथ (कोई, कुछ)',
+    matup: 'मतुप् (वाला)',
     passiveRole: 'क्रिया कर्ता के नहीं, कर्म के अनुसार बदलती है',
     ind: 'अव्यय (अपरिवर्तनीय)',
     fixed: 'नियत रूप',
@@ -81,7 +83,7 @@ export function grammar(word: Word, lang: Lang): string {
   if (word.g && word.case && word.num) {
     // अस्मद् / युष्मद् (I, you) have no grammatical gender: मम is "my" for anyone.
     const parts = GENDERLESS.has(word.stem ?? '') ? [t.case[word.case], t.num[word.num]] : [t.g[word.g], t.case[word.case], t.num[word.num]];
-    return [...parts, ...(word.cit ? [t.cit] : [])].join(', ');
+    return [...parts, ...(word.cit ? [t.cit] : []), ...(word.matup ? [t.matup] : [])].join(', ');
   }
   return '';
 }

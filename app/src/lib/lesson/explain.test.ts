@@ -89,6 +89,18 @@ test('causative verbs and "someone, something" are explained, and are words of t
   assert.notEqual(lexeme({ ...kah, cit: true }), lexeme(kah));
 });
 
+test('"having", the doer and "would have" are explained, and are words of their own', () => {
+  const sense = { w: 'बुद्धिमान्', iast: '', stem: 'budDi', g: 'm', case: 1, num: 1 } as const;
+  assert.match(grammar({ ...sense, matup: true }, 'en'), /having/);
+  assert.notEqual(lexeme({ ...sense, matup: true }), lexeme(sense));
+  const speaker = { w: 'वक्ता', iast: '', dhatu: '02.0058', krt: 'tfc', g: 'm', case: 1, num: 1 } as const;
+  const said = { w: 'उक्तः', iast: '', dhatu: '02.0058', krt: 'kta', g: 'm', case: 1, num: 1 } as const;
+  assert.notEqual(lexeme(speaker), lexeme(said));
+  const wouldBe = { w: 'अभविष्यत्', iast: '', dhatu: '01.0001', lakara: 'lrn', person: 3, num: 1 } as const;
+  assert.match(grammar(wouldBe, 'en'), /^conditional/);
+  for (const w of [speaker, wouldBe]) for (const lang of ['en', 'hi'] as const) assert.ok(role(w, lang) && whyForm(w, lang).endsWith(w.w));
+});
+
 test('a prefixed verb is a word of its own: आगच्छति is not गच्छति', () => {
   const words = items.flatMap((i) => ('words' in i ? i.words : []));
   const lex = (form: string) => lexeme(words.find((w) => w.w === form)!);

@@ -18,6 +18,7 @@ Draft format (| separates fields, # starts a comment line):
                    p root participle gender case number [prefixes]
                    k root tumun|ktvA [prefixes]   "to do", "having done"
                    c gender case number           किम् + चित्
+                   m stem gender case number      "having" the stem: m budDi m 1 1 = बुद्धिमान्
                    x key                          a listed exception
                    cv, cvp, cp, ck                the same, causative
     == items
@@ -76,6 +77,8 @@ def parse(analysis):
         return {"stem": t[1], "g": t[2], "case": int(t[3]), "num": int(t[4])}
     if kind == "c":
         return {"stem": "kim", "cit": True, "g": t[1], "case": int(t[2]), "num": int(t[3])}
+    if kind == "m":
+        return {"stem": t[1], "matup": True, "g": t[2], "case": int(t[3]), "num": int(t[4])}
     causative, kind = kind[0] == "c", kind.removeprefix("c")
     n = {"v": 5, "vp": 5, "p": 6, "k": 3}[kind]
     word = {"pre": t[n].split("+")} if len(t) > n else {}
@@ -102,7 +105,7 @@ def fmt(word):
 
 
 def lexeme(w):
-    return (*w.get("pre", []), w.get("stem") or w.get("dhatu") or w["w"], w.get("cit"), w.get("causative"))
+    return (*w.get("pre", []), w.get("stem") or w.get("dhatu") or w["w"], w.get("cit"), w.get("causative"), w.get("matup"), w.get("krt") == "tfc")
 
 
 class Draft:
