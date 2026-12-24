@@ -39,6 +39,8 @@ export function Split({ ex, lang, romanize, kid, t, locked, onAnswer }: Exercise
 export function Join({ ex, romanize, kid, t, locked, onAnswer }: ExerciseProps<'join'>) {
   const [picked, setPicked] = useState<string | null>(null);
   const [a, b] = ex.item.words.slice(ex.pair.at, ex.pair.at + 2);
+  // A long joined word gets the full width: its reading in the learner's script is wider still.
+  const long = ex.options.some((o) => o.split(' ').some((w) => w.length > 14));
   return (
     <View style={{ gap: 24 }}>
       <Prompt>{t.join}</Prompt>
@@ -51,6 +53,7 @@ export function Join({ ex, romanize, kid, t, locked, onAnswer }: ExerciseProps<'
           <Choice
             key={o}
             label={o}
+            wide={long}
             kid={kid}
             disabled={locked}
             state={choiceState(o, picked, ex.pair.right, locked)}
