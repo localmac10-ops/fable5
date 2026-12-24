@@ -52,7 +52,17 @@ export type PlaceId =
   | 'chitrakoot'
   | 'rameswaram'
   | 'bithoor'
-  | 'kurukshetra';
+  | 'kurukshetra'
+  | 'bharatpur'
+  | 'gwalior'
+  | 'almora'
+  | 'nilgiri'
+  | 'surat'
+  | 'loktak'
+  | 'nashik'
+  | 'bhopal'
+  | 'madhubani'
+  | 'bhimbetka';
 
 const W = 680;
 const H = 280;
@@ -1158,10 +1168,235 @@ const kurukshetra = (() => {
   );
 })();
 
+const bharatpur = (() => {
+  const wood = '#7A5236';
+  const tree = (x: number, y: number, k: number) =>
+    at(x, y, k, line('M0 6 C-4 -30 6 -50 0 -78 M0 -40 C-16 -58 -30 -62 -40 -74 M0 -50 C18 -66 32 -66 42 -82 M-20 -58 L-24 -84 M22 -64 L20 -92', wood, 6) + path('M-62 -80 C-66 -100 -30 -108 -14 -100 C0 -118 44 -116 50 -98 C70 -96 70 -78 50 -78 C20 -70 -30 -70 -62 -80 Z', '#6E9A55') + path('M-40 -84 C-30 -98 20 -100 40 -88 C20 -82 -20 -80 -40 -84 Z', '#8DB56A'));
+  const stork = (x: number, y: number, k: number) =>
+    at(x, y, k, line('M-3 0 V-20 M4 0 V-20', '#D9788A', 2.4) + path('M-16 -28 C-12 -42 10 -42 16 -30 C10 -16 -8 -16 -16 -28 Z', '#FFFFFF') + path('M-18 -28 C-8 -34 4 -32 10 -24 C0 -18 -12 -20 -18 -28 Z', '#3B3A4A') + line('M13 -32 C22 -40 12 -50 20 -56', '#FFFFFF', 5) + circle(21, -57, 4, '#E98A5B') + line('M24 -56 L40 -50', '#F2B53A', 3.4));
+  const dove = (x: number, y: number, k: number) =>
+    at(x, y, k, path('M-16 0 C-8 -8 6 -8 14 -2 L20 0 L14 3 C6 8 -6 8 -16 0 Z M-14 0 L-26 -5 L-24 6 Z', '#F4F2F7') + path('M-6 -4 C-12 -20 -4 -28 4 -30 C6 -18 6 -10 4 -4 Z', '#C9CDE0') + circle(13, -2, 1.3, '#23213A'));
+  return scene(
+    'bharatpur',
+    '#F7B98B',
+    '#FDEBCB',
+    sun(520, 100, 28) + path('M0 176 C90 160 180 170 270 166 C400 160 540 172 680 162 V200 H0 Z', '#8FB08A') + rect(0, 188, 680, 92, '#8FBCC4') + path('M440 188 H600 L630 280 H400 Z', '#FDEBCB', 0.4) +
+      tree(118, 206, 1.05) + tree(604, 208, 1) + tree(438, 200, 0.6) + stork(92, 128, 0.62) + stork(596, 112, 0.6) +
+      // Doves lifting the fowler's net together.
+      line('M232 70 C250 120 392 124 420 62 M232 70 C270 88 380 86 420 62 M262 80 L276 108 M300 84 L304 114 M340 84 L340 115 M382 78 L374 108 M244 90 C290 106 370 104 408 84 M262 80 L304 114 M300 84 L276 108 M300 84 L340 115 M340 84 L304 114 M340 84 L374 108 M382 78 L340 115', '#8A5A34', 1.8, 0.8) +
+      dove(236, 62, 0.9) + dove(274, 74, 0.9) + dove(318, 76, 1) + dove(364, 72, 0.9) + dove(410, 54, 0.95) + dove(298, 44, 0.75) + dove(350, 40, 0.75) +
+      ripples('#E3F1F0', [[60, 226, 70], [210, 244, 60], [330, 222, 60], [500, 250, 80], [420, 268, 50]]) + stork(236, 246, 1) + stork(520, 238, 0.86) +
+      rep(9, (i) => line(`M${24 + i * 8} 280 q${(i % 3) * 3 - 3} -26 ${(i % 4) * 4 - 6} -${36 + (i % 3) * 10}`, '#6E8F4E', 3)) + rep(9, (i) => line(`M${590 + i * 9} 280 q${(i % 3) * 3 - 3} -24 ${(i % 4) * 4 - 6} -${32 + (i % 3) * 10}`, '#5C8248', 3)) +
+      rep(5, (i) => at(340 + i * 22, 262 - (i % 2) * 8, 1, path('M-11 0 C-8 -4 8 -4 11 0 C8 4 -8 4 -11 0 Z', '#5F9A6A'))) + circle(362, 249, 4, '#E98AA8') + circle(406, 249, 4, '#E98AA8'),
+  );
+})();
+
+const gwalior = (() => {
+  const wall = '#E2B26C';
+  const shade = '#C68F4B';
+  const blue = '#2F7FB0';
+  const turret = (x: number) =>
+    path(`M${x - 20} 152 L${x - 16} 70 H${x + 16} L${x + 20} 152 Z`, wall) + path(`M${x + 4} 70 H${x + 16} L${x + 20} 152 H${x + 6} Z`, shade) + rect(x - 18, 84, 36, 5, blue) + rect(x - 19, 112, 38, 5, blue) + rep(4, (i) => path(`M${x - 13 + i * 8.6} 95 l4 6 l-4 6 l-4 -6 Z`, blue)) +
+    rect(x - 20, 66, 40, 6, shade, 2) + rep(3, (i) => rect(x - 14 + i * 12, 50, 4, 17, wall)) + path(`M${x - 17} 51 C${x - 16} 28 ${x + 16} 28 ${x + 17} 51 Z`, '#D9A254') + line(`M${x} 34 V20`, '#7A4E32', 2.4) + circle(x, 20, 3, '#F7C948');
+  const parrot = (x: number, y: number, flip: number) =>
+    `<g transform="translate(${x} ${y}) scale(${flip} 1)">${path('M-4 26 L-14 58 L0 34 Z', '#1F7A4F') + path('M-14 6 C-14 -18 12 -20 14 0 C16 20 4 34 -6 32 C-14 28 -14 16 -14 6 Z', '#3FA764') + path('M-12 6 C-4 4 4 14 -2 30 C-12 28 -14 16 -12 6 Z', '#2B8A53') + circle(4, -8, 11, '#4DB872') + path('M12 -12 C22 -12 22 -2 15 0 C14 -4 12 -6 11 -8 Z', '#E0463A') + circle(6, -10, 2, '#23213A') + line('M-5 0 C0 4 8 4 13 0', '#E0567A', 2.4)}</g>`;
+  return scene(
+    'gwalior',
+    '#79C0E6',
+    '#FFF0D0',
+    sun(92, 58, 22) + cloud(560, 32, 1) + cloud(196, 40, 0.8) + birds(330, 40) +
+      path('M0 214 C40 190 60 160 110 150 H640 C660 170 670 190 680 200 V280 H0 Z', '#C99A6A') + path('M110 150 H640 C650 158 655 168 660 176 C560 168 480 184 380 176 C280 170 180 184 84 176 C92 164 100 154 110 150 Z', '#E0B587') + rep(12, (i) => line(`M${120 + i * 44} ${178 + (i % 3) * 5} q${(i % 2) * 8 - 4} 14 ${(i % 3) * 4 - 4} 30`, '#A97A4C', 3, 0.5)) +
+      // The palace of Man Singh along the edge of the rock.
+      rect(196, 92, 420, 60, wall) + rect(196, 126, 420, 26, shade, 0) + rect(196, 98, 420, 6, blue) + rep(24, (i) => path(`M${206 + i * 17.4} 108 l5 6 l-5 6 l-5 -6 Z`, i % 2 ? '#F3C94F' : blue)) + rep(20, (i) => path(`M${204 + i * 20.6} 150 V138 C${204 + i * 20.6} 130 ${214 + i * 20.6} 130 ${214 + i * 20.6} 138 V150 Z`, '#8A5A2E')) + rep(28, (i) => rect(198 + i * 15, 85, 9, 8, wall, 2)) +
+      turret(212) + turret(312) + turret(412) + turret(512) + turret(604) +
+      path('M0 236 C160 208 330 224 460 226 C560 228 630 214 680 220 V280 H0 Z', '#8DB466') + rep(9, (i) => circle(250 + i * 48, 236 + (i % 3) * 7, 13 + (i % 3) * 4, i % 2 ? '#5C9250' : '#6FA45B')) +
+      // Two parrots on one branch.
+      line('M-4 196 C50 186 110 196 182 184', '#7A4E32', 9) + line('M120 192 C140 180 150 174 168 158', '#7A4E32', 5) + rep(7, (i) => at([20, 44, 150, 170, 186, 172, 140][i], [180, 202, 172, 152, 182, 200, 202][i], 1, `<g transform="rotate(${[-40, 30, -20, -60, 10, 50, 80][i]})">${path('M0 0 C8 -9 22 -8 28 0 C22 8 8 9 0 0 Z', i % 2 ? '#4E9A56' : '#66AE5F')}</g>`)) + parrot(70, 158, 1) + parrot(120, 158, -1),
+  );
+})();
+
+const almora = (() => {
+  const house = (x: number, y: number, k: number, wall: string) =>
+    at(x, y, k, rect(-40, -44, 80, 44, wall) + path('M-50 -42 L-32 -70 H32 L50 -42 Z', '#6B7486') + path('M-50 -42 L-32 -70 H32 L36 -64 H-28 L-42 -42 Z', '#8993A6') + rep(3, (i) => rect(-32 + i * 24, -36, 16, 18, '#7A4326', 2) + rect(-29 + i * 24, -33, 4, 12, '#2F2A3A') + rect(-23 + i * 24, -33, 4, 12, '#2F2A3A')) + rect(-7, -15, 14, 15, '#7A4326', 1) + line('M-40 -17 H40', '#B98A5C', 2));
+  const deodar = (x: number, y: number, k: number, c: string) => at(x, y, k, rect(-3, -8, 6, 10, '#6B4630') + path('M0 -96 L12 -74 L6 -75 L20 -52 L10 -54 L28 -28 L14 -31 L32 -4 H-32 L-14 -31 L-28 -28 L-10 -54 L-20 -52 L-6 -75 L-12 -74 Z', c));
+  return scene(
+    'almora',
+    '#6FAEE0',
+    '#FCE9DC',
+    sun(120, 62, 20) + cloud(516, 26, 0.8) + birds(210, 60) +
+      path('M-10 176 L60 118 L112 142 L184 82 L232 110 L306 40 L352 76 L384 62 L456 116 L520 84 L598 134 L690 100 V200 H-10 Z', '#A8B8DE') + path('M306 40 L352 76 L384 62 L430 97 L408 94 L392 108 L368 88 L346 104 L322 82 L300 96 L276 86 L258 90 Z M184 82 L232 110 L212 108 L196 118 L178 102 L158 112 L150 110 Z M520 84 L574 118 L548 112 L530 122 L512 106 L490 112 L476 108 Z M60 118 L92 133 L68 134 L52 142 L36 138 Z', '#FFFFFF') +
+      path('M0 176 C120 146 240 176 360 168 C500 158 600 176 680 160 V280 H0 Z', '#7FA58E') + path('M0 206 C140 172 270 198 400 196 C520 194 610 200 680 190 V280 H0 Z', '#6E9C68') +
+      // Terraced fields.
+      rep(6, (i) => path(`M0 ${218 + i * 11} C120 ${196 + i * 12} 260 ${214 + i * 11} 400 ${212 + i * 11} C520 ${210 + i * 11} 600 ${214 + i * 11} 680 ${206 + i * 11} V280 H0 Z`, ['#A9C96B', '#8DB95C', '#BBD67E', '#94BE60', '#C7DB87', '#86B257'][i])) + rep(6, (i) => line(`M0 ${218 + i * 11} C120 ${196 + i * 12} 260 ${214 + i * 11} 400 ${212 + i * 11} C520 ${210 + i * 11} 600 ${214 + i * 11} 680 ${206 + i * 11}`, '#5E8A44', 2, 0.5)) +
+      house(300, 216, 0.72, '#F3E6CF') + house(384, 224, 0.86, '#FBF3E2') + house(242, 238, 0.9, '#EED9B8') + house(476, 244, 1, '#F3E6CF') +
+      // A man with a goat on his shoulders, down on the path.
+      path('M280 280 C330 252 350 262 372 246 L384 248 C372 266 350 268 318 280 Z', '#E9D6AE') + at(346, 268, 0.95, line('M-4 0 V-14 M4 0 V-14', '#8F5B3A', 4) + path('M-9 -12 C-9 -34 9 -34 9 -12 Z', '#FFFFFF') + circle(0, -38, 7, '#8F5B3A') + path('M-14 -32 C-8 -40 10 -40 16 -33 L14 -27 C6 -31 -6 -31 -12 -27 Z', '#5B4A42') + circle(19, -35, 4.6, '#5B4A42') + line('M18 -39 L15 -45 M21 -39 L22 -45', '#5B4A42', 1.8) + line('M-11 -28 V-20 M12 -28 V-20', '#5B4A42', 2.6)) +
+      deodar(70, 230, 1.05, '#2F6B4C') + deodar(120, 244, 0.8, '#3B7D58') + deodar(30, 256, 0.95, '#28593F') + deodar(610, 226, 1.05, '#2F6B4C') + deodar(566, 236, 0.76, '#3B7D58') + deodar(650, 254, 1, '#28593F') + rep(7, (i) => circle(150 + i * 12, 262 + (i % 3) * 5, 3.4, '#D8344A')),
+  );
+})();
+
+const nilgiri = (() => {
+  const elephant = (x: number, y: number, k: number, c: string, d: string) =>
+    at(x, y, k, path('M-40 0 V-30 C-44 -62 -14 -68 8 -62 C16 -74 44 -72 46 -50 C48 -34 44 -24 46 -8 C46 -2 38 -2 38 -8 C38 -18 36 -26 32 -30 C28 -28 24 -28 20 -30 V0 H8 V-20 H-22 V0 Z', c) + path('M12 -60 C2 -52 2 -34 14 -30 C24 -34 26 -52 20 -62 Z', d) + circle(34, -50, 2, '#23213A') + path('M36 -34 C44 -30 52 -30 56 -36 C52 -34 46 -36 40 -40 Z', '#FFFFFF') + line('M-41 -38 q-7 12 -3 22', d, 3));
+  const teaRow = (y: number, h: number, c: string) => rep(24, (i) => path(`M${i * 30 - 14} ${y + h} C${i * 30 - 14} ${y - 4} ${i * 30 + 14} ${y - 4} ${i * 30 + 14} ${y + h} Z`, c));
+  const tall = (x: number, y: number, k: number) => at(x, y, k, line('M0 0 C2 -40 -2 -70 0 -120', '#D8CDBB', 6) + path('M-4 -96 C-26 -100 -26 -124 -8 -128 C-8 -148 14 -148 14 -130 C32 -124 26 -100 6 -98 Z', '#5E9A72') + path('M-2 -64 C-18 -66 -18 -82 -4 -84 Z M2 -76 C18 -78 20 -92 6 -96 Z', '#6FAA80'));
+  return scene(
+    'nilgiri',
+    '#8FC4E8',
+    '#F1F4EA',
+    sun(560, 58, 22) + cloud(80, 34, 1) + cloud(400, 28, 0.8) +
+      path('M0 150 C70 96 130 90 190 128 C260 70 340 66 410 116 C480 80 580 84 680 130 V220 H0 Z', '#8FB1DC') + path('M0 172 C90 126 190 132 270 158 C360 118 470 124 540 152 C600 140 650 144 680 156 V230 H0 Z', '#6E97C8') + path('M0 194 C130 160 260 176 360 182 C480 188 590 166 680 180 V280 H0 Z', '#6FA573') +
+      // The mountain railway on its stone bridge.
+      rect(318, 168, 322, 9, '#B7A58C') + rep(6, (i) => path(`M${326 + i * 52} 177 H${378 + i * 52} V214 H${370 + i * 52} C${370 + i * 52} ${190} ${334 + i * 52} ${190} ${334 + i * 52} 214 H${326 + i * 52} Z`, '#A08C72')) +
+      at(0, 0, 1, rep(3, (i) => rect(390 + i * 58, 138, 52, 26, '#2E6FB5', 4) + rect(390 + i * 58, 138, 52, 7, '#F6E7C0', 3) + rep(4, (j) => rect(395 + i * 58 + j * 11.4, 148, 8, 8, '#FFF6D8', 1)) + circle(402 + i * 58, 166, 4, '#23213A') + circle(430 + i * 58, 166, 4, '#23213A')) + rect(334, 142, 46, 22, '#26324A', 4) + rect(362, 130, 20, 34, '#26324A', 3) + rect(366, 135, 12, 10, '#F6E7C0', 1) + rect(340, 128, 8, 16, '#26324A', 2) + circle(344, 166, 5, '#C8402F') + circle(358, 166, 5, '#C8402F') + circle(373, 166, 5, '#C8402F') + rep(4, (i) => circle(338 - i * 14, 118 - i * 7, 8 + i * 3, '#FFFFFF', 0.75 - i * 0.12))) +
+      path('M0 212 C160 190 300 214 420 212 C540 210 620 204 680 210 V280 H0 Z', '#5F9A56') + teaRow(220, 18, '#7DB85F') + teaRow(236, 20, '#6AA952') + teaRow(254, 26, '#58994A') +
+      tall(64, 226, 0.95) + tall(100, 232, 0.76) + tall(642, 226, 0.7) +
+      // The herd goes round by the other path, past the mice.
+      path('M120 280 C200 246 330 262 430 238 L470 242 C380 268 280 262 220 280 Z', '#D9BE93') + elephant(214, 262, 0.92, '#8D95A6', '#737B8E') + elephant(312, 256, 0.78, '#9AA2B2', '#7F879A') + elephant(388, 250, 0.46, '#8D95A6', '#737B8E') +
+      rep(3, (i) => at(500 + i * 30, 262 + (i % 2) * 6, 1, path('M-9 0 C-8 -10 6 -11 10 -2 L12 0 Z', '#7A6252') + circle(5, -9, 3, '#C99A8A') + circle(8, -4, 1, '#23213A') + line('M-9 -1 q-8 1 -10 -5', '#7A6252', 1.8))),
+  );
+})();
+
+const surat = (() => {
+  const ship = (x: number, y: number, k: number, sail: string, stripe: string) =>
+    at(x, y, k, path('M-70 -16 C-40 -4 40 -4 78 -24 C70 6 46 18 0 18 C-44 18 -62 4 -70 -16 Z', '#8A5230') + line('M-68 -14 C-38 -2 40 -2 76 -22', '#F2B53A', 4) + line('M-4 -8 V-112 M44 -14 V-84', '#6B4630', 4) + path('M-4 -116 C30 -96 46 -60 40 -22 C16 -30 -30 -30 -48 -20 C-32 -50 -16 -84 -4 -116 Z', sail) + path('M14 -98 C32 -78 42 -48 40 -22 C34 -24 28 -26 22 -26 C26 -50 22 -78 14 -98 Z', stripe) + path('M46 -88 C66 -70 74 -48 70 -26 L42 -20 C44 -40 44 -66 46 -88 Z', sail));
+  const house = (x: number, w: number, h: number, wall: string, wood: string) =>
+    rect(x, 196 - h, w, h, wall) + rect(x - 4, 192 - h, w + 8, 6, wood, 2) + rep(Math.floor(w / 22), (i) => rect(x + 7 + i * 22, 206 - h, 13, 20, wood, 5) + rect(x + 10 + i * 22, 210 - h, 7, 14, '#3A2A2A', 3)) + rect(x + 3, 230 - h, w - 6, 5, wood) + rep(Math.floor(w / 12), (i) => rect(x + 6 + i * 12, 222 - h, 3, 9, wood));
+  return scene(
+    'surat',
+    '#86C5E8',
+    '#FFEFD2',
+    sun(330, 62, 24) + cloud(210, 30, 0.9) + cloud(566, 36, 1) + birds(424, 60) +
+      house(16, 74, 84, '#F2D3A0', '#8E4A2E') + house(92, 56, 66, '#CFE3D4', '#5E7A56') + house(150, 80, 96, '#F0BFA4', '#8E3A20') +
+      // The old castle by the Tapi.
+      path('M470 196 V124 H656 V196 Z', '#D9B588') + rep(12, (i) => rect(472 + i * 15.6, 116, 9, 9, '#D9B588', 1)) + path('M452 196 L456 106 H494 L498 196 Z', '#E8C89C') + path('M628 196 L632 106 H670 L674 196 Z', '#C9A06E') + rep(4, (i) => rect(455 + i * 10.4, 98, 7, 9, '#E8C89C', 1) + rect(631 + i * 10.4, 98, 7, 9, '#C9A06E', 1)) + path('M546 196 V166 C546 148 580 148 580 166 V196 Z', '#6B4630') + rep(3, (i) => rect(512 + i * 48, 136, 8, 16, '#A67C4E', 4)) + line('M563 116 V88', '#7A4E32', 2.5) + path('M563 88 L588 96 L563 104 Z', '#E0662B') +
+      rect(0, 194, 680, 86, '#5FA3BC') + path('M290 194 H372 L400 280 H262 Z', '#FFF3C9', 0.35) + ripples('#CFE8EC', [[300, 214, 60], [440, 226, 70], [560, 214, 60], [360, 250, 60], [610, 256, 50]]) + ship(384, 206, 0.92, '#FFF6E6', '#E9D3AE') + ship(574, 236, 0.9, '#F7D9C4', '#E0662B') +
+      // The merchant's balance on the wharf.
+      path('M0 224 H300 L320 280 H0 Z', '#C99F6E') + rect(0, 218, 306, 9, '#E3BD8A', 2) + rep(8, (i) => line(`M${20 + i * 38} 228 L${16 + i * 40} 280`, '#A67C4E', 2, 0.6)) +
+      line('M196 262 V146', '#4A4458', 6) + rect(170, 258, 52, 8, '#4A4458', 3) + line('M138 162 L254 150', '#4A4458', 5) + circle(196, 148, 6, '#F2B53A') + line('M138 162 L122 200 M138 162 L154 200 M254 150 L238 188 M254 150 L270 188', '#4A4458', 1.8) + path('M116 200 H160 C156 214 120 214 116 200 Z', '#6D667E') + path('M232 188 H276 C272 202 236 202 232 188 Z', '#6D667E') + rect(126, 186, 24, 14, '#4A4458', 2) + rep(3, (i) => circle(246 + i * 8, 184, 5, '#F2B53A')) + circle(254, 177, 5, '#F7C948') +
+      rep(3, (i) => at(40 + i * 32, 258 - (i % 2) * 5, 1, path('M-15 0 C-20 -22 -8 -30 0 -30 C8 -30 20 -22 15 0 Z', ['#E9D3AE', '#D9B588', '#F0DDBB'][i]) + line('M-6 -29 H6', '#8A5230', 3))),
+  );
+})();
+
+const loktak = (() => {
+  // Phumdis: rings of floating reeds on the lake.
+  const ring = (x: number, y: number, r: number) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${(r * 0.3).toFixed(1)}" fill="none" stroke="#5E9A52" stroke-width="${(r * 0.17).toFixed(1)}"/><ellipse cx="${x}" cy="${(y - r * 0.05).toFixed(1)}" rx="${r}" ry="${(r * 0.3).toFixed(1)}" fill="none" stroke="#94C46A" stroke-width="${(r * 0.09).toFixed(1)}"/>`;
+  const hut = (x: number, y: number, k: number) => at(x, y, k, path('M-62 6 C-40 -6 44 -6 64 6 C44 16 -44 16 -62 6 Z', '#6FA552') + rect(-24, -28, 48, 32, '#C99A5E') + rep(6, (i) => line(`M${-20 + i * 8} -27 V3`, '#A67840', 1.6)) + path('M-36 -26 L-14 -56 H14 L36 -26 Z', '#E2C179') + path('M4 -56 H14 L36 -26 H12 Z', '#C9A256') + rect(-6, -18, 12, 22, '#5B3B24', 1));
+  const deer = (x: number, y: number, k: number) => at(x, y, k, line('M-18 0 V-24 M-10 0 V-24 M12 0 V-24 M19 0 V-26', '#7A4A2A', 4) + path('M-24 -26 C-24 -44 0 -42 16 -42 C22 -48 24 -58 26 -64 L38 -60 L34 -52 C32 -38 26 -24 18 -22 C4 -18 -16 -18 -24 -26 Z', '#A9683A') + path('M-22 -24 C-8 -16 8 -18 20 -24 C6 -24 -8 -24 -22 -24 Z', '#E9C9A0') + line('M29 -64 C16 -76 14 -92 28 -98 M31 -64 C34 -82 48 -84 52 -96 M18 -82 L8 -86 M40 -80 L50 -78', '#5B3B24', 3) + circle(32, -59, 1.6, '#23213A'));
+  return scene(
+    'loktak',
+    '#8CCBEA',
+    '#EAF6EE',
+    sun(120, 60, 22) + cloud(250, 34, 1) + cloud(520, 28, 0.9) + birds(400, 58) +
+      path('M0 128 C80 88 150 96 230 120 C320 78 420 84 500 118 C570 96 630 100 680 114 V160 H0 Z', '#8FB8C9') + path('M0 142 C110 116 220 132 330 132 C450 130 570 124 680 136 V166 H0 Z', '#7FAF93') + rect(0, 152, 680, 128, '#79B7D0') + path('M60 152 H190 L240 280 H20 Z', '#FFFFFF', 0.2) +
+      ring(300, 170, 34) + ring(420, 166, 28) + ring(200, 172, 26) + ring(560, 174, 40) + ring(110, 190, 44) + ring(390, 198, 58) + ring(230, 212, 52) + ring(530, 222, 62) + ripples('#D5ECF2', [[150, 236, 60], [330, 236, 50], [430, 256, 70], [640, 196, 30], [30, 226, 40]]) +
+      hut(300, 194, 0.7) + hut(476, 190, 0.62) + hut(566, 246, 1) +
+      // A fisher standing in a narrow canoe.
+      at(338, 254, 1, path('M-76 -6 C-40 6 40 6 80 -10 C64 14 -58 14 -76 -6 Z', '#5B3B24') + line('M-74 -5 C-40 6 40 6 78 -9', '#C99A5E', 2.6) + line('M-6 0 V-16 M2 0 V-16', '#8F5B3A', 5) + path('M-12 -14 C-12 -40 8 -40 8 -14 Z', '#C8402F') + circle(-2, -44, 7.5, '#8F5B3A') + path('M-16 -46 L-2 -60 L12 -46 Z', '#E2C179') + line('M6 -30 L30 -76 M30 -76 L46 22', '#6B4630', 3)) +
+      // Sangai, the dancing deer, on the floating meadow.
+      path('M-10 280 V250 C40 232 120 232 182 252 C200 260 206 270 210 280 Z', '#7DB35C') + path('M-10 280 V262 C50 248 120 250 168 268 L176 280 Z', '#5E9A52') + deer(78, 254, 0.94) + deer(138, 258, 0.6) + rep(9, (i) => line(`M${10 + i * 22} 278 q3 -10 ${(i % 3) * 4 - 4} -${16 + (i % 3) * 5}`, '#3F7F46', 2.6)) +
+      rep(4, (i) => at(610 + (i % 2) * 28, 264 + Math.floor(i / 2) * 10 - i, 1, path('M-10 0 C-6 -4 6 -4 10 0 C6 4 -6 4 -10 0 Z', '#4E8F55') + path('M-6 -2 C-6 -10 6 -10 6 -2 Z', '#E98AA8'))),
+  );
+})();
+
+const nashik = (() => {
+  const stone = '#6D6272';
+  const pale = '#8D8294';
+  // A stepped Deccan spire of dark stone.
+  const spire = (x: number, y: number, k: number) =>
+    at(x, y, k, rect(-40, -44, 80, 44, pale) + rect(8, -44, 32, 44, stone) + path('M-10 0 V-22 C-10 -36 10 -36 10 -22 V0 Z', '#3A2A3A') + rep(6, (i) => path(`M${-38 + i * 5.4} ${-44 - i * 15} H${38 - i * 5.4} L${33 - i * 5.4} ${-59 - i * 15} H${-33 + i * 5.4} Z`, i % 2 ? pale : '#7D7286') + rep(5 - Math.floor(i / 2), (j) => circle((j - (4 - Math.floor(i / 2)) / 2) * 11, -51 - i * 15, 2.6, stone))) + circle(0, -140, 8, '#F2B53A') + line('M0 -146 V-168', '#7A4E32', 2.6) + path('M0 -168 L26 -159 L0 -150 Z', '#E0662B') + rect(-46, -48, 92, 6, stone, 2));
+  const vine = (y: number, k: number, n: number, x0: number, dx: number) => rep(n, (i) => at(x0 + i * dx, y, k, line('M0 0 V-24', '#7A5236', 3) + path('M-16 -22 C-16 -36 16 -36 16 -22 C10 -14 -10 -14 -16 -22 Z', i % 2 ? '#5F9E4E' : '#73B05C') + circle(-5, -14, 3, '#6B3F8E') + circle(0, -14, 3, '#7E4FA3') + circle(-2.5, -10, 3, '#5B3480')));
+  return scene(
+    'nashik',
+    '#F3A978',
+    '#FDEBC8',
+    sun(424, 74, 26) + birds(300, 48) + cloud(520, 30, 0.9, '#FFFFFF', 0.55) +
+      path('M0 160 L70 120 H128 L160 146 L230 104 H300 L336 150 L420 126 H470 L520 152 L600 112 H650 L680 130 V200 H0 Z', '#C98F78') + path('M0 180 C140 158 290 170 420 168 C540 166 620 160 680 166 V214 H0 Z', '#A9A86A') +
+      vine(196, 0.72, 11, 446, 22) + vine(212, 0.86, 9, 440, 28) +
+      spire(108, 206, 0.98) + spire(214, 206, 0.76) + rect(272, 170, 100, 36, '#D9B08A') + rep(5, (i) => path(`M${279 + i * 18.6} 206 V188 C${279 + i * 18.6} 178 ${291 + i * 18.6} 178 ${291 + i * 18.6} 188 V206 Z`, '#8E5A40')) + rect(268, 165, 108, 7, '#B98660', 2) +
+      // Steps down to the Godavari.
+      rep(4, (i) => rect(0, 204 + i * 8, 410 + i * 20, 9, ['#D9C3A6', '#BFA684', '#D0B896', '#B39A78'][i])) + path('M0 236 H680 V280 H0 Z', '#5F9DB4') + path('M410 212 H680 V240 H470 Z', '#7FAE58') + path('M360 236 H470 L500 280 H330 Z', '#FDEBC8', 0.4) + ripples('#D6EAF0', [[40, 252, 60], [180, 266, 70], [300, 250, 40], [520, 252, 60], [600, 270, 50]]) +
+      rep(5, (i) => at(150 + i * 62, 246 + (i % 2) * 14, 1, path('M-10 0 C-6 6 6 6 10 0 Z', '#4E8F55') + path('M0 -9 C4 -4 3 0 0 0 C-3 0 -4 -4 0 -9 Z', '#F7A531') + circle(0, -3, 7, '#FFE08A', 0.35))) +
+      // The donkey who sang.
+      at(530, 236, 1.05, line('M-24 0 V-26 M-15 0 V-26 M14 0 V-26 M22 0 V-26', '#7C7887', 5) + path('M-32 -28 C-32 -48 -4 -46 14 -46 C22 -54 24 -66 32 -72 L52 -68 C56 -62 50 -58 44 -58 C38 -46 32 -28 20 -24 C2 -20 -22 -20 -32 -28 Z', '#97929F') + path('M42 -70 L54 -76 L56 -70 L48 -64 Z', '#C9C4CE') + path('M30 -70 C22 -84 24 -94 28 -98 C34 -90 36 -80 36 -72 Z M36 -72 C34 -86 40 -94 44 -96 C46 -88 44 -78 42 -71 Z', '#7C7887') + circle(40, -66, 1.8, '#23213A') + line('M-32 -36 q-8 10 -4 20', '#7C7887', 3) + line('M66 -78 v-14 l9 -3 v12 M82 -88 v-14 l9 -3 v12', '#6B3F8E', 2.4) + circle(63, -77, 3.2, '#6B3F8E') + circle(72, -82, 3.2, '#6B3F8E') + circle(79, -87, 3.2, '#6B3F8E') + circle(88, -92, 3.2, '#6B3F8E')),
+  );
+})();
+
+const bhopal = (() => {
+  const pink = '#D98C7C';
+  const deep = '#B8685C';
+  const minaret = (x: number) => rect(x - 9, 48, 18, 128, pink) + rect(x + 1, 48, 8, 128, deep) + rep(4, (i) => rect(x - 12, 60 + i * 28, 24, 5, '#F2D6C6', 2)) + rep(3, (i) => rect(x - 7 + i * 5.4, 36, 3, 13, '#F2D6C6')) + path(`M${x - 11} 37 C${x - 12} 18 ${x + 12} 18 ${x + 11} 37 Z`, '#FFFFFF') + line(`M${x} 23 V12`, '#F2B53A', 2.4);
+  const dome = (x: number, y: number, r: number) => path(`M${x - r} ${y} C${x - r * 1.25} ${y - r * 0.9} ${x - r * 0.5} ${y - r * 1.3} ${x} ${y - r * 1.62} C${x + r * 0.5} ${y - r * 1.3} ${x + r * 1.25} ${y - r * 0.9} ${x + r} ${y} Z`, '#FFFFFF') + path(`M${x + r * 0.25} ${y} C${x + r * 0.7} ${y - r * 0.7} ${x + r * 0.4} ${y - r * 1.2} ${x} ${y - r * 1.62} C${x + r * 0.5} ${y - r * 1.3} ${x + r * 1.25} ${y - r * 0.9} ${x + r} ${y} Z`, '#DDD9E6') + line(`M${x} ${y - r * 1.6} v-12`, '#F2B53A', 2.6) + rect(x - r * 1.05, y - 2, r * 2.1, 6, '#F2D6C6', 2);
+  const fish = (x: number, y: number, k: number, c: string, d: string) => at(x, y, k, path('M-24 0 C-12 -14 12 -14 24 0 C12 14 -12 14 -24 0 Z M-20 0 L-38 -11 V11 Z', c) + path('M-4 -10 C2 -20 10 -18 12 -8 Z', d) + line('M8 -8 q-6 8 0 16 M-2 -9 q-6 9 0 18', d, 2) + circle(15, -2, 2, '#23213A'));
+  return scene(
+    'bhopal',
+    '#F4A48C',
+    '#FFE9CC',
+    sun(566, 78, 26) + birds(176, 62) + cloud(110, 34, 0.9, '#FFFFFF', 0.5) + cloud(486, 26, 0.8, '#FFFFFF', 0.5) +
+      path('M0 170 C80 140 160 150 230 158 H470 C540 138 620 146 680 156 V190 H0 Z', '#9FA56E') + rep(10, (i) => circle([20, 52, 84, 116, 150, 520, 552, 588, 624, 660][i], 168 + (i % 3) * 4, 14 + (i % 3) * 3, i % 2 ? '#6E9A55' : '#5C8A4C')) +
+      // The great mosque above the lake.
+      rect(226, 124, 228, 54, pink) + rect(226, 118, 228, 7, '#F2D6C6', 2) + rep(9, (i) => path(`M${234 + i * 24.4} 178 V150 C${234 + i * 24.4} 138 ${251 + i * 24.4} 138 ${251 + i * 24.4} 150 V178 Z`, i === 4 ? '#7A3B36' : deep)) + dome(274, 118, 21) + dome(406, 118, 21) + rect(306, 100, 68, 78, pink) + path('M322 178 V136 C322 114 358 114 358 136 V178 Z', '#7A3B36') + dome(340, 100, 28) + minaret(212) + minaret(468) + rect(196, 174, 288, 7, '#F2D6C6', 1) +
+      rect(0, 180, 680, 100, '#5D9DBA') + path('M212 180 H468 L456 214 H224 Z', pink, 0.28) + path('M530 180 H604 L620 236 H512 Z', '#FFE9CC', 0.4) + ripples('#D3E8F0', [[60, 198, 60], [260, 206, 70], [400, 200, 50], [560, 208, 60], [150, 222, 50]]) + rowboat(130, 208, 0.62, '#7A3B2A', '#F7C948') + rowboat(520, 212, 0.66, '#2E3A8C', '#F7C948') +
+      // Three fishes under the water.
+      path('M0 226 C120 218 240 234 340 226 C450 218 560 234 680 224 V280 H0 Z', '#2F6F92') + fish(236, 252, 0.9, '#F2A53A', '#D97B22') + fish(340, 258, 0.9, '#E9607A', '#B93A56') + fish(440, 250, 0.9, '#8ED0B0', '#4E9A7C') + rep(6, (i) => line(`M${60 + i * 112} 280 q-8 -14 0 -24 q8 -10 0 -20`, '#4E9A6A', 4, 0.8)) + rep(6, (i) => circle(276 + i * 40, 240 - (i % 3) * 5, 2.4, '#D3E8F0', 0.8)),
+  );
+})();
+
+const madhubani = (() => {
+  const ink = '#2A2438';
+  const petal = (n: number, r: number, c: string) => rep(n, (i) => `<ellipse cx="0" cy="${-r}" rx="${(r * 0.34).toFixed(1)}" ry="${(r * 0.55).toFixed(1)}" fill="${c}" stroke="${ink}" stroke-width="1.2" transform="rotate(${(360 / n) * i})"/>`);
+  const flower = (x: number, y: number, k: number, a: string, b: string) => at(x, y, k, petal(8, 13, a) + circle(0, 0, 8, b) + circle(0, 0, 3, ink));
+  const outlined = (d: string, c: string, w = 1.8) => `<path d="${d}" fill="${c}" stroke="${ink}" stroke-width="${w}" stroke-linejoin="round"/>`;
+  const fish = (x: number, y: number, k: number, c: string) => at(x, y, k, outlined('M-26 0 C-12 -16 14 -16 26 0 C14 16 -12 16 -26 0 Z M-24 0 L-40 -12 L-36 0 L-40 12 Z', c) + rep(4, (i) => line(`M${-12 + i * 7} -8 q5 8 0 16`, ink, 1.4)) + circle(17, -2, 3.4, '#FFFFFF') + circle(17, -2, 1.6, ink));
+  const peacock = (x: number, y: number, k: number) => at(x, y, k, rep(7, (i) => `<g transform="rotate(${-100 + i * 18})">${outlined('M0 0 C-7 -22 -7 -44 0 -54 C7 -44 7 -22 0 0 Z', i % 2 ? '#2E8A6A' : '#2F6FB0', 1.4) + circle(0, -44, 4.4, '#F2B53A') + circle(0, -44, 1.8, ink)}</g>`) + outlined('M-14 6 C-14 -12 8 -14 14 -4 C16 -18 16 -28 22 -34 C30 -36 32 -28 28 -24 C28 -8 24 12 6 16 C-4 18 -14 14 -14 6 Z', '#2F6FB0') + line('M22 -36 L20 -44 M25 -36 L26 -45 M4 16 V26 M10 15 V26', ink, 1.8) + path('M30 -30 L38 -27 L30 -25 Z', '#F2B53A') + circle(25, -30, 1.8, '#FFFFFF'));
+  const band = (x: number, y: number, w: number) => rect(x, y, w, 12, '#F2B53A') + line(`M${x} ${y} H${x + w} M${x} ${y + 12} H${x + w}`, ink, 1.6) + rep(Math.floor(w / 14), (i) => path(`M${x + 1 + i * 14} ${y + 11} l6 -10 l6 10 Z`, i % 2 ? '#C8402F' : '#2E8A6A'));
+  const mango = (x: number, y: number, k: number) => at(x, y, k, line('M0 0 V-52', '#7A4E32', 10) + circle(0, -84, 38, '#3F8A4E') + circle(-32, -66, 26, '#4E9A56') + circle(32, -66, 27, '#377D47') + circle(4, -58, 26, '#4E9A56') + rep(6, (i) => at([-34, -12, 14, 36, -4, 22][i], [-58, -76, -92, -62, -48, -64][i], 1, path('M0 -6 C7 -5 7 6 0 8 C-6 6 -6 -5 0 -6 Z', '#F2A53A'))));
+  return scene(
+    'madhubani',
+    '#8CCBEA',
+    '#FFF2D4',
+    sun(620, 52, 20) + cloud(300, 24, 0.9) + mango(44, 214, 1.05) + mango(640, 218, 1.1) + path('M0 204 H680 V280 H0 Z', '#D9B57E') +
+      // A painted house under a thatched roof.
+      rect(108, 100, 470, 130, '#FBF1DA') + path('M80 104 L128 48 H560 L608 104 Z', '#C99A56') + path('M80 104 L128 48 H560 L564 54 H140 L98 104 Z', '#E2BC78') + rep(26, (i) => line(`M${136 + i * 16.4} 56 L${112 + i * 18.4} 102`, '#A67A3C', 1.8, 0.6)) + rect(108, 100, 470, 5, '#8A5A2E') +
+      band(112, 108, 192) + band(112, 206, 192) + band(382, 108, 192) + band(382, 206, 192) + rect(312, 128, 62, 102, '#8E3A20', 2) + rect(319, 136, 22, 94, '#B9563A') + rect(345, 136, 22, 94, '#B9563A') + rect(306, 122, 74, 8, '#2E8A6A', 2) + line('M312 130 V230 M374 130 V230', ink, 2) + flower(343, 114, 0.5, '#E0567A', '#F7C948') +
+      peacock(166, 178, 1) + fish(254, 146, 0.86, '#E0567A') + fish(254, 184, 0.86, '#F2A53A') +
+      at(436, 164, 1, rep(12, (i) => `<g transform="rotate(${i * 30})">${outlined('M-5 -20 L0 -36 L5 -20 Z', i % 2 ? '#C8402F' : '#F2A53A', 1.2)}</g>`) + `<circle r="21" fill="#F7C948" stroke="${ink}" stroke-width="1.8"/>` + circle(-7, -4, 3, ink) + circle(7, -4, 3, ink) + line('M0 -2 V5 M-7 9 q7 6 14 0', ink, 1.8)) + flower(504, 144, 0.7, '#2F6FB0', '#F2B53A') + flower(546, 180, 0.8, '#E0567A', '#F7C948') + fish(500, 184, 0.7, '#8ED0B0') +
+      // The pot of flour hanging by a cord.
+      line('M594 98 L586 156 M594 98 L604 156', '#7A4E32', 2) + path('M582 156 H608 C624 170 618 196 595 196 C572 196 566 170 582 156 Z', '#B9563A') + path('M580 150 H610 V158 H580 Z', '#D9785A') + path('M584 151 C588 142 602 142 606 151 Z', '#FFFFFF') +
+      rect(96, 228, 494, 8, '#B98A54', 2) + rep(9, (i) => circle(252 + i * 22, 256, 4.4, i % 2 ? '#FFFFFF' : '#C8402F')) + at(340, 256, 1, petal(8, 12, '#FFFFFF') + circle(0, 0, 6, '#C8402F')) +
+      // Two goats, still only dreamt of.
+      rep(2, (i) => at(470 + i * 58, 266, 0.9 - i * 0.14, line('M-14 0 V-16 M-7 0 V-16 M10 0 V-16 M16 0 V-16', '#8A7A6A', 3.4) + path('M-20 -16 C-20 -32 4 -30 14 -30 L20 -40 L34 -34 C32 -28 26 -28 22 -26 C20 -16 12 -12 0 -12 C-10 -12 -18 -12 -20 -16 Z', i ? '#6B5A4E' : '#F4EDE2') + line('M22 -40 C18 -48 14 -48 11 -47', '#6B5A4E', 2.6) + circle(26, -34, 1.5, ink) + line('M31 -31 v6', '#6B5A4E', 2))),
+  );
+})();
+
+const bhimbetka = (() => {
+  const chalk = '#FBF1E2';
+  const ochre = '#9E2F1F';
+  const beast = (x: number, y: number, k: number, c: string, horns: string) => at(x, y, k, path('M-22 -14 C-14 -24 10 -24 18 -18 L28 -26 L32 -18 L22 -10 C20 -4 14 -6 12 -6 L14 6 H10 L6 -5 H-10 L-14 6 H-18 L-18 -5 Z', c) + line(horns, c, 2.4));
+  const person = (x: number, y: number, k: number, c: string, arms: string) => at(x, y, k, circle(0, -24, 3.6, c) + line('M0 -20 V-8 L-5 4 M0 -8 L6 4', c, 2.8) + line(arms, c, 2.4));
+  const sal = (x: number, y: number, k: number, c: string) => at(x, y, k, line('M0 0 V-46', '#6B4630', 7) + path('M-26 -40 C-34 -66 -14 -84 0 -96 C16 -84 34 -66 26 -40 C10 -30 -10 -30 -26 -40 Z', c));
+  return scene(
+    'bhimbetka',
+    '#86C5E4',
+    '#FBE9CC',
+    sun(82, 56, 22) + cloud(170, 34, 0.9) + birds(250, 58) + path('M0 190 C140 160 300 176 430 170 C560 166 630 178 680 168 V280 H0 Z', '#8DAE62') +
+      sal(48, 214, 0.9, '#4E8F4E') + sal(92, 206, 0.7, '#5F9E55') + sal(652, 210, 0.9, '#4E8F4E') +
+      // The rock, hollowed by wind and water, with its painted wall.
+      path('M150 236 C140 196 156 168 176 150 C168 116 196 84 240 82 C262 56 320 46 368 58 C420 40 500 50 528 76 C574 82 600 116 590 150 C612 176 616 212 608 238 Z', '#C98A5C') + path('M176 150 C168 116 196 84 240 82 C262 56 320 46 368 58 C420 40 500 50 528 76 C574 82 600 116 590 150 C560 122 520 108 470 112 C400 96 320 100 262 118 C224 122 196 132 176 150 Z', '#E3AC7C') + line('M206 104 C260 92 320 84 380 82 M400 72 C450 66 500 76 534 96 M232 92 C250 80 280 72 310 70', '#B4764A', 3, 0.6) +
+      path('M196 238 C190 190 220 150 270 140 C340 120 440 124 500 140 C548 152 568 194 562 238 Z', '#A86742') + path('M214 238 C212 198 238 164 284 152 C350 136 430 138 490 152 C530 164 548 202 544 238 Z', '#B97850') +
+      beast(284, 184, 0.92, chalk, 'M24 -26 C20 -34 26 -40 32 -40 M28 -26 C32 -34 40 -34 42 -40') + beast(362, 172, 1.16, ochre, 'M24 -26 C16 -34 22 -44 30 -46 M29 -26 C36 -32 44 -34 44 -44') + beast(452, 184, 0.84, chalk, 'M24 -26 C20 -34 26 -40 32 -40') + beast(322, 214, 0.72, ochre, 'M24 -26 C20 -34 28 -36 30 -40') +
+      person(416, 214, 1, chalk, 'M-9 -20 L0 -16 L10 -22 M10 -32 Q18 -22 10 -10') + person(442, 214, 1, chalk, 'M-10 -12 L0 -16 L10 -10') + person(464, 214, 1, chalk, 'M-10 -10 L0 -16 L10 -12') + person(486, 214, 1, chalk, 'M-10 -12 L0 -16 L10 -20') + person(258, 214, 0.9, ochre, 'M-10 -22 L0 -16 L11 -22') + circle(510, 184, 7, ochre) + rep(8, (i) => line(`M${(510 + Math.cos((i * Math.PI) / 4) * 10).toFixed(1)} ${(184 + Math.sin((i * Math.PI) / 4) * 10).toFixed(1)} L${(510 + Math.cos((i * Math.PI) / 4) * 14).toFixed(1)} ${(184 + Math.sin((i * Math.PI) / 4) * 14).toFixed(1)}`, ochre, 2)) + rep(4, (i) => circle(268 + i * 9, 164 - i * 3, 2, chalk)) +
+      path('M0 238 C140 222 300 238 420 234 C540 230 620 236 680 228 V280 H0 Z', '#D3B074') + path('M0 262 C160 250 320 264 480 256 C580 252 640 256 680 252 V280 H0 Z', '#BFD07E') + path('M150 244 C150 224 186 222 194 242 Z M566 246 C570 222 612 222 616 246 Z', '#B4764A') +
+      // Old bones on the ground, and the fourth friend's tree.
+      at(330, 252, 1, line('M-30 0 H-8 M6 -2 L24 4', chalk, 4.4) + circle(-31, -3, 3, chalk) + circle(-31, 3, 3, chalk) + circle(-7, -3, 3, chalk) + circle(-7, 3, 3, chalk) + path('M38 -10 C50 -16 62 -8 60 2 L50 6 L40 4 Z', chalk) + circle(50, -4, 2.6, '#A86742')) + sal(600, 262, 1.15, '#3F7F46') + at(600, 176, 1, circle(-4, 0, 6, '#8F5B3A') + path('M-12 18 C-12 4 4 4 4 18 Z', '#F2B53A') + line('M2 10 L12 16', '#8F5B3A', 3)) + sal(20, 268, 1, '#3F7F46') + rep(10, (i) => line(`M${70 + i * 56} 276 q2 -8 ${(i % 3) * 4 - 4} -14`, '#7E9A4A', 2.6)),
+  );
+})();
+
 export const SCENES: Record<PlaceId, string> = {
   varanasi, jaipur, kutch, srinagar, punjab, hampi, konark, kaziranga, kerala, kanyakumari,
   madurai, mysuru, hyderabad, mumbai, ujjain, rishikesh, nalanda, darjeeling, kolkata, sundarbans,
   puri, mahabalipuram, goa, ajanta, jaisalmer, delhi, ladakh, shimla, meghalaya, narmada,
   santiniketan, amritsar, thanjavur, lucknow, agra, sriharikota, flowervalley, tawang, udaipur, chilika,
   sanchi, gangtok, kanchipuram, prayagraj, pune, gir, chitrakoot, rameswaram, bithoor, kurukshetra,
+  bharatpur, gwalior, almora, nilgiri, surat, loktak, nashik, bhopal, madhubani, bhimbetka,
 };

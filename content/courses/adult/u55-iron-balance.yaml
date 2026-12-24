@@ -1,0 +1,479 @@
+unit: adult-u55
+course: adult
+section: 6
+order: 5
+title: {en: "The balance the mice ate", hi: "चूहों ने खाई तुला"}
+goal:
+  en: "Tell a story with “was eaten, was taken, was asked”, as the old books do."
+  hi: "“खाई गई, ले जाया गया, पूछा गया” से कथा कहें, जैसे पुराने ग्रंथ कहते हैं।"
+tip:
+  en: "Old prose rarely says 'he ate it'. It says 'by him it was eaten'. The doer stands in the instrumental, तेन, मूषकैः, वणिजा, and the past word agrees with the thing: तुला भक्षिता 'the balance was eaten', फलं भक्षितम्, मोदकः भक्षितः. So तेन उक्तम् is simply 'he said'. Once your ear is used to this, a page of the Pañcatantra opens up."
+  hi: "पुराना गद्य 'उसने खाया' सीधे कम कहता है; वह कहता है 'उसके द्वारा खाया गया'। करने वाला तृतीया में रहता है, तेन, मूषकैः, वणिजा, और भूतकाल का शब्द वस्तु के अनुसार बदलता है: तुला भक्षिता, फलं भक्षितम्, मोदकः भक्षितः। हिंदी का 'ने' इसी से निकला है: तेन उक्तम्, 'उसने कहा'। इसका अभ्यास हो जाए तो पञ्चतन्त्र का पन्ना खुलने लगता है।"
+items:
+  - id: adult-u55-001
+    type: picture_choice
+    picture: "⚖️"
+    sa: "तुला"
+    en: ["a balance", "a weighing scale", "a scale", "a scales", "the balance", "the weighing scale", "the scale", "the scales", "balance", "weighing scale", "scale", "scales"]
+    hi: ["तुला", "तराज़ू"]
+    words:
+      - {w: तुला, stem: tulA, g: f, case: 1, num: 1, hint: {en: "balance, weighing scale", hi: "तुला, तराज़ू"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-002
+    type: picture_choice
+    picture: "🦅"
+    sa: "श्येनः"
+    en: ["a hawk", "a falcon", "the hawk", "the falcon", "hawk", "falcon"]
+    hi: ["बाज़", "श्येन"]
+    words:
+      - {w: श्येनः, stem: Syena, g: m, case: 1, num: 1, hint: {en: "hawk", hi: "बाज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-003
+    type: translate
+    sa: "न्यायाधीशः"
+    en: ["a judge", "the judge", "judge"]
+    hi: ["न्यायाधीश", "जज"]
+    word_order: free
+    words:
+      - {w: न्यायाधीशः, stem: nyAyADISa, g: m, case: 1, num: 1, hint: {en: "judge", hi: "न्यायाधीश"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-004
+    type: translate
+    sa: "तुला लोहस्य अस्ति।"
+    joined: "तुला लोहस्यास्ति।"
+    en: ["The balance is of iron.", "The balance is made of iron.", "The balance is iron.", "The scale is of iron.", "The scale is made of iron.", "The scale is iron."]
+    hi: ["तुला लोहे की है।", "तराज़ू लोहे की है।"]
+    word_order: free
+    words:
+      - {w: तुला, stem: tulA, g: f, case: 1, num: 1, hint: {en: "balance, weighing scale", hi: "तुला, तराज़ू"}}
+      - {w: लोहस्य, stem: loha, g: n, case: 6, num: 1, hint: {en: "of iron", hi: "लोहे का"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-005
+    type: translate
+    sa: "वणिक् तुलां पश्यति।"
+    joined: "वणिक् तुलां पश्यति।"
+    en: ["The merchant sees the balance.", "The merchant sees the scale.", "The merchant is looking at the balance.", "The merchant is looking at the scale.", "The merchant looks at the balance.", "The merchant looks at the scale."]
+    hi: ["बनिया तुला देखता है।", "बनिया तुला देख रहा है।", "बनिया तुला को देखता है।", "बनिया तराज़ू देखता है।", "बनिया तराज़ू देख रहा है।", "बनिया तराज़ू को देखता है।", "व्यापारी तुला देखता है।", "व्यापारी तुला देख रहा है।", "व्यापारी तुला को देखता है।", "व्यापारी तराज़ू देखता है।", "व्यापारी तराज़ू देख रहा है।", "व्यापारी तराज़ू को देखता है।", "वणिक् तुला देखता है।", "वणिक् तुला देख रहा है।", "वणिक् तुला को देखता है।", "वणिक् तराज़ू देखता है।", "वणिक् तराज़ू देख रहा है।", "वणिक् तराज़ू को देखता है।"]
+    word_order: free
+    words:
+      - {w: वणिक्, stem: vaRij, g: m, case: 1, num: 1, hint: {en: "merchant", hi: "बनिया, व्यापारी"}}
+      - {w: तुलाम्, stem: tulA, g: f, case: 2, num: 1, hint: {en: "balance (object)", hi: "तुला को"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-006
+    type: translate
+    sa: "तुला श्रेष्ठिनः गृहे स्थापिता।"
+    joined: "तुला श्रेष्ठिनो गृहे स्थापिता।"
+    en: ["The balance was placed in the trader's house.", "The balance was placed in the rich trader's house.", "The balance was placed in the rich man's house.", "The balance was kept in the trader's house.", "The balance was kept in the rich trader's house.", "The balance was kept in the rich man's house.", "The scale was placed in the trader's house.", "The scale was placed in the rich trader's house.", "The scale was placed in the rich man's house.", "The scale was kept in the trader's house.", "The scale was kept in the rich trader's house.", "The scale was kept in the rich man's house.", "The balance was placed in the house of the trader.", "The balance was placed in the house of the rich trader.", "The balance was kept in the house of the trader.", "The balance was kept in the house of the rich trader.", "The scale was placed in the house of the trader.", "The scale was placed in the house of the rich trader.", "The scale was kept in the house of the trader.", "The scale was kept in the house of the rich trader."]
+    hi: ["तुला सेठ के घर में रखी गई।", "तुला सेठ के घर में रखी थी।", "तुला सेठ के घर में रखी है।", "तराज़ू सेठ के घर में रखी गई।", "तराज़ू सेठ के घर में रखी थी।", "तराज़ू सेठ के घर में रखी है।"]
+    word_order: free
+    words:
+      - {w: तुला, stem: tulA, g: f, case: 1, num: 1, hint: {en: "balance, weighing scale", hi: "तुला, तराज़ू"}}
+      - {w: श्रेष्ठिनः, stem: SrezWin, g: m, case: 6, num: 1, hint: {en: "of the rich trader", hi: "सेठ का"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home", hi: "घर पर, घर में"}}
+      - {w: स्थापिता, dhatu: "01.1077", causative: true, krt: kta, g: f, case: 1, num: 1, hint: {en: "placed, kept", hi: "रखी गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-007
+    type: translate
+    sa: "मूषकैः तुला भक्षिता।"
+    joined: "मूषकैस्तुला भक्षिता।"
+    en: ["The balance was eaten by mice.", "The balance was eaten by the mice.", "The scale was eaten by mice.", "The scale was eaten by the mice.", "Mice ate the balance.", "Mice ate the scale.", "The mice ate the balance.", "The mice ate the scale."]
+    hi: ["चूहों ने तुला खा ली।", "चूहों ने तुला खाई।", "चूहों ने तराज़ू खा ली।", "चूहों ने तराज़ू खाई।", "चूहों द्वारा तुला खाई गई।", "चूहों द्वारा तराज़ू खाई गई।"]
+    word_order: free
+    words:
+      - {w: मूषकैः, stem: mUzaka, g: m, case: 3, num: 3, hint: {en: "by mice", hi: "चूहों ने"}}
+      - {w: तुला, stem: tulA, g: f, case: 1, num: 1, hint: {en: "balance, weighing scale", hi: "तुला, तराज़ू"}}
+      - {w: भक्षिता, dhatu: "01.1039", krt: kta, g: f, case: 1, num: 1, hint: {en: "eaten (she, it)", hi: "खाई गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-008
+    type: translate
+    sa: "बालकेन फलं भक्षितम्।"
+    joined: "बालकेन फलं भक्षितम्।"
+    en: ["The fruit was eaten by the boy.", "The boy ate the fruit.", "The boy ate a fruit."]
+    hi: ["लड़के ने फल खाया।", "लड़के ने फल खा लिया।", "बालक ने फल खाया।", "बालक ने फल खा लिया।", "लड़के द्वारा फल खाया गया।", "बालक द्वारा फल खाया गया।"]
+    word_order: free
+    words:
+      - {w: बालकेन, stem: bAlaka, g: m, case: 3, num: 1, hint: {en: "by the boy", hi: "बालक से, बालक ने"}}
+      - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+      - {w: भक्षितम्, dhatu: "01.1039", krt: kta, g: n, case: 1, num: 1, hint: {en: "eaten", hi: "खाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-009
+    type: translate
+    sa: "केन मोदकः भक्षितः?"
+    joined: "केन मोदको भक्षितः?"
+    en: ["By whom was the sweet eaten?", "By whom was the sweet?", "By whom was the laddu eaten?", "By whom was the laddu?", "By whom was the modak eaten?", "By whom was the modak?", "Who ate the sweet eaten?", "Who ate the sweet?", "Who ate the laddu eaten?", "Who ate the laddu?", "Who ate the modak eaten?", "Who ate the modak?"]
+    hi: ["किसने लड्डू खाया?", "किसने लड्डू खा लिया?", "किसने मोदक खाया?", "किसने मोदक खा लिया?", "लड्डू किसने खाया?", "लड्डू किसने खा लिया?", "मोदक किसने खाया?", "मोदक किसने खा लिया?"]
+    word_order: free
+    words:
+      - {w: केन, stem: kim, g: n, case: 3, num: 1, hint: {en: "by what? (means)", hi: "किससे? (करण)"}}
+      - {w: मोदकः, stem: modaka, g: m, case: 1, num: 1, hint: {en: "laddu, a round sweet", hi: "लड्डू, मोदक"}}
+      - {w: भक्षितः, dhatu: "01.1039", krt: kta, g: m, case: 1, num: 1, hint: {en: "eaten (he, it)", hi: "खाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-010
+    type: translate
+    sa: "वणिजा धनं दत्तम्।"
+    joined: "वणिजा धनं दत्तम्।"
+    en: ["The merchant gave the money.", "The merchant gave money.", "The money was given by the merchant.", "Money was given by the merchant."]
+    hi: ["बनिए ने धन दिया।", "बनिए ने पैसा दिया।", "व्यापारी ने धन दिया।", "व्यापारी ने पैसा दिया।", "बनिए द्वारा धन दिया गया।", "बनिए द्वारा पैसा दिया गया।", "व्यापारी द्वारा धन दिया गया।", "व्यापारी द्वारा पैसा दिया गया।"]
+    word_order: free
+    words:
+      - {w: वणिजा, stem: vaRij, g: m, case: 3, num: 1, hint: {en: "by the merchant", hi: "बनिए ने"}}
+      - {w: धनम्, stem: Dana, g: n, case: 1, num: 1, hint: {en: "money, wealth", hi: "धन, पैसा"}}
+      - {w: दत्तम्, dhatu: "03.0010", krt: kta, g: n, case: 1, num: 1, hint: {en: "given", hi: "दिया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-011
+    type: translate
+    sa: "लतया माला दत्ता।"
+    joined: "लतया माला दत्ता।"
+    en: ["Lata gave a garland.", "Lata gave the garland.", "A garland was given by Lata.", "The garland was given by Lata."]
+    hi: ["लता ने माला दी।", "लता द्वारा माला दी गई।"]
+    word_order: free
+    words:
+      - {w: लतया, stem: latA, g: f, case: 3, num: 1, hint: {en: "by Latā", hi: "लता से, लता ने"}}
+      - {w: माला, stem: mAlA, g: f, case: 1, num: 1, hint: {en: "garland", hi: "माला"}}
+      - {w: दत्ता, dhatu: "03.0010", krt: kta, g: f, case: 1, num: 1, hint: {en: "given (she, it)", hi: "दी गई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-012
+    type: translate
+    sa: "श्रेष्ठिना सत्यं न उक्तम्।"
+    joined: "श्रेष्ठिना सत्यं नोक्तम्।"
+    en: ["The trader did not tell the truth.", "The trader did not speak the truth.", "The rich trader did not tell the truth.", "The rich trader did not speak the truth.", "The rich man did not tell the truth.", "The rich man did not speak the truth.", "The truth was not told by the trader.", "The truth was not told by the rich trader.", "The truth was not spoken by the trader.", "The truth was not spoken by the rich trader."]
+    hi: ["सेठ ने सच नहीं कहा।", "सेठ ने सच नहीं बोला।", "सेठ ने सत्य नहीं कहा।", "सेठ ने सत्य नहीं बोला।"]
+    word_order: free
+    words:
+      - {w: श्रेष्ठिना, stem: SrezWin, g: m, case: 3, num: 1, hint: {en: "by the rich trader", hi: "सेठ ने"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: उक्तम्, dhatu: "02.0058", krt: kta, g: n, case: 1, num: 1, hint: {en: "was said", hi: "कहा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-013
+    type: translate
+    sa: "पुत्रः वणिजा नीतः।"
+    joined: "पुत्रो वणिजा नीतः।"
+    en: ["The son was taken away by the merchant.", "The son was taken by the merchant.", "The son was led away by the merchant.", "The merchant took the son.", "The merchant took the son away.", "The merchant took away the son."]
+    hi: ["बनिया पुत्र को ले गया।", "बनिया बेटे को ले गया।", "व्यापारी पुत्र को ले गया।", "व्यापारी बेटे को ले गया।", "पुत्र बनिए द्वारा ले जाया गया।", "पुत्र व्यापारी द्वारा ले जाया गया।", "बेटा बनिए द्वारा ले जाया गया।", "बेटा व्यापारी द्वारा ले जाया गया।"]
+    word_order: free
+    words:
+      - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+      - {w: वणिजा, stem: vaRij, g: m, case: 3, num: 1, hint: {en: "by the merchant", hi: "बनिए ने"}}
+      - {w: नीतः, dhatu: "01.1049", krt: kta, g: m, case: 1, num: 1, hint: {en: "led, taken away", hi: "ले जाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-014
+    type: translate
+    sa: "सः पुत्रेण सह स्नाति।"
+    joined: "स पुत्रेण सह स्नाति।"
+    en: ["He bathes with his son.", "He bathes with the son.", "He is bathing with his son.", "He is bathing with the son."]
+    hi: ["वह पुत्र के साथ नहाता है।", "वह पुत्र के साथ नहा रहा है।", "वह पुत्र के साथ स्नान करता है।", "वह बेटे के साथ नहाता है।", "वह बेटे के साथ नहा रहा है।", "वह बेटे के साथ स्नान करता है।", "वह अपने पुत्र के साथ नहाता है।", "वह अपने पुत्र के साथ नहा रहा है।", "वह अपने पुत्र के साथ स्नान करता है।", "वह अपने बेटे के साथ नहाता है।", "वह अपने बेटे के साथ नहा रहा है।", "वह अपने बेटे के साथ स्नान करता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: पुत्रेण, stem: putra, g: m, case: 3, num: 1, hint: {en: "with the son, by the son", hi: "पुत्र के साथ, पुत्र ने"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: स्नाति, dhatu: "02.0047", lakara: lat, person: 3, num: 1, hint: {en: "bathes", hi: "नहाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-015
+    type: translate
+    sa: "श्येनेन मत्स्यः हृतः।"
+    joined: "श्येनेन मत्स्यो हृतः।"
+    en: ["The hawk carried off the fish.", "The hawk carried off a fish.", "The falcon carried off the fish.", "The falcon carried off a fish.", "The fish was carried off by the hawk.", "The fish was carried off by the falcon.", "The fish was carried off by a hawk.", "The fish was carried off by a falcon.", "A fish was carried off by the hawk.", "A fish was carried off by the falcon.", "A fish was carried off by a hawk.", "A fish was carried off by a falcon."]
+    hi: ["बाज़ ने मछली उठा ली।", "बाज़ मछली ले गया।", "बाज़ मछली उठा ले गया।", "बाज़ द्वारा मछली उठाई गई।", "बाज़ द्वारा मछली हर ली गई।"]
+    word_order: free
+    words:
+      - {w: श्येनेन, stem: Syena, g: m, case: 3, num: 1, hint: {en: "by a hawk", hi: "बाज़ ने"}}
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: हृतः, dhatu: "01.1046", krt: kta, g: m, case: 1, num: 1, hint: {en: "carried off", hi: "हर लिया गया, उठा ले गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-016
+    type: translate
+    sa: "चोरः रामेण गृहीतः।"
+    joined: "चोरो रामेण गृहीतः।"
+    en: ["The thief was caught by Rama.", "The thief was caught by Ram.", "The thief was seized by Rama.", "The thief was seized by Ram.", "Rama caught the thief.", "Rama seized the thief.", "Ram caught the thief.", "Ram seized the thief."]
+    hi: ["राम ने चोर को पकड़ा।", "राम ने चोर को पकड़ लिया।", "चोर राम द्वारा पकड़ा गया।"]
+    word_order: free
+    words:
+      - {w: चोरः, stem: cora, g: m, case: 1, num: 1, hint: {en: "thief", hi: "चोर"}}
+      - {w: रामेण, stem: rAma, g: m, case: 3, num: 1, hint: {en: "by Rāma", hi: "राम से, राम ने"}}
+      - {w: गृहीतः, dhatu: "09.0071", krt: kta, g: m, case: 1, num: 1, hint: {en: "caught, seized", hi: "पकड़ा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-017
+    type: translate
+    sa: "पुत्रः गुहायां स्थापितः।"
+    joined: "पुत्रो गुहायां स्थापितः।"
+    en: ["The son was put in the cave.", "The son was put in a cave.", "The son was placed in the cave.", "The son was placed in a cave.", "The son was kept in the cave.", "The son was kept in a cave."]
+    hi: ["पुत्र गुफा में रखा गया।", "बेटा गुफा में रखा गया।", "पुत्र को गुफा में रखा गया।", "पुत्र को गुफा में रखा।", "बेटे को गुफा में रखा गया।", "बेटे को गुफा में रखा।"]
+    word_order: free
+    words:
+      - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+      - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+      - {w: स्थापितः, dhatu: "01.1077", causative: true, krt: kta, g: m, case: 1, num: 1, hint: {en: "placed, kept (he, it)", hi: "रखा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-018
+    type: translate
+    sa: "अहं स्नातुं नदीं गच्छामि।"
+    joined: "अहं स्नातुं नदीं गच्छामि।"
+    en: ["I go to the river to bathe.", "I am going to the river to bathe.", "I go to bathe in the river.", "I am going to bathe in the river."]
+    hi: ["मैं नहाने नदी जाता हूँ।", "मैं नहाने नदी जा रहा हूँ।", "मैं नहाने नदी जाती हूँ।", "मैं नहाने नदी जा रही हूँ।", "मैं नहाने के लिए नदी जाता हूँ।", "मैं नहाने के लिए नदी जा रहा हूँ।", "मैं नहाने के लिए नदी जाती हूँ।", "मैं नहाने के लिए नदी जा रही हूँ।", "मैं स्नान करने नदी जाता हूँ।", "मैं स्नान करने नदी जा रहा हूँ।", "मैं स्नान करने नदी जाती हूँ।", "मैं स्नान करने नदी जा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: स्नातुम्, dhatu: "02.0047", krt: tumun, hint: {en: "to bathe", hi: "नहाने के लिए"}}
+      - {w: नदीम्, stem: nadI, g: f, case: 2, num: 1, hint: {en: "river (object)", hi: "नदी (कर्म)"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता/जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-019
+    type: translate
+    sa: "न्यायाधीशेन वणिक् पृष्टः।"
+    joined: "न्यायाधीशेन वणिक् पृष्टः।"
+    en: ["The merchant was asked by the judge.", "The merchant was questioned by the judge.", "The judge asked the merchant.", "The judge questioned the merchant."]
+    hi: ["न्यायाधीश ने बनिए से पूछा।", "न्यायाधीश ने व्यापारी से पूछा।", "जज ने बनिए से पूछा।", "जज ने व्यापारी से पूछा।", "न्यायाधीश द्वारा बनिए से पूछा गया।", "न्यायाधीश द्वारा व्यापारी से पूछा गया।", "जज द्वारा बनिए से पूछा गया।", "जज द्वारा व्यापारी से पूछा गया।"]
+    word_order: free
+    words:
+      - {w: न्यायाधीशेन, stem: nyAyADISa, g: m, case: 3, num: 1, hint: {en: "by the judge", hi: "न्यायाधीश ने"}}
+      - {w: वणिक्, stem: vaRij, g: m, case: 1, num: 1, hint: {en: "merchant", hi: "बनिया, व्यापारी"}}
+      - {w: पृष्टः, dhatu: "06.0149", krt: kta, g: m, case: 1, num: 1, hint: {en: "asked", hi: "पूछा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-020
+    type: translate
+    sa: "श्रेष्ठी तुलां न ददाति।"
+    joined: "श्रेष्ठी तुलां न ददाति।"
+    en: ["The trader does not give the balance.", "The trader does not give the scale.", "The trader doesn't give the balance.", "The trader doesn't give the scale.", "The rich trader does not give the balance.", "The rich trader does not give the scale.", "The rich trader doesn't give the balance.", "The rich trader doesn't give the scale.", "The rich man does not give the balance.", "The rich man does not give the scale.", "The rich man doesn't give the balance.", "The rich man doesn't give the scale.", "The trader is not giving the balance.", "The trader is not giving the scale.", "The rich trader is not giving the balance.", "The rich trader is not giving the scale."]
+    hi: ["सेठ तुला नहीं देता।", "सेठ तुला नहीं देता है।", "सेठ तुला नहीं दे रहा है।", "सेठ तराज़ू नहीं देता।", "सेठ तराज़ू नहीं देता है।", "सेठ तराज़ू नहीं दे रहा है।"]
+    word_order: free
+    words:
+      - {w: श्रेष्ठी, stem: SrezWin, g: m, case: 1, num: 1, hint: {en: "rich trader, head of a guild", hi: "सेठ"}}
+      - {w: तुलाम्, stem: tulA, g: f, case: 2, num: 1, hint: {en: "balance (object)", hi: "तुला को"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u55-021
+    type: translate
+    sa: "पिता पुत्रं पाठयति।"
+    joined: "पिता पुत्रं पाठयति।"
+    en: ["The father teaches his son.", "The father teaches the son.", "The father is teaching his son.", "The father is teaching the son.", "Father teaches his son.", "Father teaches the son.", "Father is teaching his son.", "Father is teaching the son."]
+    hi: ["पिता पुत्र को पढ़ाता है।", "पिता पुत्र को पढ़ाते हैं।", "पिता पुत्र को पढ़ा रहा है।", "पिता पुत्र को पढ़ा रहे हैं।", "पिता बेटे को पढ़ाता है।", "पिता बेटे को पढ़ाते हैं।", "पिता बेटे को पढ़ा रहा है।", "पिता बेटे को पढ़ा रहे हैं।", "पिता अपने पुत्र को पढ़ाता है।", "पिता अपने पुत्र को पढ़ाते हैं।", "पिता अपने पुत्र को पढ़ा रहा है।", "पिता अपने पुत्र को पढ़ा रहे हैं।", "पिता अपने बेटे को पढ़ाता है।", "पिता अपने बेटे को पढ़ाते हैं।", "पिता अपने बेटे को पढ़ा रहा है।", "पिता अपने बेटे को पढ़ा रहे हैं।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: पुत्रम्, stem: putra, g: m, case: 2, num: 1, hint: {en: "son (object)", hi: "पुत्र को"}}
+      - {w: पाठयति, dhatu: "01.0381", causative: true, lakara: lat, person: 3, num: 1, hint: {en: "teaches (makes read)", hi: "पढ़ाता है, पढ़ाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Mice that eat iron", hi: "लोहा खाने वाले चूहे"}
+  lines:
+    - who: mira
+      sa: "एकः वणिक् लोहस्य तुलां श्रेष्ठिनः गृहे अस्थापयत्। ततः सः अन्यं देशम् अगच्छत्।"
+      joined: "एको वणिग्लोहस्य तुलां श्रेष्ठिनो गृहेऽस्थापयत्। ततः सोऽन्यं देशमगच्छत्।"
+      en: "A merchant left his iron balance at a rich trader's house. Then he went to another land."
+      hi: "एक बनिए ने लोहे की तुला सेठ के घर रखी। फिर वह दूसरे देश गया।"
+      words:
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: वणिक्, stem: vaRij, g: m, case: 1, num: 1, hint: {en: "merchant", hi: "बनिया, व्यापारी"}}
+        - {w: लोहस्य, stem: loha, g: n, case: 6, num: 1, hint: {en: "of iron", hi: "लोहे का"}}
+        - {w: तुलाम्, stem: tulA, g: f, case: 2, num: 1, hint: {en: "balance (object)", hi: "तुला को"}}
+        - {w: श्रेष्ठिनः, stem: SrezWin, g: m, case: 6, num: 1, hint: {en: "of the rich trader", hi: "सेठ का"}}
+        - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "at home", hi: "घर पर, घर में"}}
+        - {w: अस्थापयत्, dhatu: "01.1077", causative: true, lakara: lan, person: 3, num: 1, hint: {en: "placed, set", hi: "रखा, स्थापित किया"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अन्यम्, stem: anya, g: m, case: 2, num: 1, hint: {en: "another (with the object)", hi: "दूसरा (कर्म के साथ)"}}
+        - {w: देशम्, stem: deSa, g: m, case: 2, num: 1, hint: {en: "country (object)", hi: "देश (कर्म)"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+    - who: arjuna
+      sa: "सः पुनः आगतवान्। श्रेष्ठिना उक्तम्, हन्त! तुला मूषकैः भक्षिता!"
+      joined: "स पुनरागतवान्। श्रेष्ठिनोक्तम्, हन्त! तुला मूषकैर्भक्षिता!"
+      en: "He came back. The trader said, “Alas! The balance has been eaten by mice!”"
+      hi: "वह लौटा। सेठ ने कहा, “हाय! तुला तो चूहे खा गए!”"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: पुनः, ind: true, hint: {en: "again", hi: "फिर"}}
+        - {w: आगतवान्, pre: [AN], dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has come (he)", hi: "आया"}}
+        - {w: श्रेष्ठिना, stem: SrezWin, g: m, case: 3, num: 1, hint: {en: "by the rich trader", hi: "सेठ ने"}}
+        - {w: उक्तम्, dhatu: "02.0058", krt: kta, g: n, case: 1, num: 1, hint: {en: "was said", hi: "कहा गया"}}
+        - {w: हन्त, ind: true, hint: {en: "alas!", hi: "हाय!"}}
+        - {w: तुला, stem: tulA, g: f, case: 1, num: 1, hint: {en: "balance, weighing scale", hi: "तुला, तराज़ू"}}
+        - {w: मूषकैः, stem: mUzaka, g: m, case: 3, num: 3, hint: {en: "by mice", hi: "चूहों ने"}}
+        - {w: भक्षिता, dhatu: "01.1039", krt: kta, g: f, case: 1, num: 1, hint: {en: "eaten (she, it)", hi: "खाई गई"}}
+    - who: mira
+      sa: "वणिक् शान्तः आसीत्। सः श्रेष्ठिनः पुत्रेण सह स्नातुम् अगच्छत्।"
+      joined: "वणिक् शान्त आसीत्। स श्रेष्ठिनः पुत्रेण सह स्नातुमगच्छत्।"
+      en: "The merchant stayed calm. He went to bathe with the trader's son."
+      hi: "बनिया शांत रहा। वह सेठ के पुत्र के साथ नहाने गया।"
+      words:
+        - {w: वणिक्, stem: vaRij, g: m, case: 1, num: 1, hint: {en: "merchant", hi: "बनिया, व्यापारी"}}
+        - {w: शान्तः, stem: SAnta, g: m, case: 1, num: 1, hint: {en: "peaceful, quiet", hi: "शांत"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: श्रेष्ठिनः, stem: SrezWin, g: m, case: 6, num: 1, hint: {en: "of the rich trader", hi: "सेठ का"}}
+        - {w: पुत्रेण, stem: putra, g: m, case: 3, num: 1, hint: {en: "with the son, by the son", hi: "पुत्र के साथ, पुत्र ने"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: स्नातुम्, dhatu: "02.0047", krt: tumun, hint: {en: "to bathe", hi: "नहाने के लिए"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+    - who: arjuna
+      sa: "तेन पुत्रः गुहायां स्थापितः। श्रेष्ठी अपृच्छत्, मम पुत्रः कुत्र?"
+      joined: "तेन पुत्रो गुहायां स्थापितः। श्रेष्ठ्यपृच्छत्, मम पुत्रः कुत्र?"
+      en: "He put the son in a cave. The trader asked, “Where is my son?”"
+      hi: "उसने पुत्र को गुफा में रख दिया। सेठ ने पूछा, “मेरा पुत्र कहाँ है?”"
+      words:
+        - {w: तेन, stem: tad, g: m, case: 3, num: 1, hint: {en: "by him", hi: "उससे, उसने (पु.)"}}
+        - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+        - {w: गुहायाम्, stem: guhA, g: f, case: 7, num: 1, hint: {en: "in the cave", hi: "गुफा में"}}
+        - {w: स्थापितः, dhatu: "01.1077", causative: true, krt: kta, g: m, case: 1, num: 1, hint: {en: "placed, kept (he, it)", hi: "रखा गया"}}
+        - {w: श्रेष्ठी, stem: SrezWin, g: m, case: 1, num: 1, hint: {en: "rich trader, head of a guild", hi: "सेठ"}}
+        - {w: अपृच्छत्, dhatu: "06.0149", lakara: lan, person: 3, num: 1, hint: {en: "asked", hi: "पूछा"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+    - who: mira
+      sa: "वणिजा उक्तम्, हन्त! तव पुत्रः श्येनेन हृतः!"
+      joined: "वणिजोक्तम्, हन्त! तव पुत्रः श्येनेन हृतः!"
+      en: "The merchant said, “Alas! Your son has been carried off by a hawk!”"
+      hi: "बनिए ने कहा, “हाय! तुम्हारे पुत्र को बाज़ उठा ले गया!”"
+      words:
+        - {w: वणिजा, stem: vaRij, g: m, case: 3, num: 1, hint: {en: "by the merchant", hi: "बनिए ने"}}
+        - {w: उक्तम्, dhatu: "02.0058", krt: kta, g: n, case: 1, num: 1, hint: {en: "was said", hi: "कहा गया"}}
+        - {w: हन्त, ind: true, hint: {en: "alas!", hi: "हाय!"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+        - {w: श्येनेन, stem: Syena, g: m, case: 3, num: 1, hint: {en: "by a hawk", hi: "बाज़ ने"}}
+        - {w: हृतः, dhatu: "01.1046", krt: kta, g: m, case: 1, num: 1, hint: {en: "carried off", hi: "हर लिया गया, उठा ले गया"}}
+    - who: arjuna
+      sa: "न्यायाधीशः अवदत्, श्येनः पुत्रं कथं नयति?"
+      joined: "न्यायाधीशोऽवदत्, श्येनः पुत्रं कथं नयति?"
+      en: "The judge said, “How does a hawk carry away a son?”"
+      hi: "न्यायाधीश ने कहा, “बाज़ पुत्र को कैसे ले जा सकता है?”"
+      words:
+        - {w: न्यायाधीशः, stem: nyAyADISa, g: m, case: 1, num: 1, hint: {en: "judge", hi: "न्यायाधीश"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: श्येनः, stem: Syena, g: m, case: 1, num: 1, hint: {en: "hawk", hi: "बाज़"}}
+        - {w: पुत्रम्, stem: putra, g: m, case: 2, num: 1, hint: {en: "son (object)", hi: "पुत्र को"}}
+        - {w: कथम्, ind: true, hint: {en: "how?", hi: "कैसे?"}}
+        - {w: नयति, dhatu: "01.1049", lakara: lat, person: 3, num: 1, hint: {en: "takes, leads", hi: "ले जाता है"}}
+    - who: mira
+      sa: "यत्र मूषकाः तुलां खादन्ति, तत्र श्येनः पुत्रं नयति! इति वणिजा उक्तम्।"
+      joined: "यत्र मूषकास्तुलां खादन्ति, तत्र श्येनः पुत्रं नयति! इति वणिजोक्तम्।"
+      en: "“Where mice eat a balance, a hawk carries away a son!” said the merchant."
+      hi: "“जहाँ चूहे तुला खाते हैं, वहाँ बाज़ पुत्र को ले जाता है!” बनिए ने कहा।"
+      words:
+        - {w: यत्र, ind: true, hint: {en: "where, wherever", hi: "जहाँ"}}
+        - {w: मूषकाः, stem: mUzaka, g: m, case: 1, num: 3, hint: {en: "mice", hi: "चूहे"}}
+        - {w: तुलाम्, stem: tulA, g: f, case: 2, num: 1, hint: {en: "balance (object)", hi: "तुला को"}}
+        - {w: खादन्ति, dhatu: "01.0051", lakara: lat, person: 3, num: 3, hint: {en: "eat (they)", hi: "खाते हैं, खाती हैं"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: श्येनः, stem: Syena, g: m, case: 1, num: 1, hint: {en: "hawk", hi: "बाज़"}}
+        - {w: पुत्रम्, stem: putra, g: m, case: 2, num: 1, hint: {en: "son (object)", hi: "पुत्र को"}}
+        - {w: नयति, dhatu: "01.1049", lakara: lat, person: 3, num: 1, hint: {en: "takes, leads", hi: "ले जाता है"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: वणिजा, stem: vaRij, g: m, case: 3, num: 1, hint: {en: "by the merchant", hi: "बनिए ने"}}
+        - {w: उक्तम्, dhatu: "02.0058", krt: kta, g: n, case: 1, num: 1, hint: {en: "was said", hi: "कहा गया"}}
+    - who: shuka
+      sa: "सर्वे अहसन्। तुला दत्ता, पुत्रः अपि गृहम् आगतवान्।"
+      joined: "सर्वेऽहसन्। तुला दत्ता, पुत्रोऽपि गृहमागतवान्।"
+      en: "Everyone laughed. The balance was given back, and the son came home too."
+      hi: "सब हँसे। तुला लौटा दी गई, और पुत्र भी घर आ गया।"
+      words:
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: अहसन्, dhatu: "01.0822", lakara: lan, person: 3, num: 3, hint: {en: "(they) laughed", hi: "हँसे"}}
+        - {w: तुला, stem: tulA, g: f, case: 1, num: 1, hint: {en: "balance, weighing scale", hi: "तुला, तराज़ू"}}
+        - {w: दत्ता, dhatu: "03.0010", krt: kta, g: f, case: 1, num: 1, hint: {en: "given (she, it)", hi: "दी गई"}}
+        - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son", hi: "पुत्र, बेटा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+        - {w: आगतवान्, pre: [AN], dhatu: "01.1137", krt: ktavatu, g: m, case: 1, num: 1, hint: {en: "has come (he)", hi: "आया"}}
+  questions:
+    - q: {en: "What did the trader say had happened to the balance?", hi: "सेठ ने तुला के बारे में क्या कहा?"}
+      options: [{en: "It was sold", hi: "वह बिक गई"}, {en: "Mice had eaten it", hi: "चूहे उसे खा गए"}, {en: "It fell in the river", hi: "वह नदी में गिर गई"}]
+      answer: 1
+    - q: {en: "Where was the trader's son really?", hi: "सेठ का पुत्र असल में कहाँ था?"}
+      options: [{en: "In a cave", hi: "गुफा में"}, {en: "With a hawk", hi: "बाज़ के पास"}, {en: "At the market", hi: "बाज़ार में"}]
+      answer: 0
+    - q: {en: "Why did the merchant speak of a hawk?", hi: "बनिए ने बाज़ की बात क्यों कही?"}
+      options: [{en: "He had seen one", hi: "उसने एक देखा था"}, {en: "He was afraid of birds", hi: "उसे पक्षियों से डर था"}, {en: "To show how foolish the lie was", hi: "यह दिखाने कि झूठ कितना मूर्खतापूर्ण था"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "बालात् अपि ग्रहीतव्यं युक्तम् उक्तं मनीषिभिः। रवेः अविषये किं न प्रदीपस्य प्रकाशनम्॥"
+  joined: "बालादपि ग्रहीतव्यं युक्तमुक्तं मनीषिभिः। रवेरविषये किं न प्रदीपस्य प्रकाशनम्॥"
+  source:
+    en: "Hitopadeśa, Book 2 (2.78 or 2.79, by edition)"
+    hi: "हितोपदेश, द्वितीय भाग (संस्करण के अनुसार 2.78 या 2.79)"
+  en: "The wise should accept good sense even from a child. Where the sun does not reach, does not a lamp give light?"
+  hi: "बुद्धिमानों को बालक की कही उचित बात भी मान लेनी चाहिए। जहाँ सूर्य नहीं पहुँचता, वहाँ क्या दीपक प्रकाश नहीं देता?"
+  words:
+    - {w: बालात्, stem: bAla, g: m, case: 5, num: 1, hint: {en: "from a child", hi: "बालक से"}}
+    - {w: अपि, ind: true, hint: {en: "even", hi: "भी"}}
+    - {w: ग्रहीतव्यम्, dhatu: "09.0071", krt: tavya, g: n, case: 1, num: 1, hint: {en: "should be accepted", hi: "ग्रहण करना चाहिए"}}
+    - {w: युक्तम्, dhatu: "07.0007", krt: kta, g: n, case: 1, num: 1, hint: {en: "sensible, fitting", hi: "उचित"}}
+    - {w: उक्तम्, dhatu: "02.0058", krt: kta, g: n, case: 1, num: 1, hint: {en: "what is said", hi: "कहा हुआ"}}
+    - {w: मनीषिभिः, stem: manIzin, g: m, case: 3, num: 3, hint: {en: "by the wise", hi: "बुद्धिमानों द्वारा"}}
+    - {w: रवेः, stem: ravi, g: m, case: 6, num: 1, hint: {en: "of the sun", hi: "सूर्य का"}}
+    - {w: अविषये, stem: avizaya, g: m, case: 7, num: 1, hint: {en: "where (it) does not reach", hi: "जहाँ पहुँच न हो"}}
+    - {w: किम्, ind: true, hint: {en: "(question word)", hi: "क्या"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: प्रदीपस्य, stem: pradIpa, g: m, case: 6, num: 1, hint: {en: "of a lamp", hi: "दीपक का"}}
+    - {w: प्रकाशनम्, stem: prakASana, g: n, case: 1, num: 1, hint: {en: "giving light", hi: "प्रकाश देना"}}

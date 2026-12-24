@@ -1,0 +1,24 @@
+# Correct forms used in adult units 51 to 60 that the validator cannot derive. Each needs the
+# derivation and a reviewer before any item using it can be approved.
+
+vidvamsah:
+  form: विद्वांसः
+  analysis: vidvas ("one who knows, learned person"), masculine, nominative, plural
+  rule: >-
+    vid + śatṛ, replaced by vasu (7.1.36 videḥ śatur vasuḥ). Before the strong ending jas, 7.1.70
+    ugidacāṃ sarvanāmasthāne'dhātoḥ adds n (num) and 6.4.10 sāntamahataḥ saṃyogasya lengthens the a:
+    vidvāns + as; 8.3.24 naścāpadāntasya jhali turns the n into ṃ: विद्वांसः.
+  reason: The engine treats a plain stem in -as as a neuter-type word and gives *vidvasaH.
+  status: draft
+  reviewers: []
+
+asthini_acc:
+  form: अस्थीनि
+  analysis: asthi "bone", neuter, accusative, plural
+  rule: >-
+    7.1.20 jaśśasoḥ śiḥ puts śi for śas after a neuter; 7.1.72 napuṃsakasya jhalacaḥ adds n and
+    6.4.8 sarvanāmasthāne cāsambuddhau lengthens the vowel: अस्थि + न् + इ = अस्थीनि, the same as the
+    nominative.
+  reason: The engine derives the nominative अस्थीनि but leaves the vowel short in the accusative.
+  status: draft
+  reviewers: []

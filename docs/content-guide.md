@@ -117,6 +117,23 @@ Follows Section 1 on the path. Its checkpoint and Section 1's are both optional.
 | 49 | u49-how-a-verse-walks | Bithoor | the śloka: four quarters of eight syllables, light and heavy |
 | 50 | u50-your-right-is-the-work | Kurukshetra | Bhagavad Gītā 2.47 in full; the blue jackal |
 
+### Sanskrit for Everyone: course `adult`, section 6 (A2, ten old tales)
+
+19–24 items, a story and a verse per unit. Each story is one old tale retold in words taught by then, and the closing verse usually comes from the same tale. No new joining rules: every line has `joined` text.
+
+| Unit | File | Place | Tale | Grammar |
+|---|---|---|---|---|
+| 51 | u51-doves-and-the-net | Bharatpur | the doves who flew off with the net | the plural in every case: कपोतैः, कपोतेभ्यः, कपोतेषु |
+| 52 | u52-two-parrots | Gwalior | the king and the two parrots | राजन्, आत्मन्, नामन्: राज्ञा, आत्मनः, नाम्ना |
+| 53 | u53-three-rogues | Almora | the three rogues and the goat | words in -अस्: मनः, मनसा, मनसि, वचः, यशः |
+| 54 | u54-elephants-and-mice | Nilgiri Hills | the elephants and the mice | "having": बुद्धिमान्, बलवान्, गुणी, बली |
+| 55 | u55-iron-balance | Surat | the balance that mice ate | telling a story in the passive: तेन पुत्रः स्थापितः |
+| 56 | u56-two-headed-bird | Loktak Lake | the bird with two heads | the dual in every case: हस्ताभ्याम्, ग्रीवयोः, उभौ |
+| 57 | u57-the-singing-donkey | Nashik | the donkey who sang | qualities in -ता and -त्वम्; doers: वक्ता, श्रोता, दाता |
+| 58 | u58-three-fishes | Bhopal | the three fishes | the conditional (लृङ्): अगमिष्यत्, अजीविष्यत् |
+| 59 | u59-pot-of-flour | Madhubani | the father of Somaśarman | यथाशक्ति, यथाकालम्, प्रतिवर्षम्; the future |
+| 60 | u60-lion-makers | Bhimbetka | the four friends and the lion | review of the section |
+
 ### Kids World: course `kids`, section 1
 
 Mostly `picture_choice` (pictures, written as an emoji in the YAML; the app shows the same picture from one set on every device, so a new emoji must also be added with `app/scripts/build-art.mjs`), plus 3–5 short `translate` sentences (एषः/एषा …) per unit. 10–16 items per unit. Words in nominative singular unless the unit is about numbers.

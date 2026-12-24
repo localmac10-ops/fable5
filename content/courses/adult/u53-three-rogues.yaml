@@ -1,0 +1,530 @@
+unit: adult-u53
+course: adult
+section: 6
+order: 3
+title: {en: "The three rogues and the goat", hi: "तीन धूर्त और बकरा"}
+goal:
+  en: "Use मनः, वचः and यशः: in the mind, by word, in fame. See how doubt is planted."
+  hi: "मनः, वचः और यशः के रूप सीखें: मन में, वचन से, यश। देखें कि संशय कैसे बोया जाता है।"
+tip:
+  en: "मनः 'mind' looks like रामः, but it is a different kind of word: a neuter that ends in स्. So the object is मनः as well, and then come मनसा 'with the mind', मनसः 'of the mind' and मनसि 'in the mind'. वचः 'word', यशः 'fame', पयः 'milk', शिरः 'head' and सरः 'lake' all go the same way. When joined, मनः before a soft sound becomes मनो, as in मनोहरम्."
+  hi: "मनः देखने में रामः जैसा है, पर यह अलग प्रकार का शब्द है: स् पर समाप्त नपुंसकलिंग। इसलिए कर्म में भी मनः ही रहता है, फिर मनसा 'मन से', मनसः 'मन का', मनसि 'मन में'। वचः 'वचन', यशः 'यश', पयः 'दूध', शिरः 'सिर' और सरः 'सरोवर' भी ऐसे ही चलते हैं। जुड़ने पर मृदु ध्वनि से पहले मनः का मनो हो जाता है, जैसे मनोहरम्।"
+items:
+  - id: adult-u53-001
+    type: translate
+    sa: "मनः"
+    en: ["the mind", "mind"]
+    hi: ["मन"]
+    word_order: free
+    words:
+      - {w: मनः, stem: manas, g: n, case: 1, num: 1, hint: {en: "mind", hi: "मन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-002
+    type: picture_choice
+    picture: "🥛"
+    sa: "पयः"
+    en: ["milk"]
+    hi: ["दूध", "दुग्ध"]
+    words:
+      - {w: पयः, stem: payas, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-003
+    type: translate
+    sa: "धूर्तः"
+    en: ["a rogue", "a trickster", "a cheat", "a crook", "the rogue", "the trickster", "the cheat", "the crook", "rogue", "trickster", "cheat", "crook"]
+    hi: ["धूर्त", "ठग"]
+    word_order: free
+    words:
+      - {w: धूर्तः, stem: DUrta, g: m, case: 1, num: 1, hint: {en: "rogue, trickster", hi: "धूर्त, ठग"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-004
+    type: translate
+    sa: "तस्याः मनः शान्तम् अस्ति।"
+    joined: "तस्या मनः शान्तमस्ति।"
+    en: ["Her mind is calm.", "Her mind is peaceful.", "Her mind is quiet."]
+    hi: ["उसका मन शांत है।"]
+    word_order: free
+    words:
+      - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+      - {w: मनः, stem: manas, g: n, case: 1, num: 1, hint: {en: "mind", hi: "मन"}}
+      - {w: शान्तम्, stem: SAnta, g: n, case: 1, num: 1, hint: {en: "calm, quiet", hi: "शांत"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-005
+    type: translate
+    sa: "तव मनसि किम् अस्ति?"
+    joined: "तव मनसि किमस्ति?"
+    en: ["What is in your mind?", "What is on your mind?"]
+    hi: ["तुम्हारे मन में क्या है?"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: मनसि, stem: manas, g: n, case: 7, num: 1, hint: {en: "in the mind", hi: "मन में"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-006
+    type: translate
+    sa: "ब्राह्मणस्य मनसि संशयः अस्ति।"
+    joined: "ब्राह्मणस्य मनसि संशयोऽस्ति।"
+    en: ["There is doubt in the brahmin's mind.", "There is doubt in the brahmins mind.", "There is a doubt in the brahmin's mind.", "There is a doubt in the brahmins mind.", "There is doubt in the mind of the brahmin.", "There is a doubt in the mind of the brahmin."]
+    hi: ["ब्राह्मण के मन में संशय है।", "ब्राह्मण के मन में संदेह है।", "ब्राह्मण के मन में शक है।"]
+    word_order: free
+    words:
+      - {w: ब्राह्मणस्य, stem: brAhmaRa, g: m, case: 6, num: 1, hint: {en: "of the brahmin", hi: "ब्राह्मण का"}}
+      - {w: मनसि, stem: manas, g: n, case: 7, num: 1, hint: {en: "in the mind", hi: "मन में"}}
+      - {w: संशयः, stem: saMSaya, g: m, case: 1, num: 1, hint: {en: "doubt", hi: "संशय, संदेह"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-007
+    type: translate
+    sa: "सा मनसा गायति।"
+    joined: "सा मनसा गायति।"
+    en: ["She sings with her mind.", "She sings in her mind.", "She sings with the mind.", "She sings with her heart."]
+    hi: ["वह मन से गाती है।", "वह मन से गा रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: मनसा, stem: manas, g: n, case: 3, num: 1, hint: {en: "with the mind", hi: "मन से"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings", hi: "गाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-008
+    type: translate
+    sa: "मनसः शान्तिः सुखम् अस्ति।"
+    joined: "मनसः शान्तिः सुखमस्ति।"
+    en: ["Peace of mind is happiness.", "The peace of the mind is happiness."]
+    hi: ["मन की शांति सुख है।", "मन की शांति ही सुख है।"]
+    word_order: free
+    words:
+      - {w: मनसः, stem: manas, g: n, case: 6, num: 1, hint: {en: "of the mind", hi: "मन का"}}
+      - {w: शान्तिः, stem: SAnti, g: f, case: 1, num: 1, hint: {en: "peace", hi: "शांति"}}
+      - {w: सुखम्, stem: suKa, g: n, case: 1, num: 1, hint: {en: "happiness", hi: "सुख"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-009
+    type: translate
+    sa: "मधुरं वचः वद।"
+    joined: "मधुरं वचो वद।"
+    en: ["Speak a sweet word.", "Speak sweet words.", "Say a sweet word.", "Say sweet words."]
+    hi: ["मधुर वचन बोलो।", "मधुर वचन कहो।", "मधुर बात बोलो।", "मधुर बात कहो।", "मीठा वचन बोलो।", "मीठा वचन कहो।", "मीठा बात बोलो।", "मीठा बात कहो।", "मीठी वचन बोलो।", "मीठी वचन कहो।", "मीठी बात बोलो।", "मीठी बात कहो।"]
+    word_order: free
+    words:
+      - {w: मधुरम्, stem: maDura, g: n, case: 2, num: 1, hint: {en: "sweet (with the object)", hi: "मीठा (कर्म के साथ)"}}
+      - {w: वचः, stem: vacas, g: n, case: 2, num: 1, hint: {en: "word (object)", hi: "वचन को, बात को"}}
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-010
+    type: translate
+    sa: "तस्य वचः सत्यम् अस्ति।"
+    joined: "तस्य वचः सत्यमस्ति।"
+    en: ["His word is true.", "His words are true.", "What he says is true."]
+    hi: ["उसका वचन सत्य है।", "उसका वचन सच है।", "उसकी बात सत्य है।", "उसकी बात सच है।", "उनका वचन सत्य है।", "उनका वचन सच है।", "उनकी बात सत्य है।", "उनकी बात सच है।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: वचः, stem: vacas, g: n, case: 1, num: 1, hint: {en: "word, speech", hi: "वचन, बात"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 1, num: 1, hint: {en: "true, truth", hi: "सच"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-011
+    type: translate
+    sa: "वचसा कर्मणा च सः मित्रम् अस्ति।"
+    joined: "वचसा कर्मणा च स मित्रमस्ति।"
+    en: ["He is a friend in word and deed.", "He is a friend in word and in deed.", "By word and deed he is a friend.", "He is a friend by word and deed."]
+    hi: ["वचन और कर्म से वह मित्र है।", "वचन और कर्म से वह दोस्त है।", "वचन और काम से वह मित्र है।", "वचन और काम से वह दोस्त है।", "बात और कर्म से वह मित्र है।", "बात और कर्म से वह दोस्त है।", "बात और काम से वह मित्र है।", "बात और काम से वह दोस्त है।", "वह वचन और कर्म से मित्र है।", "वह वचन और कर्म से दोस्त है।", "वह वचन और काम से मित्र है।", "वह वचन और काम से दोस्त है।", "वह बात और कर्म से मित्र है।", "वह बात और कर्म से दोस्त है।", "वह बात और काम से मित्र है।", "वह बात और काम से दोस्त है।"]
+    word_order: free
+    words:
+      - {w: वचसा, stem: vacas, g: n, case: 3, num: 1, hint: {en: "by word, with speech", hi: "वचन से"}}
+      - {w: कर्मणा, stem: karman, g: n, case: 3, num: 1, hint: {en: "by deed", hi: "कर्म से"}}
+      - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-012
+    type: translate
+    sa: "तस्य यशः सर्वत्र अस्ति।"
+    joined: "तस्य यशः सर्वत्रास्ति।"
+    en: ["His fame is everywhere."]
+    hi: ["उसका यश सर्वत्र है।", "उसका यश सब जगह है।", "उसका यश हर जगह है।", "उसकी कीर्ति सर्वत्र है।", "उसकी कीर्ति सब जगह है।", "उसकी कीर्ति हर जगह है।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: यशः, stem: yaSas, g: n, case: 1, num: 1, hint: {en: "fame, good name", hi: "यश, कीर्ति"}}
+      - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-013
+    type: translate
+    sa: "शिशुः पयः पिबति।"
+    joined: "शिशुः पयः पिबति।"
+    en: ["The baby drinks milk.", "The baby is drinking milk.", "The child drinks milk.", "The child is drinking milk."]
+    hi: ["शिशु दूध पीता है।", "शिशु दूध पी रहा है।", "बच्चा दूध पीता है।", "बच्चा दूध पी रहा है।"]
+    word_order: free
+    words:
+      - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, बच्चा"}}
+      - {w: पयः, stem: payas, g: n, case: 2, num: 1, hint: {en: "milk (object)", hi: "दूध को"}}
+      - {w: पिबति, dhatu: "01.1074", lakara: lat, person: 3, num: 1, hint: {en: "drinks", hi: "पीती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-014
+    type: translate
+    sa: "मत्स्याः सरसि वसन्ति।"
+    joined: "मत्स्याः सरसि वसन्ति।"
+    en: ["The fish live in the lake.", "Fish live in the lake."]
+    hi: ["मछलियाँ सरोवर में रहती हैं।", "मछलियाँ झील में रहती हैं।", "मछलियाँ तालाब में रहती हैं।"]
+    word_order: free
+    words:
+      - {w: मत्स्याः, stem: matsya, g: m, case: 1, num: 3, hint: {en: "fish (three or more)", hi: "मछलियाँ (बहुवचन)"}}
+      - {w: सरसि, stem: saras, g: n, case: 7, num: 1, hint: {en: "in the lake", hi: "सरोवर में"}}
+      - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-015
+    type: translate
+    sa: "ब्राह्मणः अजं स्कन्धे वहति।"
+    joined: "ब्राह्मणोऽजं स्कन्धे वहति।"
+    en: ["The brahmin carries a goat on his shoulder.", "The brahmin carries a goat on his shoulders.", "The brahmin carries the goat on his shoulder.", "The brahmin carries the goat on his shoulders.", "The brahmin is carrying a goat on his shoulder.", "The brahmin is carrying a goat on his shoulders.", "The brahmin is carrying the goat on his shoulder.", "The brahmin is carrying the goat on his shoulders."]
+    hi: ["ब्राह्मण बकरे को कंधे पर ले जाता है।", "ब्राह्मण बकरे को कंधे पर ले जा रहा है।", "ब्राह्मण बकरे को कंधे पर ढोता है।", "ब्राह्मण बकरे को कंधे पर उठाए है।", "ब्राह्मण बकरा कंधे पर ले जाता है।", "ब्राह्मण बकरा कंधे पर ले जा रहा है।", "ब्राह्मण बकरा कंधे पर ढोता है।", "ब्राह्मण बकरा कंधे पर उठाए है।"]
+    word_order: free
+    words:
+      - {w: ब्राह्मणः, stem: brAhmaRa, g: m, case: 1, num: 1, hint: {en: "brahmin", hi: "ब्राह्मण"}}
+      - {w: अजम्, stem: aja, g: m, case: 2, num: 1, hint: {en: "goat (object)", hi: "बकरे को"}}
+      - {w: स्कन्धे, stem: skanDa, g: m, case: 7, num: 1, hint: {en: "on the shoulder", hi: "कंधे पर"}}
+      - {w: वहति, dhatu: "01.1159", lakara: lat, person: 3, num: 1, hint: {en: "carries", hi: "ढोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-016
+    type: translate
+    sa: "धूर्ताः ब्राह्मणम् अपश्यन्।"
+    joined: "धूर्ता ब्राह्मणमपश्यन्।"
+    en: ["The rogues saw the brahmin.", "The tricksters saw the brahmin.", "The cheats saw the brahmin.", "The crooks saw the brahmin."]
+    hi: ["धूर्तों ने ब्राह्मण को देखा।", "ठगों ने ब्राह्मण को देखा।"]
+    word_order: free
+    words:
+      - {w: धूर्ताः, stem: DUrta, g: m, case: 1, num: 3, hint: {en: "rogues", hi: "धूर्त (अनेक)"}}
+      - {w: ब्राह्मणम्, stem: brAhmaRa, g: m, case: 2, num: 1, hint: {en: "brahmin (object)", hi: "ब्राह्मण को"}}
+      - {w: अपश्यन्, dhatu: "01.1143", lakara: lan, person: 3, num: 3, hint: {en: "(they) saw", hi: "(उन्होंने) देखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-017
+    type: translate
+    sa: "भवान् किमर्थं शुनकं वहति?"
+    joined: "भवान् किमर्थं शुनकं वहति?"
+    en: ["Why do you carry a dog?", "Why do you carry the dog?", "Why are you carrying a dog?", "Why are you carrying the dog?"]
+    hi: ["आप कुत्ते को क्यों ले जा रहे हैं?", "आप कुत्ते को क्यों ढो रहे हैं?", "आप कुत्ते को क्यों उठाए हैं?", "आप कुत्ता क्यों ले जा रहे हैं?", "आप कुत्ता क्यों ढो रहे हैं?", "आप कुत्ता क्यों उठाए हैं?"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: किमर्थम्, ind: true, hint: {en: "why? what for?", hi: "क्यों? किसलिए?"}}
+      - {w: शुनकम्, stem: Sunaka, g: m, case: 2, num: 1, hint: {en: "dog (object)", hi: "कुत्ते को"}}
+      - {w: वहति, dhatu: "01.1159", lakara: lat, person: 3, num: 1, hint: {en: "carries", hi: "ढोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-018
+    type: translate
+    sa: "सः अजम् अत्यजत्।"
+    joined: "सोऽजमत्यजत्।"
+    en: ["He left the goat.", "He let go the goat.", "He let go of the goat.", "He abandoned the goat.", "He let the goat go."]
+    hi: ["उसने बकरा छोड़ दिया।", "उसने बकरे को छोड़ दिया।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: अजम्, stem: aja, g: m, case: 2, num: 1, hint: {en: "goat (object)", hi: "बकरे को"}}
+      - {w: अत्यजत्, dhatu: "01.1141", lakara: lan, person: 3, num: 1, hint: {en: "left, let go", hi: "छोड़ दिया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-019
+    type: translate
+    sa: "अजः स्कन्धात् अपतत्।"
+    joined: "अजः स्कन्धादपतत्।"
+    en: ["The goat fell from his shoulder.", "The goat fell from the shoulder.", "The goat fell off his shoulder.", "The goat fell off the shoulder."]
+    hi: ["बकरा कंधे से गिरा।", "बकरा कंधे से गिर गया।", "बकरा कंधे से गिर पड़ा।"]
+    word_order: free
+    words:
+      - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+      - {w: स्कन्धात्, stem: skanDa, g: m, case: 5, num: 1, hint: {en: "from the shoulder", hi: "कंधे से"}}
+      - {w: अपतत्, dhatu: "01.0979", lakara: lan, person: 3, num: 1, hint: {en: "fell", hi: "गिरा, गिरी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-020
+    type: translate
+    sa: "सः चिन्तां त्यक्त्वा हसति।"
+    joined: "स चिन्तां त्यक्त्वा हसति।"
+    en: ["Leaving worry, he laughs.", "Leaving worry, he is laughing.", "Leaving worry he laughs.", "Leaving worry he is laughing.", "Leaving his worry, he laughs.", "Leaving his worry, he is laughing.", "Leaving his worry he laughs.", "Leaving his worry he is laughing.", "Having left worry, he laughs.", "Having left worry, he is laughing.", "Having left worry he laughs.", "Having left worry he is laughing.", "Having left his worry, he laughs.", "Having left his worry, he is laughing.", "Having left his worry he laughs.", "Having left his worry he is laughing.", "Letting go of worry, he laughs.", "Letting go of worry, he is laughing.", "Letting go of worry he laughs.", "Letting go of worry he is laughing.", "Letting go of his worry, he laughs.", "Letting go of his worry, he is laughing.", "Letting go of his worry he laughs.", "Letting go of his worry he is laughing."]
+    hi: ["वह चिंता छोड़कर हँसता है।", "वह चिंता छोड़कर हँस रहा है।", "वह अपनी चिंता छोड़कर हँसता है।", "वह अपनी चिंता छोड़कर हँस रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: चिन्ताम्, stem: cintA, g: f, case: 2, num: 1, hint: {en: "worry (object)", hi: "चिंता (कर्म)"}}
+      - {w: त्यक्त्वा, dhatu: "01.1141", krt: ktvA, hint: {en: "having left, having let go", hi: "छोड़कर"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs", hi: "हँसता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-021
+    type: translate
+    sa: "धूर्ताः अजम् अनयन्।"
+    joined: "धूर्ता अजमनयन्।"
+    en: ["The rogues took the goat away.", "The rogues took away the goat.", "The rogues took the goat.", "The tricksters took the goat away.", "The tricksters took away the goat.", "The tricksters took the goat.", "The cheats took the goat away.", "The cheats took away the goat.", "The cheats took the goat.", "The crooks took the goat away.", "The crooks took away the goat.", "The crooks took the goat."]
+    hi: ["धूर्त बकरा ले गए।", "धूर्त बकरे को ले गए।", "ठग बकरा ले गए।", "ठग बकरे को ले गए।"]
+    word_order: free
+    words:
+      - {w: धूर्ताः, stem: DUrta, g: m, case: 1, num: 3, hint: {en: "rogues", hi: "धूर्त (अनेक)"}}
+      - {w: अजम्, stem: aja, g: m, case: 2, num: 1, hint: {en: "goat (object)", hi: "बकरे को"}}
+      - {w: अनयन्, dhatu: "01.1049", lakara: lan, person: 3, num: 3, hint: {en: "they led, took away", hi: "वे ले गए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-022
+    type: translate
+    sa: "प्रथमं चिन्तय, ततः वद।"
+    joined: "प्रथमं चिन्तय, ततो वद।"
+    en: ["First think, then speak.", "First think, then say it.", "First think then speak.", "First think then say it.", "Think first, then speak.", "Think first, then say it.", "Think first then speak.", "Think first then say it."]
+    hi: ["पहले सोचो, फिर बोलो।", "पहले सोचो, तब बोलो।", "पहले सोचो फिर बोलो।", "पहले सोचो तब बोलो।", "पहले सोच लो, फिर बोलो।", "पहले सोच लो, तब बोलो।", "पहले सोच लो फिर बोलो।", "पहले सोच लो तब बोलो।"]
+    word_order: free
+    words:
+      - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+      - {w: चिन्तय, dhatu: "10.0002", lakara: lot, person: 2, num: 1, hint: {en: "think!", hi: "सोचो!"}}
+      - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+      - {w: वद, dhatu: "01.1164", lakara: lot, person: 2, num: 1, hint: {en: "speak (to a friend)", hi: "बोलो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-023
+    type: translate
+    sa: "सः धूर्तान् न जानाति।"
+    joined: "स धूर्तान् न जानाति।"
+    en: ["He does not know the rogues.", "He does not know rogues.", "He does not know the tricksters.", "He does not know the cheats.", "He doesn't know the rogues.", "He doesn't know the tricksters.", "He doesn't know the cheats."]
+    hi: ["वह धूर्तों को नहीं जानता।", "वह धूर्तों को नहीं जानता है।", "वह धूर्तों को नहीं पहचानता।", "वह ठगों को नहीं जानता।", "वह ठगों को नहीं जानता है।", "वह ठगों को नहीं पहचानता।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: धूर्तान्, stem: DUrta, g: m, case: 2, num: 3, hint: {en: "rogues (object)", hi: "धूर्तों को"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: जानाति, dhatu: "09.0043", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u53-024
+    type: translate
+    sa: "तस्याः वचसि मधु अस्ति।"
+    joined: "तस्या वचसि मध्वस्ति।"
+    en: ["There is honey in her words.", "There is honey in her speech.", "There is honey in her word."]
+    hi: ["उसके वचन में शहद है।", "उसके वचन में मधु है।", "उसकी बात में शहद है।", "उसकी बात में मधु है।", "उसकी बातों में शहद है।", "उसकी बातों में मधु है।", "उसकी वाणी में शहद है।", "उसकी वाणी में मधु है।"]
+    word_order: free
+    words:
+      - {w: तस्याः, stem: tad, g: f, case: 6, num: 1, hint: {en: "her", hi: "उसका (स्त्री का)"}}
+      - {w: वचसि, stem: vacas, g: n, case: 7, num: 1, hint: {en: "in word, in speech", hi: "वचन में"}}
+      - {w: मधु, stem: maDu, g: n, case: 1, num: 1, hint: {en: "honey", hi: "शहद, मधु"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A goat or a dog?", hi: "बकरा या कुत्ता?"}
+  lines:
+    - who: kabira
+      sa: "एकः ब्राह्मणः अजं स्कन्धे वहति स्म। त्रयः धूर्ताः तम् अपश्यन्।"
+      joined: "एको ब्राह्मणोऽजं स्कन्धे वहति स्म। त्रयो धूर्तास्तमपश्यन्।"
+      en: "A brahmin was carrying a goat on his shoulder. Three rogues saw him."
+      hi: "एक ब्राह्मण कंधे पर बकरा ले जा रहा था। तीन धूर्तों ने उसे देखा।"
+      words:
+        - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+        - {w: ब्राह्मणः, stem: brAhmaRa, g: m, case: 1, num: 1, hint: {en: "brahmin", hi: "ब्राह्मण"}}
+        - {w: अजम्, stem: aja, g: m, case: 2, num: 1, hint: {en: "goat (object)", hi: "बकरे को"}}
+        - {w: स्कन्धे, stem: skanDa, g: m, case: 7, num: 1, hint: {en: "on the shoulder", hi: "कंधे पर"}}
+        - {w: वहति, dhatu: "01.1159", lakara: lat, person: 3, num: 1, hint: {en: "carries", hi: "ढोता है"}}
+        - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+        - {w: त्रयः, stem: tri, g: m, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+        - {w: धूर्ताः, stem: DUrta, g: m, case: 1, num: 3, hint: {en: "rogues", hi: "धूर्त (अनेक)"}}
+        - {w: तम्, stem: tad, g: m, case: 2, num: 1, hint: {en: "that (him)", hi: "उसे"}}
+        - {w: अपश्यन्, dhatu: "01.1143", lakara: lan, person: 3, num: 3, hint: {en: "(they) saw", hi: "(उन्होंने) देखा"}}
+    - who: lata
+      sa: "प्रथमः धूर्तः अवदत्, भवान् किमर्थं शुनकं वहति? इति।"
+      joined: "प्रथमो धूर्तोऽवदत्, भवान् किमर्थं शुनकं वहति? इति।"
+      en: "The first rogue said, “Why are you carrying a dog, sir?”"
+      hi: "पहले धूर्त ने कहा, “आप कुत्ता क्यों ढो रहे हैं?”"
+      words:
+        - {w: प्रथमः, stem: praTama, g: m, case: 1, num: 1, hint: {en: "first", hi: "पहला"}}
+        - {w: धूर्तः, stem: DUrta, g: m, case: 1, num: 1, hint: {en: "rogue, trickster", hi: "धूर्त, ठग"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+        - {w: किमर्थम्, ind: true, hint: {en: "why? what for?", hi: "क्यों? किसलिए?"}}
+        - {w: शुनकम्, stem: Sunaka, g: m, case: 2, num: 1, hint: {en: "dog (object)", hi: "कुत्ते को"}}
+        - {w: वहति, dhatu: "01.1159", lakara: lat, person: 3, num: 1, hint: {en: "carries", hi: "ढोता है"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: kabira
+      sa: "न शुनकः, अजः अयम्! इति ब्राह्मणः अवदत्।"
+      joined: "न शुनकः, अजोऽयम्! इति ब्राह्मणोऽवदत्।"
+      en: "“This is no dog, it is a goat!” said the brahmin."
+      hi: "“यह कुत्ता नहीं, बकरा है!” ब्राह्मण ने कहा।"
+      words:
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: शुनकः, stem: Sunaka, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}
+        - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+        - {w: अयम्, stem: idam, g: m, case: 1, num: 1, hint: {en: "this, this one (he)", hi: "यह"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: ब्राह्मणः, stem: brAhmaRa, g: m, case: 1, num: 1, hint: {en: "brahmin", hi: "ब्राह्मण"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+    - who: lata
+      sa: "द्वितीयः अपि तथा एव अवदत्। ब्राह्मणस्य मनसि संशयः अभवत्।"
+      joined: "द्वितीयोऽपि तथैवावदत्। ब्राह्मणस्य मनसि संशयोऽभवत्।"
+      en: "The second said just the same. A doubt arose in the brahmin's mind."
+      hi: "दूसरे ने भी वैसा ही कहा। ब्राह्मण के मन में संशय हुआ।"
+      words:
+        - {w: द्वितीयः, stem: dvitIya, g: m, case: 1, num: 1, hint: {en: "second", hi: "दूसरा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: तथा, ind: true, hint: {en: "so, in that way", hi: "वैसा, वैसे"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: ब्राह्मणस्य, stem: brAhmaRa, g: m, case: 6, num: 1, hint: {en: "of the brahmin", hi: "ब्राह्मण का"}}
+        - {w: मनसि, stem: manas, g: n, case: 7, num: 1, hint: {en: "in the mind", hi: "मन में"}}
+        - {w: संशयः, stem: saMSaya, g: m, case: 1, num: 1, hint: {en: "doubt", hi: "संशय, संदेह"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    - who: kabira
+      sa: "ततः तृतीयः अपि अवदत्, हन्त! स्कन्धे शुनकः! इति।"
+      joined: "ततस्तृतीयोऽप्यवदत्, हन्त! स्कन्धे शुनकः! इति।"
+      en: "Then the third too said, “Alas! A dog on your shoulder!”"
+      hi: "फिर तीसरे ने भी कहा, “हाय! कंधे पर कुत्ता!”"
+      words:
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: तृतीयः, stem: tftIya, g: m, case: 1, num: 1, hint: {en: "third", hi: "तीसरा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: हन्त, ind: true, hint: {en: "alas!", hi: "हाय!"}}
+        - {w: स्कन्धे, stem: skanDa, g: m, case: 7, num: 1, hint: {en: "on the shoulder", hi: "कंधे पर"}}
+        - {w: शुनकः, stem: Sunaka, g: m, case: 1, num: 1, hint: {en: "dog", hi: "कुत्ता"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+    - who: lata
+      sa: "ब्राह्मणः अजं त्यक्त्वा गृहम् अगच्छत्। धूर्ताः अजम् अनयन्।"
+      joined: "ब्राह्मणोऽजं त्यक्त्वा गृहमगच्छत्। धूर्ता अजमनयन्।"
+      en: "The brahmin let the goat go and went home. The rogues took the goat away."
+      hi: "ब्राह्मण बकरे को छोड़कर घर चला गया। धूर्त बकरा ले गए।"
+      words:
+        - {w: ब्राह्मणः, stem: brAhmaRa, g: m, case: 1, num: 1, hint: {en: "brahmin", hi: "ब्राह्मण"}}
+        - {w: अजम्, stem: aja, g: m, case: 2, num: 1, hint: {en: "goat (object)", hi: "बकरे को"}}
+        - {w: त्यक्त्वा, dhatu: "01.1141", krt: ktvA, hint: {en: "having left, having let go", hi: "छोड़कर"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "home, house", hi: "घर"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+        - {w: धूर्ताः, stem: DUrta, g: m, case: 1, num: 3, hint: {en: "rogues", hi: "धूर्त (अनेक)"}}
+        - {w: अजम्, stem: aja, g: m, case: 2, num: 1, hint: {en: "goat (object)", hi: "बकरे को"}}
+        - {w: अनयन्, dhatu: "01.1049", lakara: lan, person: 3, num: 3, hint: {en: "they led, took away", hi: "वे ले गए"}}
+    - who: shuka
+      sa: "मम मनसि संशयः न अस्ति। अहं शुकः एव!"
+      joined: "मम मनसि संशयो नास्ति। अहं शुक एव!"
+      en: "There is no doubt in my mind. I am a parrot!"
+      hi: "मेरे मन में संशय नहीं है। मैं तोता ही हूँ!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: मनसि, stem: manas, g: n, case: 7, num: 1, hint: {en: "in the mind", hi: "मन में"}}
+        - {w: संशयः, stem: saMSaya, g: m, case: 1, num: 1, hint: {en: "doubt", hi: "संशय, संदेह"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "Shuka, the parrot (a name)", hi: "शुक, तोता (नाम)"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+    - who: kabira
+      sa: "प्रथमं पश्य, ततः चिन्तय। न केवलं शृणु!"
+      joined: "प्रथमं पश्य, ततश्चिन्तय। न केवलं शृणु!"
+      en: "First look, then think. Do not only listen!"
+      hi: "पहले देखो, फिर सोचो। केवल सुनो मत!"
+      words:
+        - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look, see!", hi: "देखो"}}
+        - {w: ततः, ind: true, hint: {en: "then, after that", hi: "फिर, उसके बाद"}}
+        - {w: चिन्तय, dhatu: "10.0002", lakara: lot, person: 2, num: 1, hint: {en: "think!", hi: "सोचो!"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: केवलम्, ind: true, hint: {en: "only", hi: "केवल, बस"}}
+        - {w: शृणु, dhatu: "01.1092", lakara: lot, person: 2, num: 1, hint: {en: "listen (to a friend)", hi: "सुनो"}}
+  questions:
+    - q: {en: "What was the brahmin really carrying?", hi: "ब्राह्मण असल में क्या ले जा रहा था?"}
+      options: [{en: "A goat", hi: "बकरा"}, {en: "A dog", hi: "कुत्ता"}, {en: "A calf", hi: "बछड़ा"}]
+      answer: 0
+    - q: {en: "How did the rogues get the goat?", hi: "धूर्तों को बकरा कैसे मिला?"}
+      options: [{en: "They fought him", hi: "उन्होंने लड़ाई की"}, {en: "Each said the same false thing in turn", hi: "तीनों ने बारी-बारी से वही झूठ कहा"}, {en: "They paid for it", hi: "उन्होंने उसे ख़रीदा"}]
+      answer: 1
+    - q: {en: "What does the tale warn against?", hi: "कथा किससे सावधान करती है?"}
+      options: [{en: "Going on foot", hi: "पैदल चलने से"}, {en: "Keeping goats", hi: "बकरी पालने से"}, {en: "Believing a thing only because many say it", hi: "बहुत लोग कहें, इसलिए मान लेने से"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "मनसि एकं वचसि एकं कर्मणि एकं महात्मनाम्। मनसि अन्यत् वचसि अन्यत् कर्मणि अन्यत् दुरात्मनाम्॥"
+  joined: "मनस्येकं वचस्येकं कर्मण्येकं महात्मनाम्। मनस्यन्यद्वचस्यन्यत् कर्मण्यन्यद्दुरात्मनाम्॥"
+  source:
+    en: "Hitopadeśa, Book 1 (number and order of the halves differ by edition)"
+    hi: "हितोपदेश, प्रथम भाग (संख्या और पंक्तियों का क्रम संस्करण के अनुसार अलग है)"
+  en: "The great have one thing in mind, in word and in deed; the wicked have one thing in mind, another in word and another in deed."
+  hi: "महान लोगों के मन, वचन और कर्म में एक ही बात होती है; दुष्टों के मन में कुछ, वचन में कुछ और कर्म में कुछ और।"
+  words:
+    - {w: मनसि, stem: manas, g: n, case: 7, num: 1, hint: {en: "in the mind", hi: "मन में"}}
+    - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one (and the same)", hi: "एक ही"}}
+    - {w: वचसि, stem: vacas, g: n, case: 7, num: 1, hint: {en: "in word", hi: "वचन में"}}
+    - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one (and the same)", hi: "एक ही"}}
+    - {w: कर्मणि, stem: karman, g: n, case: 7, num: 1, hint: {en: "in deed", hi: "कर्म में"}}
+    - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one (and the same)", hi: "एक ही"}}
+    - {w: महात्मनाम्, stem: mahAtman, g: m, case: 6, num: 3, hint: {en: "of the great-souled", hi: "महात्माओं का"}}
+    - {w: मनसि, stem: manas, g: n, case: 7, num: 1, hint: {en: "in the mind", hi: "मन में"}}
+    - {w: अन्यत्, stem: anya, g: n, case: 1, num: 1, hint: {en: "another thing", hi: "कुछ और"}}
+    - {w: वचसि, stem: vacas, g: n, case: 7, num: 1, hint: {en: "in word", hi: "वचन में"}}
+    - {w: अन्यत्, stem: anya, g: n, case: 1, num: 1, hint: {en: "another thing", hi: "कुछ और"}}
+    - {w: कर्मणि, stem: karman, g: n, case: 7, num: 1, hint: {en: "in deed", hi: "कर्म में"}}
+    - {w: अन्यत्, stem: anya, g: n, case: 1, num: 1, hint: {en: "another thing", hi: "कुछ और"}}
+    - {w: दुरात्मनाम्, stem: durAtman, g: m, case: 6, num: 3, hint: {en: "of the wicked", hi: "दुष्टों का"}}

@@ -1,0 +1,471 @@
+unit: adult-u57
+course: adult
+section: 6
+order: 7
+title: {en: "The donkey who sang", hi: "गाने वाला गधा"}
+goal:
+  en: "Name a quality, मधुरता 'sweetness', and a doer, वक्ता 'speaker'."
+  hi: "गुण का नाम लें, मधुरता; और करने वाले का, वक्ता।"
+tip:
+  en: "Two endings turn almost any word into the name of a quality. -ता is feminine: मधुर 'sweet' gives मधुरता 'sweetness', मित्र gives मित्रता 'friendship'. -त्वम् is neuter: कवि 'poet' gives कवित्वम् 'the poet's gift'. The ending -तृ names the one who does a thing: वक्ता 'speaker', श्रोता 'listener', दाता 'giver', नेता 'leader'. Many of them are 'speakers', वक्तारः, 'listeners', श्रोतारः."
+  hi: "दो अंत लगभग हर शब्द को गुण का नाम बना देते हैं। -ता स्त्रीलिंग है: मधुर से मधुरता, मित्र से मित्रता। -त्वम् नपुंसकलिंग है: कवि से कवित्वम्। -तृ काम करने वाले का नाम बनाता है: वक्ता 'बोलने वाला', श्रोता 'सुनने वाला', दाता 'देने वाला', नेता 'आगे ले जाने वाला'। अनेक हों तो वक्तारः, श्रोतारः। ये शब्द हिंदी में भी ऐसे ही चलते हैं।"
+items:
+  - id: adult-u57-001
+    type: picture_choice
+    picture: "🫏"
+    sa: "गर्दभः"
+    en: ["a donkey", "a ass", "the donkey", "the ass", "donkey", "ass"]
+    hi: ["गधा", "गर्दभ"]
+    words:
+      - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-002
+    type: translate
+    sa: "वक्ता"
+    en: ["a speaker", "the speaker", "speaker"]
+    hi: ["वक्ता", "बोलने वाला"]
+    word_order: free
+    words:
+      - {w: वक्ता, dhatu: "02.0058", krt: tfc, g: m, case: 1, num: 1, hint: {en: "speaker", hi: "वक्ता, बोलने वाला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-003
+    type: translate
+    sa: "श्रोता"
+    en: ["a listener", "a hearer", "the listener", "the hearer", "listener", "hearer"]
+    hi: ["श्रोता", "सुनने वाला"]
+    word_order: free
+    words:
+      - {w: श्रोता, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 1, hint: {en: "listener", hi: "श्रोता, सुनने वाला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-004
+    type: translate
+    sa: "नेता"
+    en: ["a leader", "the leader", "leader"]
+    hi: ["नेता"]
+    word_order: free
+    words:
+      - {w: नेता, dhatu: "01.1049", krt: tfc, g: m, case: 1, num: 1, hint: {en: "leader", hi: "नेता"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-005
+    type: translate
+    sa: "वक्ता वदति, श्रोता शृणोति।"
+    joined: "वक्ता वदति, श्रोता शृणोति।"
+    en: ["The speaker speaks, the listener listens.", "The speaker speaks, the listener is listening.", "The speaker speaks, and the listener listens.", "The speaker speaks, and the listener is listening.", "The speaker speaks the listener listens.", "The speaker speaks the listener is listening.", "The speaker speaks and the listener listens.", "The speaker speaks and the listener is listening.", "The speaker is speaking, the listener listens.", "The speaker is speaking, the listener is listening.", "The speaker is speaking, and the listener listens.", "The speaker is speaking, and the listener is listening.", "The speaker is speaking the listener listens.", "The speaker is speaking the listener is listening.", "The speaker is speaking and the listener listens.", "The speaker is speaking and the listener is listening."]
+    hi: ["वक्ता बोलता है, श्रोता सुनता है।", "वक्ता बोलता है, श्रोता सुन रहा है।", "वक्ता बोलता है श्रोता सुनता है।", "वक्ता बोलता है श्रोता सुन रहा है।", "वक्ता बोल रहा है, श्रोता सुनता है।", "वक्ता बोल रहा है, श्रोता सुन रहा है।", "वक्ता बोल रहा है श्रोता सुनता है।", "वक्ता बोल रहा है श्रोता सुन रहा है।"]
+    word_order: free
+    words:
+      - {w: वक्ता, dhatu: "02.0058", krt: tfc, g: m, case: 1, num: 1, hint: {en: "speaker", hi: "वक्ता, बोलने वाला"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+      - {w: श्रोता, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 1, hint: {en: "listener", hi: "श्रोता, सुनने वाला"}}
+      - {w: शृणोति, dhatu: "01.1092", lakara: lat, person: 3, num: 1, hint: {en: "listens to, hears", hi: "सुनती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-006
+    type: translate
+    sa: "श्रोतारः हसन्ति।"
+    joined: "श्रोतारो हसन्ति।"
+    en: ["The listeners laugh.", "The listeners are laughing.", "Listeners laugh.", "Listeners are laughing."]
+    hi: ["श्रोता हँसते हैं।", "श्रोता हँस रहे हैं।", "सुनने वाले हँसते हैं।", "सुनने वाले हँस रहे हैं।"]
+    word_order: free
+    words:
+      - {w: श्रोतारः, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 3, hint: {en: "listeners", hi: "श्रोता (अनेक)"}}
+      - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-007
+    type: translate
+    sa: "गजानां नेता बली अस्ति।"
+    joined: "गजानां नेता बल्यस्ति।"
+    en: ["The leader of the elephants is strong.", "The elephants' leader is strong.", "The elephants leader is strong."]
+    hi: ["हाथियों का नेता बली है।", "हाथियों का नेता बलवान है।", "हाथियों का नेता ताक़तवर है।", "हाथियों का नेता शक्तिशाली है।"]
+    word_order: free
+    words:
+      - {w: गजानाम्, stem: gaja, g: m, case: 6, num: 3, hint: {en: "of the elephants", hi: "हाथियों का"}}
+      - {w: नेता, dhatu: "01.1049", krt: tfc, g: m, case: 1, num: 1, hint: {en: "leader", hi: "नेता"}}
+      - {w: बली, stem: balin, g: m, case: 1, num: 1, hint: {en: "strong, a strong one", hi: "बली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-008
+    type: translate
+    sa: "दाता धनं ददाति।"
+    joined: "दाता धनं ददाति।"
+    en: ["The giver gives money.", "The giver gives wealth.", "A giver gives money.", "A giver gives wealth."]
+    hi: ["दाता धन देता है।", "दाता पैसा देता है।", "देने वाला धन देता है।", "देने वाला पैसा देता है।"]
+    word_order: free
+    words:
+      - {w: दाता, dhatu: "03.0010", krt: tfc, g: m, case: 1, num: 1, hint: {en: "giver", hi: "दाता, देने वाला"}}
+      - {w: धनम्, stem: Dana, g: n, case: 2, num: 1, hint: {en: "money (object)", hi: "पैसा (कर्म)"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-009
+    type: translate
+    sa: "पुस्तकस्य कर्ता कः?"
+    joined: "पुस्तकस्य कर्ता कः?"
+    en: ["Who is the author of the book?", "Who is the maker of the book?", "Who is the writer of the book?", "Who is the book's author?", "Who is the book's writer?", "Who is the books author?", "Who is the books writer?"]
+    hi: ["पुस्तक का कर्ता कौन है?", "पुस्तक का लेखक कौन है?", "पुस्तक का रचयिता कौन है?", "किताब का कर्ता कौन है?", "किताब का लेखक कौन है?", "किताब का रचयिता कौन है?"]
+    word_order: free
+    words:
+      - {w: पुस्तकस्य, stem: pustaka, g: n, case: 6, num: 1, hint: {en: "of the book", hi: "पुस्तक का"}}
+      - {w: कर्ता, dhatu: "08.0010", krt: tfc, g: m, case: 1, num: 1, hint: {en: "maker, doer", hi: "कर्ता, करने वाला"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "which? who? (masculine)", hi: "कौन? कौन-सा?"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-010
+    type: translate
+    sa: "तव वचसि मधुरता अस्ति।"
+    joined: "तव वचसि मधुरतास्ति।"
+    en: ["There is sweetness in your words.", "There is sweetness in your speech.", "There is sweetness in your word."]
+    hi: ["तुम्हारी बात में मधुरता है।", "तुम्हारी बात में मिठास है।", "तुम्हारी वाणी में मधुरता है।", "तुम्हारी वाणी में मिठास है।", "तुम्हारी बातों में मधुरता है।", "तुम्हारी बातों में मिठास है।", "आपकी बात में मधुरता है।", "आपकी बात में मिठास है।", "आपकी वाणी में मधुरता है।", "आपकी वाणी में मिठास है।", "आपकी बातों में मधुरता है।", "आपकी बातों में मिठास है।", "तुम्हारे वचन में मधुरता है।", "तुम्हारे वचन में मिठास है।", "आपके वचन में मधुरता है।", "आपके वचन में मिठास है।"]
+    word_order: free
+    words:
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+      - {w: वचसि, stem: vacas, g: n, case: 7, num: 1, hint: {en: "in word, in speech", hi: "वचन में"}}
+      - {w: मधुरता, stem: maDuratA, g: f, case: 1, num: 1, hint: {en: "sweetness", hi: "मधुरता, मिठास"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-011
+    type: translate
+    sa: "अस्माकं मित्रता पुरातनी अस्ति।"
+    joined: "अस्माकं मित्रता पुरातन्यस्ति।"
+    en: ["Our friendship is old."]
+    hi: ["हमारी मित्रता पुरानी है।", "हमारी मित्रता बहुत पुरानी है।", "हमारी दोस्ती पुरानी है।", "हमारी दोस्ती बहुत पुरानी है।"]
+    word_order: free
+    words:
+      - {w: अस्माकम्, stem: asmad, g: m, case: 6, num: 3, hint: {en: "our", hi: "हमारा"}}
+      - {w: मित्रता, stem: mitratA, g: f, case: 1, num: 1, hint: {en: "friendship", hi: "मित्रता, दोस्ती"}}
+      - {w: पुरातनी, stem: purAtanI, g: f, case: 1, num: 1, hint: {en: "old, ancient", hi: "पुरानी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-012
+    type: translate
+    sa: "तस्य मूर्खता एषा आसीत्।"
+    joined: "तस्य मूर्खतैषासीत्।"
+    en: ["This was his foolishness.", "This was his folly.", "This was his stupidity."]
+    hi: ["यह उसकी मूर्खता थी।", "यह उसकी बेवकूफ़ी थी।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: मूर्खता, stem: mUrKatA, g: f, case: 1, num: 1, hint: {en: "foolishness", hi: "मूर्खता"}}
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this (feminine)", hi: "यह (स्त्री.)"}}
+      - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-013
+    type: translate
+    sa: "मनुष्यत्वं दुर्लभम् अस्ति।"
+    joined: "मनुष्यत्वं दुर्लभमस्ति।"
+    en: ["Being human is rare.", "Being human is a rare thing.", "Being human is hard to find.", "Humanity is rare.", "Humanity is a rare thing.", "Humanity is hard to find.", "To be human is rare.", "To be human is a rare thing.", "To be human is hard to find."]
+    hi: ["मनुष्यता दुर्लभ है।", "मनुष्यत्व दुर्लभ है।", "मनुष्य होना दुर्लभ है।"]
+    word_order: free
+    words:
+      - {w: मनुष्यत्वम्, stem: manuzyatva, g: n, case: 1, num: 1, hint: {en: "being human", hi: "मनुष्यता, मनुष्य होना"}}
+      - {w: दुर्लभम्, stem: durlaBa, g: n, case: 1, num: 1, hint: {en: "hard to find, rare", hi: "दुर्लभ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-014
+    type: translate
+    sa: "कवित्वं न सुलभम्।"
+    joined: "कवित्वं न सुलभम्।"
+    en: ["The poet's gift is not easy.", "The poet's gift is not easy to find.", "The poet's gift is not easily found.", "The poets gift is not easy.", "The poets gift is not easy to find.", "The poets gift is not easily found.", "Poetry is not easy.", "Poetry is not easy to find.", "Poetry is not easily found.", "The gift of poetry is not easy.", "The gift of poetry is not easy to find.", "The gift of poetry is not easily found."]
+    hi: ["कवित्व सुलभ नहीं है।", "कवित्व आसान नहीं है।", "कवि का गुण सुलभ नहीं है।", "कवि का गुण आसान नहीं है।", "कवित्व सुलभ नहीं।", "कवि का गुण सुलभ नहीं।"]
+    word_order: free
+    words:
+      - {w: कवित्वम्, stem: kavitva, g: n, case: 1, num: 1, hint: {en: "the poet's gift", hi: "कवित्व, कवि का गुण"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: सुलभम्, stem: sulaBa, g: n, case: 1, num: 1, hint: {en: "easy to find", hi: "सुलभ, आसान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-015
+    type: translate
+    sa: "गर्दभः कर्कटीः खादति।"
+    joined: "गर्दभः कर्कटीः खादति।"
+    en: ["The donkey eats cucumbers.", "The donkey eats the cucumbers.", "The donkey is eating cucumbers.", "The donkey is eating the cucumbers.", "The ass eats cucumbers.", "The ass eats the cucumbers.", "The ass is eating cucumbers.", "The ass is eating the cucumbers."]
+    hi: ["गधा ककड़ियाँ खाता है।", "गधा ककड़ियाँ खा रहा है।", "गधा ककड़ी खाता है।", "गधा ककड़ी खा रहा है।", "गर्दभ ककड़ियाँ खाता है।", "गर्दभ ककड़ियाँ खा रहा है।", "गर्दभ ककड़ी खाता है।", "गर्दभ ककड़ी खा रहा है।"]
+    word_order: free
+    words:
+      - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+      - {w: कर्कटीः, stem: karkawI, g: f, case: 2, num: 3, hint: {en: "cucumbers (object)", hi: "ककड़ियों को"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-016
+    type: translate
+    sa: "सः उत्तमः गाता अस्ति।"
+    joined: "स उत्तमो गातास्ति।"
+    en: ["He is an excellent singer.", "He is the best singer.", "He is a very good singer."]
+    hi: ["वह उत्तम गायक है।", "वह उत्तम गाने वाला है।", "वह बहुत अच्छा गायक है।", "वह बहुत अच्छा गाने वाला है।", "वह सबसे अच्छा गायक है।", "वह सबसे अच्छा गाने वाला है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+      - {w: गाता, dhatu: "01.1065", krt: tfc, g: m, case: 1, num: 1, hint: {en: "singer", hi: "गाने वाला"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-017
+    type: translate
+    sa: "क्षेत्रपालः क्षेत्रं रक्षति।"
+    joined: "क्षेत्रपालः क्षेत्रं रक्षति।"
+    en: ["The guard guards the field.", "The guard protects the field.", "The guard is guarding the field.", "The guard is protecting the field.", "The field guard guards the field.", "The field guard protects the field.", "The field guard is guarding the field.", "The field guard is protecting the field."]
+    hi: ["रखवाला खेत की रक्षा करता है।", "रखवाला खेत की रक्षा कर रहा है।", "रखवाला खेत की रखवाली करता है।", "रखवाला खेत की रखवाली कर रहा है।", "खेत का रखवाला खेत की रक्षा करता है।", "खेत का रखवाला खेत की रक्षा कर रहा है।", "खेत का रखवाला खेत की रखवाली करता है।", "खेत का रखवाला खेत की रखवाली कर रहा है।", "क्षेत्रपाल खेत की रक्षा करता है।", "क्षेत्रपाल खेत की रक्षा कर रहा है।", "क्षेत्रपाल खेत की रखवाली करता है।", "क्षेत्रपाल खेत की रखवाली कर रहा है।"]
+    word_order: free
+    words:
+      - {w: क्षेत्रपालः, stem: kzetrapAla, g: m, case: 1, num: 1, hint: {en: "field guard", hi: "खेत का रखवाला"}}
+      - {w: क्षेत्रम्, stem: kzetra, g: n, case: 2, num: 1, hint: {en: "field (object)", hi: "खेत (कर्म)"}}
+      - {w: रक्षति, dhatu: "01.0746", lakara: lat, person: 3, num: 1, hint: {en: "protects", hi: "रक्षा करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-018
+    type: translate
+    sa: "क्षेत्रपालाः दण्डैः सह आगच्छन्ति।"
+    joined: "क्षेत्रपाला दण्डैः सहागच्छन्ति।"
+    en: ["The guards come with sticks.", "The guards are coming with sticks.", "The field guards come with sticks.", "The field guards are coming with sticks."]
+    hi: ["रखवाले डंडों के साथ आते हैं।", "रखवाले डंडों के साथ आ रहे हैं।", "रखवाले लाठियों के साथ आते हैं।", "रखवाले लाठियों के साथ आ रहे हैं।", "खेत के रखवाले डंडों के साथ आते हैं।", "खेत के रखवाले डंडों के साथ आ रहे हैं।", "खेत के रखवाले लाठियों के साथ आते हैं।", "खेत के रखवाले लाठियों के साथ आ रहे हैं।", "रखवाले डंडे लेकर आते हैं।", "रखवाले डंडे लेकर आ रहे हैं।", "रखवाले लाठियाँ लेकर आते हैं।", "रखवाले लाठियाँ लेकर आ रहे हैं।", "खेत के रखवाले डंडे लेकर आते हैं।", "खेत के रखवाले डंडे लेकर आ रहे हैं।", "खेत के रखवाले लाठियाँ लेकर आते हैं।", "खेत के रखवाले लाठियाँ लेकर आ रहे हैं।"]
+    word_order: free
+    words:
+      - {w: क्षेत्रपालाः, stem: kzetrapAla, g: m, case: 1, num: 3, hint: {en: "field guards", hi: "खेत के रखवाले"}}
+      - {w: दण्डैः, stem: daRqa, g: m, case: 3, num: 3, hint: {en: "with sticks", hi: "डंडों के साथ, डंडों से"}}
+      - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+      - {w: आगच्छन्ति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 3, hint: {en: "(they) come", hi: "आते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-019
+    type: translate
+    sa: "गर्दभः क्षेत्रपालैः ताडितः।"
+    joined: "गर्दभः क्षेत्रपालैस्ताडितः।"
+    en: ["The donkey was beaten by the guards.", "The donkey was beaten by the field guards.", "The ass was beaten by the guards.", "The ass was beaten by the field guards.", "The guards beat the donkey.", "The guards beat the ass.", "The field guards beat the donkey.", "The field guards beat the ass."]
+    hi: ["रखवालों ने गधे को पीटा।", "रखवालों ने गधे को मारा।", "खेत के रखवालों ने गधे को पीटा।", "खेत के रखवालों ने गधे को मारा।", "गधा रखवालों द्वारा पीटा गया।"]
+    word_order: free
+    words:
+      - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+      - {w: क्षेत्रपालैः, stem: kzetrapAla, g: m, case: 3, num: 3, hint: {en: "by the field guards", hi: "रखवालों ने"}}
+      - {w: ताडितः, dhatu: "10.0064", krt: kta, g: m, case: 1, num: 1, hint: {en: "beaten", hi: "पीटा गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-020
+    type: translate
+    sa: "गीतस्य श्रोता न अस्ति।"
+    joined: "गीतस्य श्रोता नास्ति।"
+    en: ["The song has no listener.", "The song has no hearer.", "There is no listener for the song.", "There is no hearer for the song."]
+    hi: ["गीत का श्रोता नहीं है।", "गीत का कोई श्रोता नहीं है।", "गीत का कोई सुनने वाला नहीं है।"]
+    word_order: free
+    words:
+      - {w: गीतस्य, stem: gIta, g: n, case: 6, num: 1, hint: {en: "of the song", hi: "गीत का"}}
+      - {w: श्रोता, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 1, hint: {en: "listener", hi: "श्रोता, सुनने वाला"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u57-021
+    type: translate
+    sa: "मातुल, अत्र उपविश।"
+    joined: "मातुल, अत्रोपविश।"
+    en: ["Uncle, sit here.", "Uncle sit here.", "Sit here, uncle.", "Sit here uncle."]
+    hi: ["मामा, यहाँ बैठो।", "मामा यहाँ बैठो।", "मामा, यहाँ बैठिए।", "मामा, यहाँ बैठ जाओ।", "मामा यहाँ बैठिए।", "मामा यहाँ बैठ जाओ।", "मामा जी, यहाँ बैठिए।", "मामा जी यहाँ बैठिए।"]
+    word_order: free
+    words:
+      - {w: मातुल, stem: mAtula, g: m, case: 8, num: 1, hint: {en: "uncle!", hi: "मामा!"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: उपविश, pre: [upa], dhatu: "06.0160", lakara: lot, person: 2, num: 1, hint: {en: "sit (to a friend)", hi: "बैठो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "A song at midnight", hi: "आधी रात का गीत"}
+  lines:
+    - who: ravi
+      sa: "गर्दभः शृगालः च मित्रे आस्ताम्। रात्रौ तौ क्षेत्रे कर्कटीः खादतः स्म।"
+      joined: "गर्दभः शृगालश्च मित्रे आस्ताम्। रात्रौ तौ क्षेत्रे कर्कटीः खादतः स्म।"
+      en: "A donkey and a jackal were friends. At night the two used to eat cucumbers in a field."
+      hi: "गधा और सियार मित्र थे। रात को दोनों खेत में ककड़ियाँ खाते थे।"
+      words:
+        - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+        - {w: मित्रे, stem: mitra, g: n, case: 1, num: 2, hint: {en: "two friends", hi: "दो मित्र"}}
+        - {w: आस्ताम्, dhatu: "02.0060", lakara: lan, person: 3, num: 2, hint: {en: "(the two) were", hi: "थे (दो)"}}
+        - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night (time)", hi: "रात में (समय)"}}
+        - {w: तौ, stem: tad, g: m, case: 1, num: 2, hint: {en: "they two, those two (masc.)", hi: "वे दोनों (पुं.)"}}
+        - {w: क्षेत्रे, stem: kzetra, g: n, case: 7, num: 1, hint: {en: "in the field", hi: "खेत में"}}
+        - {w: कर्कटीः, stem: karkawI, g: f, case: 2, num: 3, hint: {en: "cucumbers (object)", hi: "ककड़ियों को"}}
+        - {w: खादतः, dhatu: "01.0051", lakara: lat, person: 3, num: 2, hint: {en: "(two) eat", hi: "(दो) खाते हैं"}}
+        - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+    - who: mira
+      sa: "एकदा गर्दभः अवदत्, चन्द्रिका सुन्दरी अस्ति। अहं गातुम् इच्छामि।"
+      joined: "एकदा गर्दभोऽवदत्, चन्द्रिका सुन्दर्यस्ति। अहं गातुमिच्छामि।"
+      en: "One night the donkey said, “The moonlight is lovely. I want to sing.”"
+      hi: "एक बार गधे ने कहा, “चाँदनी सुंदर है। मैं गाना चाहता हूँ।”"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: चन्द्रिका, stem: candrikA, g: f, case: 1, num: 1, hint: {en: "moonlight", hi: "चाँदनी"}}
+        - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: गातुम्, dhatu: "01.1065", krt: tumun, hint: {en: "to sing", hi: "गाना"}}
+        - {w: इच्छामि, dhatu: "06.0078", lakara: lat, person: 1, num: 1, hint: {en: "(I) want", hi: "चाहता/चाहती हूँ"}}
+    - who: ravi
+      sa: "शृगालः अवदत्, मातुल! क्षेत्रपालाः तव श्रोतारः भविष्यन्ति। मौनम् उत्तमम्।"
+      joined: "शृगालोऽवदत्, मातुल! क्षेत्रपालास्तव श्रोतारो भविष्यन्ति। मौनमुत्तमम्।"
+      en: "The jackal said, “Uncle! The guards will be your listeners. Silence is best.”"
+      hi: "सियार ने कहा, “मामा! रखवाले तुम्हारे श्रोता होंगे। चुप रहना ही अच्छा है।”"
+      words:
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: मातुल, stem: mAtula, g: m, case: 8, num: 1, hint: {en: "uncle!", hi: "मामा!"}}
+        - {w: क्षेत्रपालाः, stem: kzetrapAla, g: m, case: 1, num: 3, hint: {en: "field guards", hi: "खेत के रखवाले"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: श्रोतारः, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 3, hint: {en: "listeners", hi: "श्रोता (अनेक)"}}
+        - {w: भविष्यन्ति, dhatu: "01.0001", lakara: lrt, person: 3, num: 3, hint: {en: "will be (they)", hi: "होंगे, होंगी"}}
+        - {w: मौनम्, stem: mOna, g: n, case: 1, num: 1, hint: {en: "silence", hi: "मौन, चुप्पी"}}
+        - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+    - who: mira
+      sa: "गर्दभः अवदत्, त्वं गीतस्य किं जानासि?"
+      joined: "गर्दभोऽवदत्, त्वं गीतस्य किं जानासि?"
+      en: "The donkey said, “What do you know of song?”"
+      hi: "गधे ने कहा, “तुम गीत के बारे में क्या जानते हो?”"
+      words:
+        - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: गीतस्य, stem: gIta, g: n, case: 6, num: 1, hint: {en: "of the song", hi: "गीत का"}}
+        - {w: किम्, stem: kim, g: n, case: 2, num: 1, hint: {en: "what? (object)", hi: "क्या? (कर्म)"}}
+        - {w: जानासि, dhatu: "09.0043", lakara: lat, person: 2, num: 1, hint: {en: "(you) know", hi: "जानते/जानती हो"}}
+    - who: ravi
+      sa: "सः उच्चैः अगायत्। क्षेत्रपालाः दण्डैः सह आगच्छन्।"
+      joined: "स उच्चैरगायत्। क्षेत्रपाला दण्डैः सहागच्छन्।"
+      en: "He sang loudly. The guards came with sticks."
+      hi: "वह ज़ोर से गाने लगा। रखवाले डंडे लेकर आ गए।"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: उच्चैः, ind: true, hint: {en: "loudly", hi: "ज़ोर से"}}
+        - {w: अगायत्, dhatu: "01.1065", lakara: lan, person: 3, num: 1, hint: {en: "sang", hi: "गाया"}}
+        - {w: क्षेत्रपालाः, stem: kzetrapAla, g: m, case: 1, num: 3, hint: {en: "field guards", hi: "खेत के रखवाले"}}
+        - {w: दण्डैः, stem: daRqa, g: m, case: 3, num: 3, hint: {en: "with sticks", hi: "डंडों के साथ, डंडों से"}}
+        - {w: सह, ind: true, hint: {en: "with, together with", hi: "के साथ"}}
+        - {w: आगच्छन्, pre: [AN], dhatu: "01.1137", lakara: lan, person: 3, num: 3, hint: {en: "(they) came", hi: "आए, आईं"}}
+    - who: mira
+      sa: "गर्दभः ताडितः। शृगालः अवदत्, मातुल, गीतस्य फलम् इदम्!"
+      joined: "गर्दभस्ताडितः। शृगालोऽवदत्, मातुल, गीतस्य फलमिदम्!"
+      en: "The donkey was beaten. The jackal said, “Uncle, this is the fruit of your song!”"
+      hi: "गधा पीटा गया। सियार ने कहा, “मामा, यह गीत का फल है!”"
+      words:
+        - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+        - {w: ताडितः, dhatu: "10.0064", krt: kta, g: m, case: 1, num: 1, hint: {en: "beaten", hi: "पीटा गया"}}
+        - {w: शृगालः, stem: SfgAla, g: m, case: 1, num: 1, hint: {en: "jackal", hi: "सियार, गीदड़"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: मातुल, stem: mAtula, g: m, case: 8, num: 1, hint: {en: "uncle!", hi: "मामा!"}}
+        - {w: गीतस्य, stem: gIta, g: n, case: 6, num: 1, hint: {en: "of the song", hi: "गीत का"}}
+        - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+        - {w: इदम्, stem: idam, g: n, case: 1, num: 1, hint: {en: "this (thing)", hi: "यह"}}
+    - who: shuka
+      sa: "अहम् अपि उत्तमः गाता! मम श्रोतारः कुत्र?"
+      joined: "अहमप्युत्तमो गाता! मम श्रोतारः कुत्र?"
+      en: "I too am an excellent singer! Where are my listeners?"
+      hi: "मैं भी उत्तम गायक हूँ! मेरे श्रोता कहाँ हैं?"
+      words:
+        - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: उत्तमः, stem: uttama, g: m, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+        - {w: गाता, dhatu: "01.1065", krt: tfc, g: m, case: 1, num: 1, hint: {en: "singer", hi: "गाने वाला"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: श्रोतारः, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 3, hint: {en: "listeners", hi: "श्रोता (अनेक)"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+    - who: ravi
+      sa: "वयं तव श्रोतारः। किन्तु इदानीं मौनम् उत्तमम्!"
+      joined: "वयं तव श्रोतारः। किन्त्विदानीं मौनमुत्तमम्!"
+      en: "We are your listeners. But now silence is best!"
+      hi: "हम तुम्हारे श्रोता हैं। पर अभी चुप रहना ही अच्छा है!"
+      words:
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your (friendly)", hi: "तुम्हारा"}}
+        - {w: श्रोतारः, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 3, hint: {en: "listeners", hi: "श्रोता (अनेक)"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: इदानीम्, ind: true, hint: {en: "now", hi: "अब, अभी"}}
+        - {w: मौनम्, stem: mOna, g: n, case: 1, num: 1, hint: {en: "silence", hi: "मौन, चुप्पी"}}
+        - {w: उत्तमम्, stem: uttama, g: n, case: 1, num: 1, hint: {en: "excellent, very good", hi: "उत्तम, बहुत अच्छा"}}
+  questions:
+    - q: {en: "Why did the jackal ask for silence?", hi: "सियार ने चुप रहने को क्यों कहा?"}
+      options: [{en: "He was asleep", hi: "वह सो रहा था"}, {en: "He did not like music", hi: "उसे संगीत पसंद नहीं था"}, {en: "The guards would hear", hi: "रखवाले सुन लेते"}]
+      answer: 2
+    - q: {en: "What did the donkey say to that?", hi: "गधे ने इस पर क्या कहा?"}
+      options: [{en: "The jackal knew nothing of song", hi: "सियार गीत की मधुरता नहीं जानता"}, {en: "He was hungry", hi: "उसे भूख लगी है"}, {en: "He would sing softly", hi: "वह धीरे गाएगा"}]
+      answer: 0
+    - q: {en: "What is a श्रोता?", hi: "श्रोता कौन होता है?"}
+      options: [{en: "One who speaks", hi: "जो बोलता है"}, {en: "One who listens", hi: "जो सुनता है"}, {en: "One who gives", hi: "जो देता है"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सुलभाः पुरुषाः राजन् सततं प्रियवादिनः। अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः॥"
+  joined: "सुलभाः पुरुषा राजन् सततं प्रियवादिनः। अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः॥"
+  source:
+    en: "Rāmāyaṇa 3.37.2 (Araṇyakāṇḍa; the number differs by edition)"
+    hi: "रामायण 3.37.2 (अरण्यकाण्ड; संख्या संस्करण के अनुसार अलग है)"
+  en: "O king, people who always say pleasant things are easy to find. One who speaks what is unwelcome but good for you is rare, and so is one who listens to it."
+  hi: "हे राजन्! सदा मीठा बोलने वाले लोग आसानी से मिल जाते हैं। अप्रिय पर हितकर बात कहने वाला दुर्लभ है, और सुनने वाला भी।"
+  words:
+    - {w: सुलभाः, stem: sulaBa, g: m, case: 1, num: 3, hint: {en: "easy to find", hi: "सुलभ"}}
+    - {w: पुरुषाः, stem: puruza, g: m, case: 1, num: 3, hint: {en: "people, men", hi: "लोग"}}
+    - {w: राजन्, stem: rAjan, g: m, case: 8, num: 1, hint: {en: "O king!", hi: "हे राजा!"}}
+    - {w: सततम्, ind: true, hint: {en: "always", hi: "सदा"}}
+    - {w: प्रियवादिनः, stem: priyavAdin, g: m, case: 1, num: 3, hint: {en: "who say pleasant things", hi: "मीठा बोलने वाले"}}
+    - {w: अप्रियस्य, stem: apriya, g: n, case: 6, num: 1, hint: {en: "of what is unwelcome", hi: "अप्रिय का"}}
+    - {w: तु, ind: true, hint: {en: "but", hi: "पर, किन्तु"}}
+    - {w: पथ्यस्य, stem: paTya, g: n, case: 6, num: 1, hint: {en: "of what is good for one", hi: "हितकर का"}}
+    - {w: वक्ता, dhatu: "02.0058", krt: tfc, g: m, case: 1, num: 1, hint: {en: "speaker", hi: "बोलने वाला"}}
+    - {w: श्रोता, dhatu: "01.1092", krt: tfc, g: m, case: 1, num: 1, hint: {en: "listener", hi: "सुनने वाला"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: दुर्लभः, stem: durlaBa, g: m, case: 1, num: 1, hint: {en: "rare", hi: "दुर्लभ"}}

@@ -18,7 +18,7 @@ Ready-to-send drafts for finding **Sanskrit reviewers** and **voice volunteers**
 
 ## What we are asking for
 
-- **Reviewers**: 1 to 2 hours a week. Check items for correct Sanskrit and accurate English/Hindi translations, and answer the open questions in [../v1-status.md](../v1-status.md#questions-for-human-sanskrit-reviewers). Kids World items need two reviewers each. **2,045 items** wait for review: 10 script units, 50 units of Sanskrit for Everyone and 12 kids units. Start with units 1 to 10 of Sanskrit for Everyone.
+- **Reviewers**: 1 to 2 hours a week. Check items for correct Sanskrit and accurate English/Hindi translations, and answer the open questions in [../v1-status.md](../v1-status.md#questions-for-human-sanskrit-reviewers). Kids World items need two reviewers each. **2,258 items** wait for review: 10 script units, 60 units of Sanskrit for Everyone and 12 kids units. Start with units 1 to 10 of Sanskrit for Everyone.
 - **Voices**: record words and sentences in clear classical pronunciation ([pronunciation standard](../pronunciation.md)). The first batch is the 10 script units plus adult unit 1, about 150 short clips. Male and female voices are both welcome. Child voices need a parent's written consent.
 - **Credit**: every volunteer is named in the app and the repository. Contributions are released under CC BY-NC-SA 4.0. Nobody is paid, and nobody pays.
 

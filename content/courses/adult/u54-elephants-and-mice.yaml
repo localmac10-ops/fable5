@@ -1,0 +1,492 @@
+unit: adult-u54
+course: adult
+section: 6
+order: 4
+title: {en: "The elephants and the mice", hi: "हाथी और चूहे"}
+goal:
+  en: "Say who has what: बुद्धिमान् 'wise', बलवान् 'strong', गुणी 'gifted'."
+  hi: "किसके पास क्या है, कहें: बुद्धिमान्, बलवान्, गुणी।"
+tip:
+  en: "Add -मत् or -वत् to a thing and you name the one who has it: बुद्धि 'sense' gives बुद्धिमान् 'sensible', धन 'wealth' gives धनवान् 'rich'. For a woman say बुद्धिमती, धनवती; for many, बुद्धिमन्तः, धनवन्तः. -मत् is used after इ and उ, -वत् after अ and आ. The ending -इन् does the same work: बल 'strength' gives बली, गुण gives गुणी; their plural is बलिनः, गुणिनः."
+  hi: "किसी वस्तु के नाम में -मत् या -वत् जोड़ें तो वह जिसके पास है उसका नाम बन जाता है: बुद्धि से बुद्धिमान्, धन से धनवान्। स्त्री के लिए बुद्धिमती, धनवती; अनेक के लिए बुद्धिमन्तः, धनवन्तः। इ और उ के बाद -मत् आता है, अ और आ के बाद -वत्। -इन् भी यही काम करता है: बल से बली, गुण से गुणी; इनका बहुवचन है बलिनः, गुणिनः।"
+items:
+  - id: adult-u54-001
+    type: translate
+    sa: "मूषकाः"
+    en: ["the mice", "the rats", "mice", "rats"]
+    hi: ["चूहे"]
+    word_order: free
+    words:
+      - {w: मूषकाः, stem: mUzaka, g: m, case: 1, num: 3, hint: {en: "mice", hi: "चूहे"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-002
+    type: translate
+    sa: "यूथम्"
+    en: ["a herd", "the herd", "herd"]
+    hi: ["झुंड", "दल", "समूह"]
+    word_order: free
+    words:
+      - {w: यूथम्, stem: yUTa, g: n, case: 1, num: 1, hint: {en: "herd", hi: "झुंड"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-003
+    type: translate
+    sa: "सः बुद्धिमान् बालकः अस्ति।"
+    joined: "स बुद्धिमान् बालकोऽस्ति।"
+    en: ["He is a wise boy.", "He is an intelligent boy.", "He is a clever boy.", "He is a sensible boy."]
+    hi: ["वह बुद्धिमान लड़का है।", "वह बुद्धिमान बालक है।", "वह समझदार लड़का है।", "वह समझदार बालक है।", "वह होशियार लड़का है।", "वह होशियार बालक है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise, sensible", hi: "बुद्धिमान"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-004
+    type: translate
+    sa: "सीता बुद्धिमती अस्ति।"
+    joined: "सीता बुद्धिमत्यस्ति।"
+    en: ["Sita is wise.", "Sita is intelligent.", "Sita is clever.", "Sita is sensible."]
+    hi: ["सीता बुद्धिमती है।", "सीता बुद्धिमान है।", "सीता समझदार है।", "सीता होशियार है।"]
+    word_order: free
+    words:
+      - {w: सीता, stem: sItA, g: f, case: 1, num: 1, hint: {en: "Sītā (a name)", hi: "सीता"}}
+      - {w: बुद्धिमती, stem: budDi, matup: true, g: f, case: 1, num: 1, hint: {en: "wise, sensible (of a woman)", hi: "बुद्धिमती"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-005
+    type: translate
+    sa: "छात्राः बुद्धिमन्तः सन्ति।"
+    joined: "छात्रा बुद्धिमन्तः सन्ति।"
+    en: ["The students are wise.", "The students are intelligent.", "The students are clever.", "The students are sensible.", "Students are wise.", "Students are intelligent.", "Students are clever.", "Students are sensible."]
+    hi: ["छात्र बुद्धिमान हैं।", "छात्र समझदार हैं।", "छात्र होशियार हैं।", "विद्यार्थी बुद्धिमान हैं।", "विद्यार्थी समझदार हैं।", "विद्यार्थी होशियार हैं।"]
+    word_order: free
+    words:
+      - {w: छात्राः, stem: CAtra, g: m, case: 1, num: 3, hint: {en: "students (three or more)", hi: "छात्र (बहुवचन)"}}
+      - {w: बुद्धिमन्तः, stem: budDi, matup: true, g: m, case: 1, num: 3, hint: {en: "wise (of many)", hi: "बुद्धिमान (अनेक)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-006
+    type: translate
+    sa: "धनवान् न सर्वदा सुखी भवति।"
+    joined: "धनवान् न सर्वदा सुखी भवति।"
+    en: ["A rich man is not always happy.", "A rich person is not always happy.", "The rich man is not always happy.", "The rich person is not always happy.", "A wealthy man is not always happy.", "A wealthy person is not always happy.", "The wealthy man is not always happy.", "The wealthy person is not always happy."]
+    hi: ["धनवान सदा सुखी नहीं होता।", "धनवान सदा सुखी नहीं होता है।", "धनवान हमेशा सुखी नहीं होता।", "धनवान हमेशा सुखी नहीं होता है।", "धनी सदा सुखी नहीं होता।", "धनी सदा सुखी नहीं होता है।", "धनी हमेशा सुखी नहीं होता।", "धनी हमेशा सुखी नहीं होता है।", "अमीर सदा सुखी नहीं होता।", "अमीर सदा सुखी नहीं होता है।", "अमीर हमेशा सुखी नहीं होता।", "अमीर हमेशा सुखी नहीं होता है।"]
+    word_order: free
+    words:
+      - {w: धनवान्, stem: Dana, matup: true, g: m, case: 1, num: 1, hint: {en: "rich", hi: "धनवान"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: सर्वदा, ind: true, hint: {en: "always", hi: "हमेशा"}}
+      - {w: सुखी, stem: suKin, g: m, case: 1, num: 1, hint: {en: "happy", hi: "सुखी"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-007
+    type: translate
+    sa: "गुणवान् बालकः गुरुं नमति।"
+    joined: "गुणवान् बालको गुरुं नमति।"
+    en: ["The virtuous boy bows to the teacher.", "The virtuous boy bows to the guru.", "The virtuous boy bows to his teacher.", "The virtuous boy bows to his guru.", "The good boy bows to the teacher.", "The good boy bows to the guru.", "The good boy bows to his teacher.", "The good boy bows to his guru.", "The worthy boy bows to the teacher.", "The worthy boy bows to the guru.", "The worthy boy bows to his teacher.", "The worthy boy bows to his guru."]
+    hi: ["गुणवान बालक गुरु को नमन करता है।", "गुणवान बालक गुरु को प्रणाम करता है।", "गुणवान बालक गुरु को नमस्कार करता है।", "गुणवान लड़का गुरु को नमन करता है।", "गुणवान लड़का गुरु को प्रणाम करता है।", "गुणवान लड़का गुरु को नमस्कार करता है।", "गुणी बालक गुरु को नमन करता है।", "गुणी बालक गुरु को प्रणाम करता है।", "गुणी बालक गुरु को नमस्कार करता है।", "गुणी लड़का गुरु को नमन करता है।", "गुणी लड़का गुरु को प्रणाम करता है।", "गुणी लड़का गुरु को नमस्कार करता है।"]
+    word_order: free
+    words:
+      - {w: गुणवान्, stem: guRa, matup: true, g: m, case: 1, num: 1, hint: {en: "full of good qualities", hi: "गुणवान"}}
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: गुरुम्, stem: guru, g: m, case: 2, num: 1, hint: {en: "teacher, guru (object)", hi: "गुरु (कर्म)"}}
+      - {w: नमति, dhatu: "01.1136", lakara: lat, person: 3, num: 1, hint: {en: "bows", hi: "झुकता है, नमन करता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-008
+    type: translate
+    sa: "गजाः बलवन्तः भवन्ति।"
+    joined: "गजा बलवन्तो भवन्ति।"
+    en: ["Elephants are strong."]
+    hi: ["हाथी बलवान होते हैं।", "हाथी ताक़तवर होते हैं।", "हाथी शक्तिशाली होते हैं।", "हाथी बली होते हैं।"]
+    word_order: free
+    words:
+      - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+      - {w: बलवन्तः, stem: bala, matup: true, g: m, case: 1, num: 3, hint: {en: "strong (of many)", hi: "बलवान (अनेक)"}}
+      - {w: भवन्ति, dhatu: "01.0001", lakara: lat, person: 3, num: 3, hint: {en: "are, become", hi: "होते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-009
+    type: translate
+    sa: "राज्ञः सेना बलवती अस्ति।"
+    joined: "राज्ञः सेना बलवत्यस्ति।"
+    en: ["The king's army is strong.", "The army of the king is strong."]
+    hi: ["राजा की सेना बलवती है।", "राजा की सेना बलवान है।", "राजा की सेना शक्तिशाली है।", "राजा की सेना ताक़तवर है।"]
+    word_order: free
+    words:
+      - {w: राज्ञः, stem: rAjan, g: m, case: 6, num: 1, hint: {en: "the king's", hi: "राजा का"}}
+      - {w: सेना, stem: senA, g: f, case: 1, num: 1, hint: {en: "army", hi: "सेना"}}
+      - {w: बलवती, stem: bala, matup: true, g: f, case: 1, num: 1, hint: {en: "strong (of a woman)", hi: "बलवती"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-010
+    type: translate
+    sa: "गजानां राजा बली अस्ति।"
+    joined: "गजानां राजा बल्यस्ति।"
+    en: ["The king of the elephants is strong."]
+    hi: ["हाथियों का राजा बली है।", "हाथियों का राजा बलवान है।", "हाथियों का राजा ताक़तवर है।", "हाथियों का राजा शक्तिशाली है।"]
+    word_order: free
+    words:
+      - {w: गजानाम्, stem: gaja, g: m, case: 6, num: 3, hint: {en: "of the elephants", hi: "हाथियों का"}}
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: बली, stem: balin, g: m, case: 1, num: 1, hint: {en: "strong, a strong one", hi: "बली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-011
+    type: translate
+    sa: "वने बलिनः गजाः वसन्ति।"
+    joined: "वने बलिनो गजा वसन्ति।"
+    en: ["Strong elephants live in the forest.", "Strong elephants live in the woods.", "In the forest live strong elephants.", "There are strong elephants living in the forest."]
+    hi: ["वन में बली हाथी रहते हैं।", "वन में बलवान हाथी रहते हैं।", "वन में ताक़तवर हाथी रहते हैं।", "वन में शक्तिशाली हाथी रहते हैं।", "जंगल में बली हाथी रहते हैं।", "जंगल में बलवान हाथी रहते हैं।", "जंगल में ताक़तवर हाथी रहते हैं।", "जंगल में शक्तिशाली हाथी रहते हैं।"]
+    word_order: free
+    words:
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+      - {w: बलिनः, stem: balin, g: m, case: 1, num: 3, hint: {en: "strong ones", hi: "बली (अनेक)"}}
+      - {w: गजाः, stem: gaja, g: m, case: 1, num: 3, hint: {en: "elephants (three or more)", hi: "हाथी (बहुवचन)"}}
+      - {w: वसन्ति, dhatu: "01.1160", lakara: lat, person: 3, num: 3, hint: {en: "(they) live", hi: "रहते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-012
+    type: translate
+    sa: "गुणी सर्वत्र मित्राणि लभते।"
+    joined: "गुणी सर्वत्र मित्राणि लभते।"
+    en: ["A gifted person finds friends everywhere.", "A gifted person gets friends everywhere.", "A gifted person gains friends everywhere.", "A virtuous person finds friends everywhere.", "A virtuous person gets friends everywhere.", "A virtuous person gains friends everywhere.", "A good person finds friends everywhere.", "A good person gets friends everywhere.", "A good person gains friends everywhere.", "A person of merit finds friends everywhere.", "A person of merit gets friends everywhere.", "A person of merit gains friends everywhere."]
+    hi: ["गुणी सर्वत्र मित्र पाता है।", "गुणी सर्वत्र मित्र पा लेता है।", "गुणी सर्वत्र दोस्त पाता है।", "गुणी सर्वत्र दोस्त पा लेता है।", "गुणी सब जगह मित्र पाता है।", "गुणी सब जगह मित्र पा लेता है।", "गुणी सब जगह दोस्त पाता है।", "गुणी सब जगह दोस्त पा लेता है।", "गुणी हर जगह मित्र पाता है।", "गुणी हर जगह मित्र पा लेता है।", "गुणी हर जगह दोस्त पाता है।", "गुणी हर जगह दोस्त पा लेता है।"]
+    word_order: free
+    words:
+      - {w: गुणी, stem: guRin, g: m, case: 1, num: 1, hint: {en: "gifted, a person of merit", hi: "गुणी"}}
+      - {w: सर्वत्र, ind: true, hint: {en: "everywhere", hi: "सब जगह"}}
+      - {w: मित्राणि, stem: mitra, g: n, case: 2, num: 3, hint: {en: "friends (object)", hi: "मित्रों को"}}
+      - {w: लभते, dhatu: "01.1130", lakara: lat, person: 3, num: 1, hint: {en: "gets", hi: "पाता है, पाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-013
+    type: translate
+    sa: "गजराजः मूषकान् न पश्यति।"
+    joined: "गजराजो मूषकान् न पश्यति।"
+    en: ["The elephant king does not see the mice.", "The elephant king does not see the rats.", "The elephant king doesn't see the mice.", "The elephant king doesn't see the rats.", "The king of the elephants does not see the mice.", "The king of the elephants does not see the rats.", "The king of the elephants doesn't see the mice.", "The king of the elephants doesn't see the rats.", "The king of elephants does not see the mice.", "The king of elephants does not see the rats.", "The king of elephants doesn't see the mice.", "The king of elephants doesn't see the rats."]
+    hi: ["हाथियों का राजा चूहों को नहीं देखता।", "हाथियों का राजा चूहों को नहीं देखता है।", "गजराज चूहों को नहीं देखता।", "गजराज चूहों को नहीं देखता है।"]
+    word_order: free
+    words:
+      - {w: गजराजः, stem: gajarAja, g: m, case: 1, num: 1, hint: {en: "king of the elephants", hi: "हाथियों का राजा"}}
+      - {w: मूषकान्, stem: mUzaka, g: m, case: 2, num: 3, hint: {en: "mice (object)", hi: "चूहों को"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-014
+    type: translate
+    sa: "मूषकाणां गृहाणि मार्गे सन्ति।"
+    joined: "मूषकाणां गृहाणि मार्गे सन्ति।"
+    en: ["The houses of the mice are on the path.", "The houses of the mice are on the road.", "The houses of the mice are on the way.", "The houses of the mice are in the path.", "The houses of the mice are in the road.", "The houses of the mice are in the way.", "The houses of the rats are on the path.", "The houses of the rats are on the road.", "The houses of the rats are on the way.", "The houses of the rats are in the path.", "The houses of the rats are in the road.", "The houses of the rats are in the way.", "The homes of the mice are on the path.", "The homes of the mice are on the road.", "The homes of the mice are on the way.", "The homes of the mice are in the path.", "The homes of the mice are in the road.", "The homes of the mice are in the way.", "The homes of the rats are on the path.", "The homes of the rats are on the road.", "The homes of the rats are on the way.", "The homes of the rats are in the path.", "The homes of the rats are in the road.", "The homes of the rats are in the way."]
+    hi: ["चूहों के घर रास्ते में हैं।", "चूहों के घर रास्ते पर हैं।", "चूहों के घर मार्ग में हैं।", "चूहों के घर मार्ग पर हैं।"]
+    word_order: free
+    words:
+      - {w: मूषकाणाम्, stem: mUzaka, g: m, case: 6, num: 3, hint: {en: "of the mice", hi: "चूहों का"}}
+      - {w: गृहाणि, stem: gfha, g: n, case: 1, num: 3, hint: {en: "houses, homes", hi: "घर (अनेक)"}}
+      - {w: मार्गे, stem: mArga, g: m, case: 7, num: 1, hint: {en: "on the road (place)", hi: "सड़क पर"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-015
+    type: translate
+    sa: "मूषकाः दन्तैः जालं छिन्दन्ति।"
+    joined: "मूषका दन्तैर्जालं छिन्दन्ति।"
+    en: ["The mice cut the net with their teeth.", "The mice cut the net with the teeth.", "The mice are cutting the net with their teeth.", "The mice are cutting the net with the teeth.", "The rats cut the net with their teeth.", "The rats cut the net with the teeth.", "The rats are cutting the net with their teeth.", "The rats are cutting the net with the teeth."]
+    hi: ["चूहे दाँतों से जाल काटते हैं।", "चूहे दाँतों से जाल काट रहे हैं।", "चूहे अपने दाँतों से जाल काटते हैं।", "चूहे अपने दाँतों से जाल काट रहे हैं।"]
+    word_order: free
+    words:
+      - {w: मूषकाः, stem: mUzaka, g: m, case: 1, num: 3, hint: {en: "mice", hi: "चूहे"}}
+      - {w: दन्तैः, stem: danta, g: m, case: 3, num: 3, hint: {en: "with (their) teeth", hi: "दाँतों से"}}
+      - {w: जालम्, stem: jAla, g: n, case: 2, num: 1, hint: {en: "net (object)", hi: "जाल को"}}
+      - {w: छिन्दन्ति, dhatu: "07.0003", lakara: lat, person: 3, num: 3, hint: {en: "they cut", hi: "वे काटते हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-016
+    type: translate
+    sa: "भवान् अन्येन मार्गेण गच्छतु।"
+    joined: "भवानन्येन मार्गेण गच्छतु।"
+    en: ["Please go by another way.", "Please go by another path.", "Please go by another road.", "Please go by a different way.", "Please go by a different path.", "Please go by a different road.", "Go by another way.", "Go by another path.", "Go by another road.", "Go by a different way.", "Go by a different path.", "Go by a different road."]
+    hi: ["आप दूसरे रास्ते से जाइए।", "आप दूसरे रास्ते से जाएँ।", "आप दूसरे मार्ग से जाइए।", "आप दूसरे मार्ग से जाएँ।", "आप अन्य रास्ते से जाइए।", "आप अन्य रास्ते से जाएँ।", "आप अन्य मार्ग से जाइए।", "आप अन्य मार्ग से जाएँ।"]
+    word_order: free
+    words:
+      - {w: भवान्, exception: bhavan, hint: {en: "you (to a man, polite)", hi: "आप (पुरुष)"}}
+      - {w: अन्येन, stem: anya, g: m, case: 3, num: 1, hint: {en: "by another", hi: "दूसरे से"}}
+      - {w: मार्गेण, stem: mArga, g: m, case: 3, num: 1, hint: {en: "by a way, along a path", hi: "रास्ते से"}}
+      - {w: गच्छतु, dhatu: "01.1137", lakara: lot, person: 3, num: 1, hint: {en: "please go; may he go", hi: "जाइए, वह जाए"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-017
+    type: translate
+    sa: "गजः जाले बद्धः।"
+    joined: "गजो जाले बद्धः।"
+    en: ["The elephant is caught in the net.", "The elephant is caught in a net.", "The elephant is trapped in the net.", "The elephant is trapped in a net.", "The elephant is tied in the net.", "The elephant is tied in a net.", "The elephant was caught in the net.", "The elephant was caught in a net.", "The elephant was trapped in the net.", "The elephant was trapped in a net."]
+    hi: ["हाथी जाल में फँस गया।", "हाथी जाल में फँसा है।", "हाथी जाल में बँधा है।", "हाथी जाल में बँध गया।"]
+    word_order: free
+    words:
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+      - {w: बद्धः, dhatu: "09.0044", krt: kta, g: m, case: 1, num: 1, hint: {en: "caught, tied", hi: "बँधा हुआ, फँसा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-018
+    type: translate
+    sa: "बुद्धिमती राज्ञी सत्यं वदति।"
+    joined: "बुद्धिमती राज्ञी सत्यं वदति।"
+    en: ["The wise queen speaks the truth.", "The wise queen tells the truth.", "The wise queen is speaking the truth.", "The wise queen is telling the truth.", "The intelligent queen speaks the truth.", "The intelligent queen tells the truth.", "The intelligent queen is speaking the truth.", "The intelligent queen is telling the truth.", "The sensible queen speaks the truth.", "The sensible queen tells the truth.", "The sensible queen is speaking the truth.", "The sensible queen is telling the truth."]
+    hi: ["बुद्धिमती रानी सच बोलती है।", "बुद्धिमती रानी सच बोल रही है।", "बुद्धिमती रानी सच कहती है।", "बुद्धिमती रानी सत्य बोलती है।", "बुद्धिमती रानी सत्य बोल रही है।", "बुद्धिमती रानी सत्य कहती है।", "बुद्धिमान रानी सच बोलती है।", "बुद्धिमान रानी सच बोल रही है।", "बुद्धिमान रानी सच कहती है।", "बुद्धिमान रानी सत्य बोलती है।", "बुद्धिमान रानी सत्य बोल रही है।", "बुद्धिमान रानी सत्य कहती है।", "समझदार रानी सच बोलती है।", "समझदार रानी सच बोल रही है।", "समझदार रानी सच कहती है।", "समझदार रानी सत्य बोलती है।", "समझदार रानी सत्य बोल रही है।", "समझदार रानी सत्य कहती है।"]
+    word_order: free
+    words:
+      - {w: बुद्धिमती, stem: budDi, matup: true, g: f, case: 1, num: 1, hint: {en: "wise, sensible (of a woman)", hi: "बुद्धिमती"}}
+      - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी"}}
+      - {w: सत्यम्, stem: satya, g: n, case: 2, num: 1, hint: {en: "the truth (object)", hi: "सच (कर्म)"}}
+      - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "says, speaks", hi: "कहता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-019
+    type: translate
+    sa: "यः बली अस्ति, सः भारं वहति।"
+    joined: "यो बल्यस्ति, स भारं वहति।"
+    en: ["He who is strong carries the load.", "He who is strong carries the burden.", "The one who is strong carries the load.", "The one who is strong carries the burden.", "One who is strong carries the load.", "One who is strong carries the burden."]
+    hi: ["जो बली है, वह भार उठाता है।", "जो बली है, वह भार ढोता है।", "जो बली है, वह बोझ उठाता है।", "जो बली है, वह बोझ ढोता है।", "जो बली है वह भार उठाता है।", "जो बली है वह भार ढोता है।", "जो बली है वह बोझ उठाता है।", "जो बली है वह बोझ ढोता है।", "जो बलवान है, वह भार उठाता है।", "जो बलवान है, वह भार ढोता है।", "जो बलवान है, वह बोझ उठाता है।", "जो बलवान है, वह बोझ ढोता है।", "जो बलवान है वह भार उठाता है।", "जो बलवान है वह भार ढोता है।", "जो बलवान है वह बोझ उठाता है।", "जो बलवान है वह बोझ ढोता है।", "जो ताक़तवर है, वह भार उठाता है।", "जो ताक़तवर है, वह भार ढोता है।", "जो ताक़तवर है, वह बोझ उठाता है।", "जो ताक़तवर है, वह बोझ ढोता है।", "जो ताक़तवर है वह भार उठाता है।", "जो ताक़तवर है वह भार ढोता है।", "जो ताक़तवर है वह बोझ उठाता है।", "जो ताक़तवर है वह बोझ ढोता है।"]
+    word_order: free
+    words:
+      - {w: यः, stem: yad, g: m, case: 1, num: 1, hint: {en: "who, the one who (man)", hi: "जो (पु.)"}}
+      - {w: बली, stem: balin, g: m, case: 1, num: 1, hint: {en: "strong, a strong one", hi: "बली"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: भारम्, stem: BAra, g: m, case: 2, num: 1, hint: {en: "load (object)", hi: "बोझ (कर्म)"}}
+      - {w: वहति, dhatu: "01.1159", lakara: lat, person: 3, num: 1, hint: {en: "carries", hi: "ढोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-020
+    type: translate
+    sa: "अद्य गजः मुक्तः।"
+    joined: "अद्य गजो मुक्तः।"
+    en: ["Today the elephant is free.", "Today the elephant is freed.", "The elephant is free today.", "The elephant is freed today."]
+    hi: ["आज हाथी मुक्त है।", "आज हाथी मुक्त हो गया।", "आज हाथी छूट गया।", "आज हाथी आज़ाद है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: मुक्तः, dhatu: "06.0166", krt: kta, g: m, case: 1, num: 1, hint: {en: "set free", hi: "मुक्त, छूटा हुआ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u54-021
+    type: translate
+    sa: "वयम् अपि उपकारं करिष्यामः।"
+    joined: "वयमप्युपकारं करिष्यामः।"
+    en: ["We too will do a good turn.", "We too will do a kindness.", "We too will do a favour.", "We too will do a favor.", "We will also do a good turn.", "We will also do a kindness.", "We will also do a favour.", "We will also do a favor.", "We too shall do a good turn.", "We too shall do a kindness.", "We too shall do a favour.", "We too shall do a favor.", "We will do a good turn too.", "We will do a kindness too.", "We will do a favour too.", "We will do a favor too."]
+    hi: ["हम भी उपकार करेंगे।", "हम भी भलाई करेंगे।", "हम भी मदद करेंगे।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: उपकारम्, stem: upakAra, g: m, case: 2, num: 1, hint: {en: "a good turn (object)", hi: "उपकार (कर्म)"}}
+      - {w: करिष्यामः, dhatu: "08.0010", lakara: lrt, person: 1, num: 3, hint: {en: "we shall do", hi: "हम करेंगे"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Small friends", hi: "छोटे मित्र"}
+  lines:
+    - who: arjuna
+      sa: "गजानां यूथं प्रतिदिनं सरोवरम् अगच्छत्। मार्गे मूषकाणां गृहाणि आसन्।"
+      joined: "गजानां यूथं प्रतिदिनं सरोवरमगच्छत्। मार्गे मूषकाणां गृहाण्यासन्।"
+      en: "A herd of elephants went to the lake every day. The homes of the mice were on the way."
+      hi: "हाथियों का झुंड रोज़ सरोवर जाता था। रास्ते में चूहों के घर थे।"
+      words:
+        - {w: गजानाम्, stem: gaja, g: m, case: 6, num: 3, hint: {en: "of the elephants", hi: "हाथियों का"}}
+        - {w: यूथम्, stem: yUTa, g: n, case: 1, num: 1, hint: {en: "herd", hi: "झुंड"}}
+        - {w: प्रतिदिनम्, ind: true, hint: {en: "every day", hi: "रोज़, प्रतिदिन"}}
+        - {w: सरोवरम्, stem: sarovara, g: n, case: 1, num: 1, hint: {en: "lake, holy tank", hi: "सरोवर"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+        - {w: मार्गे, stem: mArga, g: m, case: 7, num: 1, hint: {en: "on the road (place)", hi: "सड़क पर"}}
+        - {w: मूषकाणाम्, stem: mUzaka, g: m, case: 6, num: 3, hint: {en: "of the mice", hi: "चूहों का"}}
+        - {w: गृहाणि, stem: gfha, g: n, case: 1, num: 3, hint: {en: "houses, homes", hi: "घर (अनेक)"}}
+        - {w: आसन्, dhatu: "02.0060", lakara: lan, person: 3, num: 3, hint: {en: "(they) were", hi: "थे, थीं"}}
+    - who: mira
+      sa: "मूषकाः अत्यन्तं भीताः आसन्।"
+      joined: "मूषका अत्यन्तं भीता आसन्।"
+      en: "The mice were terribly frightened."
+      hi: "चूहे बहुत डरे हुए थे।"
+      words:
+        - {w: मूषकाः, stem: mUzaka, g: m, case: 1, num: 3, hint: {en: "mice", hi: "चूहे"}}
+        - {w: अत्यन्तम्, ind: true, hint: {en: "extremely", hi: "अत्यंत, बहुत"}}
+        - {w: भीताः, stem: BIta, g: m, case: 1, num: 3, hint: {en: "afraid (many)", hi: "डरे हुए"}}
+        - {w: आसन्, dhatu: "02.0060", lakara: lan, person: 3, num: 3, hint: {en: "(they) were", hi: "थे, थीं"}}
+    - who: arjuna
+      sa: "मूषकाणां राजा अवदत्, राजन्, अन्येन मार्गेण गच्छतु! वयम् अपि उपकारं करिष्यामः।"
+      joined: "मूषकाणां राजावदत्, राजन्, अन्येन मार्गेण गच्छतु! वयमप्युपकारं करिष्यामः।"
+      en: "The king of the mice said, “O king, please go by another way! We too shall do you a good turn.”"
+      hi: "चूहों के राजा ने कहा, “राजन्, दूसरे रास्ते से जाइए! हम भी उपकार करेंगे।”"
+      words:
+        - {w: मूषकाणाम्, stem: mUzaka, g: m, case: 6, num: 3, hint: {en: "of the mice", hi: "चूहों का"}}
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+        - {w: राजन्, stem: rAjan, g: m, case: 8, num: 1, hint: {en: "O king!", hi: "हे राजा!"}}
+        - {w: अन्येन, stem: anya, g: m, case: 3, num: 1, hint: {en: "by another", hi: "दूसरे से"}}
+        - {w: मार्गेण, stem: mArga, g: m, case: 3, num: 1, hint: {en: "by a way, along a path", hi: "रास्ते से"}}
+        - {w: गच्छतु, dhatu: "01.1137", lakara: lot, person: 3, num: 1, hint: {en: "please go; may he go", hi: "जाइए, वह जाए"}}
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: उपकारम्, stem: upakAra, g: m, case: 2, num: 1, hint: {en: "a good turn (object)", hi: "उपकार (कर्म)"}}
+        - {w: करिष्यामः, dhatu: "08.0010", lakara: lrt, person: 1, num: 3, hint: {en: "we shall do", hi: "हम करेंगे"}}
+    - who: mira
+      sa: "गजराजः गुणवान् आसीत्। सः अन्येन मार्गेण अगच्छत्।"
+      joined: "गजराजो गुणवानासीत्। सोऽन्येन मार्गेणागच्छत्।"
+      en: "The elephant king was a good soul. He went by another way."
+      hi: "गजराज गुणवान था। वह दूसरे रास्ते से गया।"
+      words:
+        - {w: गजराजः, stem: gajarAja, g: m, case: 1, num: 1, hint: {en: "king of the elephants", hi: "हाथियों का राजा"}}
+        - {w: गुणवान्, stem: guRa, matup: true, g: m, case: 1, num: 1, hint: {en: "full of good qualities", hi: "गुणवान"}}
+        - {w: आसीत्, dhatu: "02.0060", lakara: lan, person: 3, num: 1, hint: {en: "was", hi: "था, थी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: अन्येन, stem: anya, g: m, case: 3, num: 1, hint: {en: "by another", hi: "दूसरे से"}}
+        - {w: मार्गेण, stem: mArga, g: m, case: 3, num: 1, hint: {en: "by a way, along a path", hi: "रास्ते से"}}
+        - {w: अगच्छत्, dhatu: "01.1137", lakara: lan, person: 3, num: 1, hint: {en: "went", hi: "गया, गई"}}
+    - who: arjuna
+      sa: "कदाचित् सः जाले बद्धः। बलवान् अपि सः मुक्तः न अभवत्।"
+      joined: "कदाचित् स जाले बद्धः। बलवानपि स मुक्तो नाभवत्।"
+      en: "One day he was caught in a net. Strong as he was, he could not get free."
+      hi: "एक दिन वह जाल में फँस गया। बलवान होकर भी वह छूट न सका।"
+      words:
+        - {w: कदाचित्, ind: true, hint: {en: "sometimes", hi: "कभी-कभी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+        - {w: बद्धः, dhatu: "09.0044", krt: kta, g: m, case: 1, num: 1, hint: {en: "caught, tied", hi: "बँधा हुआ, फँसा"}}
+        - {w: बलवान्, exception: balavan, hint: {en: "strong", hi: "बलवान, ताक़तवर"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+        - {w: मुक्तः, dhatu: "06.0166", krt: kta, g: m, case: 1, num: 1, hint: {en: "set free", hi: "मुक्त, छूटा हुआ"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    - who: mira
+      sa: "मूषकाः आगच्छन्। ते दन्तैः जालं छिन्दन्ति। गजः मुक्तः!"
+      joined: "मूषका आगच्छन्। ते दन्तैर्जालं छिन्दन्ति। गजो मुक्तः!"
+      en: "The mice came. They cut the net with their teeth. The elephant is free!"
+      hi: "चूहे आए। वे दाँतों से जाल काटते हैं। हाथी मुक्त है!"
+      words:
+        - {w: मूषकाः, stem: mUzaka, g: m, case: 1, num: 3, hint: {en: "mice", hi: "चूहे"}}
+        - {w: आगच्छन्, pre: [AN], dhatu: "01.1137", lakara: lan, person: 3, num: 3, hint: {en: "(they) came", hi: "आए, आईं"}}
+        - {w: ते, stem: tad, g: m, case: 1, num: 3, hint: {en: "they (masc., three or more)", hi: "वे (पुं., बहुवचन)"}}
+        - {w: दन्तैः, stem: danta, g: m, case: 3, num: 3, hint: {en: "with (their) teeth", hi: "दाँतों से"}}
+        - {w: जालम्, stem: jAla, g: n, case: 2, num: 1, hint: {en: "net (object)", hi: "जाल को"}}
+        - {w: छिन्दन्ति, dhatu: "07.0003", lakara: lat, person: 3, num: 3, hint: {en: "they cut", hi: "वे काटते हैं"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: मुक्तः, dhatu: "06.0166", krt: kta, g: m, case: 1, num: 1, hint: {en: "set free", hi: "मुक्त, छूटा हुआ"}}
+    - who: shuka
+      sa: "मूषकः लघुः, किन्तु बुद्धिमान्!"
+      joined: "मूषको लघुः, किन्तु बुद्धिमान्!"
+      en: "A mouse is small, but wise!"
+      hi: "चूहा छोटा है, पर बुद्धिमान है!"
+      words:
+        - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+        - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+        - {w: किन्तु, ind: true, hint: {en: "but", hi: "लेकिन, किंतु"}}
+        - {w: बुद्धिमान्, stem: budDi, matup: true, g: m, case: 1, num: 1, hint: {en: "wise, sensible", hi: "बुद्धिमान"}}
+    - who: arjuna
+      sa: "मित्रं लघु अपि मित्रम् एव।"
+      joined: "मित्रं लघ्वपि मित्रमेव।"
+      en: "A friend, though small, is still a friend."
+      hi: "मित्र छोटा हो, तब भी मित्र ही है।"
+      words:
+        - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र"}}
+        - {w: लघु, stem: laGu, g: n, case: 1, num: 1, hint: {en: "light", hi: "लघु, हल्का"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+  questions:
+    - q: {en: "What did the king of the mice ask for?", hi: "चूहों के राजा ने क्या माँगा?"}
+      options: [{en: "Food from the lake", hi: "सरोवर से भोजन"}, {en: "That the elephants take another way", hi: "कि हाथी दूसरे रास्ते से जाएँ"}, {en: "A ride to the lake", hi: "सरोवर तक सवारी"}]
+      answer: 1
+    - q: {en: "How did the mice help?", hi: "चूहों ने कैसे मदद की?"}
+      options: [{en: "They cut the net with their teeth", hi: "दाँतों से जाल काट दिया"}, {en: "They called the hunter", hi: "शिकारी को बुलाया"}, {en: "They brought water", hi: "पानी लाए"}]
+      answer: 0
+    - q: {en: "What does बुद्धिमान् mean?", hi: "बुद्धिमान् का अर्थ क्या है?"}
+      options: [{en: "Strong", hi: "बलवान"}, {en: "Rich", hi: "धनवान"}, {en: "One who has sense", hi: "जिसके पास बुद्धि हो"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "गुणी गुणं वेत्ति न वेत्ति निर्गुणः बली बलं वेत्ति न वेत्ति निर्बलः। पिकः वसन्तस्य गुणं न वायसः करी च सिंहस्य बलं न मूषकः॥"
+  joined: "गुणी गुणं वेत्ति न वेत्ति निर्गुणो बली बलं वेत्ति न वेत्ति निर्बलः। पिको वसन्तस्य गुणं न वायसः करी च सिंहस्य बलं न मूषकः॥"
+  source:
+    en: "An old verse (author unknown), handed down in the collections of good sayings"
+    hi: "प्राचीन सुभाषित (कवि अज्ञात), सुभाषित संग्रहों से"
+  en: "The gifted know what a gift is, the giftless do not; the strong know strength, the weak do not. The cuckoo knows the worth of spring, not the crow; the elephant knows the lion's strength, not the mouse."
+  hi: "गुणी ही गुण को जानता है, निर्गुण नहीं; बली ही बल को जानता है, निर्बल नहीं। वसंत का गुण कोयल जानती है, कौआ नहीं; सिंह का बल हाथी जानता है, चूहा नहीं।"
+  words:
+    - {w: गुणी, stem: guRin, g: m, case: 1, num: 1, hint: {en: "one who has merit", hi: "गुणी"}}
+    - {w: गुणम्, stem: guRa, g: m, case: 2, num: 1, hint: {en: "merit (object)", hi: "गुण को"}}
+    - {w: वेत्ति, dhatu: "02.0059", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: वेत्ति, dhatu: "02.0059", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    - {w: निर्गुणः, stem: nirguRa, g: m, case: 1, num: 1, hint: {en: "one without merit", hi: "निर्गुण, गुणहीन"}}
+    - {w: बली, stem: balin, g: m, case: 1, num: 1, hint: {en: "the strong one", hi: "बली"}}
+    - {w: बलम्, stem: bala, g: n, case: 2, num: 1, hint: {en: "strength (object)", hi: "बल को"}}
+    - {w: वेत्ति, dhatu: "02.0059", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: वेत्ति, dhatu: "02.0059", lakara: lat, person: 3, num: 1, hint: {en: "knows", hi: "जानता है"}}
+    - {w: निर्बलः, stem: nirbala, g: m, case: 1, num: 1, hint: {en: "the weak one", hi: "निर्बल"}}
+    - {w: पिकः, stem: pika, g: m, case: 1, num: 1, hint: {en: "cuckoo", hi: "कोयल"}}
+    - {w: वसन्तस्य, stem: vasanta, g: m, case: 6, num: 1, hint: {en: "of spring", hi: "वसंत का"}}
+    - {w: गुणम्, stem: guRa, g: m, case: 2, num: 1, hint: {en: "merit (object)", hi: "गुण को"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: वायसः, stem: vAyasa, g: m, case: 1, num: 1, hint: {en: "crow", hi: "कौआ"}}
+    - {w: करी, stem: karin, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+    - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - {w: सिंहस्य, stem: siMha, g: m, case: 6, num: 1, hint: {en: "of the lion", hi: "सिंह का"}}
+    - {w: बलम्, stem: bala, g: n, case: 2, num: 1, hint: {en: "strength (object)", hi: "बल को"}}
+    - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}

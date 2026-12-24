@@ -1,0 +1,514 @@
+unit: adult-u56
+course: adult
+section: 6
+order: 6
+title: {en: "The bird with two heads", hi: "दो मुँह वाला पक्षी"}
+goal:
+  en: "Talk about pairs in every case: with two hands, of two friends, in both feet."
+  hi: "जोड़ों की बात हर रूप में करें: दोनों हाथों से, दो मित्रों का, दोनों पैरों में।"
+tip:
+  en: "Sanskrit has a form for exactly two, and eyes, ears, hands and feet always use it. You know हस्तौ and नेत्रे. The other cases need only two endings. -भ्याम् means 'by, with, for or from the two': हस्ताभ्याम्, नेत्राभ्याम्. -योः means 'of the two' or 'in the two': हस्तयोः, ग्रीवयोः. In the same way आवयोः is 'of us two', तयोः 'of those two' and द्वयोः 'of two'. उभौ and उभे mean 'both'."
+  hi: "संस्कृत में ठीक दो के लिए अलग रूप है; आँख, कान, हाथ और पैर सदा इसी में आते हैं। हस्तौ और नेत्रे आप जानते हैं। बाकी रूपों के लिए केवल दो अंत हैं। -भ्याम् यानी 'दोनों से, के साथ, के लिए': हस्ताभ्याम्, नेत्राभ्याम्। -योः यानी 'दोनों का' या 'दोनों में': हस्तयोः, ग्रीवयोः। ऐसे ही आवयोः 'हम दोनों का', तयोः 'उन दोनों का' और द्वयोः 'दो का'। उभौ और उभे यानी 'दोनों'।"
+items:
+  - id: adult-u56-001
+    type: translate
+    sa: "ग्रीवा"
+    en: ["the neck", "a neck", "neck"]
+    hi: ["गरदन", "गर्दन", "ग्रीवा"]
+    word_order: free
+    words:
+      - {w: ग्रीवा, stem: grIvA, g: f, case: 1, num: 1, hint: {en: "neck", hi: "गरदन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-002
+    type: translate
+    sa: "उदरम्"
+    en: ["the belly", "the stomach", "a belly", "a stomach", "belly", "stomach"]
+    hi: ["पेट", "उदर"]
+    word_order: free
+    words:
+      - {w: उदरम्, stem: udara, g: n, case: 1, num: 1, hint: {en: "belly, stomach", hi: "पेट"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-003
+    type: translate
+    sa: "कलहः"
+    en: ["a quarrel", "the quarrel", "quarrel"]
+    hi: ["झगड़ा", "कलह"]
+    word_order: free
+    words:
+      - {w: कलहः, stem: kalaha, g: m, case: 1, num: 1, hint: {en: "quarrel", hi: "झगड़ा, कलह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-004
+    type: translate
+    sa: "अहं हस्ताभ्यां कार्यं करोमि।"
+    joined: "अहं हस्ताभ्यां कार्यं करोमि।"
+    en: ["I work with both hands.", "I work with my two hands.", "I work with two hands.", "I work with my hands.", "I do the work with both hands.", "I do the work with my hands."]
+    hi: ["मैं दोनों हाथों से काम करता हूँ।", "मैं दोनों हाथों से काम करती हूँ।", "मैं दोनों हाथों से कार्य करता हूँ।", "मैं दोनों हाथों से कार्य करती हूँ।", "मैं दो हाथों से काम करता हूँ।", "मैं दो हाथों से काम करती हूँ।", "मैं दो हाथों से कार्य करता हूँ।", "मैं दो हाथों से कार्य करती हूँ।", "मैं हाथों से काम करता हूँ।", "मैं हाथों से काम करती हूँ।", "मैं हाथों से कार्य करता हूँ।", "मैं हाथों से कार्य करती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: हस्ताभ्याम्, stem: hasta, g: m, case: 3, num: 2, hint: {en: "with both hands", hi: "दोनों हाथों से"}}
+      - {w: कार्यम्, stem: kArya, g: n, case: 2, num: 1, hint: {en: "work (object)", hi: "काम (कर्म)"}}
+      - {w: करोमि, dhatu: "08.0010", lakara: lat, person: 1, num: 1, hint: {en: "(I) do, have (a meal)", hi: "करता/करती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-005
+    type: translate
+    sa: "सः नेत्राभ्यां पश्यति।"
+    joined: "स नेत्राभ्यां पश्यति।"
+    en: ["He sees with both eyes.", "He sees with his two eyes.", "He sees with two eyes.", "He sees with his eyes."]
+    hi: ["वह दोनों आँखों से देखता है।", "वह दो आँखों से देखता है।", "वह आँखों से देखता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: नेत्राभ्याम्, stem: netra, g: n, case: 3, num: 2, hint: {en: "with both eyes", hi: "दोनों आँखों से"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks at, sees", hi: "देखता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-006
+    type: translate
+    sa: "सा कर्णाभ्यां शृणोति।"
+    joined: "सा कर्णाभ्यां शृणोति।"
+    en: ["She hears with both ears.", "She hears with her two ears.", "She hears with two ears.", "She hears with her ears.", "She listens with both ears.", "She listens with her two ears.", "She listens with two ears.", "She listens with her ears."]
+    hi: ["वह दोनों कानों से सुनती है।", "वह दो कानों से सुनती है।", "वह कानों से सुनती है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she", hi: "वह (स्त्री.)"}}
+      - {w: कर्णाभ्याम्, stem: karRa, g: m, case: 3, num: 2, hint: {en: "with both ears", hi: "दोनों कानों से"}}
+      - {w: शृणोति, dhatu: "01.1092", lakara: lat, person: 3, num: 1, hint: {en: "listens to, hears", hi: "सुनती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-007
+    type: translate
+    sa: "बालकः पादाभ्यां चलति।"
+    joined: "बालकः पादाभ्यां चलति।"
+    en: ["The boy walks on two feet.", "The boy walks on both feet.", "The boy walks on his feet.", "The boy walks with two feet.", "The boy walks with both feet.", "The boy walks with his feet."]
+    hi: ["लड़का दोनों पैरों से चलता है।", "लड़का दो पैरों से चलता है।", "लड़का पैरों से चलता है।", "बालक दोनों पैरों से चलता है।", "बालक दो पैरों से चलता है।", "बालक पैरों से चलता है।"]
+    word_order: free
+    words:
+      - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+      - {w: पादाभ्याम्, stem: pAda, g: m, case: 3, num: 2, hint: {en: "on two feet, with both feet", hi: "दोनों पैरों से"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "moves", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-008
+    type: translate
+    sa: "पक्षिणः द्वे ग्रीवे स्तः।"
+    joined: "पक्षिणो द्वे ग्रीवे स्तः।"
+    en: ["The bird has two necks."]
+    hi: ["पक्षी की दो गरदनें हैं।", "पक्षी की दो गर्दनें हैं।"]
+    word_order: free
+    words:
+      - {w: पक्षिणः, stem: pakzin, g: m, case: 6, num: 1, hint: {en: "of the bird", hi: "पक्षी का"}}
+      - {w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}
+      - {w: ग्रीवे, stem: grIvA, g: f, case: 1, num: 2, hint: {en: "two necks", hi: "दो गरदनें"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-009
+    type: translate
+    sa: "ग्रीवयोः उपरि मुखे स्तः।"
+    joined: "ग्रीवयोरुपरि मुखे स्तः।"
+    en: ["There are two mouths above the two necks.", "There are two mouths above the necks.", "There are two mouths on the two necks.", "There are two mouths on the necks.", "There are two faces above the two necks.", "There are two faces above the necks.", "There are two faces on the two necks.", "There are two faces on the necks.", "Above the two necks there are two mouths.", "Above the two necks there are two faces.", "Above the necks there are two mouths.", "Above the necks there are two faces.", "Above the two necks are two mouths.", "Above the two necks are two faces.", "Above the necks are two mouths.", "Above the necks are two faces."]
+    hi: ["दोनों गरदनों के ऊपर दो मुँह हैं।", "दोनों गर्दनों के ऊपर दो मुँह हैं।", "गरदनों के ऊपर दो मुँह हैं।", "गर्दनों के ऊपर दो मुँह हैं।"]
+    word_order: free
+    words:
+      - {w: ग्रीवयोः, stem: grIvA, g: f, case: 6, num: 2, hint: {en: "of the two necks", hi: "दोनों गरदनों का"}}
+      - {w: उपरि, ind: true, hint: {en: "above, on top (of)", hi: "ऊपर"}}
+      - {w: मुखे, stem: muKa, g: n, case: 1, num: 2, hint: {en: "two mouths, two faces", hi: "दो मुँह"}}
+      - {w: स्तः, dhatu: "02.0060", lakara: lat, person: 3, num: 2, hint: {en: "(two) are", hi: "(दो) हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-010
+    type: translate
+    sa: "तस्य एकम् उदरम् अस्ति।"
+    joined: "तस्यैकमुदरमस्ति।"
+    en: ["It has one belly.", "It has one stomach.", "He has one belly.", "He has one stomach."]
+    hi: ["उसका एक पेट है।", "उसके एक पेट है।", "उसका एक ही पेट है।"]
+    word_order: free
+    words:
+      - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+      - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+      - {w: उदरम्, stem: udara, g: n, case: 1, num: 1, hint: {en: "belly, stomach", hi: "पेट"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-011
+    type: translate
+    sa: "सः द्वाभ्यां मुखाभ्यां खादति।"
+    joined: "स द्वाभ्यां मुखाभ्यां खादति।"
+    en: ["It eats with two mouths.", "He eats with two mouths."]
+    hi: ["वह दो मुँहों से खाता है।", "वह दोनों मुँहों से खाता है।", "वह दो मुँह से खाता है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he", hi: "वह (पुं.)"}}
+      - {w: द्वाभ्याम्, stem: dvi, g: n, case: 3, num: 2, hint: {en: "with two", hi: "दो से"}}
+      - {w: मुखाभ्याम्, stem: muKa, g: n, case: 3, num: 2, hint: {en: "with two mouths", hi: "दो मुँहों से"}}
+      - {w: खादति, dhatu: "01.0051", lakara: lat, person: 3, num: 1, hint: {en: "eats", hi: "खाता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-012
+    type: translate
+    sa: "एकेन मुखेन अमृतफलं भक्षितम्।"
+    joined: "एकेन मुखेनामृतफलं भक्षितम्।"
+    en: ["The nectar fruit was eaten by one mouth.", "The sweet fruit was eaten by one mouth.", "A nectar fruit was eaten by one mouth.", "A sweet fruit was eaten by one mouth.", "One mouth ate the nectar fruit.", "One mouth ate the sweet fruit.", "One mouth ate a nectar fruit.", "One mouth ate a sweet fruit."]
+    hi: ["एक मुँह ने अमृतफल खाया।", "एक मुँह ने अमृतफल खा लिया।", "एक मुँह ने अमृत जैसा फल खाया।", "एक मुँह ने अमृत जैसा फल खा लिया।", "एक मुँह से अमृतफल खाया गया।", "एक मुँह से अमृत जैसा फल खाया गया।"]
+    word_order: free
+    words:
+      - {w: एकेन, stem: eka, g: n, case: 3, num: 1, hint: {en: "by one, with one", hi: "एक से, एक ने"}}
+      - {w: मुखेन, stem: muKa, g: n, case: 3, num: 1, hint: {en: "with the mouth", hi: "मुँह से"}}
+      - {w: अमृतफलम्, stem: amftaPala, g: n, case: 1, num: 1, hint: {en: "fruit sweet as nectar", hi: "अमृत जैसा फल"}}
+      - {w: भक्षितम्, dhatu: "01.1039", krt: kta, g: n, case: 1, num: 1, hint: {en: "eaten", hi: "खाया गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-013
+    type: translate
+    sa: "तयोः कलहः अभवत्।"
+    joined: "तयोः कलहोऽभवत्।"
+    en: ["There was a quarrel between the two.", "There was a quarrel between them.", "There was a quarrel between the two of them.", "A quarrel arose between the two.", "A quarrel arose between them.", "A quarrel arose between the two of them.", "They two had a quarrel.", "The two of them had a quarrel."]
+    hi: ["उन दोनों में झगड़ा हुआ।", "उन दोनों का झगड़ा हुआ।", "उन दोनों के बीच झगड़ा हुआ।"]
+    word_order: free
+    words:
+      - {w: तयोः, stem: tad, g: m, case: 6, num: 2, hint: {en: "of those two, between the two", hi: "उन दोनों का"}}
+      - {w: कलहः, stem: kalaha, g: m, case: 1, num: 1, hint: {en: "quarrel", hi: "झगड़ा, कलह"}}
+      - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-014
+    type: translate
+    sa: "कोपात् कलहः भवति।"
+    joined: "कोपात् कलहो भवति।"
+    en: ["A quarrel comes from anger.", "Quarrels come from anger.", "A quarrel arises from anger.", "Quarrels arise from anger.", "Anger leads to quarrels.", "Anger leads to a quarrel.", "Anger brings quarrels.", "Anger brings a quarrel."]
+    hi: ["क्रोध से झगड़ा होता है।", "क्रोध से झगड़ा होती है।", "क्रोध से कलह होता है।", "क्रोध से कलह होती है।", "गुस्से से झगड़ा होता है।", "गुस्से से झगड़ा होती है।", "गुस्से से कलह होता है।", "गुस्से से कलह होती है।", "कोप से झगड़ा होता है।", "कोप से झगड़ा होती है।", "कोप से कलह होता है।", "कोप से कलह होती है।"]
+    word_order: free
+    words:
+      - {w: कोपात्, stem: kopa, g: m, case: 5, num: 1, hint: {en: "out of anger, from anger", hi: "क्रोध से"}}
+      - {w: कलहः, stem: kalaha, g: m, case: 1, num: 1, hint: {en: "quarrel", hi: "झगड़ा, कलह"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-015
+    type: translate
+    sa: "विषफलं मा खाद।"
+    joined: "विषफलं मा खाद।"
+    en: ["Do not eat the poisonous fruit.", "Do not eat the poison fruit.", "Don't eat the poisonous fruit.", "Don't eat the poison fruit."]
+    hi: ["विष भरा फल मत खाओ।", "विषैला फल मत खाओ।", "ज़हरीला फल मत खाओ।", "विषफल मत खाओ।"]
+    word_order: free
+    words:
+      - {w: विषफलम्, stem: vizaPala, g: n, case: 2, num: 1, hint: {en: "poisonous fruit (object)", hi: "विष भरे फल को"}}
+      - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+      - {w: खाद, dhatu: "01.0051", lakara: lot, person: 2, num: 1, hint: {en: "eat (to a friend)", hi: "खाओ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-016
+    type: translate
+    sa: "विषफलम् अपि सुन्दरं भवति।"
+    joined: "विषफलमपि सुन्दरं भवति।"
+    en: ["A poisonous fruit too can be beautiful.", "A poisonous fruit is beautiful too.", "A poisonous fruit is also beautiful.", "Poisonous fruit too can be beautiful.", "Poisonous fruit is beautiful too.", "Poisonous fruit is also beautiful.", "A poison fruit too can be beautiful.", "A poison fruit is beautiful too.", "A poison fruit is also beautiful."]
+    hi: ["विष भरा फल भी सुंदर होता है।", "विषैला फल भी सुंदर होता है।", "ज़हरीला फल भी सुंदर होता है।", "विषफल भी सुंदर होता है।"]
+    word_order: free
+    words:
+      - {w: विषफलम्, stem: vizaPala, g: n, case: 1, num: 1, hint: {en: "poisonous fruit", hi: "विष भरा फल"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+      - {w: भवति, dhatu: "01.0001", lakara: lat, person: 3, num: 1, hint: {en: "is, becomes", hi: "होता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-017
+    type: translate
+    sa: "पक्षी मृतः।"
+    joined: "पक्षी मृतः।"
+    en: ["The bird is dead.", "The bird died."]
+    hi: ["पक्षी मर गया।", "पक्षी मरा हुआ है।"]
+    word_order: free
+    words:
+      - {w: पक्षी, stem: pakzin, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+      - {w: मृतः, dhatu: "06.0139", krt: kta, g: m, case: 1, num: 1, hint: {en: "dead", hi: "मरा हुआ, मर गया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-018
+    type: translate
+    sa: "भारुण्डः एकः पक्षी अस्ति।"
+    joined: "भारुण्ड एकः पक्ष्यस्ति।"
+    en: ["Bharunda is a bird.", "The Bharunda is a bird."]
+    hi: ["भारुण्ड एक पक्षी है।"]
+    word_order: free
+    words:
+      - {w: भारुण्डः, stem: BAruRqa, g: m, case: 1, num: 1, hint: {en: "Bhāruṇḍa, a bird of the old tales", hi: "भारुण्ड, कथाओं का एक पक्षी"}}
+      - {w: एकः, stem: eka, g: m, case: 1, num: 1, hint: {en: "one, a (masculine)", hi: "एक"}}
+      - {w: पक्षी, stem: pakzin, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-019
+    type: translate
+    sa: "आवयोः गृहम् अत्र अस्ति।"
+    joined: "आवयोर्गृहमत्रास्ति।"
+    en: ["Our house is here.", "Our two's house is here.", "The house of us two is here."]
+    hi: ["हम दोनों का घर यहाँ है।", "हमारा घर यहाँ है।"]
+    word_order: free
+    words:
+      - {w: आवयोः, stem: asmad, g: m, case: 6, num: 2, hint: {en: "our, of us two", hi: "हम दोनों का"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "house, home", hi: "घर"}}
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-020
+    type: translate
+    sa: "द्वयोः मित्रयोः एका भाषा अस्ति।"
+    joined: "द्वयोर्मित्रयोरेका भाषास्ति।"
+    en: ["Two friends have one language.", "The two friends have one language."]
+    hi: ["दो मित्रों की एक भाषा है।", "दोनों मित्रों की एक भाषा है।", "दो दोस्तों की एक भाषा है।"]
+    word_order: free
+    words:
+      - {w: द्वयोः, stem: dvi, g: n, case: 6, num: 2, hint: {en: "of two", hi: "दो का"}}
+      - {w: मित्रयोः, stem: mitra, g: n, case: 6, num: 2, hint: {en: "of the two friends", hi: "दोनों मित्रों की"}}
+      - {w: एका, stem: eka, g: f, case: 1, num: 1, hint: {en: "one, a (feminine)", hi: "एक"}}
+      - {w: भाषा, stem: BAzA, g: f, case: 1, num: 1, hint: {en: "language", hi: "भाषा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-021
+    type: translate
+    sa: "उभौ बालकौ हसतः।"
+    joined: "उभौ बालकौ हसतः।"
+    en: ["Both boys laugh.", "Both boys are laughing.", "Both the boys laugh.", "Both the boys are laughing."]
+    hi: ["दोनों लड़के हँसते हैं।", "दोनों लड़के हँस रहे हैं।", "दोनों बालक हँसते हैं।", "दोनों बालक हँस रहे हैं।"]
+    word_order: free
+    words:
+      - {w: उभौ, stem: uBa, g: m, case: 1, num: 2, hint: {en: "both", hi: "दोनों"}}
+      - {w: बालकौ, stem: bAlaka, g: m, case: 1, num: 2, hint: {en: "two boys", hi: "दो लड़के"}}
+      - {w: हसतः, dhatu: "01.0822", lakara: lat, person: 3, num: 2, hint: {en: "(two) laugh", hi: "(दो) हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-022
+    type: translate
+    sa: "उभे बालिके नृत्यतः।"
+    joined: "उभे बालिके नृत्यतः।"
+    en: ["Both girls dance.", "Both girls are dancing.", "Both the girls dance.", "Both the girls are dancing."]
+    hi: ["दोनों लड़कियाँ नाचती हैं।", "दोनों लड़कियाँ नाच रही हैं।", "दोनों लड़कियाँ नृत्य करती हैं।", "दोनों बालिकाएँ नाचती हैं।", "दोनों बालिकाएँ नाच रही हैं।", "दोनों बालिकाएँ नृत्य करती हैं।"]
+    word_order: free
+    words:
+      - {w: उभे, stem: uBa, g: f, case: 1, num: 2, hint: {en: "both (of women, girls)", hi: "दोनों (स्त्रीलिंग)"}}
+      - {w: बालिके, stem: bAlikA, g: f, case: 1, num: 2, hint: {en: "two girls", hi: "दो लड़कियाँ"}}
+      - {w: नृत्यतः, dhatu: "04.0010", lakara: lat, person: 3, num: 2, hint: {en: "(two) dance", hi: "(दो) नाचती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-023
+    type: translate
+    sa: "हस्तयोः पुष्पाणि सन्ति।"
+    joined: "हस्तयोः पुष्पाणि सन्ति।"
+    en: ["There are flowers in both hands.", "There are flowers in the two hands.", "There are flowers in the hands.", "There are flowers in both the hands."]
+    hi: ["दोनों हाथों में फूल हैं।", "हाथों में फूल हैं।"]
+    word_order: free
+    words:
+      - {w: हस्तयोः, stem: hasta, g: m, case: 7, num: 2, hint: {en: "in both hands", hi: "दोनों हाथों में"}}
+      - {w: पुष्पाणि, stem: puzpa, g: n, case: 1, num: 3, hint: {en: "flowers (three or more)", hi: "फूल (बहुवचन)"}}
+      - {w: सन्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 3, hint: {en: "are (three or more)", hi: "हैं (बहुवचन)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: adult-u56-024
+    type: translate
+    sa: "पादयोः वेदना अस्ति।"
+    joined: "पादयोर्वेदनास्ति।"
+    en: ["There is pain in both feet.", "There is pain in the feet.", "There is pain in both the feet.", "Both feet hurt.", "The feet hurt."]
+    hi: ["दोनों पैरों में दर्द है।", "दोनों पैरों में पीड़ा है।", "पैरों में दर्द है।", "पैरों में पीड़ा है।"]
+    word_order: free
+    words:
+      - {w: पादयोः, stem: pAda, g: m, case: 7, num: 2, hint: {en: "in both feet", hi: "दोनों पैरों में"}}
+      - {w: वेदना, stem: vedanA, g: f, case: 1, num: 1, hint: {en: "pain", hi: "दर्द"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "One belly, two mouths", hi: "एक पेट, दो मुँह"}
+  lines:
+    - who: lata
+      sa: "वने भारुण्डः पक्षी वसति स्म। तस्य एकम् उदरं द्वे ग्रीवे च।"
+      joined: "वने भारुण्डः पक्षी वसति स्म। तस्यैकमुदरं द्वे ग्रीवे च।"
+      en: "A Bhāruṇḍa bird lived in a forest. It had one belly and two necks."
+      hi: "वन में भारुण्ड पक्षी रहता था। उसका एक पेट था और दो गरदनें।"
+      words:
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest (place)", hi: "वन में, जंगल में (स्थान)"}}
+        - {w: भारुण्डः, stem: BAruRqa, g: m, case: 1, num: 1, hint: {en: "Bhāruṇḍa, a bird of the old tales", hi: "भारुण्ड, कथाओं का एक पक्षी"}}
+        - {w: पक्षी, stem: pakzin, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+        - {w: वसति, dhatu: "01.1160", lakara: lat, person: 3, num: 1, hint: {en: "lives", hi: "रहती है"}}
+        - {w: स्म, ind: true, hint: {en: "used to (after a present verb)", hi: "था, थी, थे (वर्तमान क्रिया के बाद)"}}
+        - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका (पुरुष का)"}}
+        - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+        - {w: उदरम्, stem: udara, g: n, case: 1, num: 1, hint: {en: "belly, stomach", hi: "पेट"}}
+        - {w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}
+        - {w: ग्रीवे, stem: grIvA, g: f, case: 1, num: 2, hint: {en: "two necks", hi: "दो गरदनें"}}
+        - {w: च, ind: true, hint: {en: "and", hi: "और"}}
+    - who: kabira
+      sa: "एकदा एकेन मुखेन अमृतफलं भक्षितम्।"
+      joined: "एकदैकेन मुखेनामृतफलं भक्षितम्।"
+      en: "Once one mouth ate a fruit as sweet as nectar."
+      hi: "एक बार एक मुँह ने अमृत जैसा फल खाया।"
+      words:
+        - {w: एकदा, ind: true, hint: {en: "once, one day", hi: "एक बार, एक दिन"}}
+        - {w: एकेन, stem: eka, g: n, case: 3, num: 1, hint: {en: "by one, with one", hi: "एक से, एक ने"}}
+        - {w: मुखेन, stem: muKa, g: n, case: 3, num: 1, hint: {en: "with the mouth", hi: "मुँह से"}}
+        - {w: अमृतफलम्, stem: amftaPala, g: n, case: 1, num: 1, hint: {en: "fruit sweet as nectar", hi: "अमृत जैसा फल"}}
+        - {w: भक्षितम्, dhatu: "01.1039", krt: kta, g: n, case: 1, num: 1, hint: {en: "eaten", hi: "खाया गया"}}
+    - who: lata
+      sa: "मह्यम् अपि ददातु! इति अन्यत् मुखम् अवदत्।"
+      joined: "मह्यमपि ददातु! इत्यन्यन्मुखमवदत्।"
+      en: "“Give me some too!” said the other mouth."
+      hi: "“मुझे भी दो!” दूसरे मुँह ने कहा।"
+      words:
+        - {w: मह्यम्, stem: asmad, g: m, case: 4, num: 1, hint: {en: "to me (the one who likes)", hi: "मुझे"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: ददातु, dhatu: "03.0010", lakara: lot, person: 3, num: 1, hint: {en: "please give", hi: "दीजिए"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: अन्यत्, stem: anya, g: n, case: 1, num: 1, hint: {en: "another (thing)", hi: "दूसरा (चीज़)"}}
+        - {w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "face", hi: "मुख, चेहरा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+    - who: kabira
+      sa: "आवयोः उदरम् एकम् एव। कलहः मा भवतु! इति प्रथमं मुखम् अवदत्।"
+      joined: "आवयोरुदरमेकमेव। कलहो मा भवतु! इति प्रथमं मुखमवदत्।"
+      en: "“We two have but one belly. Let us not quarrel!” said the first mouth."
+      hi: "“हम दोनों का पेट एक ही है। झगड़ा न हो!” पहले मुँह ने कहा।"
+      words:
+        - {w: आवयोः, stem: asmad, g: m, case: 6, num: 2, hint: {en: "our, of us two", hi: "हम दोनों का"}}
+        - {w: उदरम्, stem: udara, g: n, case: 1, num: 1, hint: {en: "belly, stomach", hi: "पेट"}}
+        - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: कलहः, stem: kalaha, g: m, case: 1, num: 1, hint: {en: "quarrel", hi: "झगड़ा, कलह"}}
+        - {w: मा, ind: true, hint: {en: "don't", hi: "मत"}}
+        - {w: भवतु, dhatu: "01.0001", lakara: lot, person: 3, num: 1, hint: {en: "may (you) be, become", hi: "हो जाइए"}}
+        - {w: इति, ind: true, hint: {en: "(closes what was said or thought)", hi: "(कही बात का अंत) कि, ऐसा"}}
+        - {w: प्रथमम्, ind: true, hint: {en: "first", hi: "पहले"}}
+        - {w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "face", hi: "मुख, चेहरा"}}
+        - {w: अवदत्, dhatu: "01.1164", lakara: lan, person: 3, num: 1, hint: {en: "said, spoke", hi: "बोला, कहा"}}
+    - who: lata
+      sa: "तयोः कलहः अभवत्। कोपात् अन्यत् मुखं विषफलम् अखादत्।"
+      joined: "तयोः कलहोऽभवत्। कोपादन्यन्मुखं विषफलमखादत्।"
+      en: "A quarrel arose between them. Out of anger the other mouth ate a poisonous fruit."
+      hi: "उन दोनों में झगड़ा हुआ। क्रोध से दूसरे मुँह ने विष भरा फल खा लिया।"
+      words:
+        - {w: तयोः, stem: tad, g: m, case: 6, num: 2, hint: {en: "of those two, between the two", hi: "उन दोनों का"}}
+        - {w: कलहः, stem: kalaha, g: m, case: 1, num: 1, hint: {en: "quarrel", hi: "झगड़ा, कलह"}}
+        - {w: अभवत्, dhatu: "01.0001", lakara: lan, person: 3, num: 1, hint: {en: "became", hi: "हुआ, हो गया"}}
+        - {w: कोपात्, stem: kopa, g: m, case: 5, num: 1, hint: {en: "out of anger, from anger", hi: "क्रोध से"}}
+        - {w: अन्यत्, stem: anya, g: n, case: 1, num: 1, hint: {en: "another (thing)", hi: "दूसरा (चीज़)"}}
+        - {w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "face", hi: "मुख, चेहरा"}}
+        - {w: विषफलम्, stem: vizaPala, g: n, case: 2, num: 1, hint: {en: "poisonous fruit (object)", hi: "विष भरे फल को"}}
+        - {w: अखादत्, dhatu: "01.0051", lakara: lan, person: 3, num: 1, hint: {en: "ate", hi: "खाया"}}
+    - who: kabira
+      sa: "उदरम् एकम्, अतः पक्षी मृतः।"
+      joined: "उदरमेकम्, अतः पक्षी मृतः।"
+      en: "The belly was one, so the bird died."
+      hi: "पेट एक था, इसलिए पक्षी मर गया।"
+      words:
+        - {w: उदरम्, stem: udara, g: n, case: 1, num: 1, hint: {en: "belly, stomach", hi: "पेट"}}
+        - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+        - {w: अतः, ind: true, hint: {en: "so, therefore", hi: "इसलिए"}}
+        - {w: पक्षी, stem: pakzin, g: m, case: 1, num: 1, hint: {en: "bird", hi: "पक्षी"}}
+        - {w: मृतः, dhatu: "06.0139", krt: kta, g: m, case: 1, num: 1, hint: {en: "dead", hi: "मरा हुआ, मर गया"}}
+    - who: shuka
+      sa: "मम एकम् एव मुखम्! द्वाभ्यां पादाभ्यां तिष्ठामि।"
+      joined: "ममैकमेव मुखम्! द्वाभ्यां पादाभ्यां तिष्ठामि।"
+      en: "I have only one mouth! I stand on two feet."
+      hi: "मेरा एक ही मुँह है! दो पैरों पर खड़ा हूँ।"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरे"}}
+        - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+        - {w: एव, ind: true, hint: {en: "only; the very same (stresses the word before)", hi: "ही"}}
+        - {w: मुखम्, stem: muKa, g: n, case: 1, num: 1, hint: {en: "face", hi: "मुख, चेहरा"}}
+        - {w: द्वाभ्याम्, stem: dvi, g: n, case: 3, num: 2, hint: {en: "with two", hi: "दो से"}}
+        - {w: पादाभ्याम्, stem: pAda, g: m, case: 3, num: 2, hint: {en: "on two feet, with both feet", hi: "दोनों पैरों से"}}
+        - {w: तिष्ठामि, dhatu: "01.1077", lakara: lat, person: 1, num: 1, hint: {en: "(I) stand", hi: "खड़ा/खड़ी हूँ"}}
+    - who: lata
+      sa: "मित्रयोः कलहः न भवेत्। आवां मित्रे!"
+      joined: "मित्रयोः कलहो न भवेत्। आवां मित्रे!"
+      en: "Two friends should not quarrel. We two are friends!"
+      hi: "दो मित्रों में झगड़ा नहीं होना चाहिए। हम दोनों मित्र हैं!"
+      words:
+        - {w: मित्रयोः, stem: mitra, g: n, case: 6, num: 2, hint: {en: "of the two friends", hi: "दोनों मित्रों की"}}
+        - {w: कलहः, stem: kalaha, g: m, case: 1, num: 1, hint: {en: "quarrel", hi: "झगड़ा, कलह"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: भवेत्, dhatu: "01.0001", lakara: vidhilin, person: 3, num: 1, hint: {en: "should be", hi: "होना चाहिए"}}
+        - {w: आवाम्, stem: asmad, g: m, case: 1, num: 2, hint: {en: "we two", hi: "हम दोनों"}}
+        - {w: मित्रे, stem: mitra, g: n, case: 1, num: 2, hint: {en: "two friends", hi: "दो मित्र"}}
+  questions:
+    - q: {en: "What was strange about the bird?", hi: "पक्षी में क्या विचित्र था?"}
+      options: [{en: "It had no wings", hi: "उसके पंख नहीं थे"}, {en: "It had two mouths and one belly", hi: "दो मुँह और एक पेट"}, {en: "It could not see", hi: "वह देख नहीं सकता था"}]
+      answer: 1
+    - q: {en: "Why did the second mouth eat poison?", hi: "दूसरे मुँह ने विष क्यों खाया?"}
+      options: [{en: "Out of anger", hi: "क्रोध से"}, {en: "Out of hunger", hi: "भूख से"}, {en: "By mistake", hi: "भूल से"}]
+      answer: 0
+    - q: {en: "What does the tale teach?", hi: "कथा क्या सिखाती है?"}
+      options: [{en: "Fruit is bad for birds", hi: "फल पक्षियों के लिए बुरे हैं"}, {en: "Two heads are better than one", hi: "एक से दो सिर भले"}, {en: "When we belong together, hurting the other hurts us", hi: "साथ रहने वालों में दूसरे की हानि अपनी हानि है"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "एकोदराः पृथग्ग्रीवाः अन्यान्यफलभक्षिणः। असंहताः विनश्यन्ति भारुण्डाः इव पक्षिणः॥"
+  joined: "एकोदराः पृथग्ग्रीवा अन्यान्यफलभक्षिणः। असंहता विनश्यन्ति भारुण्डा इव पक्षिणः॥"
+  source:
+    en: "Pañcatantra, Book 5 (5.95 in one edition; the number differs)"
+    hi: "पञ्चतन्त्र, पञ्चम तन्त्र (एक संस्करण में 5.95; संख्या अलग-अलग है)"
+  en: "One belly, separate necks, each eating a different fruit: those who do not hold together perish, like the Bhāruṇḍa birds."
+  hi: "एक पेट, अलग गरदनें, अलग-अलग फल खाने वाले: जो मिलकर नहीं रहते, वे भारुण्ड पक्षियों की तरह नष्ट हो जाते हैं।"
+  words:
+    - {w: एकोदराः, stem: ekodara, g: m, case: 1, num: 3, hint: {en: "having one belly", hi: "एक पेट वाले"}}
+    - {w: पृथग्ग्रीवाः, stem: pfTaggrIva, g: m, case: 1, num: 3, hint: {en: "having separate necks", hi: "अलग गरदनों वाले"}}
+    - {w: अन्यान्यफलभक्षिणः, stem: anyAnyaPalaBakzin, g: m, case: 1, num: 3, hint: {en: "eating different fruits", hi: "अलग-अलग फल खाने वाले"}}
+    - {w: असंहताः, stem: asaMhata, g: m, case: 1, num: 3, hint: {en: "not united", hi: "जो एक नहीं हैं"}}
+    - {w: विनश्यन्ति, pre: [vi], dhatu: "04.0091", lakara: lat, person: 3, num: 3, hint: {en: "perish", hi: "नष्ट होते हैं"}}
+    - {w: भारुण्डाः, stem: BAruRqa, g: m, case: 1, num: 3, hint: {en: "Bhāruṇḍa birds", hi: "भारुण्ड पक्षी"}}
+    - {w: इव, ind: true, hint: {en: "like", hi: "जैसे"}}
+    - {w: पक्षिणः, stem: pakzin, g: m, case: 1, num: 3, hint: {en: "birds", hi: "पक्षी (अनेक)"}}
