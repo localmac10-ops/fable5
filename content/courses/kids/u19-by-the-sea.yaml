@@ -1,0 +1,279 @@
+unit: kids-u19
+course: kids
+section: 1
+order: 19
+title: {en: "By the sea", hi: "समुद्र के किनारे"}
+goal:
+  en: "Name what lives in the sea, and say what is there and what is not."
+  hi: "समुद्र में रहने वालों के नाम, और क्या है, क्या नहीं है, यह कहना।"
+tip:
+  en: "अस्ति means 'is' or 'there is': तीरे कर्कटः अस्ति 'There is a crab on the shore.' Put न before it to say 'is not': न अस्ति."
+  hi: "अस्ति यानी 'है': तीरे कर्कटः अस्ति 'किनारे पर केकड़ा है।' 'नहीं है' कहने के लिए आगे न लगाएँ: न अस्ति।"
+items:
+  - id: kids-u19-001
+    type: picture_choice
+    picture: "🐳"
+    sa: "तिमिः"
+    en: ["whale"]
+    hi: ["ह्वेल", "व्हेल"]
+    words:
+      - {w: तिमिः, stem: timi, g: m, case: 1, num: 1, hint: {en: "whale", hi: "ह्वेल, व्हेल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-002
+    type: picture_choice
+    picture: "🐬"
+    sa: "शिशुमारः"
+    en: ["dolphin"]
+    hi: ["डॉल्फ़िन", "डॉल्फिन", "सूँस"]
+    words:
+      - {w: शिशुमारः, stem: SiSumAra, g: m, case: 1, num: 1, hint: {en: "dolphin", hi: "डॉल्फ़िन, डॉल्फिन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-003
+    type: picture_choice
+    picture: "🦀"
+    sa: "कर्कटः"
+    en: ["crab"]
+    hi: ["केकड़ा"]
+    words:
+      - {w: कर्कटः, stem: karkawa, g: m, case: 1, num: 1, hint: {en: "crab", hi: "केकड़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-004
+    type: picture_choice
+    picture: "🐚"
+    sa: "शङ्खः"
+    en: ["shell", "conch"]
+    hi: ["शंख"]
+    words:
+      - {w: शङ्खः, stem: SaNKa, g: m, case: 1, num: 1, hint: {en: "shell, conch", hi: "शंख"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-005
+    type: picture_choice
+    picture: "🏖️"
+    sa: "तीरम्"
+    en: ["shore", "beach", "bank"]
+    hi: ["किनारा", "तट"]
+    words:
+      - {w: तीरम्, stem: tIra, g: n, case: 1, num: 1, hint: {en: "shore, beach", hi: "किनारा, तट"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-006
+    type: translate
+    sa: "समुद्रे तिमिः अस्ति।"
+    en: ["There is a whale in the sea.", "A whale is in the sea.", "The whale is in the sea."]
+    hi: ["समुद्र में ह्वेल है।", "समुद्र में व्हेल है।"]
+    word_order: free
+    words:
+      - {w: समुद्रे, stem: samudra, g: m, case: 7, num: 1, hint: {en: "in the sea", hi: "समुद्र में"}}
+      - {w: तिमिः, stem: timi, g: m, case: 1, num: 1, hint: {en: "whale", hi: "ह्वेल, व्हेल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-007
+    type: translate
+    sa: "तीरे कर्कटः अस्ति।"
+    en: ["There is a crab on the shore.", "There is a crab on the beach.", "A crab is on the shore.", "A crab is on the beach.", "The crab is on the shore.", "The crab is on the beach."]
+    hi: ["किनारे पर केकड़ा है।", "तट पर केकड़ा है।"]
+    word_order: free
+    words:
+      - {w: तीरे, stem: tIra, g: n, case: 7, num: 1, hint: {en: "on the shore", hi: "किनारे पर"}}
+      - {w: कर्कटः, stem: karkawa, g: m, case: 1, num: 1, hint: {en: "crab", hi: "केकड़ा"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-008
+    type: picture_choice
+    picture: "🚣"
+    sa: "नाविकः"
+    en: ["boatman", "sailor"]
+    hi: ["नाविक", "नाव वाला", "मल्लाह"]
+    words:
+      - {w: नाविकः, stem: nAvika, g: m, case: 1, num: 1, hint: {en: "boatman, sailor", hi: "नाविक, नाव वाला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-009
+    type: picture_choice
+    picture: "🌊"
+    sa: "ऊर्मिः"
+    en: ["wave"]
+    hi: ["लहर"]
+    words:
+      - {w: ऊर्मिः, stem: Urmi, g: m, case: 1, num: 1, hint: {en: "wave", hi: "लहर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-010
+    type: picture_choice
+    picture: "🏝️"
+    sa: "द्वीपः"
+    en: ["island"]
+    hi: ["द्वीप", "टापू"]
+    words:
+      - {w: द्वीपः, stem: dvIpa, g: m, case: 1, num: 1, hint: {en: "island", hi: "द्वीप, टापू"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-011
+    type: picture_choice
+    picture: "🦪"
+    sa: "शुक्तिः"
+    en: ["oyster", "pearl shell"]
+    hi: ["सीप", "सीपी"]
+    words:
+      - {w: शुक्तिः, stem: Sukti, g: f, case: 1, num: 1, hint: {en: "oyster, pearl shell", hi: "सीप, सीपी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-012
+    type: picture_choice
+    picture: "🪸"
+    sa: "विद्रुमः"
+    en: ["coral"]
+    hi: ["मूँगा", "मूंगा"]
+    words:
+      - {w: विद्रुमः, stem: vidruma, g: m, case: 1, num: 1, hint: {en: "coral", hi: "मूँगा, मूंगा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-013
+    type: translate
+    sa: "अत्र जलं न अस्ति।"
+    en: ["There is no water here.", "Water is not here."]
+    hi: ["यहाँ पानी नहीं है।", "यहाँ जल नहीं है।"]
+    word_order: free
+    words:
+      - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+      - {w: जलम्, stem: jala, g: n, case: 1, num: 1, hint: {en: "water", hi: "पानी"}}
+      - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-014
+    type: translate
+    sa: "शिशुमारः तरति।"
+    en: ["The dolphin swims.", "The dolphin is swimming."]
+    hi: ["डॉल्फ़िन तैरती है।", "डॉल्फ़िन तैर रही है।", "डॉल्फिन तैरती है।", "डॉल्फिन तैर रही है।"]
+    word_order: free
+    words:
+      - {w: शिशुमारः, stem: SiSumAra, g: m, case: 1, num: 1, hint: {en: "dolphin", hi: "डॉल्फ़िन, डॉल्फिन"}}
+      - {w: तरति, dhatu: "01.1124", lakara: lat, person: 3, num: 1, hint: {en: "swims, is swimming", hi: "तैरता है, तैरती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-015
+    type: translate
+    sa: "शङ्खः श्वेतवर्णः।"
+    en: ["The shell is white.", "The conch is white."]
+    hi: ["शंख सफ़ेद है।", "शंख सफेद है।"]
+    word_order: free
+    words:
+      - {w: शङ्खः, stem: SaNKa, g: m, case: 1, num: 1, hint: {en: "shell, conch", hi: "शंख"}}
+      - {w: श्वेतवर्णः, stem: SvetavarRa, g: m, case: 1, num: 1, hint: {en: "white", hi: "सफ़ेद"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u19-016
+    type: translate
+    sa: "नाविकः गायति।"
+    en: ["The boatman sings.", "The boatman is singing.", "The sailor sings.", "The sailor is singing."]
+    hi: ["नाविक गाता है।", "नाविक गा रहा है।"]
+    word_order: free
+    words:
+      - {w: नाविकः, stem: nAvika, g: m, case: 1, num: 1, hint: {en: "boatman, sailor", hi: "नाविक, नाव वाला"}}
+      - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings, is singing", hi: "गाता है, गाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Where is the crab?", hi: "केकड़ा कहाँ है?"}
+  lines:
+    - picture: "🐟"
+      sa: "मत्स्यः वदति, कुत्र कर्कटः?"
+      en: "The fish says, where is the crab?"
+      hi: "मछली कहती है, केकड़ा कहाँ है?"
+      words:
+        - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: कर्कटः, stem: karkawa, g: m, case: 1, num: 1, hint: {en: "crab", hi: "केकड़ा"}}
+    - picture: "🐬"
+      sa: "अत्र शिशुमारः अस्ति। कर्कटः न अस्ति।"
+      en: "A dolphin is here. The crab is not."
+      hi: "यहाँ डॉल्फ़िन है। केकड़ा नहीं है।"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: शिशुमारः, stem: SiSumAra, g: m, case: 1, num: 1, hint: {en: "dolphin", hi: "डॉल्फ़िन, डॉल्फिन"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: कर्कटः, stem: karkawa, g: m, case: 1, num: 1, hint: {en: "crab", hi: "केकड़ा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🐳"
+      sa: "तत्र तिमिः अस्ति। कर्कटः न अस्ति।"
+      en: "A whale is there. The crab is not."
+      hi: "वहाँ ह्वेल है। केकड़ा नहीं है।"
+      words:
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: तिमिः, stem: timi, g: m, case: 1, num: 1, hint: {en: "whale", hi: "ह्वेल, व्हेल"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: कर्कटः, stem: karkawa, g: m, case: 1, num: 1, hint: {en: "crab", hi: "केकड़ा"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🐚"
+      sa: "अत्र शङ्खः अस्ति।"
+      en: "A shell is here."
+      hi: "यहाँ शंख है।"
+      words:
+        - {w: अत्र, ind: true, hint: {en: "here", hi: "यहाँ"}}
+        - {w: शङ्खः, stem: SaNKa, g: m, case: 1, num: 1, hint: {en: "shell, conch", hi: "शंख"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🐚 🦀"
+      sa: "कर्कटः हसति!"
+      en: "The crab laughs!"
+      hi: "केकड़ा हँसता है!"
+      words:
+        - {w: कर्कटः, stem: karkawa, g: m, case: 1, num: 1, hint: {en: "crab", hi: "केकड़ा"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    - picture: "🐟 🦀"
+      sa: "मत्स्यः अपि हसति।"
+      en: "The fish laughs too."
+      hi: "मछली भी हँसती है।"
+      words:
+        - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+  questions:
+    - q: {en: "Who is the fish looking for?", hi: "मछली किसे ढूँढ रही है?"}
+      options: [{en: "The crab", hi: "केकड़ा", picture: "🦀"}, {en: "The whale", hi: "ह्वेल", picture: "🐳"}, {en: "The dolphin", hi: "डॉल्फ़िन", picture: "🐬"}]
+      answer: 0
+    - q: {en: "Where was the crab hiding?", hi: "केकड़ा कहाँ छिपा था?"}
+      options: [{en: "Behind a tree", hi: "पेड़ के पीछे", picture: "🌳"}, {en: "By the shell", hi: "शंख के पास", picture: "🐚"}, {en: "On the boat", hi: "नाव पर", picture: "⛵"}]
+      answer: 1

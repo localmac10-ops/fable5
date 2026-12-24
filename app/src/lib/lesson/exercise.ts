@@ -73,8 +73,8 @@ export type Exercise = Base &
     /** Tap matching pairs. `order` is the display order of the right-hand column. */
     | { kind: 'match_pairs'; pairs: MatchPair[]; right: 'meaning' | 'picture' | 'roman'; order: number[] }
     | { kind: 'story'; story: Story }
-    /** About the story just read. `correct` is one of `options`. */
-    | { kind: 'question'; question: string; options: string[]; correct: string }
+    /** About the story just read. `correct` is one of `options`; `pictures`: a picture for each option. */
+    | { kind: 'question'; question: string; options: string[]; correct: string; pictures?: Record<string, string> }
     | { kind: 'verse'; verse: Verse }
   );
 

@@ -13,6 +13,7 @@ import {
   gateQuestion,
   itemIndex,
   learnedThisWeek,
+  nextStep,
   profileReport,
   recentMistakes,
   stickerSlots,
@@ -81,6 +82,23 @@ test('stickerWord: the Sanskrit word behind a picture sticker, null for extras',
 test('unitEmoji: first picture of the unit', () => {
   const u = units.find((x) => x.unit === 'kids-u01')!;
   assert.equal(unitEmoji(u), '🐘');
+});
+
+test('nextStep: level by level, then the story of the unit, then the next unit', () => {
+  const at = (n: Record<string, object>) => {
+    const step = nextStep(progress({ units: n as ProfileProgress['units'] }), units);
+    return step && [step.unit.unit, step.level];
+  };
+  const done = (n: number, storyDone = true) =>
+    Object.fromEntries(units.filter((u) => u.course === 'kids' && u.order <= n).map((u) => [u.unit, { levelsDone: 2, completed: true, storyDone }]));
+  assert.deepEqual(at({}), ['kids-u01', 0]);
+  assert.deepEqual(at({ 'kids-u01': { levelsDone: 1, completed: false } }), ['kids-u01', 1]);
+  assert.deepEqual(at(done(12, false)), ['kids-u13', 0]); // units 1–12 have no story
+  assert.deepEqual(at(done(13, false)), ['kids-u13', 'story']);
+  assert.deepEqual(at({ ...done(13, false), 'kids-u14': { levelsDone: 1, completed: false } }), ['kids-u14', 1]);
+  assert.deepEqual(at(done(13)), ['kids-u14', 0]);
+  assert.deepEqual(at(done(30, false)), ['kids-u30', 'story']);
+  assert.equal(at(done(30)), null);
 });
 
 test('profileReport: week time, units and levels for the kids course', () => {

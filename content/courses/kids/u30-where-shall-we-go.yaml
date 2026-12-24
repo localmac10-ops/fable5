@@ -1,0 +1,316 @@
+unit: kids-u30
+course: kids
+section: 1
+order: 30
+title: {en: "Where shall we go?", hi: "हम कहाँ चलें?"}
+goal:
+  en: "Name places, and say where you are going."
+  hi: "जगहों के नाम, और आप कहाँ जा रहे हैं, यह कहना।"
+tip:
+  en: "The place you go to ends in -म्: ग्रामः 'village', अहं ग्रामं गच्छामि 'I go to the village'. वयं गच्छामः means 'we go'."
+  hi: "जहाँ जाते हैं, उस जगह का अंत -म् होता है: ग्रामः 'गाँव', अहं ग्रामं गच्छामि 'मैं गाँव जाता हूँ'। वयं गच्छामः यानी 'हम जाते हैं'।"
+items:
+  - id: kids-u30-001
+    type: picture_choice
+    picture: "🏘️"
+    sa: "ग्रामः"
+    en: ["village"]
+    hi: ["गाँव", "ग्राम"]
+    words:
+      - {w: ग्रामः, stem: grAma, g: m, case: 1, num: 1, hint: {en: "village", hi: "गाँव, ग्राम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-002
+    type: picture_choice
+    picture: "🏙️"
+    sa: "नगरम्"
+    en: ["city", "town"]
+    hi: ["नगर", "शहर"]
+    words:
+      - {w: नगरम्, stem: nagara, g: n, case: 1, num: 1, hint: {en: "city, town", hi: "नगर, शहर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-003
+    type: picture_choice
+    picture: "🏪"
+    sa: "आपणः"
+    en: ["shop", "market", "store"]
+    hi: ["दुकान", "बाज़ार"]
+    words:
+      - {w: आपणः, stem: ApaRa, g: m, case: 1, num: 1, hint: {en: "shop, market", hi: "दुकान, बाज़ार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-004
+    type: picture_choice
+    picture: "🛕"
+    sa: "देवालयः"
+    en: ["temple"]
+    hi: ["मंदिर", "मन्दिर", "देवालय"]
+    words:
+      - {w: देवालयः, stem: devAlaya, g: m, case: 1, num: 1, hint: {en: "temple", hi: "मंदिर, मन्दिर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-005
+    type: picture_choice
+    picture: "🏥"
+    sa: "चिकित्सालयः"
+    en: ["hospital"]
+    hi: ["अस्पताल", "चिकित्सालय"]
+    words:
+      - {w: चिकित्सालयः, stem: cikitsAlaya, g: m, case: 1, num: 1, hint: {en: "hospital", hi: "अस्पताल, चिकित्सालय"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-006
+    type: picture_choice
+    picture: "🛖"
+    sa: "कुटीरः"
+    en: ["hut"]
+    hi: ["झोंपड़ी", "झोपड़ी", "कुटीर"]
+    words:
+      - {w: कुटीरः, stem: kuwIra, g: m, case: 1, num: 1, hint: {en: "hut", hi: "झोंपड़ी, झोपड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-007
+    type: translate
+    sa: "अहं ग्रामं गच्छामि।"
+    en: ["I go to the village.", "I go to a village.", "I am going to the village.", "I am going to a village."]
+    hi: ["मैं गाँव जाता हूँ।", "मैं गाँव जाती हूँ।", "मैं गाँव जा रहा हूँ।", "मैं गाँव जा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: ग्रामम्, stem: grAma, g: m, case: 2, num: 1, hint: {en: "to the village", hi: "गाँव को"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता हूँ, जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-008
+    type: translate
+    sa: "अहं विद्यालयं गच्छामि।"
+    en: ["I go to school.", "I am going to school.", "I go to the school."]
+    hi: ["मैं विद्यालय जाता हूँ।", "मैं विद्यालय जाती हूँ।", "मैं विद्यालय जा रहा हूँ।", "मैं विद्यालय जा रही हूँ।", "मैं स्कूल जाता हूँ।", "मैं स्कूल जाती हूँ।", "मैं स्कूल जा रहा हूँ।", "मैं स्कूल जा रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: विद्यालयम्, stem: vidyAlaya, g: m, case: 2, num: 1, hint: {en: "to school", hi: "विद्यालय को"}}
+      - {w: गच्छामि, dhatu: "01.1137", lakara: lat, person: 1, num: 1, hint: {en: "(I) go", hi: "जाता हूँ, जाती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-009
+    type: translate
+    sa: "त्वं कुत्र गच्छसि?"
+    en: ["Where are you going?", "Where do you go?"]
+    hi: ["तुम कहाँ जाते हो?", "तुम कहाँ जाती हो?", "तुम कहाँ जा रहे हो?", "तुम कहाँ जा रही हो?", "तू कहाँ जा रहा है?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: गच्छसि, dhatu: "01.1137", lakara: lat, person: 2, num: 1, hint: {en: "(you) go", hi: "जाते हो, जाती हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-010
+    type: picture_choice
+    picture: "🏜️"
+    sa: "मरुभूमिः"
+    en: ["desert"]
+    hi: ["रेगिस्तान", "मरुभूमि"]
+    words:
+      - {w: मरुभूमिः, stem: maruBUmi, g: f, case: 1, num: 1, hint: {en: "desert", hi: "रेगिस्तान, मरुभूमि"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-011
+    type: picture_choice
+    picture: "⛲"
+    sa: "निर्झरः"
+    en: ["fountain", "spring", "waterfall"]
+    hi: ["झरना", "फव्वारा", "फ़व्वारा"]
+    words:
+      - {w: निर्झरः, stem: nirJara, g: m, case: 1, num: 1, hint: {en: "fountain, spring", hi: "झरना, फव्वारा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-012
+    type: translate
+    sa: "वयं नगरं गच्छामः।"
+    en: ["We go to the city.", "We go to the town.", "We are going to the city.", "We are going to the town."]
+    hi: ["हम नगर जाते हैं।", "हम नगर जाती हैं।", "हम नगर जा रहे हैं।", "हम नगर जा रही हैं।", "हम शहर जाते हैं।", "हम शहर जाती हैं।", "हम शहर जा रहे हैं।", "हम शहर जा रही हैं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: नगरम्, stem: nagara, g: n, case: 2, num: 1, hint: {en: "to the city", hi: "नगर को"}}
+      - {w: गच्छामः, dhatu: "01.1137", lakara: lat, person: 1, num: 3, hint: {en: "(we) go", hi: "जाते हैं, जाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-013
+    type: translate
+    sa: "वयं गृहं गच्छामः।"
+    en: ["We go home.", "We are going home."]
+    hi: ["हम घर जाते हैं।", "हम घर जाती हैं।", "हम घर जा रहे हैं।", "हम घर जा रही हैं।"]
+    word_order: free
+    words:
+      - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+      - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "(to) home", hi: "घर (को)"}}
+      - {w: गच्छामः, dhatu: "01.1137", lakara: lat, person: 1, num: 3, hint: {en: "(we) go", hi: "जाते हैं, जाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-014
+    type: translate
+    sa: "नगरं विशालम्।"
+    en: ["The city is big.", "The city is huge.", "The town is big.", "The town is huge."]
+    hi: ["नगर बड़ा है।", "नगर विशाल है।", "शहर बड़ा है।", "शहर विशाल है।"]
+    word_order: free
+    words:
+      - {w: नगरम्, stem: nagara, g: n, case: 1, num: 1, hint: {en: "city, town", hi: "नगर, शहर"}}
+      - {w: विशालम्, stem: viSAla, g: n, case: 1, num: 1, hint: {en: "big, huge", hi: "बड़ा, विशाल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-015
+    type: translate
+    sa: "आपणे फलम् अस्ति।"
+    en: ["There is fruit in the shop.", "There is fruit in the market.", "There is fruit in the store.", "The fruit is in the shop.", "The fruit is in the market.", "The fruit is in the store.", "Fruit is in the shop.", "Fruit is in the market.", "Fruit is in the store."]
+    hi: ["दुकान में फल है।", "बाज़ार में फल है।"]
+    word_order: free
+    words:
+      - {w: आपणे, stem: ApaRa, g: m, case: 7, num: 1, hint: {en: "in the shop", hi: "दुकान में"}}
+      - {w: फलम्, stem: Pala, g: n, case: 1, num: 1, hint: {en: "fruit", hi: "फल"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-016
+    type: translate
+    sa: "उष्ट्रः चलति।"
+    en: ["The camel walks.", "The camel is walking."]
+    hi: ["ऊँट चलता है।", "ऊँट चल रहा है।"]
+    word_order: free
+    words:
+      - {w: उष्ट्रः, stem: uzwra, g: m, case: 1, num: 1, hint: {en: "camel", hi: "ऊँट"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u30-017
+    type: translate
+    sa: "पितामही मिष्टान्नं ददाति।"
+    en: ["Grandmother gives a sweet.", "Grandmother gives sweets.", "Grandmother is giving a sweet.", "Grandmother is giving sweets.", "The grandmother gives a sweet.", "The grandmother gives sweets.", "The grandmother is giving a sweet.", "The grandmother is giving sweets."]
+    hi: ["दादी मिठाई देती है।", "दादी मिठाई देती हैं।", "दादी मिठाई दे रही हैं।", "दादी मिष्ठान्न देती है।", "दादी मिष्ठान्न देती हैं।", "दादी मिष्ठान्न दे रही हैं।"]
+    word_order: free
+    words:
+      - {w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}
+      - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 2, num: 1, hint: {en: "sweet (what someone gives or eats)", hi: "मिठाई"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देता है, देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "To the city and home again", hi: "शहर और फिर घर"}
+  lines:
+    - picture: "👵 👧"
+      sa: "पितामही वदति, वयं नगरं गच्छामः!"
+      en: "Grandmother says, we are going to the city!"
+      hi: "दादी कहती हैं, हम शहर जा रहे हैं!"
+      words:
+        - {w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: नगरम्, stem: nagara, g: n, case: 2, num: 1, hint: {en: "to the city", hi: "नगर को"}}
+        - {w: गच्छामः, dhatu: "01.1137", lakara: lat, person: 1, num: 3, hint: {en: "(we) go", hi: "जाते हैं, जाती हैं"}}
+    - picture: "🚂 🏞️"
+      sa: "रेलयानं गच्छति। पश्य, नदी! पश्य, पर्वतः!"
+      en: "The train goes. Look, a river! Look, a mountain!"
+      hi: "रेलगाड़ी चलती है। देखो, नदी! देखो, पहाड़!"
+      words:
+        - {w: रेलयानम्, stem: relayAna, g: n, case: 1, num: 1, hint: {en: "train", hi: "रेलगाड़ी"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है, जाती है"}}
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look!, look", hi: "देखो, देख"}}
+        - {w: नदी, stem: nadI, g: f, case: 1, num: 1, hint: {en: "river", hi: "नदी"}}
+        - {w: पश्य, dhatu: "01.1143", lakara: lot, person: 2, num: 1, hint: {en: "look!, look", hi: "देखो, देख"}}
+        - {w: पर्वतः, stem: parvata, g: m, case: 1, num: 1, hint: {en: "mountain", hi: "पहाड़"}}
+    - picture: "🏙️"
+      sa: "एतत् नगरम्। नगरं विशालम्!"
+      en: "This is the city. The city is big!"
+      hi: "यह शहर है। शहर बड़ा है!"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: नगरम्, stem: nagara, g: n, case: 1, num: 1, hint: {en: "city, town", hi: "नगर, शहर"}}
+        - {w: नगरम्, stem: nagara, g: n, case: 1, num: 1, hint: {en: "city, town", hi: "नगर, शहर"}}
+        - {w: विशालम्, stem: viSAla, g: n, case: 1, num: 1, hint: {en: "big, huge", hi: "बड़ा, विशाल"}}
+    - picture: "🏪 🍬"
+      sa: "आपणे मिष्टान्नम् अस्ति। पितामही मिष्टान्नं ददाति।"
+      en: "There are sweets in the shop. Grandmother gives a sweet."
+      hi: "दुकान में मिठाई है। दादी मिठाई देती हैं।"
+      words:
+        - {w: आपणे, stem: ApaRa, g: m, case: 7, num: 1, hint: {en: "in the shop", hi: "दुकान में"}}
+        - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 1, num: 1, hint: {en: "sweet, sweets", hi: "मिठाई, मिष्ठान्न"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: पितामही, stem: pitAmahI, g: f, case: 1, num: 1, hint: {en: "grandmother (father's mother)", hi: "दादी"}}
+        - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 2, num: 1, hint: {en: "sweet (what someone gives or eats)", hi: "मिठाई"}}
+        - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देता है, देती है"}}
+    - picture: "👧 🥱"
+      sa: "बालिका श्रान्ता। वयं गृहं गच्छामः।"
+      en: "The girl is tired. We are going home."
+      hi: "लड़की थक गई है। हम घर जा रहे हैं।"
+      words:
+        - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+        - {w: श्रान्ता, stem: SrAnta, g: f, case: 1, num: 1, hint: {en: "tired (a girl)", hi: "थकी हुई"}}
+        - {w: वयम्, stem: asmad, g: m, case: 1, num: 3, hint: {en: "we", hi: "हम"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 2, num: 1, hint: {en: "(to) home", hi: "घर (को)"}}
+        - {w: गच्छामः, dhatu: "01.1137", lakara: lat, person: 1, num: 3, hint: {en: "(we) go", hi: "जाते हैं, जाती हैं"}}
+    - picture: "🏠 🌃"
+      sa: "मम गृहं सुन्दरम्। शुभरात्रिः!"
+      en: "My home is beautiful. Good night!"
+      hi: "मेरा घर सुंदर है। शुभ रात्रि!"
+      words:
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+        - {w: गृहम्, stem: gfha, g: n, case: 1, num: 1, hint: {en: "home, house", hi: "घर"}}
+        - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+        - {w: शुभरात्रिः, stem: SuBarAtri, g: f, case: 1, num: 1, hint: {en: "good night", hi: "शुभ रात्रि"}}
+  questions:
+    - q: {en: "How do they travel?", hi: "वे कैसे जाते हैं?"}
+      options: [{en: "By boat", hi: "नाव से", picture: "⛵"}, {en: "By train", hi: "रेलगाड़ी से", picture: "🚂"}, {en: "By bus", hi: "बस से", picture: "🚌"}]
+      answer: 1
+    - q: {en: "What does Grandmother give?", hi: "दादी क्या देती हैं?"}
+      options: [{en: "A sweet", hi: "मिठाई", picture: "🍬"}, {en: "A book", hi: "किताब", picture: "📖"}, {en: "A flag", hi: "झंडा", picture: "🚩"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "वसुधा एव कुटुम्बकम्।"
+  source:
+    en: "Hitopadeśa, Book 1; also in the Mahā Upaniṣad, chapter 6"
+    hi: "हितोपदेश, पहला भाग; महा उपनिषद्, अध्याय 6 में भी"
+  en: "The whole earth is one family."
+  hi: "पूरी धरती ही एक परिवार है।"
+  words:
+    - {w: वसुधा, stem: vasuDA, g: f, case: 1, num: 1, hint: {en: "the earth", hi: "धरती"}}
+    - {w: एव, ind: true, hint: {en: "itself, indeed", hi: "ही"}}
+    - {w: कुटुम्बकम्, stem: kuwumbaka, g: n, case: 1, num: 1, hint: {en: "family", hi: "परिवार"}}

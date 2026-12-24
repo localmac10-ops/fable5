@@ -1,0 +1,287 @@
+unit: kids-u14
+course: kids
+section: 1
+order: 14
+title: {en: "How I feel", hi: "मुझे कैसा लगता है"}
+goal:
+  en: "Say how you feel, and how others feel."
+  hi: "आपको और दूसरों को कैसा लगता है, यह कहना।"
+tip:
+  en: "A boy says अहं प्रसन्नः 'I am happy', and a girl says अहं प्रसन्ना. The word changes at the end: -अः for a boy, -आ for a girl."
+  hi: "लड़का कहता है अहं प्रसन्नः 'मैं ख़ुश हूँ', और लड़की कहती है अहं प्रसन्ना। शब्द का अंत बदलता है: लड़के के लिए -अः, लड़की के लिए -आ।"
+items:
+  - id: kids-u14-001
+    type: picture_choice
+    picture: "😀"
+    sa: "प्रसन्नः"
+    en: ["happy", "pleased"]
+    hi: ["ख़ुश", "खुश", "प्रसन्न"]
+    words:
+      - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-002
+    type: picture_choice
+    picture: "😢"
+    sa: "दुःखितः"
+    en: ["sad", "unhappy"]
+    hi: ["दुखी", "उदास"]
+    words:
+      - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad, unhappy", hi: "दुखी, उदास"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-003
+    type: picture_choice
+    picture: "😠"
+    sa: "क्रुद्धः"
+    en: ["angry"]
+    hi: ["ग़ुस्सा", "नाराज़", "क्रोधित"]
+    words:
+      - {w: क्रुद्धः, stem: krudDa, g: m, case: 1, num: 1, hint: {en: "angry", hi: "ग़ुस्सा, नाराज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-004
+    type: picture_choice
+    picture: "😨"
+    sa: "भीतः"
+    en: ["afraid", "scared", "frightened"]
+    hi: ["डरा हुआ", "भयभीत"]
+    words:
+      - {w: भीतः, stem: BIta, g: m, case: 1, num: 1, hint: {en: "afraid, scared", hi: "डरा हुआ, भयभीत"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-005
+    type: translate
+    sa: "अहं प्रसन्नः।"
+    en: ["I am happy.", "I'm happy."]
+    hi: ["मैं ख़ुश हूँ।", "मैं खुश हूँ।", "मैं प्रसन्न हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-006
+    type: translate
+    sa: "अहं प्रसन्ना।"
+    en: ["I am happy.", "I'm happy."]
+    hi: ["मैं ख़ुश हूँ।", "मैं खुश हूँ।", "मैं प्रसन्न हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: प्रसन्ना, stem: prasanna, g: f, case: 1, num: 1, hint: {en: "happy (a girl)", hi: "ख़ुश (लड़की)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-007
+    type: picture_choice
+    picture: "🥱"
+    sa: "श्रान्तः"
+    en: ["tired"]
+    hi: ["थका हुआ", "थका"]
+    words:
+      - {w: श्रान्तः, stem: SrAnta, g: m, case: 1, num: 1, hint: {en: "tired", hi: "थका हुआ, थका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-008
+    type: picture_choice
+    picture: "😋"
+    sa: "बुभुक्षितः"
+    en: ["hungry"]
+    hi: ["भूखा"]
+    words:
+      - {w: बुभुक्षितः, stem: buBukzita, g: m, case: 1, num: 1, hint: {en: "hungry", hi: "भूखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-009
+    type: picture_choice
+    picture: "😮"
+    sa: "विस्मितः"
+    en: ["surprised", "amazed"]
+    hi: ["चकित", "हैरान"]
+    words:
+      - {w: विस्मितः, stem: vismita, g: m, case: 1, num: 1, hint: {en: "surprised, amazed", hi: "चकित, हैरान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-010
+    type: picture_choice
+    picture: "🤒"
+    sa: "अस्वस्थः"
+    en: ["ill", "unwell", "sick"]
+    hi: ["बीमार", "अस्वस्थ"]
+    words:
+      - {w: अस्वस्थः, stem: asvasTa, g: m, case: 1, num: 1, hint: {en: "ill, unwell", hi: "बीमार, अस्वस्थ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-011
+    type: translate
+    sa: "सिंहः क्रुद्धः।"
+    en: ["The lion is angry."]
+    hi: ["सिंह ग़ुस्से में है।", "सिंह नाराज़ है।", "सिंह क्रोधित है।", "शेर ग़ुस्से में है।", "शेर नाराज़ है।", "शेर क्रोधित है।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+      - {w: क्रुद्धः, stem: krudDa, g: m, case: 1, num: 1, hint: {en: "angry", hi: "ग़ुस्सा, नाराज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-012
+    type: translate
+    sa: "मूषकः भीतः।"
+    en: ["The mouse is afraid.", "The mouse is scared.", "The mouse is frightened."]
+    hi: ["चूहा डरा हुआ है।", "चूहा भयभीत है।"]
+    word_order: free
+    words:
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+      - {w: भीतः, stem: BIta, g: m, case: 1, num: 1, hint: {en: "afraid, scared", hi: "डरा हुआ, भयभीत"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-013
+    type: picture_choice
+    picture: "😳"
+    sa: "लज्जितः"
+    en: ["shy", "embarrassed", "ashamed"]
+    hi: ["शरमाया हुआ", "लज्जित"]
+    words:
+      - {w: लज्जितः, stem: lajjita, g: m, case: 1, num: 1, hint: {en: "shy, embarrassed", hi: "शरमाया हुआ, लज्जित"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-014
+    type: translate
+    sa: "अहं श्रान्ता।"
+    en: ["I am tired.", "I'm tired."]
+    hi: ["मैं थकी हुई हूँ।", "मैं थक गई हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: श्रान्ता, stem: SrAnta, g: f, case: 1, num: 1, hint: {en: "tired (a girl)", hi: "थकी हुई"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-015
+    type: translate
+    sa: "बालिका बुभुक्षिता।"
+    en: ["The girl is hungry."]
+    hi: ["लड़की भूखी है।"]
+    word_order: free
+    words:
+      - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+      - {w: बुभुक्षिता, stem: buBukzita, g: f, case: 1, num: 1, hint: {en: "hungry (a girl)", hi: "भूखी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u14-016
+    type: translate
+    sa: "पिता श्रान्तः।"
+    en: ["Father is tired.", "The father is tired."]
+    hi: ["पिता थके हुए हैं।", "पिता थके हैं।", "पिताजी थके हुए हैं।", "पिताजी थके हैं।", "पिता थका हुआ है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: श्रान्तः, stem: SrAnta, g: m, case: 1, num: 1, hint: {en: "tired", hi: "थका हुआ, थका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Why is the baby crying?", hi: "बच्चा क्यों रो रहा है?"}
+  lines:
+    - picture: "👶 😭"
+      sa: "शिशुः दुःखितः। शिशुः रोदिति।"
+      en: "The baby is sad. The baby cries."
+      hi: "बच्चा उदास है। बच्चा रोता है।"
+      words:
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad, unhappy", hi: "दुखी, उदास"}}
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: रोदिति, dhatu: "02.0062", lakara: lat, person: 3, num: 1, hint: {en: "cries, is crying", hi: "रोता है, रोती है"}}
+    - picture: "👧 🎤"
+      sa: "भगिनी गायति। शिशुः रोदिति।"
+      en: "Sister sings. The baby cries."
+      hi: "बहन गाती है। बच्चा रोता है।"
+      words:
+        - {w: भगिनी, stem: BaginI, g: f, case: 1, num: 1, hint: {en: "sister", hi: "बहन"}}
+        - {w: गायति, dhatu: "01.1065", lakara: lat, person: 3, num: 1, hint: {en: "sings, is singing", hi: "गाता है, गाती है"}}
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: रोदिति, dhatu: "02.0062", lakara: lat, person: 3, num: 1, hint: {en: "cries, is crying", hi: "रोता है, रोती है"}}
+    - picture: "👦 💃"
+      sa: "भ्राता नृत्यति। शिशुः रोदिति!"
+      en: "Brother dances. The baby cries!"
+      hi: "भाई नाचता है। बच्चा रोता है!"
+      words:
+        - {w: भ्राता, stem: BrAtf, g: m, case: 1, num: 1, hint: {en: "brother", hi: "भाई"}}
+        - {w: नृत्यति, dhatu: "04.0010", lakara: lat, person: 3, num: 1, hint: {en: "dances, is dancing", hi: "नाचता है, नाचती है"}}
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: रोदिति, dhatu: "02.0062", lakara: lat, person: 3, num: 1, hint: {en: "cries, is crying", hi: "रोता है, रोती है"}}
+    - picture: "👩"
+      sa: "माता वदति, शिशुः बुभुक्षितः!"
+      en: "Mother says, the baby is hungry!"
+      hi: "माँ कहती है, बच्चा भूखा है!"
+      words:
+        - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: बुभुक्षितः, stem: buBukzita, g: m, case: 1, num: 1, hint: {en: "hungry", hi: "भूखा"}}
+    - picture: "👩 🥛"
+      sa: "एतत् दुग्धम्।"
+      en: "This is milk."
+      hi: "यह दूध है।"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: दुग्धम्, stem: dugDa, g: n, case: 1, num: 1, hint: {en: "milk", hi: "दूध"}}
+    - picture: "👶 😀"
+      sa: "शिशुः हसति। शिशुः प्रसन्नः।"
+      en: "The baby laughs. The baby is happy."
+      hi: "बच्चा हँसता है। बच्चा ख़ुश है।"
+      words:
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+  questions:
+    - q: {en: "Who sings?", hi: "कौन गाता है?"}
+      options: [{en: "Sister", hi: "बहन", picture: "👧"}, {en: "Brother", hi: "भाई", picture: "👦"}, {en: "Mother", hi: "माँ", picture: "👩"}]
+      answer: 0
+    - q: {en: "What does the baby want?", hi: "बच्चे को क्या चाहिए?"}
+      options: [{en: "A ball", hi: "गेंद", picture: "⚽"}, {en: "Milk", hi: "दूध", picture: "🥛"}, {en: "A book", hi: "किताब", picture: "📖"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "सर्वे भवन्तु सुखिनः।"
+  source:
+    en: "A traditional prayer for everyone. Nobody knows who first wrote it"
+    hi: "सबके लिए एक पारंपरिक प्रार्थना। इसे सबसे पहले किसने लिखा, ज्ञात नहीं"
+  en: "May all be happy."
+  hi: "सब सुखी हों।"
+  words:
+    - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "all (plural)", hi: "सब (बहुवचन)"}}
+    - {w: भवन्तु, dhatu: "01.0001", lakara: lot, person: 3, num: 3, hint: {en: "may (they) be", hi: "हों"}}
+    - {w: सुखिनः, stem: suKin, g: m, case: 1, num: 3, hint: {en: "happy (plural)", hi: "सुखी (बहुवचन)"}}

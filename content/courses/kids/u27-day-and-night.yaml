@@ -1,0 +1,263 @@
+unit: kids-u27
+course: kids
+section: 1
+order: 27
+title: {en: "Day and night", hi: "दिन और रात"}
+goal:
+  en: "Name the times of the day and what you see in the sky."
+  hi: "दिन के समय, और आकाश में दिखने वाली चीज़ों के नाम।"
+tip:
+  en: "Say when with these: प्रभाते 'in the morning', रात्रौ 'at night'. अहं रात्रौ स्वपिमि 'I sleep at night.'"
+  hi: "कब, यह इनसे कहें: प्रभाते 'सुबह में', रात्रौ 'रात में'। अहं रात्रौ स्वपिमि 'मैं रात में सोता हूँ।'"
+items:
+  - id: kids-u27-001
+    type: picture_choice
+    picture: "🌅"
+    sa: "प्रभातम्"
+    en: ["morning", "dawn", "daybreak"]
+    hi: ["सुबह", "सवेरा", "प्रभात"]
+    words:
+      - {w: प्रभातम्, stem: praBAta, g: n, case: 1, num: 1, hint: {en: "morning, dawn", hi: "सुबह, सवेरा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-002
+    type: picture_choice
+    picture: "🌞"
+    sa: "मध्याह्नः"
+    en: ["midday", "noon"]
+    hi: ["दोपहर"]
+    words:
+      - {w: मध्याह्नः, stem: maDyAhna, g: m, case: 1, num: 1, hint: {en: "midday, noon", hi: "दोपहर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-003
+    type: picture_choice
+    picture: "🌇"
+    sa: "सन्ध्या"
+    en: ["evening", "twilight"]
+    hi: ["शाम", "संध्या", "सन्ध्या"]
+    words:
+      - {w: सन्ध्या, stem: sanDyA, g: f, case: 1, num: 1, hint: {en: "evening, twilight", hi: "शाम, संध्या"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-004
+    type: picture_choice
+    picture: "🌃"
+    sa: "रात्रिः"
+    en: ["night"]
+    hi: ["रात", "रात्रि"]
+    words:
+      - {w: रात्रिः, stem: rAtri, g: f, case: 1, num: 1, hint: {en: "night", hi: "रात, रात्रि"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-005
+    type: translate
+    sa: "अहं प्रभाते पठामि।"
+    en: ["I read in the morning.", "I study in the morning."]
+    hi: ["मैं सुबह पढ़ता हूँ।", "मैं सुबह पढ़ती हूँ।", "मैं सुबह में पढ़ता हूँ।", "मैं सुबह में पढ़ती हूँ।", "मैं सवेरे पढ़ता हूँ।", "मैं सवेरे पढ़ती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: प्रभाते, stem: praBAta, g: n, case: 7, num: 1, hint: {en: "in the morning", hi: "सुबह में"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता हूँ, पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-006
+    type: translate
+    sa: "अहं रात्रौ स्वपिमि।"
+    en: ["I sleep at night."]
+    hi: ["मैं रात में सोता हूँ।", "मैं रात में सोती हूँ।", "मैं रात को सोता हूँ।", "मैं रात को सोती हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night", hi: "रात में"}}
+      - {w: स्वपिमि, dhatu: "02.0063", lakara: lat, person: 1, num: 1, hint: {en: "(I) sleep", hi: "सोता हूँ, सोती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-007
+    type: picture_choice
+    picture: "🌌"
+    sa: "आकाशः"
+    en: ["sky"]
+    hi: ["आकाश", "आसमान"]
+    words:
+      - {w: आकाशः, stem: AkASa, g: m, case: 1, num: 1, hint: {en: "sky", hi: "आकाश, आसमान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-008
+    type: picture_choice
+    picture: "🌍"
+    sa: "पृथिवी"
+    en: ["Earth", "the Earth"]
+    hi: ["पृथ्वी", "धरती"]
+    words:
+      - {w: पृथिवी, stem: pfTivI, g: f, case: 1, num: 1, hint: {en: "Earth, the Earth", hi: "पृथ्वी, धरती"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-009
+    type: picture_choice
+    picture: "🪐"
+    sa: "ग्रहः"
+    en: ["planet"]
+    hi: ["ग्रह"]
+    words:
+      - {w: ग्रहः, stem: graha, g: m, case: 1, num: 1, hint: {en: "planet", hi: "ग्रह"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-010
+    type: picture_choice
+    picture: "☄️"
+    sa: "धूमकेतुः"
+    en: ["comet"]
+    hi: ["धूमकेतु", "पुच्छल तारा"]
+    words:
+      - {w: धूमकेतुः, stem: DUmaketu, g: m, case: 1, num: 1, hint: {en: "comet", hi: "धूमकेतु, पुच्छल तारा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-011
+    type: picture_choice
+    picture: "🌕"
+    sa: "पूर्णिमा"
+    en: ["full moon", "full moon night"]
+    hi: ["पूर्णिमा", "पूनम"]
+    words:
+      - {w: पूर्णिमा, stem: pUrRimA, g: f, case: 1, num: 1, hint: {en: "full moon, full moon night", hi: "पूर्णिमा, पूनम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-012
+    type: translate
+    sa: "आकाशे चन्द्रः अस्ति।"
+    en: ["The moon is in the sky.", "There is a moon in the sky."]
+    hi: ["आकाश में चाँद है।", "आकाश में चंद्रमा है।", "आसमान में चाँद है।", "आसमान में चंद्रमा है।"]
+    word_order: free
+    words:
+      - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky", hi: "आकाश में"}}
+      - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-013
+    type: translate
+    sa: "उलूकः रात्रौ पश्यति।"
+    en: ["The owl sees at night.", "An owl sees at night."]
+    hi: ["उल्लू रात में देखता है।", "उल्लू रात को देखता है।"]
+    word_order: free
+    words:
+      - {w: उलूकः, stem: ulUka, g: m, case: 1, num: 1, hint: {en: "owl", hi: "उल्लू"}}
+      - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night", hi: "रात में"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks, sees", hi: "देखता है, देखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u27-014
+    type: translate
+    sa: "तारा सुन्दरी।"
+    en: ["The star is beautiful."]
+    hi: ["तारा सुंदर है।", "तारा सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: तारा, stem: tArA, g: f, case: 1, num: 1, hint: {en: "star", hi: "तारा"}}
+      - {w: सुन्दरी, stem: sundarI, g: f, case: 1, num: 1, hint: {en: "beautiful (for a तारा, a girl)", hi: "सुंदर (स्त्री.)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Good night, everyone", hi: "सबको शुभ रात्रि"}
+  lines:
+    - picture: "🌇"
+      sa: "सन्ध्या अस्ति। सूर्यः गच्छति।"
+      en: "It is evening. The sun goes."
+      hi: "शाम है। सूरज जाता है।"
+      words:
+        - {w: सन्ध्या, stem: sanDyA, g: f, case: 1, num: 1, hint: {en: "evening, twilight", hi: "शाम, संध्या"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है, जाती है"}}
+    - picture: "🌙 ⭐"
+      sa: "आकाशे चन्द्रः आगच्छति।"
+      en: "The moon comes into the sky."
+      hi: "आकाश में चाँद आता है।"
+      words:
+        - {w: आकाशे, stem: AkASa, g: m, case: 7, num: 1, hint: {en: "in the sky", hi: "आकाश में"}}
+        - {w: चन्द्रः, stem: candra, g: m, case: 1, num: 1, hint: {en: "moon", hi: "चाँद"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+    - picture: "🐘 😴"
+      sa: "गजः स्वपिति। वानरः अपि स्वपिति।"
+      en: "The elephant sleeps. The monkey sleeps too."
+      hi: "हाथी सोता है। बंदर भी सोता है।"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+        - {w: वानरः, stem: vAnara, g: m, case: 1, num: 1, hint: {en: "monkey", hi: "बंदर"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+    - picture: "👶 😴"
+      sa: "शिशुः स्वपिति।"
+      en: "The baby sleeps."
+      hi: "बच्चा सोता है।"
+      words:
+        - {w: शिशुः, stem: SiSu, g: m, case: 1, num: 1, hint: {en: "baby", hi: "शिशु, छोटा बच्चा"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+    - picture: "🦉"
+      sa: "उलूकः रात्रौ न स्वपिति!"
+      en: "The owl does not sleep at night!"
+      hi: "उल्लू रात में नहीं सोता!"
+      words:
+        - {w: उलूकः, stem: ulUka, g: m, case: 1, num: 1, hint: {en: "owl", hi: "उल्लू"}}
+        - {w: रात्रौ, stem: rAtri, g: f, case: 7, num: 1, hint: {en: "at night", hi: "रात में"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+    - picture: "🦉 🌃"
+      sa: "उलूकः वदति, शुभरात्रिः!"
+      en: "The owl says, good night!"
+      hi: "उल्लू कहता है, शुभ रात्रि!"
+      words:
+        - {w: उलूकः, stem: ulUka, g: m, case: 1, num: 1, hint: {en: "owl", hi: "उल्लू"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: शुभरात्रिः, stem: SuBarAtri, g: f, case: 1, num: 1, hint: {en: "good night", hi: "शुभ रात्रि"}}
+  questions:
+    - q: {en: "Who does not sleep at night?", hi: "रात में कौन नहीं सोता?"}
+      options: [{en: "The elephant", hi: "हाथी", picture: "🐘"}, {en: "The owl", hi: "उल्लू", picture: "🦉"}, {en: "The monkey", hi: "बंदर", picture: "🐒"}]
+      answer: 1
+    - q: {en: "What comes when the sun goes?", hi: "सूरज के जाने पर क्या आता है?"}
+      options: [{en: "The moon", hi: "चाँद", picture: "🌙"}, {en: "A rainbow", hi: "इंद्रधनुष", picture: "🌈"}]
+      answer: 0
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "उत्तिष्ठत जाग्रत।"
+  source:
+    en: "Kaṭha Upaniṣad 1.3.14"
+    hi: "कठोपनिषद् 1.3.14"
+  en: "Arise! Awake!"
+  hi: "उठो! जागो!"
+  words:
+    - {w: उत्तिष्ठत, pre: [ud], dhatu: "01.1077", lakara: lot, person: 2, num: 3, hint: {en: "arise, all of you", hi: "तुम सब उठो"}}
+    - {w: जाग्रत, exception: jagrata-u14, hint: {en: "awake, all of you", hi: "तुम सब जागो"}}

@@ -39,7 +39,7 @@ Regenerate the icon and feature graphic with `node tools/brand/parrot.mjs <outDi
 > • Daily goals, streaks with freezes, quests and badges.
 >
 > FOR KIDS (5–10)
-> • Kids World: picture lessons about animals, food, family, colours, nature and my day.
+> • Kids World: 30 picture lessons, from animals and food to school, the sea and the king's fort, and 18 little picture books.
 > • A sticker for every level, and "days I learned" instead of streak pressure.
 > • A parent area behind a grown-ups gate, with a private progress report for each child.
 >
@@ -74,7 +74,7 @@ Regenerate the icon and feature graphic with `node tools/brand/parrot.mjs <outDi
 > • रोज़ का लक्ष्य, स्ट्रीक (फ़्रीज़ के साथ), क्वेस्ट और बैज।
 >
 > बच्चों के लिए (5–10 वर्ष)
-> • बाल-जगत्: पशु-पक्षी, भोजन, परिवार, रंग, प्रकृति और मेरा दिन पर चित्रों वाले पाठ।
+> • बाल-जगत्: चित्रों वाले 30 पाठ, पशु-पक्षी और भोजन से लेकर विद्यालय, समुद्र और राजा के दुर्ग तक, और 18 नन्ही चित्र-कथाएँ।
 > • हर स्तर पर एक स्टिकर, और स्ट्रीक के दबाव की जगह "जिन दिनों मैंने सीखा"।
 > • अभिभावक-द्वार के पीछे अभिभावक क्षेत्र, हर बच्चे की निजी प्रगति-रिपोर्ट के साथ।
 >

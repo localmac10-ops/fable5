@@ -1,0 +1,263 @@
+unit: kids-u17
+course: kids
+section: 1
+order: 17
+title: {en: "On the farm", hi: "खेत पर"}
+goal:
+  en: "Name farm animals, and say 'also'."
+  hi: "खेत के जानवरों के नाम, और 'भी' कहना।"
+tip:
+  en: "अपि means 'also, too'. It comes after the word: अजः अपि 'the goat too'. You can say अहम् अपि! 'Me too!'"
+  hi: "अपि यानी 'भी'। यह शब्द के बाद आता है: अजः अपि 'बकरा भी'। आप कह सकते हैं अहम् अपि! 'मैं भी!'"
+items:
+  - id: kids-u17-001
+    type: picture_choice
+    picture: "👨‍🌾"
+    sa: "कृषकः"
+    en: ["farmer"]
+    hi: ["किसान"]
+    words:
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-002
+    type: picture_choice
+    picture: "🐐"
+    sa: "अजः"
+    en: ["goat"]
+    hi: ["बकरा", "बकरी"]
+    words:
+      - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-003
+    type: picture_choice
+    picture: "🐑"
+    sa: "मेषः"
+    en: ["sheep", "ram"]
+    hi: ["भेड़", "मेढ़ा"]
+    words:
+      - {w: मेषः, stem: meza, g: m, case: 1, num: 1, hint: {en: "sheep, ram", hi: "भेड़, मेढ़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-004
+    type: picture_choice
+    picture: "🐂"
+    sa: "वृषभः"
+    en: ["ox", "bull"]
+    hi: ["बैल", "साँड़"]
+    words:
+      - {w: वृषभः, stem: vfzaBa, g: m, case: 1, num: 1, hint: {en: "ox, bull", hi: "बैल, साँड़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-005
+    type: picture_choice
+    picture: "🐃"
+    sa: "महिषः"
+    en: ["buffalo"]
+    hi: ["भैंसा", "भैंस"]
+    words:
+      - {w: महिषः, stem: mahiza, g: m, case: 1, num: 1, hint: {en: "buffalo", hi: "भैंसा, भैंस"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-006
+    type: translate
+    sa: "कृषकः आगच्छति।"
+    en: ["The farmer comes.", "The farmer is coming."]
+    hi: ["किसान आता है।", "किसान आ रहा है।"]
+    word_order: free
+    words:
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-007
+    type: translate
+    sa: "वृषभः कर्षति।"
+    en: ["The ox pulls.", "The ox is pulling.", "The bull pulls.", "The bull is pulling."]
+    hi: ["बैल खींचता है।", "बैल खींच रहा है।"]
+    word_order: free
+    words:
+      - {w: वृषभः, stem: vfzaBa, g: m, case: 1, num: 1, hint: {en: "ox, bull", hi: "बैल, साँड़"}}
+      - {w: कर्षति, dhatu: "01.1145", lakara: lat, person: 3, num: 1, hint: {en: "pulls", hi: "खींचता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-008
+    type: picture_choice
+    picture: "🫏"
+    sa: "गर्दभः"
+    en: ["donkey"]
+    hi: ["गधा"]
+    words:
+      - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-009
+    type: picture_choice
+    picture: "🐔"
+    sa: "कुक्कुटी"
+    en: ["hen"]
+    hi: ["मुर्ग़ी", "मुर्गी"]
+    words:
+      - {w: कुक्कुटी, stem: kukkuwI, g: f, case: 1, num: 1, hint: {en: "hen", hi: "मुर्ग़ी, मुर्गी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-010
+    type: picture_choice
+    picture: "🥚"
+    sa: "अण्डम्"
+    en: ["egg"]
+    hi: ["अंडा", "अण्डा"]
+    words:
+      - {w: अण्डम्, stem: aRqa, g: n, case: 1, num: 1, hint: {en: "egg", hi: "अंडा, अण्डा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-011
+    type: picture_choice
+    picture: "🐣"
+    sa: "शावकः"
+    en: ["chick", "baby animal"]
+    hi: ["चूज़ा", "चूजा", "जानवर का बच्चा"]
+    words:
+      - {w: शावकः, stem: SAvaka, g: m, case: 1, num: 1, hint: {en: "chick, baby animal", hi: "चूज़ा, चूजा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-012
+    type: picture_choice
+    picture: "🌾"
+    sa: "धान्यम्"
+    en: ["grain", "corn"]
+    hi: ["अनाज", "धान"]
+    words:
+      - {w: धान्यम्, stem: DAnya, g: n, case: 1, num: 1, hint: {en: "grain, corn", hi: "अनाज, धान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-013
+    type: translate
+    sa: "गर्दभः वहति।"
+    en: ["The donkey carries.", "The donkey is carrying."]
+    hi: ["गधा ढोता है।", "गधा ढो रहा है।"]
+    word_order: free
+    words:
+      - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}
+      - {w: वहति, dhatu: "01.1159", lakara: lat, person: 3, num: 1, hint: {en: "carries", hi: "ढोता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-014
+    type: translate
+    sa: "अजः अपि आगच्छति।"
+    en: ["The goat comes too.", "The goat comes also.", "The goat is coming too.", "The goat also comes.", "The goat is also coming."]
+    hi: ["बकरा भी आता है।", "बकरा भी आ रहा है।"]
+    word_order: free
+    words:
+      - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u17-015
+    type: translate
+    sa: "अहम् अपि कृषकः।"
+    en: ["I am a farmer too.", "I am also a farmer."]
+    hi: ["मैं भी किसान हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+      - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The big carrot", hi: "बड़ी गाजर"}
+  lines:
+    - picture: "👨‍🌾 🥕"
+      sa: "एतत् गृञ्जनम्। कृषकः कर्षति।"
+      en: "This is a carrot. The farmer pulls."
+      hi: "यह गाजर है। किसान खींचता है।"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: गृञ्जनम्, stem: gfYjana, g: n, case: 1, num: 1, hint: {en: "carrot", hi: "गाजर"}}
+        - {w: कृषकः, stem: kfzaka, g: m, case: 1, num: 1, hint: {en: "farmer", hi: "किसान"}}
+        - {w: कर्षति, dhatu: "01.1145", lakara: lat, person: 3, num: 1, hint: {en: "pulls", hi: "खींचता है"}}
+    - picture: "🐂"
+      sa: "वृषभः आगच्छति। वृषभः अपि कर्षति।"
+      en: "The ox comes. The ox pulls too."
+      hi: "बैल आता है। बैल भी खींचता है।"
+      words:
+        - {w: वृषभः, stem: vfzaBa, g: m, case: 1, num: 1, hint: {en: "ox, bull", hi: "बैल, साँड़"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+        - {w: वृषभः, stem: vfzaBa, g: m, case: 1, num: 1, hint: {en: "ox, bull", hi: "बैल, साँड़"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: कर्षति, dhatu: "01.1145", lakara: lat, person: 3, num: 1, hint: {en: "pulls", hi: "खींचता है"}}
+    - picture: "🐐"
+      sa: "अजः आगच्छति। अजः अपि कर्षति।"
+      en: "The goat comes. The goat pulls too."
+      hi: "बकरा आता है। बकरा भी खींचता है।"
+      words:
+        - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+        - {w: अजः, stem: aja, g: m, case: 1, num: 1, hint: {en: "goat", hi: "बकरा, बकरी"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: कर्षति, dhatu: "01.1145", lakara: lat, person: 3, num: 1, hint: {en: "pulls", hi: "खींचता है"}}
+    - picture: "🐭"
+      sa: "मूषकः वदति, अहम् अपि!"
+      en: "The mouse says, me too!"
+      hi: "चूहा कहता है, मैं भी!"
+      words:
+        - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+    - picture: "🐂 🐐 🐭"
+      sa: "मूषकः अपि कर्षति!"
+      en: "The mouse pulls too!"
+      hi: "चूहा भी खींचता है!"
+      words:
+        - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: कर्षति, dhatu: "01.1145", lakara: lat, person: 3, num: 1, hint: {en: "pulls", hi: "खींचता है"}}
+    - picture: "🥕 🎉"
+      sa: "गृञ्जनम् आगच्छति!"
+      en: "The carrot comes out!"
+      hi: "गाजर निकल आती है!"
+      words:
+        - {w: गृञ्जनम्, stem: gfYjana, g: n, case: 1, num: 1, hint: {en: "carrot", hi: "गाजर"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+  questions:
+    - q: {en: "What are they pulling?", hi: "वे क्या खींच रहे हैं?"}
+      options: [{en: "A potato", hi: "आलू", picture: "🥔"}, {en: "A carrot", hi: "गाजर", picture: "🥕"}, {en: "An onion", hi: "प्याज़", picture: "🧅"}]
+      answer: 1
+    - q: {en: "Who comes last?", hi: "सबसे आख़िर में कौन आता है?"}
+      options: [{en: "The ox", hi: "बैल", picture: "🐂"}, {en: "The goat", hi: "बकरा", picture: "🐐"}, {en: "The mouse", hi: "चूहा", picture: "🐭"}]
+      answer: 2

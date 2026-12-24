@@ -1,0 +1,295 @@
+unit: kids-u18
+course: kids
+section: 1
+order: 18
+title: {en: "In the garden", hi: "बग़ीचे में"}
+goal:
+  en: "Name flowers and plants, and ask where something is."
+  hi: "फूलों और पौधों के नाम, और कोई चीज़ कहाँ है, यह पूछना।"
+tip:
+  en: "कुत्र means 'where?'. Ask कुत्र कमलम्? 'Where is the lotus?' and answer कमलं जले। 'The lotus is in the water.'"
+  hi: "कुत्र यानी 'कहाँ?'। पूछें कुत्र कमलम्? 'कमल कहाँ है?' और उत्तर दें कमलं जले। 'कमल पानी में है।'"
+items:
+  - id: kids-u18-001
+    type: picture_choice
+    picture: "🌹"
+    sa: "पाटलम्"
+    en: ["rose"]
+    hi: ["गुलाब"]
+    words:
+      - {w: पाटलम्, stem: pAwala, g: n, case: 1, num: 1, hint: {en: "rose", hi: "गुलाब"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-002
+    type: picture_choice
+    picture: "🪷"
+    sa: "कमलम्"
+    en: ["lotus"]
+    hi: ["कमल"]
+    words:
+      - {w: कमलम्, stem: kamala, g: n, case: 1, num: 1, hint: {en: "lotus", hi: "कमल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-003
+    type: picture_choice
+    picture: "🪴"
+    sa: "पादपः"
+    en: ["plant"]
+    hi: ["पौधा"]
+    words:
+      - {w: पादपः, stem: pAdapa, g: m, case: 1, num: 1, hint: {en: "plant", hi: "पौधा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-004
+    type: picture_choice
+    picture: "🌱"
+    sa: "अङ्कुरः"
+    en: ["sprout", "shoot"]
+    hi: ["अंकुर", "अंकुआ"]
+    words:
+      - {w: अङ्कुरः, stem: aNkura, g: m, case: 1, num: 1, hint: {en: "sprout, shoot", hi: "अंकुर, अंकुआ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-005
+    type: picture_choice
+    picture: "🫘"
+    sa: "बीजम्"
+    en: ["seed"]
+    hi: ["बीज"]
+    words:
+      - {w: बीजम्, stem: bIja, g: n, case: 1, num: 1, hint: {en: "seed", hi: "बीज"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-006
+    type: picture_choice
+    picture: "🌴"
+    sa: "तालः"
+    en: ["palm tree", "palm"]
+    hi: ["ताड़", "ताड़ का पेड़"]
+    words:
+      - {w: तालः, stem: tAla, g: m, case: 1, num: 1, hint: {en: "palm tree, palm", hi: "ताड़, ताड़ का पेड़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-007
+    type: translate
+    sa: "कुत्र कमलम्?"
+    en: ["Where is the lotus?"]
+    hi: ["कमल कहाँ है?"]
+    word_order: free
+    words:
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: कमलम्, stem: kamala, g: n, case: 1, num: 1, hint: {en: "lotus", hi: "कमल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-008
+    type: translate
+    sa: "कमलं जले।"
+    en: ["The lotus is in the water."]
+    hi: ["कमल पानी में है।", "कमल जल में है।"]
+    word_order: free
+    words:
+      - {w: कमलम्, stem: kamala, g: n, case: 1, num: 1, hint: {en: "lotus", hi: "कमल"}}
+      - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water", hi: "पानी में"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-009
+    type: picture_choice
+    picture: "🪺"
+    sa: "नीडः"
+    en: ["nest"]
+    hi: ["घोंसला"]
+    words:
+      - {w: नीडः, stem: nIqa, g: m, case: 1, num: 1, hint: {en: "nest", hi: "घोंसला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-010
+    type: picture_choice
+    picture: "🪶"
+    sa: "पिच्छम्"
+    en: ["feather"]
+    hi: ["पंख", "पर"]
+    words:
+      - {w: पिच्छम्, stem: picCa, g: n, case: 1, num: 1, hint: {en: "feather", hi: "पंख, पर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-011
+    type: picture_choice
+    picture: "🐌"
+    sa: "शम्बूकः"
+    en: ["snail"]
+    hi: ["घोंघा"]
+    words:
+      - {w: शम्बूकः, stem: SambUka, g: m, case: 1, num: 1, hint: {en: "snail", hi: "घोंघा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-012
+    type: picture_choice
+    picture: "🪵"
+    sa: "काष्ठम्"
+    en: ["wood"]
+    hi: ["लकड़ी"]
+    words:
+      - {w: काष्ठम्, stem: kAzWa, g: n, case: 1, num: 1, hint: {en: "wood", hi: "लकड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-013
+    type: picture_choice
+    picture: "🪨"
+    sa: "पाषाणः"
+    en: ["stone", "rock"]
+    hi: ["पत्थर"]
+    words:
+      - {w: पाषाणः, stem: pAzARa, g: m, case: 1, num: 1, hint: {en: "stone, rock", hi: "पत्थर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-014
+    type: picture_choice
+    picture: "🏡"
+    sa: "उद्यानम्"
+    en: ["garden"]
+    hi: ["बग़ीचा", "बगीचा", "उद्यान"]
+    words:
+      - {w: उद्यानम्, stem: udyAna, g: n, case: 1, num: 1, hint: {en: "garden", hi: "बग़ीचा, बगीचा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-015
+    type: translate
+    sa: "नीडः वृक्षे।"
+    en: ["The nest is in the tree."]
+    hi: ["घोंसला पेड़ पर है।", "घोंसला पेड़ में है।"]
+    word_order: free
+    words:
+      - {w: नीडः, stem: nIqa, g: m, case: 1, num: 1, hint: {en: "nest", hi: "घोंसला"}}
+      - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in the tree", hi: "पेड़ पर, पेड़ में"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-016
+    type: translate
+    sa: "अण्डं नीडे।"
+    en: ["The egg is in the nest."]
+    hi: ["अंडा घोंसले में है।", "अण्डा घोंसले में है।"]
+    word_order: free
+    words:
+      - {w: अण्डम्, stem: aRqa, g: n, case: 1, num: 1, hint: {en: "egg", hi: "अंडा, अण्डा"}}
+      - {w: नीडे, stem: nIqa, g: m, case: 7, num: 1, hint: {en: "in the nest", hi: "घोंसले में"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u18-017
+    type: translate
+    sa: "पाटलं रक्तवर्णम्।"
+    en: ["The rose is red."]
+    hi: ["गुलाब लाल है।"]
+    word_order: free
+    words:
+      - {w: पाटलम्, stem: pAwala, g: n, case: 1, num: 1, hint: {en: "rose", hi: "गुलाब"}}
+      - {w: रक्तवर्णम्, stem: raktavarRa, g: n, case: 1, num: 1, hint: {en: "red (in colour)", hi: "लाल (रंग का)"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The little seed", hi: "नन्हा बीज"}
+  lines:
+    - picture: "🫘"
+      sa: "एतत् बीजम्।"
+      en: "This is a seed."
+      hi: "यह बीज है।"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: बीजम्, stem: bIja, g: n, case: 1, num: 1, hint: {en: "seed", hi: "बीज"}}
+    - picture: "🌧️ ☀️"
+      sa: "मेघः वर्षति। सूर्यः उष्णः।"
+      en: "The cloud rains. The sun is warm."
+      hi: "बादल बरसता है। सूरज गरम है।"
+      words:
+        - {w: मेघः, stem: meGa, g: m, case: 1, num: 1, hint: {en: "cloud", hi: "बादल"}}
+        - {w: वर्षति, dhatu: "01.0803", lakara: lat, person: 3, num: 1, hint: {en: "rains", hi: "बरसता है"}}
+        - {w: सूर्यः, stem: sUrya, g: m, case: 1, num: 1, hint: {en: "sun", hi: "सूरज"}}
+        - {w: उष्णः, stem: uzRa, g: m, case: 1, num: 1, hint: {en: "hot, warm", hi: "गरम"}}
+    - picture: "🌱"
+      sa: "अङ्कुरः आगच्छति!"
+      en: "A sprout comes!"
+      hi: "अंकुर निकलता है!"
+      words:
+        - {w: अङ्कुरः, stem: aNkura, g: m, case: 1, num: 1, hint: {en: "sprout, shoot", hi: "अंकुर, अंकुआ"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+    - picture: "🪴"
+      sa: "एषः पादपः। पादपः सुन्दरः।"
+      en: "This is a plant. The plant is beautiful."
+      hi: "यह पौधा है। पौधा सुंदर है।"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: पादपः, stem: pAdapa, g: m, case: 1, num: 1, hint: {en: "plant", hi: "पौधा"}}
+        - {w: पादपः, stem: pAdapa, g: m, case: 1, num: 1, hint: {en: "plant", hi: "पौधा"}}
+        - {w: सुन्दरः, stem: sundara, g: m, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+    - picture: "🌳"
+      sa: "एषः वृक्षः!"
+      en: "This is a tree!"
+      hi: "यह पेड़ है!"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+    - picture: "🌳 🪺"
+      sa: "वृक्षे नीडः। नीडे शावकः!"
+      en: "In the tree, a nest. In the nest, a chick!"
+      hi: "पेड़ पर घोंसला। घोंसले में चूज़ा!"
+      words:
+        - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in the tree", hi: "पेड़ पर, पेड़ में"}}
+        - {w: नीडः, stem: nIqa, g: m, case: 1, num: 1, hint: {en: "nest", hi: "घोंसला"}}
+        - {w: नीडे, stem: nIqa, g: m, case: 7, num: 1, hint: {en: "in the nest", hi: "घोंसले में"}}
+        - {w: शावकः, stem: SAvaka, g: m, case: 1, num: 1, hint: {en: "chick, baby animal", hi: "चूज़ा, चूजा"}}
+  questions:
+    - q: {en: "What was the tree at first?", hi: "पेड़ पहले क्या था?"}
+      options: [{en: "A seed", hi: "बीज", picture: "🫘"}, {en: "A stone", hi: "पत्थर", picture: "🪨"}, {en: "A feather", hi: "पंख", picture: "🪶"}]
+      answer: 0
+    - q: {en: "Who is in the nest?", hi: "घोंसले में कौन है?"}
+      options: [{en: "A snail", hi: "घोंघा", picture: "🐌"}, {en: "A chick", hi: "चूज़ा", picture: "🐣"}, {en: "A frog", hi: "मेंढक", picture: "🐸"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "माता भूमिः पुत्रः अहं पृथिव्याः।"
+  source:
+    en: "Atharvaveda 12.1.12, from the hymn to the Earth"
+    hi: "अथर्ववेद 12.1.12, पृथ्वी सूक्त से"
+  en: "The earth is my mother, and I am her child."
+  hi: "भूमि मेरी माता है और मैं पृथ्वी का पुत्र हूँ।"
+  words:
+    - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माता"}}
+    - {w: भूमिः, stem: BUmi, g: f, case: 1, num: 1, hint: {en: "the earth, the land", hi: "भूमि"}}
+    - {w: पुत्रः, stem: putra, g: m, case: 1, num: 1, hint: {en: "son, child", hi: "पुत्र"}}
+    - {w: अहम्, stem: asmad, g: m, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+    - {w: पृथिव्याः, stem: pfTivI, g: f, case: 6, num: 1, hint: {en: "of the earth", hi: "पृथ्वी का"}}

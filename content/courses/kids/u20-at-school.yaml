@@ -1,0 +1,294 @@
+unit: kids-u20
+course: kids
+section: 1
+order: 20
+title: {en: "At school", hi: "विद्यालय में"}
+goal:
+  en: "Talk about school, and say 'I read, I write'."
+  hi: "विद्यालय की बात करना, और 'मैं पढ़ता हूँ, मैं लिखती हूँ' कहना।"
+tip:
+  en: "For 'I', the word ends in -आमि: अहं पठामि 'I read', अहं लिखामि 'I write'. मम is 'my' and तव is 'your'."
+  hi: "'मैं' के साथ शब्द का अंत -आमि होता है: अहं पठामि 'मैं पढ़ता हूँ', अहं लिखामि 'मैं लिखती हूँ'। मम यानी 'मेरा', तव यानी 'तुम्हारा'।"
+items:
+  - id: kids-u20-001
+    type: picture_choice
+    picture: "👩‍🏫"
+    sa: "शिक्षिका"
+    en: ["teacher", "woman teacher"]
+    hi: ["शिक्षिका", "अध्यापिका"]
+    words:
+      - {w: शिक्षिका, stem: SikzikA, g: f, case: 1, num: 1, hint: {en: "teacher, woman teacher", hi: "शिक्षिका, अध्यापिका"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-002
+    type: picture_choice
+    picture: "🧑‍🎓"
+    sa: "छात्रः"
+    en: ["student", "pupil"]
+    hi: ["छात्र", "विद्यार्थी"]
+    words:
+      - {w: छात्रः, stem: CAtra, g: m, case: 1, num: 1, hint: {en: "student, pupil", hi: "छात्र, विद्यार्थी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-003
+    type: picture_choice
+    picture: "🖊️"
+    sa: "लेखनी"
+    en: ["pen"]
+    hi: ["क़लम", "कलम", "लेखनी"]
+    words:
+      - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "क़लम, कलम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-004
+    type: picture_choice
+    picture: "🔔"
+    sa: "घण्टा"
+    en: ["bell"]
+    hi: ["घंटी", "घंटा", "घण्टा"]
+    words:
+      - {w: घण्टा, stem: GaRwA, g: f, case: 1, num: 1, hint: {en: "bell", hi: "घंटी, घंटा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-005
+    type: translate
+    sa: "अहं पठामि।"
+    en: ["I read.", "I am reading.", "I'm reading."]
+    hi: ["मैं पढ़ता हूँ।", "मैं पढ़ती हूँ।", "मैं पढ़ रहा हूँ।", "मैं पढ़ रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: पठामि, dhatu: "01.0381", lakara: lat, person: 1, num: 1, hint: {en: "(I) read", hi: "पढ़ता हूँ, पढ़ती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-006
+    type: translate
+    sa: "अहं लिखामि।"
+    en: ["I write.", "I am writing.", "I'm writing."]
+    hi: ["मैं लिखता हूँ।", "मैं लिखती हूँ।", "मैं लिख रहा हूँ।", "मैं लिख रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: लिखामि, dhatu: "06.0092", lakara: lat, person: 1, num: 1, hint: {en: "(I) write", hi: "लिखता हूँ, लिखती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-007
+    type: picture_choice
+    picture: "✂️"
+    sa: "कर्तरी"
+    en: ["scissors"]
+    hi: ["कैंची", "क़ैंची"]
+    words:
+      - {w: कर्तरी, stem: kartarI, g: f, case: 1, num: 1, hint: {en: "scissors", hi: "कैंची, क़ैंची"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-008
+    type: picture_choice
+    picture: "🖼️"
+    sa: "चित्रम्"
+    en: ["picture", "painting"]
+    hi: ["चित्र", "तस्वीर"]
+    words:
+      - {w: चित्रम्, stem: citra, g: n, case: 1, num: 1, hint: {en: "picture, painting", hi: "चित्र, तस्वीर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-009
+    type: picture_choice
+    picture: "📄"
+    sa: "पत्रम्"
+    en: ["paper", "letter", "page"]
+    hi: ["पत्र", "काग़ज़", "कागज़"]
+    words:
+      - {w: पत्रम्, stem: patra, g: n, case: 1, num: 1, hint: {en: "paper, letter", hi: "पत्र, काग़ज़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-010
+    type: picture_choice
+    picture: "🧮"
+    sa: "गणितम्"
+    en: ["maths", "mathematics", "sums"]
+    hi: ["गणित"]
+    words:
+      - {w: गणितम्, stem: gaRita, g: n, case: 1, num: 1, hint: {en: "maths, mathematics", hi: "गणित"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-011
+    type: picture_choice
+    picture: "❓"
+    sa: "प्रश्नः"
+    en: ["question"]
+    hi: ["प्रश्न", "सवाल"]
+    words:
+      - {w: प्रश्नः, stem: praSna, g: m, case: 1, num: 1, hint: {en: "question", hi: "प्रश्न, सवाल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-012
+    type: translate
+    sa: "एषा तव लेखनी।"
+    en: ["This is your pen."]
+    hi: ["यह तुम्हारी क़लम है।", "यह तुम्हारी कलम है।", "यह तुम्हारी लेखनी है।", "यह तेरी क़लम है।", "यह तेरी कलम है।", "यह तेरी लेखनी है।", "यह आपकी क़लम है।", "यह आपकी कलम है।", "यह आपकी लेखनी है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your", hi: "तुम्हारा, तुम्हारी"}}
+      - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "क़लम, कलम"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-013
+    type: translate
+    sa: "घण्टा हस्ते अस्ति।"
+    en: ["The bell is in the hand."]
+    hi: ["घंटी हाथ में है।", "घंटा हाथ में है।", "घण्टा हाथ में है।"]
+    word_order: free
+    words:
+      - {w: घण्टा, stem: GaRwA, g: f, case: 1, num: 1, hint: {en: "bell", hi: "घंटी, घंटा"}}
+      - {w: हस्ते, stem: hasta, g: m, case: 7, num: 1, hint: {en: "in the hand", hi: "हाथ में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-014
+    type: translate
+    sa: "पुस्तकं स्यूते अस्ति।"
+    en: ["The book is in the bag."]
+    hi: ["किताब बस्ते में है।", "पुस्तक बस्ते में है।"]
+    word_order: free
+    words:
+      - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "किताब"}}
+      - {w: स्यूते, stem: syUta, g: m, case: 7, num: 1, hint: {en: "in the bag", hi: "बस्ते में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-015
+    type: translate
+    sa: "चित्रं पुस्तके अस्ति।"
+    en: ["The picture is in the book."]
+    hi: ["चित्र किताब में है।", "चित्र पुस्तक में है।", "तस्वीर किताब में है।", "तस्वीर पुस्तक में है।"]
+    word_order: free
+    words:
+      - {w: चित्रम्, stem: citra, g: n, case: 1, num: 1, hint: {en: "picture, painting", hi: "चित्र, तस्वीर"}}
+      - {w: पुस्तके, stem: pustaka, g: n, case: 7, num: 1, hint: {en: "in the book", hi: "किताब में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u20-016
+    type: translate
+    sa: "शुकः आसन्दे अस्ति।"
+    en: ["The parrot is on the chair."]
+    hi: ["तोता कुर्सी पर है।"]
+    word_order: free
+    words:
+      - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+      - {w: आसन्दे, stem: Asanda, g: m, case: 7, num: 1, hint: {en: "on the chair", hi: "कुर्सी पर"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Where is my pen?", hi: "मेरी क़लम कहाँ है?"}
+  lines:
+    - picture: "👦"
+      sa: "बालकः वदति, कुत्र मम लेखनी?"
+      en: "The boy says, where is my pen?"
+      hi: "लड़का कहता है, मेरी क़लम कहाँ है?"
+      words:
+        - {w: बालकः, stem: bAlaka, g: m, case: 1, num: 1, hint: {en: "boy", hi: "लड़का"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+        - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "क़लम, कलम"}}
+    - picture: "🎒"
+      sa: "लेखनी स्यूते न अस्ति।"
+      en: "The pen is not in the bag."
+      hi: "क़लम बस्ते में नहीं है।"
+      words:
+        - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "क़लम, कलम"}}
+        - {w: स्यूते, stem: syUta, g: m, case: 7, num: 1, hint: {en: "in the bag", hi: "बस्ते में"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "📖"
+      sa: "लेखनी पुस्तके न अस्ति।"
+      en: "The pen is not in the book."
+      hi: "क़लम किताब में नहीं है।"
+      words:
+        - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "क़लम, कलम"}}
+        - {w: पुस्तके, stem: pustaka, g: n, case: 7, num: 1, hint: {en: "in the book", hi: "किताब में"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🪑"
+      sa: "लेखनी आसन्दे अपि न अस्ति।"
+      en: "The pen is not on the chair either."
+      hi: "क़लम कुर्सी पर भी नहीं है।"
+      words:
+        - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "क़लम, कलम"}}
+        - {w: आसन्दे, stem: Asanda, g: m, case: 7, num: 1, hint: {en: "on the chair", hi: "कुर्सी पर"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "👩‍🏫 😂"
+      sa: "शिक्षिका हसति।"
+      en: "The teacher laughs."
+      hi: "शिक्षिका हँसती है।"
+      words:
+        - {w: शिक्षिका, stem: SikzikA, g: f, case: 1, num: 1, hint: {en: "teacher, woman teacher", hi: "शिक्षिका, अध्यापिका"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    - picture: "✋ 🖊️"
+      sa: "लेखनी तव हस्ते अस्ति!"
+      en: "The pen is in your hand!"
+      hi: "क़लम तुम्हारे हाथ में है!"
+      words:
+        - {w: लेखनी, stem: leKanI, g: f, case: 1, num: 1, hint: {en: "pen", hi: "क़लम, कलम"}}
+        - {w: तव, stem: yuzmad, g: m, case: 6, num: 1, hint: {en: "your", hi: "तुम्हारा, तुम्हारी"}}
+        - {w: हस्ते, stem: hasta, g: m, case: 7, num: 1, hint: {en: "in the hand", hi: "हाथ में"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+  questions:
+    - q: {en: "What is the boy looking for?", hi: "लड़का क्या ढूँढ रहा है?"}
+      options: [{en: "A book", hi: "किताब", picture: "📖"}, {en: "A pen", hi: "क़लम", picture: "🖊️"}, {en: "A bell", hi: "घंटी", picture: "🔔"}]
+      answer: 1
+    - q: {en: "Where is it?", hi: "वह कहाँ है?"}
+      options: [{en: "In the bag", hi: "बस्ते में", picture: "🎒"}, {en: "On the chair", hi: "कुर्सी पर", picture: "🪑"}, {en: "In his hand", hi: "उसके हाथ में", picture: "✋"}]
+      answer: 2
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "विद्या ददाति विनयम्।"
+  source:
+    en: "Hitopadeśa, introduction, verse 6: a book of stories that teach good sense"
+    hi: "हितोपदेश, प्रस्तावना, श्लोक 6: अच्छी समझ सिखाने वाली कथाओं का ग्रंथ"
+  en: "Knowledge gives humility."
+  hi: "विद्या विनम्रता देती है।"
+  words:
+    - {w: विद्या, stem: vidyA, g: f, case: 1, num: 1, hint: {en: "knowledge", hi: "विद्या"}}
+    - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देती है"}}
+    - {w: विनयम्, stem: vinaya, g: m, case: 2, num: 1, hint: {en: "humility (object)", hi: "विनम्रता (कर्म)"}}

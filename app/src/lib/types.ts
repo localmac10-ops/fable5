@@ -63,12 +63,15 @@ export type SentenceItem = Common & Joined & {
 };
 export type Item = LetterItem | ContrastItem | SyllableItem | SentenceItem;
 
-/** One turn of a story. `who`: a traveller's id (components/art/people.ts), or `shuka`. */
-export type StoryLine = Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'> & Localized & { who: string };
+/**
+ * One turn of a story. `who`: a traveller's id (components/art/people.ts), or `shuka`.
+ * A page of a picture book has 1–3 pictures (separated by spaces) instead.
+ */
+export type StoryLine = Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'> & Localized & { who?: string; picture?: string };
 export type Story = {
   title: Localized;
   lines: StoryLine[];
-  questions: { q: Localized; options: Localized[]; answer: number }[];
+  questions: { q: Localized; options: (Localized & { picture?: string })[]; answer: number }[];
 };
 /** A line from an old text, word by word. `source` names the text and place. */
 export type Verse = Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'> & Localized & { source: Localized };

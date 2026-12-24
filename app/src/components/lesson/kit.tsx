@@ -209,6 +209,7 @@ export function SanskritLine({
   fill,
   fillState,
   compact,
+  hint = !compact,
 }: {
   item: Pick<SentenceItem, 'sa' | 'sa_iast' | 'words'> & Joined;
   lang: Lang;
@@ -220,6 +221,8 @@ export function SanskritLine({
   fillState?: ChoiceState;
   /** Smaller, without the "tap a word" line (many sentences on one screen). */
   compact?: boolean;
+  /** The "tap a word" line. */
+  hint?: boolean;
 }) {
   const [tip, setTip] = useState<number | null>(null);
   const joined = !!item.joined && blank === undefined;
@@ -279,7 +282,7 @@ export function SanskritLine({
             </View>
           ))}
         </View>
-      ) : compact ? null : (
+      ) : !hint ? null : (
         <Muted style={{ fontSize: size.xs, textAlign: kid ? 'center' : 'left' }}>{joined ? t.tapJoined : t.tapWord}</Muted>
       )}
     </View>

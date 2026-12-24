@@ -1,0 +1,287 @@
+unit: kids-u16
+course: kids
+section: 1
+order: 16
+title: {en: "In the forest", hi: "वन में"}
+goal:
+  en: "Name the animals of the forest and say where they are."
+  hi: "वन के जानवरों के नाम, और वे कहाँ हैं, यह कहना।"
+tip:
+  en: "To say 'in' something, end the word with -ए: वनम् 'forest', वने 'in the forest'; जलम् 'water', जले 'in the water'. तत्र means 'there'."
+  hi: "'… में' कहने के लिए शब्द के अंत में -ए लगाएँ: वनम् 'वन', वने 'वन में'; जलम् 'पानी', जले 'पानी में'। तत्र यानी 'वहाँ'।"
+items:
+  - id: kids-u16-001
+    type: picture_choice
+    picture: "🌲"
+    sa: "वनम्"
+    en: ["forest"]
+    hi: ["वन", "जंगल"]
+    words:
+      - {w: वनम्, stem: vana, g: n, case: 1, num: 1, hint: {en: "forest", hi: "वन, जंगल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-002
+    type: picture_choice
+    picture: "🐻"
+    sa: "भल्लूकः"
+    en: ["bear"]
+    hi: ["भालू"]
+    words:
+      - {w: भल्लूकः, stem: BallUka, g: m, case: 1, num: 1, hint: {en: "bear", hi: "भालू"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-003
+    type: picture_choice
+    picture: "🐺"
+    sa: "वृकः"
+    en: ["wolf"]
+    hi: ["भेड़िया"]
+    words:
+      - {w: वृकः, stem: vfka, g: m, case: 1, num: 1, hint: {en: "wolf", hi: "भेड़िया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-004
+    type: picture_choice
+    picture: "🦊"
+    sa: "लोमशा"
+    en: ["fox"]
+    hi: ["लोमड़ी"]
+    words:
+      - {w: लोमशा, stem: lomaSA, g: f, case: 1, num: 1, hint: {en: "fox", hi: "लोमड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-005
+    type: picture_choice
+    picture: "🐍"
+    sa: "सर्पः"
+    en: ["snake"]
+    hi: ["साँप"]
+    words:
+      - {w: सर्पः, stem: sarpa, g: m, case: 1, num: 1, hint: {en: "snake", hi: "साँप"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-006
+    type: picture_choice
+    picture: "🐊"
+    sa: "मकरः"
+    en: ["crocodile"]
+    hi: ["मगरमच्छ", "मगर"]
+    words:
+      - {w: मकरः, stem: makara, g: m, case: 1, num: 1, hint: {en: "crocodile", hi: "मगरमच्छ, मगर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-007
+    type: translate
+    sa: "भल्लूकः वने।"
+    en: ["The bear is in the forest.", "A bear is in the forest."]
+    hi: ["भालू वन में है।", "भालू जंगल में है।"]
+    word_order: free
+    words:
+      - {w: भल्लूकः, stem: BallUka, g: m, case: 1, num: 1, hint: {en: "bear", hi: "भालू"}}
+      - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest", hi: "वन में, जंगल में"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-008
+    type: translate
+    sa: "मकरः जले।"
+    en: ["The crocodile is in the water.", "A crocodile is in the water."]
+    hi: ["मगरमच्छ पानी में है।", "मगरमच्छ जल में है।", "मगर पानी में है।", "मगर जल में है।"]
+    word_order: free
+    words:
+      - {w: मकरः, stem: makara, g: m, case: 1, num: 1, hint: {en: "crocodile", hi: "मगरमच्छ, मगर"}}
+      - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water", hi: "पानी में"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-009
+    type: picture_choice
+    picture: "🦏"
+    sa: "खड्गी"
+    en: ["rhinoceros", "rhino"]
+    hi: ["गैंडा"]
+    words:
+      - {w: खड्गी, stem: Kaqgin, g: m, case: 1, num: 1, hint: {en: "rhinoceros, rhino", hi: "गैंडा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-010
+    type: picture_choice
+    picture: "🐗"
+    sa: "वराहः"
+    en: ["boar", "wild boar", "pig"]
+    hi: ["सूअर", "जंगली सूअर", "वराह"]
+    words:
+      - {w: वराहः, stem: varAha, g: m, case: 1, num: 1, hint: {en: "boar, wild boar", hi: "सूअर, जंगली सूअर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-011
+    type: picture_choice
+    picture: "🦎"
+    sa: "कृकलासः"
+    en: ["lizard", "chameleon"]
+    hi: ["गिरगिट", "छिपकली"]
+    words:
+      - {w: कृकलासः, stem: kfkalAsa, g: m, case: 1, num: 1, hint: {en: "lizard, chameleon", hi: "गिरगिट, छिपकली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-012
+    type: picture_choice
+    picture: "🦅"
+    sa: "श्येनः"
+    en: ["eagle", "hawk"]
+    hi: ["बाज़", "बाज", "चील"]
+    words:
+      - {w: श्येनः, stem: Syena, g: m, case: 1, num: 1, hint: {en: "eagle, hawk", hi: "बाज़, बाज"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-013
+    type: translate
+    sa: "तत्र सिंहः!"
+    en: ["A lion is there!", "There is a lion!", "There's a lion!"]
+    hi: ["वहाँ शेर है!", "वहाँ सिंह है!"]
+    word_order: free
+    words:
+      - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-014
+    type: translate
+    sa: "सर्पः चलति।"
+    en: ["The snake moves.", "The snake is moving.", "A snake moves.", "A snake is moving."]
+    hi: ["साँप चलता है।", "साँप चल रहा है।"]
+    word_order: free
+    words:
+      - {w: सर्पः, stem: sarpa, g: m, case: 1, num: 1, hint: {en: "snake", hi: "साँप"}}
+      - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-015
+    type: translate
+    sa: "सिंहः गर्जति।"
+    en: ["The lion roars.", "The lion is roaring."]
+    hi: ["शेर गरजता है।", "शेर गरज रहा है।", "शेर दहाड़ता है।", "शेर दहाड़ रहा है।", "सिंह गरजता है।", "सिंह गरज रहा है।", "सिंह दहाड़ता है।", "सिंह दहाड़ रहा है।"]
+    word_order: free
+    words:
+      - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+      - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars, thunders", hi: "गरजता है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u16-016
+    type: translate
+    sa: "वृकः गच्छति।"
+    en: ["The wolf goes.", "The wolf is going."]
+    hi: ["भेड़िया जाता है।", "भेड़िया जा रहा है।"]
+    word_order: free
+    words:
+      - {w: वृकः, stem: vfka, g: m, case: 1, num: 1, hint: {en: "wolf", hi: "भेड़िया"}}
+      - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है, जाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The clever rabbit", hi: "चतुर ख़रगोश"}
+  lines:
+    - picture: "🦁"
+      sa: "वने सिंहः गर्जति।"
+      en: "A lion roars in the forest."
+      hi: "वन में शेर गरजता है।"
+      words:
+        - {w: वने, stem: vana, g: n, case: 7, num: 1, hint: {en: "in the forest", hi: "वन में, जंगल में"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+        - {w: गर्जति, dhatu: "01.0258", lakara: lat, person: 3, num: 1, hint: {en: "roars, thunders", hi: "गरजता है"}}
+    - picture: "🐇 😨"
+      sa: "शशकः भीतः।"
+      en: "The rabbit is afraid."
+      hi: "ख़रगोश डरा हुआ है।"
+      words:
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: भीतः, stem: BIta, g: m, case: 1, num: 1, hint: {en: "afraid, scared", hi: "डरा हुआ, भयभीत"}}
+    - picture: "🐇 🗣️"
+      sa: "शशकः वदति, तत्र सिंहः!"
+      en: "The rabbit says, there is a lion there!"
+      hi: "ख़रगोश कहता है, वहाँ एक शेर है!"
+      words:
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+    - picture: "🦁 💧"
+      sa: "सिंहः गच्छति। जले सिंहः!"
+      en: "The lion goes. A lion in the water!"
+      hi: "शेर जाता है। पानी में शेर!"
+      words:
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+        - {w: गच्छति, dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "goes", hi: "जाता है, जाती है"}}
+        - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water", hi: "पानी में"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+    - picture: "🦁 😠"
+      sa: "सिंहः क्रुद्धः। सिंहः जले पतति!"
+      en: "The lion is angry. The lion falls into the water!"
+      hi: "शेर क्रोधित है। शेर पानी में गिरता है!"
+      words:
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+        - {w: क्रुद्धः, stem: krudDa, g: m, case: 1, num: 1, hint: {en: "angry", hi: "ग़ुस्सा, नाराज़"}}
+        - {w: सिंहः, stem: siMha, g: m, case: 1, num: 1, hint: {en: "lion", hi: "शेर"}}
+        - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water", hi: "पानी में"}}
+        - {w: पतति, dhatu: "01.0979", lakara: lat, person: 3, num: 1, hint: {en: "falls, is falling", hi: "गिरता है, गिरती है"}}
+    - picture: "🐇 😀"
+      sa: "शशकः हसति। शशकः प्रसन्नः।"
+      en: "The rabbit laughs. The rabbit is happy."
+      hi: "ख़रगोश हँसता है। ख़रगोश ख़ुश है।"
+      words:
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+        - {w: शशकः, stem: SaSaka, g: m, case: 1, num: 1, hint: {en: "rabbit, hare", hi: "खरगोश"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+  questions:
+    - q: {en: "Which lion was in the water?", hi: "पानी में कौन-सा शेर था?"}
+      options: [{en: "The same lion: he saw himself", hi: "वही शेर: उसने ख़ुद को देखा", picture: "🦁"}, {en: "A baby lion", hi: "शेर का बच्चा", picture: "🐈"}]
+      answer: 0
+    - q: {en: "Who is clever?", hi: "चतुर कौन है?"}
+      options: [{en: "The lion", hi: "शेर", picture: "🦁"}, {en: "The rabbit", hi: "ख़रगोश", picture: "🐇"}]
+      answer: 1
+
+# From an old text (out of copyright), word by word.
+verse:
+  sa: "बुद्धिः यस्य बलं तस्य।"
+  source:
+    en: "Pañcatantra, Book 1, from the tale of the lion and the hare; also in the Hitopadeśa, Book 2"
+    hi: "पञ्चतन्त्र, पहला तन्त्र, सिंह और खरगोश की कथा से; हितोपदेश के दूसरे भाग में भी"
+  en: "Whoever has intelligence has strength."
+  hi: "जिसके पास बुद्धि है, उसी के पास बल है।"
+  words:
+    - {w: बुद्धिः, stem: budDi, g: f, case: 1, num: 1, hint: {en: "intelligence", hi: "बुद्धि"}}
+    - {w: यस्य, stem: yad, g: m, case: 6, num: 1, hint: {en: "whose", hi: "जिसकी"}}
+    - {w: बलम्, stem: bala, g: n, case: 1, num: 1, hint: {en: "strength", hi: "बल"}}
+    - {w: तस्य, stem: tad, g: m, case: 6, num: 1, hint: {en: "his", hi: "उसका"}}

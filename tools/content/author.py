@@ -23,13 +23,16 @@ Draft format (| separates fields, # starts a comment line):
                    cv, cvp, cp, ck                the same, causative
     == items
     sentence | English / answers {with,having} choices | Hindi | [picture, or `fixed` word order]
+    + 🏃 | धावति | v 01.0685 lat 3 1 | runs / is running | दौड़ता है / दौड़ती है
+        a new word and its picture item in one row (Kids World).
         फलम्@2 picks case 2 when a form is ambiguous; @m1 also gives the gender. § is a comma inside {}.
     == story
     Title | शीर्षक
-    ravi | sentence | English | Hindi
+    ravi | sentence | English | Hindi          in a picture book, 1–3 pictures in place of the speaker
     == questions
-    Q? | प्रश्न? | wrong=गलत | *right=सही | wrong=गलत
+    Q? | प्रश्न? | wrong=गलत | *right=सही | wrong=गलत     (=🐢 adds a picture)
     == verse
+    same_as: adult-u04                         a line already used in the main course, or
     sa: …   src_en: …   src_hi: …   en: …   hi: …     then its words, as above
 """
 
@@ -41,7 +44,7 @@ import sys
 
 import yaml
 
-from validate import ROOT, Validator
+from validate import ROOT, SPEAKERS, Validator
 
 COURSES = {"a": "adult", "k": "kids"}
 NAMES = [("शुकः", "Suka", "m", 1, "Shuka, the parrot", "शुक, तोता"), ("शुक", "Suka", "m", 8, "Shuka!", "हे शुक!"),
@@ -121,7 +124,14 @@ class Draft:
             if int(re.search(r"/u(\d+)", f)[1]) < self.n:
                 with open(f, encoding="utf-8") as fh:
                     self.earlier = [w for i in yaml.safe_load(fh)["items"] for w in i.get("words", [])][::-1] + self.earlier
-        self.new = [self.word(x) for x in self.sec["words"]]
+        rows = self.sec["items"]
+        for i, row in enumerate(rows):
+            if row.startswith("+ "):  # a new word with its picture
+                picture, w, analysis, en, hi = (x.strip() for x in row[2:].split("|"))
+                short = lambda s: ", ".join(answers(s)[:2])
+                self.sec.setdefault("words", []).append(f"{w} | {analysis} | {short(en)} | {short(hi)}")
+                rows[i] = f"{w}@@{len(self.sec['words']) - 1} | {en} | {hi} | {picture}"
+        self.new = [self.word(x) for x in self.sec.get("words", [])]
         self.used = set()
 
     @staticmethod
@@ -131,6 +141,9 @@ class Draft:
 
     def find(self, token, story):
         w, _, tag = token.partition("@")
+        if tag.startswith("@"):  # a "+" row names its own word
+            self.used.add(id(self.new[int(tag[1:])]))
+            return self.new[int(tag[1:])]
         known = [x for x in self.new + self.earlier if x["w"] == w]
         if tag:
             known = [x for x in known if tag in (str(x.get("case")), f"{x.get('g')}{x.get('case')}", f"c{x.get('case')}" if x.get("cit") else "")
@@ -171,7 +184,7 @@ class Draft:
         h = self.head = dict(x.split(": ", 1) for x in self.sec["head"])
         uid = f"{self.course}-u{self.n:02d}"
         quoted = lambda xs: "[" + ", ".join(f'"{x}"' for x in xs) + "]"
-        clean = lambda sa: re.sub(r"@\w+", "", sa)
+        clean = lambda sa: re.sub(r"@@?\w+", "", sa)
         title = h["title"].split(" | ")
         o = f'unit: {uid}\ncourse: {self.course}\nsection: {h["section"]}\norder: {h["order"]}\ntitle: {{en: "{title[0]}", hi: "{title[1]}"}}\n'
         for k in ("goal", "tip"):
@@ -210,19 +223,27 @@ class Draft:
         for row in lines:
             who, sa, en, hi = (x.strip() for x in row.split("|"))
             words = self.words(sa, story=True)
-            o += f'    - who: {who}\n      sa: "{clean(sa)}"\n{self.joined(clean(sa), words, "      ")}      en: "{en}"\n      hi: "{hi}"\n      words:\n'
+            o += f"    - who: {who}\n" if who in SPEAKERS else f'    - picture: "{who}"\n'
+            o += f'      sa: "{clean(sa)}"\n{self.joined(clean(sa), words, "      ")}      en: "{en}"\n      hi: "{hi}"\n      words:\n'
             o += "".join(f"        - {fmt(w)}\n" for w in words)
         o += "  questions:\n"
+        option = lambda a, b, pic="": f'{{en: "{a.lstrip("*")}", hi: "{b}"' + (f', picture: "{pic}"' if pic else "") + "}"
         for row in self.sec["questions"]:
             en, hi, *options = (x.strip() for x in row.split("|"))
             options = [x.split("=") for x in options]
             right = [k for k, x in enumerate(options) if x[0].startswith("*")]
             assert len(right) == 1, row
-            o += f'    - q: {{en: "{en}", hi: "{hi}"}}\n      options: [' + ", ".join(f'{{en: "{a.lstrip("*")}", hi: "{b}"}}' for a, b in options) + f"]\n      answer: {right[0]}\n"
+            o += f'    - q: {{en: "{en}", hi: "{hi}"}}\n      options: [' + ", ".join(option(*x) for x in options) + f"]\n      answer: {right[0]}\n"
         return o
 
     def verse(self):
+        if "verse" not in self.sec:
+            return ""
         v = dict(x.split(": ", 1) for x in self.sec["verse"] if "|" not in x)
+        if "same_as" in v:
+            path, = glob.glob(f"{ROOT}/content/courses/{v['same_as'].replace('-', '/')}-*.yaml")
+            with open(path, encoding="utf-8") as f:
+                return "\n" + re.search(r"^(# [^\n]*\n)?verse:\n(  .*\n)+", f.read(), re.M)[0]
         words = [self.word(x) for x in self.sec["verse"] if "|" in x]
         o = f'\n# From an old text (out of copyright), word by word.\nverse:\n  sa: "{v["sa"]}"\n{self.joined(v["sa"], words, "  ")}'
         o += f'  source:\n    en: "{v["src_en"]}"\n    hi: "{v["src_hi"]}"\n  en: "{v["en"]}"\n  hi: "{v["hi"]}"\n  words:\n'

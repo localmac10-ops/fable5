@@ -384,8 +384,8 @@ class Validator:
                 self.error(f"{where} story", "no lines")
             for n, line in enumerate(story.get("lines") or [], 1):
                 at = f"{where} story line {n}"
-                if line.get("who") not in SPEAKERS:
-                    self.error(at, f"who must be one of {SPEAKERS}")
+                if line.get("who") not in SPEAKERS and not line.get("picture"):
+                    self.error(at, f"needs a picture, or who: one of {SPEAKERS}")
                 self.check_line(at, line, taught)
             for n, q in enumerate(story.get("questions") or [], 1):
                 at = f"{where} story question {n}"

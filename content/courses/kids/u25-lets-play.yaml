@@ -1,0 +1,251 @@
+unit: kids-u25
+course: kids
+section: 1
+order: 25
+title: {en: "Let's play", hi: "चलो खेलें"}
+goal:
+  en: "Name toys and shapes, and play hide and seek."
+  hi: "खिलौनों और आकारों के नाम, और छिपन-छिपाई खेलना।"
+tip:
+  en: "क्रीडति 'plays', क्रीडामि 'I play', क्रीडन्ति 'they play'. One word, three endings!"
+  hi: "क्रीडति 'खेलता है', क्रीडामि 'मैं खेलता हूँ', क्रीडन्ति 'वे खेलते हैं'। एक शब्द, तीन अंत!"
+items:
+  - id: kids-u25-001
+    type: picture_choice
+    picture: "⛹️"
+    sa: "क्रीडति"
+    en: ["plays", "is playing"]
+    hi: ["खेलता है", "खेलती है", "खेल रहा है", "खेल रही है"]
+    words:
+      - {w: क्रीडति, dhatu: "01.0405", lakara: lat, person: 3, num: 1, hint: {en: "plays, is playing", hi: "खेलता है, खेलती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-002
+    type: picture_choice
+    picture: "🧸"
+    sa: "क्रीडनकम्"
+    en: ["toy"]
+    hi: ["खिलौना"]
+    words:
+      - {w: क्रीडनकम्, stem: krIqanaka, g: n, case: 1, num: 1, hint: {en: "toy", hi: "खिलौना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-003
+    type: picture_choice
+    picture: "🪆"
+    sa: "पुत्तलिका"
+    en: ["doll"]
+    hi: ["गुड़िया", "पुतली"]
+    words:
+      - {w: पुत्तलिका, stem: puttalikA, g: f, case: 1, num: 1, hint: {en: "doll", hi: "गुड़िया, पुतली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-004
+    type: picture_choice
+    picture: "🎲"
+    sa: "अक्षः"
+    en: ["dice", "die"]
+    hi: ["पासा"]
+    words:
+      - {w: अक्षः, stem: akza, g: m, case: 1, num: 1, hint: {en: "dice, die", hi: "पासा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-005
+    type: picture_choice
+    picture: "🪢"
+    sa: "रज्जुः"
+    en: ["rope"]
+    hi: ["रस्सी"]
+    words:
+      - {w: रज्जुः, stem: rajju, g: f, case: 1, num: 1, hint: {en: "rope", hi: "रस्सी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-006
+    type: translate
+    sa: "अहं क्रीडामि।"
+    en: ["I play.", "I am playing.", "I'm playing."]
+    hi: ["मैं खेलता हूँ।", "मैं खेलती हूँ।", "मैं खेल रहा हूँ।", "मैं खेल रही हूँ।"]
+    word_order: free
+    words:
+      - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+      - {w: क्रीडामि, dhatu: "01.0405", lakara: lat, person: 1, num: 1, hint: {en: "(I) play", hi: "खेलता हूँ, खेलती हूँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-007
+    type: translate
+    sa: "बालकाः क्रीडन्ति।"
+    en: ["The boys play.", "The boys are playing.", "Boys play.", "Boys are playing."]
+    hi: ["लड़के खेलते हैं।", "लड़के खेल रहे हैं।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: क्रीडन्ति, dhatu: "01.0405", lakara: lat, person: 3, num: 3, hint: {en: "(they) play", hi: "खेलते हैं, खेलती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-008
+    type: picture_choice
+    picture: "⭕"
+    sa: "वृत्तम्"
+    en: ["circle"]
+    hi: ["वृत्त", "गोला", "गोल घेरा"]
+    words:
+      - {w: वृत्तम्, stem: vftta, g: n, case: 1, num: 1, hint: {en: "circle", hi: "वृत्त, गोला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-009
+    type: picture_choice
+    picture: "🔺"
+    sa: "त्रिकोणम्"
+    en: ["triangle"]
+    hi: ["त्रिकोण", "तिकोना", "त्रिभुज"]
+    words:
+      - {w: त्रिकोणम्, stem: trikoRa, g: n, case: 1, num: 1, hint: {en: "triangle", hi: "त्रिकोण, तिकोना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-010
+    type: picture_choice
+    picture: "🟦"
+    sa: "चतुरस्रम्"
+    en: ["square"]
+    hi: ["चौकोर", "वर्ग"]
+    words:
+      - {w: चतुरस्रम्, stem: caturasra, g: n, case: 1, num: 1, hint: {en: "square", hi: "चौकोर, वर्ग"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-011
+    type: picture_choice
+    picture: "🎡"
+    sa: "चक्रम्"
+    en: ["wheel"]
+    hi: ["चक्र", "पहिया", "चक्का"]
+    words:
+      - {w: चक्रम्, stem: cakra, g: n, case: 1, num: 1, hint: {en: "wheel", hi: "चक्र, पहिया"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-012
+    type: translate
+    sa: "एषा मम पुत्तलिका।"
+    en: ["This is my doll."]
+    hi: ["यह मेरी गुड़िया है।", "यह मेरी पुतली है।"]
+    word_order: free
+    words:
+      - {w: एषा, stem: etad, g: f, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+      - {w: पुत्तलिका, stem: puttalikA, g: f, case: 1, num: 1, hint: {en: "doll", hi: "गुड़िया, पुतली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-013
+    type: translate
+    sa: "त्वं कुत्र असि?"
+    en: ["Where are you?"]
+    hi: ["तुम कहाँ हो?", "तू कहाँ है?", "आप कहाँ हैं?"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+      - {w: असि, dhatu: "02.0060", lakara: lat, person: 2, num: 1, hint: {en: "(you) are", hi: "हो"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u25-014
+    type: translate
+    sa: "वृत्तं पीतवर्णम्।"
+    en: ["The circle is yellow."]
+    hi: ["वृत्त पीला है।", "गोला पीला है।"]
+    word_order: free
+    words:
+      - {w: वृत्तम्, stem: vftta, g: n, case: 1, num: 1, hint: {en: "circle", hi: "वृत्त, गोला"}}
+      - {w: पीतवर्णम्, stem: pItavarRa, g: n, case: 1, num: 1, hint: {en: "yellow", hi: "पीला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "Hide and seek", hi: "छिपन-छिपाई"}
+  lines:
+    - picture: "👧"
+      sa: "बालिका वदति, एकम्, द्वे, त्रीणि!"
+      en: "The girl says, one, two, three!"
+      hi: "लड़की कहती है, एक, दो, तीन!"
+      words:
+        - {w: बालिका, stem: bAlikA, g: f, case: 1, num: 1, hint: {en: "girl", hi: "लड़की"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: एकम्, stem: eka, g: n, case: 1, num: 1, hint: {en: "one", hi: "एक"}}
+        - {w: द्वे, stem: dvi, g: n, case: 1, num: 2, hint: {en: "two", hi: "दो"}}
+        - {w: त्रीणि, stem: tri, g: n, case: 1, num: 3, hint: {en: "three", hi: "तीन"}}
+    - picture: "🦜 🌳"
+      sa: "शुकः वृक्षे अस्ति!"
+      en: "The parrot is in the tree!"
+      hi: "तोता पेड़ पर है!"
+      words:
+        - {w: शुकः, stem: Suka, g: m, case: 1, num: 1, hint: {en: "parrot", hi: "तोता"}}
+        - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in the tree", hi: "पेड़ पर, पेड़ में"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🐸 💧"
+      sa: "मण्डूकः जले अस्ति!"
+      en: "The frog is in the water!"
+      hi: "मेंढक पानी में है!"
+      words:
+        - {w: मण्डूकः, stem: maRqUka, g: m, case: 1, num: 1, hint: {en: "frog", hi: "मेंढक"}}
+        - {w: जले, stem: jala, g: n, case: 7, num: 1, hint: {en: "in the water", hi: "पानी में"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "👧 ❓"
+      sa: "गजः कुत्र अस्ति?"
+      en: "Where is the elephant?"
+      hi: "हाथी कहाँ है?"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🐘 🌱"
+      sa: "गजः तत्र अस्ति! अङ्कुरः लघुः, गजः विशालः!"
+      en: "The elephant is there! The sprout is small, the elephant is big!"
+      hi: "हाथी वहाँ है! अंकुर छोटा, हाथी बड़ा!"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: तत्र, ind: true, hint: {en: "there", hi: "वहाँ"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: अङ्कुरः, stem: aNkura, g: m, case: 1, num: 1, hint: {en: "sprout, shoot", hi: "अंकुर, अंकुआ"}}
+        - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, huge", hi: "बड़ा, विशाल"}}
+    - picture: "👧 🐘 🐸"
+      sa: "सर्वे हसन्ति।"
+      en: "Everyone laughs."
+      hi: "सब हँसते हैं।"
+      words:
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसते हैं, हँसती हैं"}}
+  questions:
+    - q: {en: "Where does the frog hide?", hi: "मेंढक कहाँ छिपता है?"}
+      options: [{en: "In the tree", hi: "पेड़ पर", picture: "🌳"}, {en: "In the water", hi: "पानी में", picture: "💧"}, {en: "In the box", hi: "डिब्बे में", picture: "📦"}]
+      answer: 1
+    - q: {en: "Why was the elephant easy to find?", hi: "हाथी को ढूँढना आसान क्यों था?"}
+      options: [{en: "He is so big", hi: "वह बहुत बड़ा है", picture: "🐘"}, {en: "He was singing", hi: "वह गा रहा था", picture: "🎤"}]
+      answer: 0

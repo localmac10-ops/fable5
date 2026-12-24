@@ -24,7 +24,7 @@ One codebase (`app/`, Expo) makes the web app and the Android app. No iOS releas
 | Script | Sanskrit in Devanagari. Reading help in the learner's own script. |
 | Design | The maintainer has left style choices to the builder: pick one good way and go on. |
 | Voice | No audio yet. A computer voice may be added only after a Sanskrit speaker has approved it. |
-| Order of work | Sections 5, 6 and 7 (built), then Kids World, then Punjabi, Telugu, Bengali and Marathi. Sections 6 and 7 are the reading shelves. |
+| Order of work | Sections 5, 6 and 7 and Kids World (built), then Punjabi, Telugu, Bengali and Marathi. Sections 6 and 7 are the reading shelves. |
 
 ## Rules that must not be broken
 
@@ -52,7 +52,7 @@ One codebase (`app/`, Expo) makes the web app and the Android app. No iOS releas
 | 5 | 41–50 | Reading real Sanskrit: joined words, the old story past, how a verse works, Gītā 2.47 |
 | 6 | 51–60 | Ten old tales: plural and dual in every case, राजन् and आत्मन्, words like मनः, "having" (बुद्धिमान्), doers (वक्ता), "would have" (अभविष्यत्), यथाशक्ति |
 | 7 | 61–70 | The library of old books: जिज्ञासा, numbers and शून्यम्, -ज and -स्थ, सु-/दुः-/अन्-, यद्यपि … तथापि, मा भूत्, यस्मिन्/येन, reading a play, comparing with -तर |
-| Kids World | 12 | Pictures and first words (needs growth) |
+| Kids World | 30 | 1–12: pictures and first words. 13–30: short sentences and a picture book each |
 
 Counts and what is unchecked: `docs/v1-status.md`.
 
@@ -64,6 +64,13 @@ Counts and what is unchecked: `docs/v1-status.md`.
 - `joins:` in a unit lists the rules it teaches. Sentences and stories may use only rules taught so
   far; quoted verses may use any.
 - Two exercises practise it: *split* (joined line → separate words) and *join* (two words → joined).
+
+### Picture books (Kids World)
+
+- A story line has `picture:` (1–3 emoji) instead of `who:`; question options may have one too.
+- Kids units use only words taught by then in Kids World, never words from the main course.
+- Kids World shows Sanskrit words apart: no `joined`. A new picture needs `npm run build:art`.
+- Its old lines are lines the main course already uses (`same_as: adult-u04` in a draft).
 
 ## Old lines already used
 

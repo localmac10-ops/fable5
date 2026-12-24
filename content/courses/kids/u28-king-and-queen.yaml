@@ -1,0 +1,270 @@
+unit: kids-u28
+course: kids
+section: 1
+order: 28
+title: {en: "The king and the queen", hi: "राजा और रानी"}
+goal:
+  en: "Read about a king, a queen and a fort."
+  hi: "राजा, रानी और दुर्ग के बारे में पढ़ना।"
+tip:
+  en: "ददाति means 'gives'. What is given ends in -म्: राजा रत्नं ददाति 'The king gives a jewel.'"
+  hi: "ददाति यानी 'देता है'। जो दिया जाए, उसका अंत -म् होता है: राजा रत्नं ददाति 'राजा रत्न देता है।'"
+items:
+  - id: kids-u28-001
+    type: picture_choice
+    picture: "🤴"
+    sa: "राजा"
+    en: ["king", "the king", "a king"]
+    hi: ["राजा"]
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-002
+    type: picture_choice
+    picture: "👸"
+    sa: "राज्ञी"
+    en: ["queen"]
+    hi: ["रानी", "राज्ञी"]
+    words:
+      - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी, राज्ञी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-003
+    type: picture_choice
+    picture: "👑"
+    sa: "मुकुटम्"
+    en: ["crown"]
+    hi: ["मुकुट", "ताज"]
+    words:
+      - {w: मुकुटम्, stem: mukuwa, g: n, case: 1, num: 1, hint: {en: "crown", hi: "मुकुट, ताज"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-004
+    type: picture_choice
+    picture: "🏰"
+    sa: "दुर्गम्"
+    en: ["fort", "castle"]
+    hi: ["दुर्ग", "क़िला", "किला"]
+    words:
+      - {w: दुर्गम्, stem: durga, g: n, case: 1, num: 1, hint: {en: "fort, castle", hi: "दुर्ग, क़िला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-005
+    type: picture_choice
+    picture: "💎"
+    sa: "रत्नम्"
+    en: ["jewel", "gem"]
+    hi: ["रत्न"]
+    words:
+      - {w: रत्नम्, stem: ratna, g: n, case: 1, num: 1, hint: {en: "jewel, gem", hi: "रत्न"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-006
+    type: translate
+    sa: "राज्ञी दुर्गे अस्ति।"
+    en: ["The queen is in the fort.", "The queen is in the castle."]
+    hi: ["रानी दुर्ग में है।", "रानी क़िले में है।", "रानी किले में है।"]
+    word_order: free
+    words:
+      - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी, राज्ञी"}}
+      - {w: दुर्गे, stem: durga, g: n, case: 7, num: 1, hint: {en: "in the fort", hi: "दुर्ग में, क़िले में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-007
+    type: translate
+    sa: "राजा रत्नं ददाति।"
+    en: ["The king gives a jewel.", "The king gives a gem.", "The king gives the jewel.", "The king gives the gem.", "The king is giving a jewel.", "The king is giving a gem.", "The king is giving the jewel.", "The king is giving the gem."]
+    hi: ["राजा रत्न देता है।", "राजा रत्न दे रहा है।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: रत्नम्, stem: ratna, g: n, case: 2, num: 1, hint: {en: "jewel (what someone gives)", hi: "रत्न"}}
+      - {w: ददाति, dhatu: "03.0010", lakara: lat, person: 3, num: 1, hint: {en: "gives", hi: "देता है, देती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-008
+    type: picture_choice
+    picture: "🗡️"
+    sa: "खड्गः"
+    en: ["sword"]
+    hi: ["तलवार", "खड्ग"]
+    words:
+      - {w: खड्गः, stem: Kaqga, g: m, case: 1, num: 1, hint: {en: "sword", hi: "तलवार, खड्ग"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-009
+    type: picture_choice
+    picture: "🏹"
+    sa: "धनुः"
+    en: ["bow"]
+    hi: ["धनुष"]
+    words:
+      - {w: धनुः, stem: Danus, g: n, case: 1, num: 1, hint: {en: "bow", hi: "धनुष"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-010
+    type: picture_choice
+    picture: "🪙"
+    sa: "सुवर्णम्"
+    en: ["gold"]
+    hi: ["सोना", "स्वर्ण"]
+    words:
+      - {w: सुवर्णम्, stem: suvarRa, g: n, case: 1, num: 1, hint: {en: "gold", hi: "सोना, स्वर्ण"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-011
+    type: picture_choice
+    picture: "🛞"
+    sa: "रथः"
+    en: ["chariot", "carriage"]
+    hi: ["रथ"]
+    words:
+      - {w: रथः, stem: raTa, g: m, case: 1, num: 1, hint: {en: "chariot, carriage", hi: "रथ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-012
+    type: translate
+    sa: "राजा रथे तिष्ठति।"
+    en: ["The king stands in the chariot.", "The king is standing in the chariot."]
+    hi: ["राजा रथ में खड़ा है।", "राजा रथ में खड़ा रहता है।", "राजा रथ पर खड़ा है।", "राजा रथ पर खड़ा रहता है।"]
+    word_order: free
+    words:
+      - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+      - {w: रथे, stem: raTa, g: m, case: 7, num: 1, hint: {en: "in the chariot", hi: "रथ में"}}
+      - {w: तिष्ठति, dhatu: "01.1077", lakara: lat, person: 3, num: 1, hint: {en: "stands", hi: "खड़ा है, खड़ी है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-013
+    type: translate
+    sa: "मुकुटं सुन्दरम्।"
+    en: ["The crown is beautiful."]
+    hi: ["मुकुट सुंदर है।", "मुकुट सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: मुकुटम्, stem: mukuwa, g: n, case: 1, num: 1, hint: {en: "crown", hi: "मुकुट, ताज"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-014
+    type: translate
+    sa: "राज्ञी हसति।"
+    en: ["The queen laughs.", "The queen is laughing."]
+    hi: ["रानी हँसती है।", "रानी हँस रही है।"]
+    word_order: free
+    words:
+      - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी, राज्ञी"}}
+      - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u28-015
+    type: translate
+    sa: "सुवर्णं पीतवर्णम्।"
+    en: ["Gold is yellow.", "The gold is yellow."]
+    hi: ["सोना पीला है।", "सोना पीला होता है।"]
+    word_order: free
+    words:
+      - {w: सुवर्णम्, stem: suvarRa, g: n, case: 1, num: 1, hint: {en: "gold", hi: "सोना, स्वर्ण"}}
+      - {w: पीतवर्णम्, stem: pItavarRa, g: n, case: 1, num: 1, hint: {en: "yellow", hi: "पीला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The king's crown", hi: "राजा का मुकुट"}
+  lines:
+    - picture: "🤴 ❓"
+      sa: "राजा वदति, कुत्र मम मुकुटम्?"
+      en: "The king says, where is my crown?"
+      hi: "राजा कहता है, मेरा मुकुट कहाँ है?"
+      words:
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: कुत्र, ind: true, hint: {en: "where?", hi: "कहाँ?"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+        - {w: मुकुटम्, stem: mukuwa, g: n, case: 1, num: 1, hint: {en: "crown", hi: "मुकुट, ताज"}}
+    - picture: "👸 🏰"
+      sa: "राज्ञी वदति, दुर्गे न अस्ति।"
+      en: "The queen says, it is not in the fort."
+      hi: "रानी कहती है, दुर्ग में नहीं है।"
+      words:
+        - {w: राज्ञी, stem: rAjYI, g: f, case: 1, num: 1, hint: {en: "queen", hi: "रानी, राज्ञी"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: दुर्गे, stem: durga, g: n, case: 7, num: 1, hint: {en: "in the fort", hi: "दुर्ग में, क़िले में"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🪖 🛞"
+      sa: "सैनिकः वदति, रथे न अस्ति।"
+      en: "The soldier says, it is not in the chariot."
+      hi: "सैनिक कहता है, रथ में नहीं है।"
+      words:
+        - {w: सैनिकः, stem: sEnika, g: m, case: 1, num: 1, hint: {en: "soldier", hi: "सैनिक, सिपाही"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: रथे, stem: raTa, g: m, case: 7, num: 1, hint: {en: "in the chariot", hi: "रथ में"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🌳 🐒"
+      sa: "वृक्षे कः हसति? वानरः!"
+      en: "Who is laughing in the tree? A monkey!"
+      hi: "पेड़ पर कौन हँस रहा है? बंदर!"
+      words:
+        - {w: वृक्षे, stem: vfkza, g: m, case: 7, num: 1, hint: {en: "in the tree", hi: "पेड़ पर, पेड़ में"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (a man or boy)", hi: "कौन? (पुरुष)"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+        - {w: वानरः, stem: vAnara, g: m, case: 1, num: 1, hint: {en: "monkey", hi: "बंदर"}}
+    - picture: "👑 🐒"
+      sa: "वानरः वदति, अहं राजा!"
+      en: "The monkey says, I am the king!"
+      hi: "बंदर कहता है, मैं राजा हूँ!"
+      words:
+        - {w: वानरः, stem: vAnara, g: m, case: 1, num: 1, hint: {en: "monkey", hi: "बंदर"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: अहम्, stem: asmad, g: f, case: 1, num: 1, hint: {en: "I", hi: "मैं"}}
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+    - picture: "🤴 👸 😂"
+      sa: "सर्वे हसन्ति। राजा अपि हसति।"
+      en: "Everyone laughs. The king laughs too."
+      hi: "सब हँसते हैं। राजा भी हँसता है।"
+      words:
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसते हैं, हँसती हैं"}}
+        - {w: राजा, stem: rAjan, g: m, case: 1, num: 1, hint: {en: "king", hi: "राजा"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+  questions:
+    - q: {en: "What is the king looking for?", hi: "राजा क्या ढूँढ रहा है?"}
+      options: [{en: "His crown", hi: "अपना मुकुट", picture: "👑"}, {en: "His sword", hi: "अपनी तलवार", picture: "🗡️"}, {en: "His horse", hi: "अपना घोड़ा", picture: "🐎"}]
+      answer: 0
+    - q: {en: "Who had it?", hi: "वह किसके पास था?"}
+      options: [{en: "The queen", hi: "रानी", picture: "👸"}, {en: "The soldier", hi: "सैनिक", picture: "🪖"}, {en: "The monkey", hi: "बंदर", picture: "🐒"}]
+      answer: 2

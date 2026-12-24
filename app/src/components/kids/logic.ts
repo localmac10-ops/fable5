@@ -41,6 +41,21 @@ export function secondsToday(p: ProfileProgress, now: Date): number {
 }
 
 // ---------------------------------------------------------------------------------------------
+// What comes next
+
+export type NextStep = { unit: Unit; level: number | 'story' };
+
+/** The next thing to play: the story of the unit just finished, else the next level. Null when all is done. */
+export function nextStep(p: ProfileProgress, units: Unit[]): NextStep | null {
+  const list = courseUnits(units, 'kids');
+  const i = list.findIndex((u) => !p.units[u.unit]?.completed);
+  const unit = list[i];
+  const before = list[(i < 0 ? list.length : i) - 1];
+  if (before?.story && !p.units[before.unit]?.storyDone && !(unit && p.units[unit.unit]?.levelsDone)) return { unit: before, level: 'story' };
+  return unit ? { unit, level: p.units[unit.unit]?.levelsDone ?? 0 } : null;
+}
+
+// ---------------------------------------------------------------------------------------------
 // Items: Devanagari + meaning (for mistakes and stickers)
 
 export type ItemText = { sa: string; iast?: string; meaning: string };

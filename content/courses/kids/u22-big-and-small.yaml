@@ -1,0 +1,289 @@
+unit: kids-u22
+course: kids
+section: 1
+order: 22
+title: {en: "Big and small", hi: "बड़ा और छोटा"}
+goal:
+  en: "Say what things are like: big, small, fast, slow."
+  hi: "चीज़ें कैसी हैं, यह कहना: बड़ी, छोटी, तेज़, धीमी।"
+tip:
+  en: "The word for what something is like can come first: विशालः गजः 'a big elephant'. Or it can come after: गजः विशालः 'The elephant is big.'"
+  hi: "कैसा है, यह बताने वाला शब्द पहले आ सकता है: विशालः गजः 'बड़ा हाथी'। या बाद में: गजः विशालः 'हाथी बड़ा है।'"
+items:
+  - id: kids-u22-001
+    type: picture_choice
+    picture: "🐘"
+    sa: "विशालः गजः"
+    en: ["big elephant", "huge elephant"]
+    hi: ["बड़ा हाथी", "विशाल हाथी"]
+    words:
+      - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, huge", hi: "बड़ा, विशाल"}}
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-002
+    type: picture_choice
+    picture: "🐁"
+    sa: "लघुः मूषकः"
+    en: ["small mouse", "little mouse"]
+    hi: ["छोटा चूहा"]
+    words:
+      - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-003
+    type: picture_choice
+    picture: "🌲"
+    sa: "उन्नतः वृक्षः"
+    en: ["tall tree", "high tree"]
+    hi: ["ऊँचा पेड़"]
+    words:
+      - {w: उन्नतः, stem: unnata, g: m, case: 1, num: 1, hint: {en: "tall, high", hi: "ऊँचा"}}
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-004
+    type: picture_choice
+    picture: "🐎"
+    sa: "शीघ्रः अश्वः"
+    en: ["fast horse"]
+    hi: ["तेज़ घोड़ा", "तेज घोड़ा"]
+    words:
+      - {w: शीघ्रः, stem: SIGra, g: m, case: 1, num: 1, hint: {en: "fast", hi: "तेज़"}}
+      - {w: अश्वः, stem: aSva, g: m, case: 1, num: 1, hint: {en: "horse", hi: "घोड़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-005
+    type: picture_choice
+    picture: "🐌"
+    sa: "मन्दः शम्बूकः"
+    en: ["slow snail"]
+    hi: ["धीमा घोंघा", "सुस्त घोंघा"]
+    words:
+      - {w: मन्दः, stem: manda, g: m, case: 1, num: 1, hint: {en: "slow", hi: "धीमा"}}
+      - {w: शम्बूकः, stem: SambUka, g: m, case: 1, num: 1, hint: {en: "snail", hi: "घोंघा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-006
+    type: translate
+    sa: "गजः विशालः।"
+    en: ["The elephant is big.", "The elephant is huge."]
+    hi: ["हाथी बड़ा है।", "हाथी विशाल है।"]
+    word_order: free
+    words:
+      - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+      - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, huge", hi: "बड़ा, विशाल"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-007
+    type: translate
+    sa: "मूषकः लघुः।"
+    en: ["The mouse is small.", "The mouse is little."]
+    hi: ["चूहा छोटा है।"]
+    word_order: free
+    words:
+      - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+      - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-008
+    type: picture_choice
+    picture: "🐍"
+    sa: "दीर्घः सर्पः"
+    en: ["long snake"]
+    hi: ["लंबा साँप", "लम्बा साँप"]
+    words:
+      - {w: दीर्घः, stem: dIrGa, g: m, case: 1, num: 1, hint: {en: "long", hi: "लंबा"}}
+      - {w: सर्पः, stem: sarpa, g: m, case: 1, num: 1, hint: {en: "snake", hi: "साँप"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-009
+    type: picture_choice
+    picture: "🪨"
+    sa: "गुरुः पाषाणः"
+    en: ["heavy stone", "heavy rock"]
+    hi: ["भारी पत्थर"]
+    words:
+      - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "heavy", hi: "भारी"}}
+      - {w: पाषाणः, stem: pAzARa, g: m, case: 1, num: 1, hint: {en: "stone, rock", hi: "पत्थर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-010
+    type: picture_choice
+    picture: "🕸️"
+    sa: "जालम्"
+    en: ["net", "web"]
+    hi: ["जाल", "जाला"]
+    words:
+      - {w: जालम्, stem: jAla, g: n, case: 1, num: 1, hint: {en: "net, web", hi: "जाल, जाला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-011
+    type: picture_choice
+    picture: "🔪"
+    sa: "कृन्तति"
+    en: ["cuts", "is cutting"]
+    hi: ["काटता है", "काटती है", "काट रहा है", "काट रही है"]
+    words:
+      - {w: कृन्तति, dhatu: "06.0171", lakara: lat, person: 3, num: 1, hint: {en: "cuts, is cutting", hi: "काटता है, काटती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-012
+    type: translate
+    sa: "कूर्मः मन्दः।"
+    en: ["The tortoise is slow."]
+    hi: ["कछुआ धीमा है।", "कछुआ सुस्त है।"]
+    word_order: free
+    words:
+      - {w: कूर्मः, stem: kUrma, g: m, case: 1, num: 1, hint: {en: "tortoise", hi: "कछुआ"}}
+      - {w: मन्दः, stem: manda, g: m, case: 1, num: 1, hint: {en: "slow", hi: "धीमा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-013
+    type: translate
+    sa: "पाषाणः गुरुः।"
+    en: ["The stone is heavy.", "The rock is heavy."]
+    hi: ["पत्थर भारी है।"]
+    word_order: free
+    words:
+      - {w: पाषाणः, stem: pAzARa, g: m, case: 1, num: 1, hint: {en: "stone, rock", hi: "पत्थर"}}
+      - {w: गुरुः, stem: guru, g: m, case: 1, num: 1, hint: {en: "heavy", hi: "भारी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-014
+    type: translate
+    sa: "त्वं मम मित्रम्।"
+    en: ["You are my friend."]
+    hi: ["तुम मेरे मित्र हो।", "तुम मेरे मित्र है।", "तुम मेरे मित्र हैं।", "तुम मेरे दोस्त हो।", "तुम मेरे दोस्त है।", "तुम मेरे दोस्त हैं।", "तू मेरा मित्र हो।", "तू मेरा मित्र है।", "तू मेरा मित्र हैं।", "तू मेरा दोस्त हो।", "तू मेरा दोस्त है।", "तू मेरा दोस्त हैं।", "आप मेरे मित्र हो।", "आप मेरे मित्र है।", "आप मेरे मित्र हैं।", "आप मेरे दोस्त हो।", "आप मेरे दोस्त है।", "आप मेरे दोस्त हैं।"]
+    word_order: free
+    words:
+      - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+      - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+      - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र, दोस्त"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-015
+    type: translate
+    sa: "वृक्षः उन्नतः।"
+    en: ["The tree is tall."]
+    hi: ["पेड़ ऊँचा है।"]
+    word_order: free
+    words:
+      - {w: वृक्षः, stem: vfkza, g: m, case: 1, num: 1, hint: {en: "tree", hi: "पेड़"}}
+      - {w: उन्नतः, stem: unnata, g: m, case: 1, num: 1, hint: {en: "tall, high", hi: "ऊँचा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u22-016
+    type: translate
+    sa: "मत्स्यः जाले अस्ति।"
+    en: ["The fish is in the net.", "There is a fish in the net.", "A fish is in the net."]
+    hi: ["मछली जाल में है।"]
+    word_order: free
+    words:
+      - {w: मत्स्यः, stem: matsya, g: m, case: 1, num: 1, hint: {en: "fish", hi: "मछली"}}
+      - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The elephant and the mouse", hi: "हाथी और चूहा"}
+  lines:
+    - picture: "🐘 🐁"
+      sa: "गजः विशालः। मूषकः लघुः।"
+      en: "The elephant is big. The mouse is small."
+      hi: "हाथी बड़ा है। चूहा छोटा है।"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: विशालः, stem: viSAla, g: m, case: 1, num: 1, hint: {en: "big, huge", hi: "बड़ा, विशाल"}}
+        - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+        - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+    - picture: "🐘 😂"
+      sa: "गजः वदति, त्वं लघुः! गजः हसति।"
+      en: "The elephant says, you are small! The elephant laughs."
+      hi: "हाथी कहता है, तुम छोटे हो! हाथी हँसता है।"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: लघुः, stem: laGu, g: m, case: 1, num: 1, hint: {en: "small, light", hi: "छोटा, हल्का"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    - picture: "🐘 🕸️"
+      sa: "एतत् जालम्! जाले गजः अस्ति। गजः दुःखितः।"
+      en: "This is a net! The elephant is in the net. The elephant is sad."
+      hi: "यह जाल है! हाथी जाल में है। हाथी दुखी है।"
+      words:
+        - {w: एतत्, stem: etad, g: n, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: जालम्, stem: jAla, g: n, case: 1, num: 1, hint: {en: "net, web", hi: "जाल, जाला"}}
+        - {w: जाले, stem: jAla, g: n, case: 7, num: 1, hint: {en: "in the net", hi: "जाल में"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: दुःखितः, stem: duHKita, g: m, case: 1, num: 1, hint: {en: "sad, unhappy", hi: "दुखी, उदास"}}
+    - picture: "🐁 🔪"
+      sa: "मूषकः आगच्छति। मूषकः कृन्तति।"
+      en: "The mouse comes. The mouse cuts."
+      hi: "चूहा आता है। चूहा काटता है।"
+      words:
+        - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+        - {w: आगच्छति, pre: [AN], dhatu: "01.1137", lakara: lat, person: 3, num: 1, hint: {en: "comes", hi: "आता है, आती है"}}
+        - {w: मूषकः, stem: mUzaka, g: m, case: 1, num: 1, hint: {en: "mouse", hi: "चूहा"}}
+        - {w: कृन्तति, dhatu: "06.0171", lakara: lat, person: 3, num: 1, hint: {en: "cuts, is cutting", hi: "काटता है, काटती है"}}
+    - picture: "🐘 😀"
+      sa: "गजः प्रसन्नः।"
+      en: "The elephant is happy."
+      hi: "हाथी ख़ुश है।"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+    - picture: "🐘 🐁"
+      sa: "गजः वदति, त्वं मम मित्रम्!"
+      en: "The elephant says, you are my friend!"
+      hi: "हाथी कहता है, तुम मेरे मित्र हो!"
+      words:
+        - {w: गजः, stem: gaja, g: m, case: 1, num: 1, hint: {en: "elephant", hi: "हाथी"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+        - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र, दोस्त"}}
+  questions:
+    - q: {en: "Who helps the elephant?", hi: "हाथी की मदद कौन करता है?"}
+      options: [{en: "A lion", hi: "शेर", picture: "🦁"}, {en: "The mouse", hi: "चूहा", picture: "🐁"}, {en: "A horse", hi: "घोड़ा", picture: "🐎"}]
+      answer: 1
+    - q: {en: "Where was the elephant stuck?", hi: "हाथी कहाँ फँसा था?"}
+      options: [{en: "In a net", hi: "जाल में", picture: "🕸️"}, {en: "In a tree", hi: "पेड़ पर", picture: "🌳"}]
+      answer: 0

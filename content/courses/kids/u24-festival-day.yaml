@@ -1,0 +1,264 @@
+unit: kids-u24
+course: kids
+section: 1
+order: 24
+title: {en: "Festival day", hi: "उत्सव का दिन"}
+goal:
+  en: "Talk about a festival, and about many children at once."
+  hi: "उत्सव की बात करना, और बहुत-से बच्चों की बात एक साथ करना।"
+tip:
+  en: "For many, the word ends in -न्ति: बालकः नृत्यति 'the boy dances', बालकाः नृत्यन्ति 'the boys dance'. सर्वे means 'everyone'."
+  hi: "बहुतों के लिए शब्द का अंत -न्ति होता है: बालकः नृत्यति 'लड़का नाचता है', बालकाः नृत्यन्ति 'लड़के नाचते हैं'। सर्वे यानी 'सब'।"
+items:
+  - id: kids-u24-001
+    type: picture_choice
+    picture: "🎉"
+    sa: "उत्सवः"
+    en: ["festival", "celebration", "party"]
+    hi: ["उत्सव", "त्योहार"]
+    words:
+      - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival, celebration", hi: "उत्सव, त्योहार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-002
+    type: picture_choice
+    picture: "🥁"
+    sa: "पटहः"
+    en: ["drum"]
+    hi: ["ढोल", "नगाड़ा"]
+    words:
+      - {w: पटहः, stem: pawaha, g: m, case: 1, num: 1, hint: {en: "drum", hi: "ढोल, नगाड़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-003
+    type: picture_choice
+    picture: "🪈"
+    sa: "वेणुः"
+    en: ["flute"]
+    hi: ["बाँसुरी", "मुरली"]
+    words:
+      - {w: वेणुः, stem: veRu, g: m, case: 1, num: 1, hint: {en: "flute", hi: "बाँसुरी, मुरली"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-004
+    type: picture_choice
+    picture: "📿"
+    sa: "माला"
+    en: ["garland", "necklace", "beads"]
+    hi: ["माला"]
+    words:
+      - {w: माला, stem: mAlA, g: f, case: 1, num: 1, hint: {en: "garland, necklace", hi: "माला"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-005
+    type: picture_choice
+    picture: "🎁"
+    sa: "उपहारः"
+    en: ["present", "gift"]
+    hi: ["उपहार", "तोहफ़ा"]
+    words:
+      - {w: उपहारः, stem: upahAra, g: m, case: 1, num: 1, hint: {en: "present, gift", hi: "उपहार, तोहफ़ा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-006
+    type: translate
+    sa: "अद्य उत्सवः।"
+    en: ["Today is a festival.", "There is a festival today.", "It is a festival today."]
+    hi: ["आज उत्सव है।", "आज त्योहार है।"]
+    word_order: free
+    words:
+      - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+      - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival, celebration", hi: "उत्सव, त्योहार"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-007
+    type: translate
+    sa: "बालकाः नृत्यन्ति।"
+    en: ["The boys dance.", "The boys are dancing.", "Boys dance.", "Boys are dancing."]
+    hi: ["लड़के नाचते हैं।", "लड़के नाच रहे हैं।"]
+    word_order: free
+    words:
+      - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+      - {w: नृत्यन्ति, dhatu: "04.0010", lakara: lat, person: 3, num: 3, hint: {en: "(they) dance", hi: "नाचते हैं, नाचती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-008
+    type: picture_choice
+    picture: "🚩"
+    sa: "ध्वजः"
+    en: ["flag"]
+    hi: ["झंडा", "ध्वज"]
+    words:
+      - {w: ध्वजः, stem: Dvaja, g: m, case: 1, num: 1, hint: {en: "flag", hi: "झंडा, ध्वज"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-009
+    type: picture_choice
+    picture: "🥻"
+    sa: "शाटिका"
+    en: ["sari"]
+    hi: ["साड़ी"]
+    words:
+      - {w: शाटिका, stem: SAwikA, g: f, case: 1, num: 1, hint: {en: "sari", hi: "साड़ी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-010
+    type: picture_choice
+    picture: "💍"
+    sa: "अङ्गुलीयकम्"
+    en: ["ring"]
+    hi: ["अँगूठी", "अंगूठी"]
+    words:
+      - {w: अङ्गुलीयकम्, stem: aNgulIyaka, g: n, case: 1, num: 1, hint: {en: "ring", hi: "अँगूठी, अंगूठी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-011
+    type: picture_choice
+    picture: "🎶"
+    sa: "गीतम्"
+    en: ["song"]
+    hi: ["गीत", "गाना"]
+    words:
+      - {w: गीतम्, stem: gIta, g: n, case: 1, num: 1, hint: {en: "song", hi: "गीत, गाना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-012
+    type: translate
+    sa: "बालिकाः गायन्ति।"
+    en: ["The girls sing.", "The girls are singing.", "Girls sing.", "Girls are singing."]
+    hi: ["लड़कियाँ गाती हैं।", "लड़कियाँ गा रही हैं।"]
+    word_order: free
+    words:
+      - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls", hi: "लड़कियाँ"}}
+      - {w: गायन्ति, dhatu: "01.1065", lakara: lat, person: 3, num: 3, hint: {en: "(they) sing", hi: "गाते हैं, गाती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-013
+    type: translate
+    sa: "सर्वे हसन्ति।"
+    en: ["Everyone laughs.", "Everyone is laughing.", "All laugh."]
+    hi: ["सब हँसते हैं।", "सब हँस रहे हैं।"]
+    word_order: free
+    words:
+      - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+      - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसते हैं, हँसती हैं"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-014
+    type: translate
+    sa: "उपहारे किम् अस्ति?"
+    en: ["What is in the present?", "What is in the gift?"]
+    hi: ["उपहार में क्या है?", "तोहफ़े में क्या है?"]
+    word_order: free
+    words:
+      - {w: उपहारे, stem: upahAra, g: m, case: 7, num: 1, hint: {en: "in the present", hi: "उपहार में"}}
+      - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u24-015
+    type: translate
+    sa: "गीतं सुन्दरम्।"
+    en: ["The song is beautiful."]
+    hi: ["गीत सुंदर है।", "गीत सुन्दर है।", "गाना सुंदर है।", "गाना सुन्दर है।"]
+    word_order: free
+    words:
+      - {w: गीतम्, stem: gIta, g: n, case: 1, num: 1, hint: {en: "song", hi: "गीत, गाना"}}
+      - {w: सुन्दरम्, stem: sundara, g: n, case: 1, num: 1, hint: {en: "beautiful", hi: "सुंदर"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The present", hi: "उपहार"}
+  lines:
+    - picture: "🎉"
+      sa: "अद्य उत्सवः। सर्वे हसन्ति।"
+      en: "Today is a festival. Everyone laughs."
+      hi: "आज उत्सव है। सब हँसते हैं।"
+      words:
+        - {w: अद्य, ind: true, hint: {en: "today", hi: "आज"}}
+        - {w: उत्सवः, stem: utsava, g: m, case: 1, num: 1, hint: {en: "festival, celebration", hi: "उत्सव, त्योहार"}}
+        - {w: सर्वे, stem: sarva, g: m, case: 1, num: 3, hint: {en: "everyone, all", hi: "सब"}}
+        - {w: हसन्ति, dhatu: "01.0822", lakara: lat, person: 3, num: 3, hint: {en: "(they) laugh", hi: "हँसते हैं, हँसती हैं"}}
+    - picture: "👧 👧 🎶"
+      sa: "बालिकाः गायन्ति। बालकाः नृत्यन्ति।"
+      en: "The girls sing. The boys dance."
+      hi: "लड़कियाँ गाती हैं। लड़के नाचते हैं।"
+      words:
+        - {w: बालिकाः, stem: bAlikA, g: f, case: 1, num: 3, hint: {en: "girls", hi: "लड़कियाँ"}}
+        - {w: गायन्ति, dhatu: "01.1065", lakara: lat, person: 3, num: 3, hint: {en: "(they) sing", hi: "गाते हैं, गाती हैं"}}
+        - {w: बालकाः, stem: bAlaka, g: m, case: 1, num: 3, hint: {en: "boys", hi: "लड़के"}}
+        - {w: नृत्यन्ति, dhatu: "04.0010", lakara: lat, person: 3, num: 3, hint: {en: "(they) dance", hi: "नाचते हैं, नाचती हैं"}}
+    - picture: "👧 🎁"
+      sa: "एषः मम उपहारः! उपहारे किम् अस्ति?"
+      en: "This is my present! What is in the present?"
+      hi: "यह मेरा उपहार है! उपहार में क्या है?"
+      words:
+        - {w: एषः, stem: etad, g: m, case: 1, num: 1, hint: {en: "this", hi: "यह"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+        - {w: उपहारः, stem: upahAra, g: m, case: 1, num: 1, hint: {en: "present, gift", hi: "उपहार, तोहफ़ा"}}
+        - {w: उपहारे, stem: upahAra, g: m, case: 7, num: 1, hint: {en: "in the present", hi: "उपहार में"}}
+        - {w: किम्, stem: kim, g: n, case: 1, num: 1, hint: {en: "what?", hi: "क्या?"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "⚽ ❓"
+      sa: "कन्दुकः? न!"
+      en: "A ball? No!"
+      hi: "गेंद? नहीं!"
+      words:
+        - {w: कन्दुकः, stem: kanduka, g: m, case: 1, num: 1, hint: {en: "ball", hi: "गेंद"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - picture: "📖 ❓"
+      sa: "पुस्तकम्? न!"
+      en: "A book? No!"
+      hi: "किताब? नहीं!"
+      words:
+        - {w: पुस्तकम्, stem: pustaka, g: n, case: 1, num: 1, hint: {en: "book", hi: "किताब"}}
+        - {w: न, ind: true, hint: {en: "not", hi: "नहीं"}}
+    - picture: "🎁 🐈"
+      sa: "उपहारे मार्जारः अस्ति! मार्जारः मम मित्रम्!"
+      en: "There is a cat in the present! The cat is my friend!"
+      hi: "उपहार में बिल्ली है! बिल्ली मेरी मित्र है!"
+      words:
+        - {w: उपहारे, stem: upahAra, g: m, case: 7, num: 1, hint: {en: "in the present", hi: "उपहार में"}}
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+        - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र, दोस्त"}}
+  questions:
+    - q: {en: "What is in the present?", hi: "उपहार में क्या है?"}
+      options: [{en: "A ball", hi: "गेंद", picture: "⚽"}, {en: "A book", hi: "किताब", picture: "📖"}, {en: "A cat", hi: "बिल्ली", picture: "🐈"}]
+      answer: 2
+    - q: {en: "What do the boys do?", hi: "लड़के क्या करते हैं?"}
+      options: [{en: "They dance", hi: "नाचते हैं", picture: "💃"}, {en: "They sleep", hi: "सोते हैं", picture: "😴"}]
+      answer: 0

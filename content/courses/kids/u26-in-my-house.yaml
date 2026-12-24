@@ -1,0 +1,271 @@
+unit: kids-u26
+course: kids
+section: 1
+order: 26
+title: {en: "In my house", hi: "मेरे घर में"}
+goal:
+  en: "Name things in the house, and use सः 'he' and सा 'she'."
+  hi: "घर की चीज़ों के नाम, और सः, सा 'वह' कहना।"
+tip:
+  en: "सः means 'he' and सा means 'she'. Use them when we know who it is: मार्जारः हसति। सः प्रसन्नः। 'The cat laughs. He is happy.'"
+  hi: "सः और सा, दोनों का अर्थ है 'वह': पुरुष के लिए सः, स्त्री के लिए सा। जब पता हो कि किसकी बात है, तब बोलें: बालिका हसति। सा प्रसन्ना। 'लड़की हँसती है। वह ख़ुश है।'"
+items:
+  - id: kids-u26-001
+    type: picture_choice
+    picture: "🪞"
+    sa: "दर्पणः"
+    en: ["mirror"]
+    hi: ["दर्पण", "आईना", "शीशा"]
+    words:
+      - {w: दर्पणः, stem: darpaRa, g: m, case: 1, num: 1, hint: {en: "mirror", hi: "दर्पण, आईना"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-002
+    type: picture_choice
+    picture: "🧹"
+    sa: "सम्मार्जनी"
+    en: ["broom"]
+    hi: ["झाड़ू"]
+    words:
+      - {w: सम्मार्जनी, stem: sammArjanI, g: f, case: 1, num: 1, hint: {en: "broom", hi: "झाड़ू"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-003
+    type: picture_choice
+    picture: "🪣"
+    sa: "द्रोणी"
+    en: ["bucket", "tub"]
+    hi: ["बाल्टी", "टब"]
+    words:
+      - {w: द्रोणी, stem: droRI, g: f, case: 1, num: 1, hint: {en: "bucket, tub", hi: "बाल्टी, टब"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-004
+    type: picture_choice
+    picture: "🧺"
+    sa: "करण्डः"
+    en: ["basket"]
+    hi: ["टोकरी"]
+    words:
+      - {w: करण्डः, stem: karaRqa, g: m, case: 1, num: 1, hint: {en: "basket", hi: "टोकरी"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-005
+    type: picture_choice
+    picture: "📱"
+    sa: "दूरवाणी"
+    en: ["phone", "telephone", "mobile phone"]
+    hi: ["फ़ोन", "फोन", "दूरभाष"]
+    words:
+      - {w: दूरवाणी, stem: dUravARI, g: f, case: 1, num: 1, hint: {en: "phone, telephone", hi: "फ़ोन, फोन"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-006
+    type: translate
+    sa: "माता गृहे अस्ति।"
+    en: ["Mother is at home.", "Mother is in the house.", "The mother is at home.", "The mother is in the house."]
+    hi: ["माता घर में है।", "माता घर पर है।", "माँ घर में है।", "माँ घर पर है।"]
+    word_order: free
+    words:
+      - {w: माता, stem: mAtf, g: f, case: 1, num: 1, hint: {en: "mother", hi: "माँ"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "in the house, at home", hi: "घर में"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-007
+    type: translate
+    sa: "सा पठति।"
+    en: ["She reads.", "She is reading."]
+    hi: ["वह पढ़ती है।", "वह पढ़ रही है।"]
+    word_order: free
+    words:
+      - {w: सा, stem: tad, g: f, case: 1, num: 1, hint: {en: "she, that", hi: "वह (स्त्री)"}}
+      - {w: पठति, dhatu: "01.0381", lakara: lat, person: 3, num: 1, hint: {en: "reads, is reading", hi: "पढ़ता है, पढ़ती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-008
+    type: picture_choice
+    picture: "☕"
+    sa: "चषकः"
+    en: ["cup"]
+    hi: ["प्याला", "कप"]
+    words:
+      - {w: चषकः, stem: cazaka, g: m, case: 1, num: 1, hint: {en: "cup", hi: "प्याला, कप"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-009
+    type: picture_choice
+    picture: "🪭"
+    sa: "व्यजनम्"
+    en: ["fan"]
+    hi: ["पंखा"]
+    words:
+      - {w: व्यजनम्, stem: vyajana, g: n, case: 1, num: 1, hint: {en: "fan", hi: "पंखा"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-010
+    type: picture_choice
+    picture: "🪜"
+    sa: "सोपानम्"
+    en: ["stairs", "ladder", "steps"]
+    hi: ["सीढ़ी", "सीढ़ियाँ"]
+    words:
+      - {w: सोपानम्, stem: sopAna, g: n, case: 1, num: 1, hint: {en: "stairs, ladder", hi: "सीढ़ी, सीढ़ियाँ"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-011
+    type: picture_choice
+    picture: "📦"
+    sa: "मञ्जूषा"
+    en: ["box", "chest"]
+    hi: ["डिब्बा", "संदूक़", "पेटी"]
+    words:
+      - {w: मञ्जूषा, stem: maYjUzA, g: f, case: 1, num: 1, hint: {en: "box, chest", hi: "डिब्बा, संदूक़"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-012
+    type: translate
+    sa: "पिता गृहे पचति।"
+    en: ["Father cooks at home.", "Father is cooking at home.", "The father cooks at home.", "The father is cooking at home."]
+    hi: ["पिता घर में पकाते हैं।", "पिता घर में पका रहे हैं।", "पिता घर में पकाता है।", "पिता घर पर पकाते हैं।", "पिता घर पर पका रहे हैं।", "पिता घर पर पकाता है।", "पिताजी घर में पकाते हैं।", "पिताजी घर में पका रहे हैं।", "पिताजी घर में पकाता है।", "पिताजी घर पर पकाते हैं।", "पिताजी घर पर पका रहे हैं।", "पिताजी घर पर पकाता है।"]
+    word_order: free
+    words:
+      - {w: पिता, stem: pitf, g: m, case: 1, num: 1, hint: {en: "father", hi: "पिता"}}
+      - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "in the house, at home", hi: "घर में"}}
+      - {w: पचति, dhatu: "01.1151", lakara: lat, person: 3, num: 1, hint: {en: "cooks, is cooking", hi: "पकाता है, पकाती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-013
+    type: translate
+    sa: "सः पश्यति।"
+    en: ["He looks.", "He sees.", "He is looking."]
+    hi: ["वह देखता है।", "वह देख रहा है।"]
+    word_order: free
+    words:
+      - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that", hi: "वह (पुरुष)"}}
+      - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks, sees", hi: "देखता है, देखती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-014
+    type: translate
+    sa: "दर्पणे कः अस्ति?"
+    en: ["Who is in the mirror?"]
+    hi: ["दर्पण में कौन है?", "आईने में कौन है?", "शीशे में कौन है?"]
+    word_order: free
+    words:
+      - {w: दर्पणे, stem: darpaRa, g: m, case: 7, num: 1, hint: {en: "in the mirror", hi: "दर्पण में, आईने में"}}
+      - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (a man or boy)", hi: "कौन? (पुरुष)"}}
+      - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+  - id: kids-u26-015
+    type: translate
+    sa: "मार्जारः करण्डे स्वपिति।"
+    en: ["The cat sleeps in the basket.", "The cat is sleeping in the basket."]
+    hi: ["बिल्ली टोकरी में सोती है।", "बिल्ली टोकरी में सो रही है।"]
+    word_order: free
+    words:
+      - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+      - {w: करण्डे, stem: karaRqa, g: m, case: 7, num: 1, hint: {en: "in the basket", hi: "टोकरी में"}}
+      - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+    source: drafted
+    status: draft
+    reviewers: []
+
+# Read after the unit is finished: only words taught by now, and names.
+story:
+  title: {en: "The cat in the mirror", hi: "आईने में बिल्ली"}
+  lines:
+    - picture: "🐈 🏠"
+      sa: "मार्जारः गृहे चलति।"
+      en: "The cat walks in the house."
+      hi: "बिल्ली घर में चलती है।"
+      words:
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: गृहे, stem: gfha, g: n, case: 7, num: 1, hint: {en: "in the house, at home", hi: "घर में"}}
+        - {w: चलति, dhatu: "01.0966", lakara: lat, person: 3, num: 1, hint: {en: "walks, is walking", hi: "चलता है, चलती है"}}
+    - picture: "🐈 🪞"
+      sa: "सः पश्यति। दर्पणे कः अस्ति?"
+      en: "He looks. Who is in the mirror?"
+      hi: "वह देखती है। आईने में कौन है?"
+      words:
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that", hi: "वह (पुरुष)"}}
+        - {w: पश्यति, dhatu: "01.1143", lakara: lat, person: 3, num: 1, hint: {en: "looks, sees", hi: "देखता है, देखती है"}}
+        - {w: दर्पणे, stem: darpaRa, g: m, case: 7, num: 1, hint: {en: "in the mirror", hi: "दर्पण में, आईने में"}}
+        - {w: कः, stem: kim, g: m, case: 1, num: 1, hint: {en: "who? (a man or boy)", hi: "कौन? (पुरुष)"}}
+        - {w: अस्ति, dhatu: "02.0060", lakara: lat, person: 3, num: 1, hint: {en: "is, there is", hi: "है"}}
+    - picture: "🐈 😠"
+      sa: "मार्जारः क्रुद्धः। सः अपि क्रुद्धः!"
+      en: "The cat is angry. The other one is angry too!"
+      hi: "बिल्ली नाराज़ है। वह भी नाराज़ है!"
+      words:
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: क्रुद्धः, stem: krudDa, g: m, case: 1, num: 1, hint: {en: "angry", hi: "ग़ुस्सा, नाराज़"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that", hi: "वह (पुरुष)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: क्रुद्धः, stem: krudDa, g: m, case: 1, num: 1, hint: {en: "angry", hi: "ग़ुस्सा, नाराज़"}}
+    - picture: "🐈 😀"
+      sa: "मार्जारः हसति। सः अपि हसति!"
+      en: "The cat laughs. The other one laughs too!"
+      hi: "बिल्ली हँसती है। वह भी हँसती है!"
+      words:
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that", hi: "वह (पुरुष)"}}
+        - {w: अपि, ind: true, hint: {en: "also, too", hi: "भी"}}
+        - {w: हसति, dhatu: "01.0822", lakara: lat, person: 3, num: 1, hint: {en: "laughs, is laughing", hi: "हँसता है, हँसती है"}}
+    - picture: "🪞 🐈"
+      sa: "मार्जारः वदति, त्वं मम मित्रम्!"
+      en: "The cat says, you are my friend!"
+      hi: "बिल्ली कहती है, तुम मेरी मित्र हो!"
+      words:
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: वदति, dhatu: "01.1164", lakara: lat, person: 3, num: 1, hint: {en: "speaks, says", hi: "बोलता है, बोलती है"}}
+        - {w: त्वम्, stem: yuzmad, g: m, case: 1, num: 1, hint: {en: "you", hi: "तुम"}}
+        - {w: मम, stem: asmad, g: m, case: 6, num: 1, hint: {en: "my", hi: "मेरा, मेरी"}}
+        - {w: मित्रम्, stem: mitra, g: n, case: 1, num: 1, hint: {en: "friend", hi: "मित्र, दोस्त"}}
+    - picture: "🧺 😴"
+      sa: "मार्जारः प्रसन्नः। सः करण्डे स्वपिति।"
+      en: "The cat is happy. He sleeps in the basket."
+      hi: "बिल्ली ख़ुश है। वह टोकरी में सोती है।"
+      words:
+        - {w: मार्जारः, stem: mArjAra, g: m, case: 1, num: 1, hint: {en: "cat", hi: "बिल्ली"}}
+        - {w: प्रसन्नः, stem: prasanna, g: m, case: 1, num: 1, hint: {en: "happy, pleased", hi: "ख़ुश, खुश"}}
+        - {w: सः, stem: tad, g: m, case: 1, num: 1, hint: {en: "he, that", hi: "वह (पुरुष)"}}
+        - {w: करण्डे, stem: karaRqa, g: m, case: 7, num: 1, hint: {en: "in the basket", hi: "टोकरी में"}}
+        - {w: स्वपिति, dhatu: "02.0063", lakara: lat, person: 3, num: 1, hint: {en: "sleeps, is sleeping", hi: "सोता है, सोती है"}}
+  questions:
+    - q: {en: "Who is in the mirror?", hi: "आईने में कौन है?"}
+      options: [{en: "A dog", hi: "कुत्ता", picture: "🐕"}, {en: "The same cat", hi: "वही बिल्ली", picture: "🐈"}, {en: "A mouse", hi: "चूहा", picture: "🐭"}]
+      answer: 1
+    - q: {en: "Where does the cat sleep?", hi: "बिल्ली कहाँ सोती है?"}
+      options: [{en: "In the basket", hi: "टोकरी में", picture: "🧺"}, {en: "On the stairs", hi: "सीढ़ी पर", picture: "🪜"}, {en: "In the bucket", hi: "बाल्टी में", picture: "🪣"}]
+      answer: 0

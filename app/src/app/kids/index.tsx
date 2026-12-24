@@ -10,7 +10,7 @@ import { AccessibilityInfo, Animated, Platform, Pressable, StyleSheet, View } fr
 import { KIDS_UNITS, UNITS } from '@/components/kids/content';
 import { lockGrownUps } from '@/components/kids/grownups';
 import { Avatar, KID_TARGET, kidColors, KidButton, Page, Splash, T } from '@/components/kids/kit';
-import { BREAK_AFTER_SECONDS, learnedThisWeek, secondsToday, unitEmoji } from '@/components/kids/logic';
+import { BREAK_AFTER_SECONDS, learnedThisWeek, nextStep, secondsToday, unitEmoji } from '@/components/kids/logic';
 import { kidsT, type KidsStrings } from '@/components/kids/strings';
 import { Shuka } from '@/components/art';
 import { colors, Icon, Pic, radius, size } from '@/components/ui';
@@ -22,6 +22,8 @@ type NodeState = 'done' | 'current' | 'locked';
 
 const startLevel = (unit: string, level: number) =>
   router.push({ pathname: '/session', params: { kind: 'level', unit, level: String(level) } });
+
+const startStory = (unit: string) => router.push({ pathname: '/session', params: { kind: 'story', unit } });
 
 const startReview = () => router.push({ pathname: '/session', params: { kind: 'review' } });
 
@@ -42,7 +44,9 @@ export default function KidsHome() {
   const now = new Date();
   const week = learnedThisWeek(progress, now);
   const daysThisWeek = week.filter((d) => d.learned).length;
+  const firstLocked = KIDS_UNITS.findIndex((u) => !isUnitUnlocked(progress, UNITS, u.unit));
   const canPractice = wordsLearned(progress) > 0 || progress.mistakes.length > 0;
+  const next = nextStep(progress, UNITS);
   const bubble =
     secondsToday(progress, now) >= BREAK_AFTER_SECONDS
       ? t.parrotBreak
@@ -75,6 +79,15 @@ export default function KidsHome() {
         </View>
       </View>
 
+      {next ? (
+        <KidButton
+          emoji={next.level === 'story' ? '📖' : unitEmoji(next.unit)}
+          label={next.level === 'story' ? t.readNext : t.playNext}
+          sub={next.level === 'story' ? next.unit.story!.title[profile.lang] : next.unit.title[profile.lang]}
+          onPress={() => (next.level === 'story' ? startStory(next.unit.unit) : startLevel(next.unit.unit, next.level))}
+        />
+      ) : null}
+
       <View style={s.twoUp}>
         <KidButton
           emoji="📒"
@@ -90,6 +103,7 @@ export default function KidsHome() {
             label={t.practiceTitle}
             sub={t.practiceSub}
             onPress={startReview}
+            color={colors.leaf}
             style={{ flex: 1, minWidth: 220 }}
           />
         ) : null}
@@ -107,21 +121,23 @@ export default function KidsHome() {
         return (
           <View key={u.unit} style={{ gap: 16 }}>
             <View
-              style={[s.banner, { backgroundColor: color }]}
+              style={[s.banner, { backgroundColor: color }, !unlocked && s.bannerLocked]}
               accessible
               accessibilityRole="header"
               accessibilityLabel={`${u.title[profile.lang]}. ${status}`}>
-              <View style={s.bannerEmoji}>
-                <Pic of={unitEmoji(u)} size={44} />
+              <View style={[s.bannerEmoji, !unlocked && s.emojiLocked]}>
+                <Pic of={unitEmoji(u)} size={unlocked ? 44 : 32} />
               </View>
               <View style={{ flex: 1, gap: 2 }}>
                 <T bold style={{ color: colors.bg, fontSize: size.lg }}>{u.title[profile.lang]}</T>
-                <T style={{ color: colors.bg, fontSize: size.sm }}>{status}</T>
+                {unlocked || ui === firstLocked ? <T style={{ color: colors.bg, fontSize: size.sm }}>{status}</T> : null}
               </View>
+              {unlocked ? null : <Icon name="lock" size={24} color={colors.bg} />}
             </View>
+            {unlocked ? (
             <View style={s.levels}>
             {Array.from({ length: count }, (_, n) => {
-              const st: NodeState = unlocked ? levelState(progress, u, n) : 'locked';
+              const st: NodeState = levelState(progress, u, n);
               const label = `${t.levelLabel(u.title[profile.lang], n + 1)}: ${
                 st === 'done' ? t.levelAgain : st === 'current' ? t.levelStart : t.levelLocked
               }`;
@@ -136,7 +152,17 @@ export default function KidsHome() {
                 />
               );
             })}
+            {u.story ? (
+              <LevelNode
+                state={!up?.completed ? 'locked' : up.storyDone ? 'done' : 'current'}
+                label={`${t.storyLabel(u.story.title[profile.lang])}: ${!up?.completed ? t.levelLocked : up.storyDone ? t.levelAgain : t.levelStart}`}
+                startText={t.start}
+                story
+                onPress={() => startStory(u.unit)}
+              />
+            ) : null}
             </View>
+            ) : null}
           </View>
         );
       })}
@@ -181,12 +207,15 @@ function LevelNode({
   label,
   startText,
   number,
+  story,
   onPress,
 }: {
   state: NodeState;
   label: string;
   startText: string;
-  number: number;
+  number?: number;
+  /** The picture book at the end of a unit. */
+  story?: boolean;
   onPress: () => void;
 }) {
   const scale = usePulse(state === 'current');
@@ -207,11 +236,11 @@ function LevelNode({
           disabled={locked}
           onPress={onPress}
           style={({ pressed }) => [s.node, look, pressed && { opacity: 0.7 }]}>
-          {state === 'done' ? <Pic of="⭐" size={48} /> : <Icon name={state === 'current' ? 'play' : 'lock'} size={36} color={state === 'current' ? colors.onPrimary : colors.muted} />}
+          {story ? <Pic of="📖" size={48} faded={locked} /> : state === 'done' ? <Pic of="⭐" size={48} /> : <Icon name={state === 'current' ? 'play' : 'lock'} size={36} color={state === 'current' ? colors.onPrimary : colors.muted} />}
         </Pressable>
       </Animated.View>
       <T bold={state === 'current'} style={{ color: state === 'current' ? colors.primaryDark : colors.muted }} aria-hidden>
-        {state === 'current' ? startText : number}
+        {state === 'current' ? startText : (number ?? '')}
       </T>
     </View>
   );
@@ -285,6 +314,8 @@ const s = StyleSheet.create({
   dayOn: { backgroundColor: colors.leaf, borderColor: colors.leaf },
   dayToday: { borderColor: kidColors.gold },
   banner: { flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: radius.lg, padding: 16, marginTop: 8 },
+  bannerLocked: { paddingVertical: 8, marginTop: 0 },
+  emojiLocked: { width: 44, height: 44 },
   bannerEmoji: {
     width: 60,
     height: 60,
