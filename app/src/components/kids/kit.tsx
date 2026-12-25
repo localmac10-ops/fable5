@@ -126,11 +126,14 @@ export function Segmented<V extends string | number>({
   value,
   onChange,
   minHeight = 48,
+  columns,
 }: {
   options: { value: V; label: string; sub?: string; icon?: string }[];
   value: V | null;
   onChange: (v: V) => void;
   minHeight?: number;
+  /** Lay the options out in rows of this many (default: one row). */
+  columns?: number;
 }) {
   return (
     <View style={s.segRow} accessibilityRole="radiogroup">
@@ -147,6 +150,7 @@ export function Segmented<V extends string | number>({
             style={({ pressed }) => [
               s.seg,
               { minHeight },
+              columns ? { flexBasis: `${Math.floor(100 / columns) - 4}%` } : null,
               on && { borderColor: colors.primary, backgroundColor: colors.primaryLight },
               pressed && { opacity: 0.8 },
             ]}>

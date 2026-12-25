@@ -323,7 +323,7 @@ Curriculum spec  →  Draft (from sources or LLM)  →  Automatic checks  →  H
 ## 11. Accessibility and inclusion (WCAG 2.2 AA target)
 
 - Adjustable text size; Devanagari rendered larger than Latin by default (lesson from Little Guru reviews).
-- Fonts: Mukta (interface and Hindi) and Tiro Devanagari Sanskrit (Sanskrit), bundled and verified on all supported Android versions for correct conjunct and mātrā rendering.
+- Fonts: Mukta with the Gurmukhi of Mukta Mahee (interface, Hindi, Marathi, Punjabi) and Tiro Devanagari Sanskrit (Sanskrit), bundled and verified on all supported Android versions for correct conjunct and mātrā rendering.
 - Screen-reader labels on all controls; all audio has text; all text-critical exercises have audio.
 - Color is never the only signal (correct/incorrect also uses icons and haptics); color-blind-safe palette.
 - Large touch targets; no time pressure by default (timed challenges are opt-in).

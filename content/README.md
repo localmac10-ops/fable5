@@ -79,7 +79,7 @@ More rules:
 
 ## Further languages
 
-English and Hindi are written in the unit files. Every other language of instruction has a folder, `translations/<language>/`, today only `mr` (Marathi):
+English and Hindi are written in the unit files. Every other language of instruction has a folder, `translations/<language>/`, today `mr` (Marathi) and `pa` (Punjabi, in Gurmukhi):
 
 - one file per unit: `unit`, `title`, `goal`, `tip`, `items` (by item id), `story` and `verse`, in the same order as the unit;
 - `words.tsv`: one line for each pair of English and Hindi word meanings (`en`, `hi`, then the translation). The Hindi column keeps apart words that English writes the same way.
@@ -93,7 +93,7 @@ items:
 
 The validator merges these files into the content pack. It stops if a text is missing, if a unit has text the course no longer has, or if two options of a question read the same. It can't tell whether a translation is good: only a speaker of the language can.
 
-No native speaker has checked the Marathi yet, and the app says so (`LANG_NOTES` in `app/src/lib/langs.ts`). Remove that note only when someone has read all of it.
+No native speaker has checked the Marathi or the Punjabi yet, and the app says so (`LANG_NOTES` in `app/src/lib/langs.ts`). Remove a language's note only when someone has read all of it.
 
 ## License
 

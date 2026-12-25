@@ -9,7 +9,7 @@ test('reading help: the same word in each script', () => {
   assert.equal(readingOf('नमस्ते', 'iast'), 'namaste');
   assert.equal(readingOf('नमस्ते', 'telugu'), 'నమస్తే');
   assert.equal(readingOf('नमस्ते', 'bengali'), 'নমস্তে');
-  assert.equal(readingOf('कृष्णः', 'gurmukhi').normalize('NFC'), 'ਕ੍ਰਿਸ਼੍ਣਃ'.normalize('NFC'));
+  assert.equal(readingOf('कृष्णः', 'gurmukhi').normalize('NFC'), 'ਕ੍ਰਿਸ਼੍\u200cਣਃ'.normalize('NFC')); // ਰ under its letter, ਣ after a visible halant
   assert.equal(readingOf('रामः', 'iast', 'rāmaḥ'), 'rāmaḥ');
 });
 

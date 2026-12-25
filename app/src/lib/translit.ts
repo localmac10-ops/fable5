@@ -109,6 +109,8 @@ export function readingOf(deva: string, help: HelpScript, iast?: string): string
   if (help === 'iast') return iast ?? toIast(deva);
   let src = deva.normalize('NFC');
   if (help === 'gurmukhi') for (const [from, to] of GURMUKHI_NEAREST) src = src.replace(from, to);
+  // Punjabi writes only ਰ, ਵ and ਹ under another letter; anywhere else a visible halant reads better than a rare sign.
+  if (help === 'gurmukhi') return Sanscript.t(src, 'devanagari', help).replace(/੍(?=[ਕ-ਮਯਲਸ])/g, '੍\u200c');
   // Tamil has one letter for क ख ग घ: raised numbers tell them apart, as in printed Sanskrit books.
   return Sanscript.t(src, 'devanagari', help === 'tamil' ? 'tamil_superscripted' : help);
 }

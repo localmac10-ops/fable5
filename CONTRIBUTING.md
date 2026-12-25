@@ -36,7 +36,7 @@ Every contributor is credited in the app and the repository.
 - [ ] Content is inclusive and appropriate for all learners. It isn't sectarian or political; devotional content belongs only in the opt-in Śloka track.
 - [ ] Pronunciation notes follow the [Pronunciation Standard](docs/pronunciation.md).
 
-**Marathi speakers:** no native speaker has checked the Marathi yet. You don't need Sanskrit to help: read `content/translations/mr/` next to the English or Hindi, and correct what no Marathi speaker would say. Even one unit helps.
+**Marathi and Punjabi speakers:** no native speaker has checked either translation yet. You don't need Sanskrit to help: read `content/translations/mr/` or `content/translations/pa/` next to the English or Hindi, and correct what no speaker of the language would say. Even one unit helps.
 
 **Exceptions:** `content/exceptions/*.yaml` list correct forms the grammar engine can't derive yet. Each needs a reviewer to confirm the derivation before items using it can be approved.
 

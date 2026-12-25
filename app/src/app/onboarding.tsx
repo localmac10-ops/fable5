@@ -88,6 +88,7 @@ export default function Onboarding() {
             <H size={size.lg}>{t.obLangTitle}</H>
             <Segmented<Lang>
               label={t.obLangTitle}
+              columns={2}
               options={LANG_OPTIONS}
               value={lang}
               onChange={(l) => {

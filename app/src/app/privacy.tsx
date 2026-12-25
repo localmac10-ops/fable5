@@ -190,6 +190,7 @@ export default function Privacy() {
         label="Language / भाषा"
         value={lang}
         onChange={setLang}
+        columns={2}
         options={LANG_OPTIONS}
       />
       <Muted style={{ fontSize: size.xs }}>{t.updated}</Muted>

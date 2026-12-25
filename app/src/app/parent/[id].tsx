@@ -104,6 +104,7 @@ function ProfileDetail() {
             <View style={{ gap: 8 }}>
               <T bold>{t.instructionLang}</T>
               <Segmented
+                columns={2}
                 options={LANG_OPTIONS}
                 value={target.lang}
                 onChange={(l) => updateProfileById(target.id, { lang: l })}
