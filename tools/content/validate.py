@@ -11,7 +11,8 @@ For every unit file under content/courses/ it checks:
   - joined text (`joined`, the sentence as books print it): equals its words joined by the rules in
     sandhi.py, and uses only the rules listed in `joins` of its unit or an earlier one;
   - hints: every analysed word has an English and a Hindi hint;
-  - review status: approved items need reviewers (two for kids).
+  - review status: approved items need reviewers (two for kids);
+  - further instruction languages (content/translations/, see translations.py): nothing is missing.
 The export adds IAST, lexicon glosses, engine-generated wrong forms of each word (`distractors`,
 for "pick the right ending" exercises), and for joined text which words are inside each written word
 (`chunks`) and the pairs that change, with wrong ways to join them (`pairs`).
@@ -35,6 +36,7 @@ from vidyut.prakriya import (Dhatu, Gana, Krt, Lakara, Linga, Pada, Pratipadika,
                              Sanadi, Taddhita, Vacana, Vibhakti, Vyakarana)
 
 import sandhi
+import translations
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 COURSES = ("akshara", "adult", "kids")
@@ -414,6 +416,8 @@ class Validator:
             rules.update(unit.get("joins") or [])
             self.check_unit(path, unit, seen, frozenset(rules))
             units.append(unit)
+        if not self.errors:  # the translations follow the units: check them once the units are right
+            translations.merge(self.root, units, self.error)
         return units
 
     def distractors(self, word):

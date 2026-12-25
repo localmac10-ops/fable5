@@ -37,13 +37,13 @@ Draft format (| separates fields, # starts a comment line):
 """
 
 import glob
-import itertools
 import os
 import re
 import sys
 
 import yaml
 
+from translations import answers
 from validate import ROOT, SPEAKERS, Validator
 
 COURSES = {"a": "adult", "k": "kids"}
@@ -52,21 +52,6 @@ NAMES = [("शुकः", "Suka", "m", 1, "Shuka, the parrot", "शुक, त�
          ("लते", "latA", "f", 8, "Latā!", "हे लता!"), ("रवे", "ravi", "m", 8, "Ravi!", "हे रवि!"),
          ("अर्जुन", "arjuna", "m", 8, "Arjuna!", "हे अर्जुन!"), ("कबीर", "kabIra", "m", 8, "Kabīra!", "हे कबीर!")]
 ANALYSIS = ("case", "num", "dhatu", "krt", "ind", "lakara", "person", "causative")
-
-
-def expand(s):
-    parts = re.split(r"\{([^}]*)\}", s)
-    choices = [[p] if i % 2 == 0 else [x.replace("§", ",") for x in p.split(",")] for i, p in enumerate(parts)]
-    return [re.sub(r"\s+", " ", "".join(c)).strip() for c in itertools.product(*choices)]
-
-
-def answers(s):
-    out = []
-    for a in s.split(" / "):
-        out += [e for e in expand(a.strip()) if e not in out]
-    if len(out) > 24:
-        raise ValueError(f"{len(out)} answers: {s}")
-    return out
 
 
 def parse(analysis):
