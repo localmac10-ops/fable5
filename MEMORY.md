@@ -125,12 +125,12 @@ npm run build:art                                  # after changing pictures
 - Always commit the new `pack.json` with a lesson change; the checks on GitHub compare them.
 - Work on a branch, open a pull request, merge when the checks are green and the maintainer agrees.
 - The Android signing key is not in the repository and must never be. Every new APK needs the same
-  key and a higher Android version code. Last one: 1.1.0, code 2, 2026-12-24.
+  key and a higher Android version code. Last one: 1.2.0, code 3, 2026-12-25.
 
 ## Not done yet
 
 - Review of the Marathi and the Punjabi, each by a native speaker.
 - Review by a Sanskrit teacher (letters and a review sheet: `docs/outreach/`).
 - Audio.
-- A test of the newest sections on a real phone. A new APK comes when the maintainer asks.
+- A test of the newest sections on a real phone. A new APK comes when the maintainer asks (1.2.0 has all four languages).
 - Public web address (Vercel): the maintainer does this later.
