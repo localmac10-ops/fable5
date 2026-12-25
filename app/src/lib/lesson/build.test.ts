@@ -6,6 +6,8 @@ import pack from '../../content/pack.json' with { type: 'json' };
 import { saNormalize, tokens } from '../answer.ts';
 import { kcsForItem } from '../kc.ts';
 import { levelCount, levelItems, levelStart, sectionUnits } from '../plan.ts';
+import { LANGS } from '../langs.ts';
+import { inAll } from '../progress/testkit.ts';
 import type { Item, Lang, Pack, SentenceItem, Unit } from '../types.ts';
 import { buildChallenge, buildCheckpoint, buildLevel, buildReview, buildStory, buildTestOut, langTileWords } from './build.ts';
 import { checkAnswer } from './check.ts';
@@ -13,7 +15,6 @@ import { canType } from './keyboard.ts';
 import { type Answer, type Exercise, isTyping } from './exercise.ts';
 
 const units = (pack as Pack).units;
-const LANGS: Lang[] = ['en', 'hi'];
 const PRODUCTION = new Set(['to_sanskrit', 'type_lang', 'type_sanskrit', 'fill_ending', 'split', 'join', 'syllable_build']);
 
 /** The answer a perfect learner would give. */
@@ -253,9 +254,9 @@ test('test-out ~10 and challenge ~12, production-heavy; challenge is typing and 
 
 const common = { source: 'test', status: 'draft' as const };
 const syllables: Item[] = [
-  { ...common, id: 's-1', type: 'letter', letter: 'क', iast: 'ka', en: 'k', hi: 'क' },
-  { ...common, id: 's-2', type: 'letter', letter: 'ख', iast: 'kha', en: 'kh', hi: 'ख' },
-  { ...common, id: 's-3', type: 'sound_contrast', pair: ['क', 'ख'], en: 'k vs kh', hi: 'क और ख' },
+  { ...common, id: 's-1', type: 'letter', letter: 'क', iast: 'ka', ...inAll('k') },
+  { ...common, id: 's-2', type: 'letter', letter: 'ख', iast: 'kha', ...inAll('kh') },
+  { ...common, id: 's-3', type: 'sound_contrast', pair: ['क', 'ख'], ...inAll('k vs kh') },
   { ...common, id: 's-4', type: 'syllable', parts: ['क', 'ा'], sa: 'का', iast: 'kā' },
   { ...common, id: 's-5', type: 'syllable', parts: ['क', 'ि'], sa: 'कि', iast: 'ki' },
   { ...common, id: 's-6', type: 'syllable', parts: ['ख', 'ु'], sa: 'खु', iast: 'khu' },
@@ -263,7 +264,7 @@ const syllables: Item[] = [
 ];
 const synth: Unit = {
   unit: 'akshara-test', course: 'akshara', section: 9, order: 1,
-  title: { en: 't', hi: 't' }, goal: { en: 'g', hi: 'g' }, tip: { en: 't', hi: 't' }, items: syllables,
+  title: inAll('t'), goal: inAll('g'), tip: inAll('t'), items: syllables,
 };
 
 test('syllables: pick then join; contrasts are graded when both sounds are known', () => {

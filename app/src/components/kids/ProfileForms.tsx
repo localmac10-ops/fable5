@@ -5,13 +5,14 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import { Button, colors, font, Pic, radius, size } from '@/components/ui';
+import { LANG_NOTES, LANG_OPTIONS } from '@/lib/langs';
 import { DAILY_GOALS } from '@/lib/progress/profiles';
 import { useApp, type NewProfile } from '@/lib/progress/store';
 import type { Profile } from '@/lib/progress/model';
 import type { Lang } from '@/lib/types';
 
 import { Muted, Segmented, T } from './kit';
-import { kidsT, LANG_NAMES } from './strings';
+import { kidsT } from './strings';
 
 export const KID_AVATARS = ['🐘', '🦁', '🐯', '🐼', '🐵', '🦊', '🐰', '🐸', '🦄', '🐢', '🐬', '🦋', '🐨', '🐧', '🦉', '🐞'];
 
@@ -27,8 +28,6 @@ export function useProfileAdmin() {
     addProfileKeepActive: (input: NewProfile): string => app.createProfile(input, { activate: false }),
   };
 }
-
-const langOptions = (['en', 'hi'] as Lang[]).map((l) => ({ value: l, label: LANG_NAMES[l] }));
 
 export function goalOptions(lang: Lang) {
   const t = kidsT(lang);
@@ -101,7 +100,8 @@ export function AddChildForm({
       </View>
       <View style={{ gap: 8 }}>
         <T bold>{t.instructionLang}</T>
-        <Segmented options={langOptions} value={childLang} onChange={setChildLang} />
+        <Segmented options={LANG_OPTIONS} value={childLang} onChange={setChildLang} />
+        {LANG_NOTES[childLang] ? <Muted style={{ fontSize: size.sm }}>{LANG_NOTES[childLang]}</Muted> : null}
       </View>
       <Button label={t.create} onPress={submit} disabled={!ok} />
       <Button label={t.cancel} tone="plain" onPress={onCancel} />
@@ -142,7 +142,8 @@ export function AddAdultFlow({
       {step === 1 ? (
         <View style={{ gap: 8 }}>
           <T bold style={{ fontSize: size.lg }}>{t.langQuestion}</T>
-          <Segmented options={langOptions} value={adultLang} onChange={setAdultLang} minHeight={56} />
+          <Segmented options={LANG_OPTIONS} value={adultLang} onChange={setAdultLang} minHeight={56} />
+          {LANG_NOTES[adultLang] ? <Muted style={{ fontSize: size.sm }}>{LANG_NOTES[adultLang]}</Muted> : null}
         </View>
       ) : null}
       {step === 2 ? (

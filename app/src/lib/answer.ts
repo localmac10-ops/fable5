@@ -10,7 +10,7 @@
 //   inside a long stem, with the ending exactly right, and never when the result is another
 //   form of the same word.
 //
-// English / Hindi: case, punctuation and spacing are ignored; any accepted answer counts; one
+// English / Hindi / Marathi: case, punctuation and spacing are ignored; any accepted answer counts; one
 // typo is forgiven in each word of 5+ letters (verdict 'typo': correct, "watch your spelling").
 
 import { readings } from './translit.ts';
@@ -55,7 +55,7 @@ export function editDistance(a: string, b: string): number {
 
 const len = (s: string) => [...s].length;
 
-// ---------------------------------------------------------------- English / Hindi
+// ---------------------------------------------------------------- English / Hindi / Marathi
 
 const CONTRACTIONS: [RegExp, string][] = [
   [/\bcan't\b/g, 'cannot'],
@@ -82,14 +82,27 @@ export const NAME_ALIASES: Record<string, string> = {
   vijaya: 'vijay',
 };
 
-/** Normalizes an English or Hindi answer into comparable words. */
+/** Marathi words with two everyday forms, mapped to one. */
+const MARATHI_ALIASES: Record<string, string> = {
+  कोठे: 'कुठे', कोठून: 'कुठून', येथे: 'इथे', तेथे: 'तिथे', केव्हा: 'कधी', होय: 'हो', दररोज: 'रोज',
+  कुणी: 'कोणी', कुणाला: 'कोणाला', कुणाचा: 'कोणाचा', कुणाची: 'कोणाची', कुणाचे: 'कोणाचे', रवि: 'रवी',
+};
+
+/** Marathi: माझं = माझे (spoken and written), मित्रासोबत = मित्राबरोबर. */
+function marathiWord(w: string): string {
+  const x = w.replace(/([क-ह])ं$/, '$1े').replace(/(.)सोबत$/, '$1बरोबर');
+  return MARATHI_ALIASES[x] ?? x;
+}
+
+/** Normalizes an answer in the learner's language into comparable words. */
 export function langTokens(s: string): string[] {
   let x = s.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC'); // Rāma → Rama, Kṛṣṇa → Krsna
   x = x.toLowerCase().replace(/[’‘`]/g, "'");
   for (const [re, to] of CONTRACTIONS) x = x.replace(re, to);
   x = x.replace(/[a-z]+/g, (w) => NAME_ALIASES[w] ?? w); // Ram / Raam / Rama → rama (also in "Ram's")
   x = x.replace(/ँ/g, 'ं'); // Hindi: candrabindu and anusvāra are interchangeable in typing (हूँ / हूं)
-  return x.replace(LATIN_PUNCT, ' ').split(/\s+/).filter(Boolean);
+  x = x.replace(/[\u200c\u200d]/g, '').replace(/ऱ/g, 'र'); // Marathi: दुसऱ्या has two encodings (ऱ्य / र्‍य)
+  return x.replace(LATIN_PUNCT, ' ').split(/\s+/).filter(Boolean).map(marathiWord);
 }
 
 export function normalize(s: string): string {
@@ -107,7 +120,7 @@ function compareLang(given: string[], accepted: string[]): Verdict {
   return typo ? 'typo' : 'correct';
 }
 
-/** A typed English/Hindi translation. One typo per word of 5+ letters is forgiven. */
+/** A typed translation. One typo per word of 5+ letters is forgiven. */
 export function checkTyped(answer: string, accepted: string[]): CheckResult {
   return checkLang(langTokens(answer), accepted, true);
 }

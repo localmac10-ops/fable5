@@ -13,6 +13,7 @@ import { Card, H, Muted, Page, Segmented, Splash, TopBar } from '@/components/sc
 import { goBack } from '@/components/screens/nav';
 import { DAILY_GOAL_OPTIONS, fmt, sT } from '@/components/screens/strings';
 import { Button, colors, IconText, radius, size, T } from '@/components/ui';
+import { LANG_NOTES, LANG_OPTIONS } from '@/lib/langs';
 import { lessonT } from '@/lib/lesson';
 import { useApp } from '@/lib/progress/store';
 import { HELP_SCRIPT_NAMES, HELP_SCRIPTS, type HelpScript, readingOf } from '@/lib/translit';
@@ -39,11 +40,9 @@ export default function Settings() {
           label={t.language}
           value={profile.lang}
           onChange={(lang) => updateProfile({ lang })}
-          options={[
-            { value: 'en', label: 'English' },
-            { value: 'hi', label: 'हिन्दी' },
-          ]}
+          options={LANG_OPTIONS}
         />
+        {LANG_NOTES[profile.lang] ? <IconText icon="info">{LANG_NOTES[profile.lang]}</IconText> : null}
       </Card>
 
       <Card>
