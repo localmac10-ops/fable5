@@ -1,6 +1,8 @@
 // Shape of src/content/pack.json, produced by tools/content/validate.py --export.
 
-export type Lang = 'en' | 'hi';
+import type { Lang } from './langs.ts';
+
+export type { Lang };
 export type Course = 'akshara' | 'adult' | 'kids';
 export type Localized = Record<Lang, string>;
 
@@ -48,19 +50,17 @@ export type Joined = {
 
 type Common = { id: string; source: string; status: 'draft' | 'reviewed' | 'approved' };
 
-export type LetterItem = Common & { type: 'letter'; letter: string; iast: string; en: string; hi: string };
-export type ContrastItem = Common & { type: 'sound_contrast'; pair: [string, string]; en: string; hi: string };
-export type SyllableItem = Common & { type: 'syllable'; parts: string[]; sa: string; iast: string; en?: string; hi?: string };
+export type LetterItem = Common & { type: 'letter'; letter: string; iast: string } & Localized;
+export type ContrastItem = Common & { type: 'sound_contrast'; pair: [string, string] } & Localized;
+export type SyllableItem = Common & { type: 'syllable'; parts: string[]; sa: string; iast: string } & Partial<Localized>;
 export type SentenceItem = Common & Joined & {
   type: 'translate' | 'picture_choice';
   sa: string;
   sa_iast: string;
-  en: string[];
-  hi: string[];
   words: Word[];
   word_order?: 'free' | 'fixed';
   picture?: string;
-};
+} & Record<Lang, string[]>; // accepted answers, the one we show first
 export type Item = LetterItem | ContrastItem | SyllableItem | SentenceItem;
 
 /**

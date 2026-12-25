@@ -11,6 +11,7 @@ import { Place, Shuka } from '@/components/art';
 import { H, IconButton, MAX_W, Muted, OptionCard, Page, Segmented, Splash } from '@/components/screens/kit';
 import { DAILY_GOAL_OPTIONS, fmt, sT } from '@/components/screens/strings';
 import { Button, colors, font, IconText, Pic, radius, size } from '@/components/ui';
+import { LANG_NOTES, LANG_OPTIONS } from '@/lib/langs';
 import { useApp } from '@/lib/progress/store';
 import { HELP_SCRIPT_NAMES, HELP_SCRIPTS, type HelpScript, readingOf } from '@/lib/translit';
 import type { Lang } from '@/lib/types';
@@ -87,13 +88,11 @@ export default function Onboarding() {
             <H size={size.lg}>{t.obLangTitle}</H>
             <Segmented<Lang>
               label={t.obLangTitle}
-              options={[
-                { value: 'en', label: 'English' },
-                { value: 'hi', label: 'हिन्दी' },
-              ]}
+              options={LANG_OPTIONS}
               value={lang}
               onChange={setLang}
             />
+            {LANG_NOTES[lang] ? <IconText icon="info" small>{LANG_NOTES[lang]}</IconText> : null}
           </View>
           <Mascot text={t.obHello} sub={t.obHelloSub} />
         </>

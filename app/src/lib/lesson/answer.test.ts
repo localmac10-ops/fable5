@@ -175,8 +175,17 @@ test('English name spellings: Ram / Raam / Rāma, Seeta / Sītā … are the sam
   assert.equal(checkTyped('Shyam eats', sentence('adult-u03-003').en).verdict, 'wrong');
 });
 
+test('Marathi: spoken and written forms, two words for one, and two encodings of ऱ्या are the same answer', () => {
+  assert.equal(checkTyped('माझं घर कोठे आहे', ['माझे घर कुठे आहे?']).verdict, 'correct');
+  assert.equal(checkTyped('होय, तो मित्रासोबत येथे येतो', ['हो, तो मित्राबरोबर इथे येतो.']).verdict, 'correct');
+  assert.equal(checkTyped('दुसर\u094d\u200dया दिवशी', ['दुसऱ्या दिवशी']).verdict, 'correct');
+  assert.equal(checkTyped('मी घरी नाही', ['मी घरी आहे.']).verdict, 'wrong');
+  assert.deepEqual(langTokens('मैं नहीं हूँ'), ['मैं', 'नहीं', 'हूं']); // Hindi is left alone
+  assert.equal(checkTyped('मला संस्कृत वाचता येतं', sentence('adult-u70-016').mr).verdict, 'correct');
+});
+
 const who = (id: string, sa: string, sa_iast: string, en: string[], hi: string[], words: SentenceItem['words'] = []): SentenceItem => ({
-  id, type: 'translate', sa, sa_iast, en, hi, words, word_order: 'free', source: 'test', status: 'draft',
+  id, type: 'translate', sa, sa_iast, en, hi, mr: [], words, word_order: 'free', source: 'test', status: 'draft',
 });
 
 test('equivalentSanskrit: other items whose accepted translations include the prompt', () => {

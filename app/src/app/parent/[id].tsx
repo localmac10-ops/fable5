@@ -13,8 +13,9 @@ import { fmtMinutes, profileReport, recentMistakes } from '@/components/kids/log
 import { GrownUpGate } from '@/components/kids/ParentGate';
 import { goalOptions, useProfileAdmin } from '@/components/kids/ProfileForms';
 import { MistakesList, ReportStats, WeekBars } from '@/components/kids/Report';
-import { kidsT, LANG_NAMES } from '@/components/kids/strings';
+import { kidsT } from '@/components/kids/strings';
 import { Button, colors, Pill, radius, size } from '@/components/ui';
+import { LANG_NOTES, LANG_OPTIONS } from '@/lib/langs';
 import { localDay, newProfileProgress } from '@/lib/progress/engine';
 import { useApp } from '@/lib/progress/store';
 import type { Lang } from '@/lib/types';
@@ -103,10 +104,11 @@ function ProfileDetail() {
             <View style={{ gap: 8 }}>
               <T bold>{t.instructionLang}</T>
               <Segmented
-                options={(['en', 'hi'] as Lang[]).map((l) => ({ value: l, label: LANG_NAMES[l] }))}
+                options={LANG_OPTIONS}
                 value={target.lang}
                 onChange={(l) => updateProfileById(target.id, { lang: l })}
               />
+              {LANG_NOTES[target.lang] ? <Muted style={{ fontSize: size.sm }}>{LANG_NOTES[target.lang]}</Muted> : null}
             </View>
             {/* The whole row is the switch: the web <Switch> alone is a 40 × 20 px target. */}
             <Pressable

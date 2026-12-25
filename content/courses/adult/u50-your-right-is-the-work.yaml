@@ -202,7 +202,7 @@ items:
     type: translate
     sa: "सः नीलीपात्रे अपतत्।"
     joined: "स नीलीपात्रेऽपतत्।"
-    en: ["He fell into a vat of indigo.", "He fell into a indigo vat.", "He fell into a vat of blue dye.", "He fell into the vat of indigo.", "He fell into the indigo vat.", "He fell into the vat of blue dye.", "He fell in a vat of indigo.", "He fell in a indigo vat.", "He fell in the vat of indigo.", "He fell in the indigo vat."]
+    en: ["He fell into a vat of indigo.", "He fell into an indigo vat.", "He fell into a vat of blue dye.", "He fell into the vat of indigo.", "He fell into the indigo vat.", "He fell into the vat of blue dye.", "He fell in a vat of indigo.", "He fell in an indigo vat.", "He fell in the vat of indigo.", "He fell in the indigo vat."]
     hi: ["वह नील के बर्तन में गिरा।", "वह नील के बर्तन में गिर गया।", "वह नील के बर्तन में गिर पड़ा।", "वह नील के पात्र में गिरा।", "वह नील के पात्र में गिर गया।", "वह नील के पात्र में गिर पड़ा।"]
     word_order: free
     words:

@@ -21,7 +21,7 @@ let lastMode: Mode | null = null;
 export function TypeSanskrit({ ex, lang, t, locked, onAnswer, onSubmit }: ExerciseProps<'type_sanskrit'>) {
   const item = ex.item;
   const single = item.type === 'letter' || item.type === 'syllable';
-  const [mode, setMode] = useState<Mode>(single ? 'deva' : (lastMode ?? (lang === 'hi' ? 'deva' : 'roman')));
+  const [mode, setMode] = useState<Mode>(single ? 'deva' : (lastMode ?? (lang === 'en' ? 'roman' : 'deva')));
   const [deva, setDeva] = useState('');
   const [roman, setRoman] = useState('');
   const [scheme, setScheme] = useState<SchemeChoice>('auto');

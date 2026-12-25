@@ -7,9 +7,9 @@ passwords in this file: the repository is public.
 
 ## What Shuka is
 
-Shuka (शुकः, the parrot) is a free, non-profit app that teaches Sanskrit from zero, in English and
-Hindi. No ads, no payments. First learners: adults and school students of 11 to 16. The course is a
-journey across India with the same few travellers (Ravi, Mira, Lata, Arjuna, Kabira) and Shuka.
+Shuka (शुकः, the parrot) is a free, non-profit app that teaches Sanskrit from zero, in English,
+Hindi and Marathi. No ads, no payments. First learners: adults and school students of 11 to 16. The
+course is a journey across India with the same few travellers (Ravi, Mira, Lata, Arjuna, Kabira) and Shuka.
 
 One codebase (`app/`, Expo) makes the web app and the Android app. No iOS release for now.
 
@@ -24,7 +24,7 @@ One codebase (`app/`, Expo) makes the web app and the Android app. No iOS releas
 | Script | Sanskrit in Devanagari. Reading help in the learner's own script. |
 | Design | The maintainer has left style choices to the builder: pick one good way and go on. |
 | Voice | No audio yet. A computer voice may be added only after a Sanskrit speaker has approved it. |
-| Order of work | Sections 5, 6 and 7 and Kids World (built), then Punjabi, Telugu, Bengali and Marathi. Sections 6 and 7 are the reading shelves. |
+| Order of work | Sections 5, 6 and 7 and Kids World (built), then the languages, one pull request each: Marathi (built), Punjabi, Telugu, Bengali. Sections 6 and 7 are the reading shelves. |
 
 ## Rules that must not be broken
 
@@ -37,8 +37,8 @@ One codebase (`app/`, Expo) makes the web app and the Android app. No iOS releas
 4. **Verses are copied from an edition and checked in a second source**, with the reference shown.
    Never quote from memory.
 5. **A lesson uses only words taught by then**, and joined spellings use only joining rules taught by then.
-6. **Every text in the app exists in English and Hindi.** Touch targets are at least 44 px. Screens
-   hold at 320 px width and at 130% text size.
+6. **Every text exists in every language of `app/src/lib/langs.ts`** (now English, Hindi, Marathi).
+   Touch targets are at least 44 px. Screens hold at 320 px width and at 130% text size.
 
 ## The course
 
@@ -71,6 +71,16 @@ Counts and what is unchecked: `docs/v1-status.md`.
 - Kids units use only words taught by then in Kids World, never words from the main course.
 - Kids World shows Sanskrit words apart: no `joined`. A new picture needs `npm run build:art`.
 - Its old lines are lines the main course already uses (`same_as: adult-u04` in a draft).
+
+### Languages
+
+- English and Hindi are in the unit files. Marathi is in `content/translations/mr/`: a file per unit and
+  `words.tsv` for word meanings. The validator merges them and refuses any gap, so **a new or changed
+  lesson needs its Marathi in the same commit**.
+- No native speaker has checked the Marathi. The app says so (`LANG_NOTES`) until someone has.
+- Style: adults are तुम्ही, children तू; full stops, not daṇḍas; Latin digits.
+- To add a language: its folder in `content/translations/`, a line in `langs.ts`, then the tables that
+  typecheck names. Also look at `langTokens` (spellings to accept) and `TypeSanskrit` (keyboard).
 
 ## Old lines already used
 
@@ -114,6 +124,7 @@ npm run build:art                                  # after changing pictures
 
 ## Not done yet
 
+- Review of the Marathi by a native speaker.
 - Review by a Sanskrit teacher (letters and a review sheet: `docs/outreach/`).
 - Audio.
 - A test of the newest sections on a real phone. A new APK comes when the maintainer asks.

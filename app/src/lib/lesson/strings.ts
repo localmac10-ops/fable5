@@ -1,4 +1,4 @@
-// Lesson UI strings (English and Hindi).
+// Lesson UI strings, in every language of langs.ts.
 
 import type { Report } from '../progress/model.ts';
 import type { Lang } from '../types.ts';
@@ -173,6 +173,86 @@ const hi: Shape = {
   back: 'वापस',
 };
 
+const mr: Shape = {
+  newLetter: 'नवे अक्षर',
+  newWords: 'नवे शब्द',
+  newWord: 'नवा शब्द',
+  tip: 'हे माहीत असू द्या',
+  readStory: 'संवाद वाचा. अर्थासाठी शब्दाला स्पर्श करा.',
+  readPictures: 'चित्रे बघ आणि वाच. अर्थासाठी शब्दाला हात लाव.',
+  showMeaning: 'भाषांतर दाखवा',
+  hideMeaning: 'भाषांतर लपवा',
+  fromOldText: 'एका जुन्या ग्रंथातून',
+  whichLetter: 'कोणते अक्षर आहे',
+  sameLetter: 'हेच अक्षर शोधा',
+  compare: 'या ध्वनींची तुलना करा',
+  whichOfPair: 'यांपैकी कोणते आहे',
+  syllableJoin: 'अक्षर बनवा',
+  syllablePick: 'हे भाग मिळून कोणते अक्षर होते?',
+  whichPicture: 'हे कोणते चित्र आहे?',
+  translate: 'या वाक्याचे भाषांतर करा',
+  toSanskrit: 'हे संस्कृतमध्ये लिहा',
+  typeLang: 'हे मराठीत लिहा',
+  typeSanskrit: 'हे संस्कृतमध्ये टाइप करा',
+  typeLetter: 'हे अक्षर देवनागरीत टाइप करा',
+  fillEnding: 'योग्य रूप निवडा',
+  split: 'शब्द वेगवेगळे लिहा',
+  splitHint: 'पुस्तकांत हे शब्द जोडलेले असतात. प्रत्येक शब्दाचे वेगळे रूप निवडा.',
+  join: 'हे एकत्र कसे लिहितात?',
+  tapJoined: 'शब्दाला स्पर्श करा आणि आतले शब्द बघा',
+  matchPairs: 'योग्य जोड्या लावा',
+  tapWord: 'अर्थ बघायला शब्दाला स्पर्श करा',
+  tapTiles: 'शब्द क्रमाने निवडा',
+  answerArea: 'तुमचे उत्तर',
+  bank: 'शब्दसंग्रह',
+  typeHere: 'तुमचे उत्तर लिहा',
+  remove: 'काढा',
+  check: 'तपासा',
+  next: 'पुढे',
+  correct: 'बरोबर!',
+  great: 'छान!',
+  typo: 'शुद्धलेखनाकडे लक्ष द्या:',
+  wrong: 'बरोबर उत्तर:',
+  notQuite: 'थोडे चुकले. बरोबर उत्तर:',
+  alsoCorrect: 'हेही बरोबर:',
+  why: 'का?',
+  hideWhy: 'स्पष्टीकरण लपवा',
+  comesBack: 'हा प्रश्न शेवटी पुन्हा येईल.',
+  close: 'धडा सोडा',
+  progress: 'धड्याची प्रगती',
+  quitTitle: 'धडा सोडायचा आहे का?',
+  quitBody: 'या धड्यातली उत्तरे साठवली जाणार नाहीत. तुम्ही तो कधीही पुन्हा सुरू करू शकता.',
+  keepGoing: 'शिकत राहा',
+  quit: 'सोडा',
+  report: 'अडचण कळवा',
+  reportTitle: 'या प्रश्नात काय चुकले आहे?',
+  reportThanks: 'धन्यवाद! एक परीक्षक हे बघतील.',
+  cancel: 'रद्द करा',
+  reasons: {
+    wrong_answer_rejected: 'माझे उत्तर स्वीकारले जायला हवे',
+    wrong_answer_accepted: 'चुकीचे उत्तर स्वीकारले गेले',
+    translation: 'भाषांतर चुकीचे आहे',
+    sanskrit: 'संस्कृतमध्ये चूक आहे',
+    other: 'दुसरे काही',
+  },
+  devaKeyboard: 'अ संस्कृत कळा',
+  romanKeyboard: 'abc रोमन',
+  romanHelp: 'IAST, ITRANS किंवा Harvard-Kyoto (देवनागरीही चालेल)',
+  scheme: 'असे वाचले जात आहे',
+  auto: 'आपोआप',
+  space: 'स्पेस',
+  backspace: 'खोडा',
+  inherentA: 'व्यंजनात अ आधीच आहे',
+  matched: 'जोडी जुळली',
+  selected: 'निवडले',
+  done: 'धडा पूर्ण!',
+  level: 'स्तर',
+  nextLevel: 'पुढचा स्तर',
+  firstTry: 'पहिल्या वेळी बरोबर',
+  notFound: 'हा धडा सापडला नाही.',
+  back: 'मागे',
+};
+
 /** Kids: gentler wording, no loss framing. */
 const kidsOverrides: Record<Lang, Partial<Shape>> = {
   en: {
@@ -197,11 +277,22 @@ const kidsOverrides: Record<Lang, Partial<Shape>> = {
     whichPicture: 'कौन-सा चित्र?',
     translate: 'इसका अर्थ क्या है?',
   },
+  mr: {
+    quitTitle: 'आता थांबायचे का?',
+    quitBody: 'कधीही पुन्हा खेळता येईल.',
+    keepGoing: 'खेळत राहा',
+    quit: 'थांब',
+    wrong: 'हे बघ उत्तर:',
+    notQuite: 'छान प्रयत्न! हे बघ उत्तर:',
+    comesBack: 'हे नंतर पुन्हा करू.',
+    whichPicture: 'कोणते चित्र?',
+    translate: 'याचा अर्थ काय?',
+  },
 };
 
 export type LessonStrings = Shape;
 
-export const lessonStrings: Record<Lang, LessonStrings> = { en, hi };
+export const lessonStrings: Record<Lang, LessonStrings> = { en, hi, mr };
 
 export function lessonT(lang: Lang, kid = false): LessonStrings {
   return kid ? { ...lessonStrings[lang], ...kidsOverrides[lang] } : lessonStrings[lang];

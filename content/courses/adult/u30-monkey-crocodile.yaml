@@ -26,7 +26,7 @@ items:
     type: picture_choice
     picture: "🐊"
     sa: "मकरः"
-    en: ["a crocodile", "a alligator", "the crocodile", "the alligator", "crocodile", "alligator"]
+    en: ["a crocodile", "an alligator", "the crocodile", "the alligator", "crocodile", "alligator"]
     hi: ["मगरमच्छ", "मगर", "मकर"]
     words:
       - {w: मकरः, stem: makara, g: m, case: 1, num: 1, hint: {en: "crocodile", hi: "मगरमच्छ"}}

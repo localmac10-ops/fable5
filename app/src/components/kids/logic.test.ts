@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
+import { LANGS } from '../../lib/langs.ts';
 import { newProfileProgress } from '../../lib/progress/engine.ts';
 import type { ProfileProgress } from '../../lib/progress/model.ts';
 import type { Pack } from '../../lib/types.ts';
@@ -155,8 +156,10 @@ test('appendDigit: digits only, capped', () => {
   assert.equal(appendDigit('1', 'x', 4), '1');
 });
 
-test('strings: Hindi has every key English has', () => {
-  for (const key of Object.keys(kidsStrings.en)) assert.ok(key in kidsStrings.hi, key);
-  assert.equal(kidsStrings.hi.dayShort.length, 7);
+test('strings: every language has every key English has', () => {
+  for (const lang of LANGS) {
+    for (const key of Object.keys(kidsStrings.en)) assert.ok(key in kidsStrings[lang], `${lang} ${key}`);
+    assert.equal(kidsStrings[lang].dayShort.length, 7);
+  }
   assert.equal(kidsStrings.en.weekCount(1), 'You learned on 1 day this week!');
 });

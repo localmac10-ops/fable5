@@ -10,7 +10,7 @@ Read with [content/README.md](../content/README.md) (file format) and [pronuncia
 4. **Conversation-first, Samskrita Bharati style.** Short, natural spoken sentences. Sections 1 to 4 write words separately (pada style): the only sandhi is म् → ं before a consonant. Sandhi inside a word (सूर्योदयः) is explained in unit 38. No sandhi between words in Sections 1 to 4 (रामः गच्छति, not रामो गच्छति).
 5. **For everyone.** Everyday life, school, family, food, nature, travel. Use varied names: Rāma, Sītā, Gītā, Arjuna, Kṛṣṇa, Anu, Ravi, Meera, and so on, balanced by gender. Keep devotional/religious statements out of the core path.
 6. **Translations people actually type.** List every common correct English and Hindi rendering in `en`/`hi` ("The boy reads." / "The boy is reading." / "A boy reads."). The first entry is the one shown and used for tiles: keep it simple.
-7. **Hints in both languages** on every word: short meaning plus role, e.g. `{en: "fruit (object)", hi: "फल (कर्म)"}`.
+7. **Hints in English and Hindi** on every word: short meaning plus role, e.g. `{en: "fruit (object)", hi: "फल (कर्म)"}`. Other languages live in `content/translations/` (see [content/README.md](../content/README.md#further-languages)): a new or changed text needs its translation there too, or the validator stops.
 8. **`word_order: free`** for ordinary sentences; `fixed` for greetings and set phrases.
 
 ## Course outline

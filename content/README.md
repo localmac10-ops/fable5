@@ -74,8 +74,26 @@ More rules:
 - Each stem or root must be in the base lexicon (`data/lexicon/lexicon.tsv`) or a reviewed supplement (`data/lexicon/supplement/*.tsv`). Add modern words to a supplement file.
 - **Spacing and sandhi:** in `sa`, words are always written separately (pada style). The one sandhi applied is म् → ं before a consonant (फलं खादति). The validator enforces it.
 - **Joined text (from Section 5):** `joined` is the same line as books print it: `sa: "कः अपि गच्छति।"`, `joined: "कोऽपि गच्छति।"`. The validator joins `sa` by the rules in `tools/content/sandhi.py` and refuses a `joined` that differs. The unit lists the rules it teaches under `joins:`; its sentences and story may use only rules taught by then, and its verse may use any.
-- Every word needs `hint.en` and `hint.hi`: the word-tap meaning in the app, in both instruction languages.
+- Every word needs `hint.en` and `hint.hi`: the word-tap meaning in the app, in English and Hindi.
 - The export adds `distractors` to each word: other forms of the same stem/root from the grammar engine, used for "pick the right ending" exercises.
+
+## Further languages
+
+English and Hindi are written in the unit files. Every other language of instruction has a folder, `translations/<language>/`, today only `mr` (Marathi):
+
+- one file per unit: `unit`, `title`, `goal`, `tip`, `items` (by item id), `story` and `verse`, in the same order as the unit;
+- `words.tsv`: one line for each pair of English and Hindi word meanings (`en`, `hi`, then the translation). The Hindi column keeps apart words that English writes the same way.
+
+Answers have a short form: `{a,b}` means "a or b", ` / ` separates whole answers, and one item may have at most 24 answers. The first answer is the one shown and used for tiles.
+
+```yaml
+items:
+  adult-u70-016: "{मी संस्कृत वाचू शकतो,मी संस्कृत वाचू शकते,मला संस्कृत वाचता येते}."
+```
+
+The validator merges these files into the content pack. It stops if a text is missing, if a unit has text the course no longer has, or if two options of a question read the same. It can't tell whether a translation is good: only a speaker of the language can.
+
+No native speaker has checked the Marathi yet, and the app says so (`LANG_NOTES` in `app/src/lib/langs.ts`). Remove that note only when someone has read all of it.
 
 ## License
 

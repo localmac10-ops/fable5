@@ -14,7 +14,7 @@ items:
     type: picture_choice
     picture: "🫏"
     sa: "गर्दभः"
-    en: ["a donkey", "a ass", "the donkey", "the ass", "donkey", "ass"]
+    en: ["a donkey", "an ass", "the donkey", "the ass", "donkey", "ass"]
     hi: ["गधा", "गर्दभ"]
     words:
       - {w: गर्दभः, stem: gardaBa, g: m, case: 1, num: 1, hint: {en: "donkey", hi: "गधा"}}

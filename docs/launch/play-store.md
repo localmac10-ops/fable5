@@ -45,7 +45,7 @@ Regenerate the icon and feature graphic with `node tools/brand/parrot.mjs <outDi
 >
 > FOR FAMILIES
 > • Several learners on one device, each with their own profile.
-> • Instructions in English or Hindi.
+> • Instructions in English, Hindi or Marathi.
 > • Works offline. Optional cloud sync keeps progress across phone, tablet and web with a private sync code: no account and no email.
 >
 > HONEST NOTE
@@ -80,7 +80,7 @@ Regenerate the icon and feature graphic with `node tools/brand/parrot.mjs <outDi
 >
 > परिवारों के लिए
 > • एक डिवाइस पर कई सीखने वाले, सबकी अपनी प्रोफ़ाइल।
-> • निर्देश हिन्दी या अंग्रेज़ी में।
+> • निर्देश हिन्दी, अंग्रेज़ी या मराठी में।
 > • बिना इंटरनेट के चलता है। वैकल्पिक क्लाउड सिंक एक निजी सिंक कोड से फ़ोन, टैबलेट और वेब पर प्रगति साथ रखता है। इसके लिए न खाता चाहिए, न ईमेल।
 >
 > स्पष्ट सूचना

@@ -12,6 +12,7 @@ import { kidsT } from '@/components/kids/strings';
 import { colors, Icon, Pic, radius, size } from '@/components/ui';
 import { badgesFor } from '@/lib/progress/engine';
 import { useApp } from '@/lib/progress/store';
+import type { Lang } from '@/lib/types';
 
 // Badges for finishing a course that children do not take (kid profiles stay on the Kids course).
 const ADULT_COURSE_BADGES = new Set(['akshara-complete']);
@@ -108,7 +109,7 @@ export default function StickerBook() {
   );
 }
 
-function stickerLabel(sticker: string, lang: 'en' | 'hi'): string {
+function stickerLabel(sticker: string, lang: Lang): string {
   const w = stickerWord(sticker, UNITS, lang);
   return w ? `${sticker} ${w.sa}, ${w.meaning}` : sticker;
 }

@@ -1,8 +1,8 @@
 # Shuka · शुकः
 
-A free, nonprofit app for learning Sanskrit: short daily lessons on a journey across India, for adults, school students and kids, in English and Hindi. No ads, no paywalls, no hearts.
+A free, nonprofit app for learning Sanskrit: short daily lessons on a journey across India, for adults, school students and kids, in English, Hindi and Marathi. No ads, no paywalls, no hearts.
 
-> **Early version.** Every Sanskrit form is checked by a grammar engine, but no Sanskrit teacher has reviewed the lessons yet, and there is no audio yet. [Reviewers and voices are very welcome](CONTRIBUTING.md).
+> **Early version.** Every Sanskrit form is checked by a grammar engine, but no Sanskrit teacher has reviewed the lessons yet, no native speaker has checked the Marathi translation, and there is no audio yet. [Reviewers and voices are very welcome](CONTRIBUTING.md).
 
 | | |
 |---|---|

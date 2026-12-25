@@ -28,7 +28,7 @@ items:
     type: picture_choice
     picture: "📜"
     sa: "लेखः"
-    en: ["an inscription", "an writing", "the inscription", "the writing", "inscription", "writing"]
+    en: ["an inscription", "a writing", "the inscription", "the writing", "inscription", "writing"]
     hi: ["लेख", "शिलालेख"]
     words:
       - {w: लेखः, stem: leKa, g: m, case: 1, num: 1, hint: {en: "inscription, something written", hi: "लेख, शिलालेख"}}

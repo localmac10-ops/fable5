@@ -2,7 +2,8 @@
 
 import pack from '../../content/pack.json' with { type: 'json' };
 import type { Outcome, SessionResult } from '../lesson/result.ts';
-import type { Item, Pack, Unit } from '../types.ts';
+import { LANGS } from '../langs.ts';
+import type { Item, Localized, Pack, Unit } from '../types.ts';
 import type { Profile } from './model.ts';
 
 export const packUnits = (pack as Pack).units;
@@ -41,13 +42,16 @@ export function session(partial: Partial<SessionResult> & Pick<SessionResult, 'k
   };
 }
 
+/** The same text in every language. */
+export const inAll = (s: string) => Object.fromEntries(LANGS.map((l) => [l, s])) as Localized;
+
 function letter(id: string): Item {
-  return { id, type: 'letter', letter: id, iast: id, en: id, hi: id, source: 't', status: 'approved' };
+  return { id, type: 'letter', letter: id, iast: id, ...inAll(id), source: 't', status: 'approved' };
 }
 
 /** A synthetic unit with `n` letter items (ITEMS_PER_LEVEL = 8 → ceil(n/8) levels). */
 export function unit(id: string, course: Unit['course'], section: number, order: number, n = 16): Unit {
-  const t = { en: id, hi: id };
+  const t = inAll(id);
   return {
     unit: id,
     course,

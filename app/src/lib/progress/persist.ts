@@ -8,8 +8,9 @@
 //
 // When the AppState shape changes: bump `version` in model.ts and add a step to `migrate`.
 
+import { LANGS } from '../langs.ts';
 import { HELP_SCRIPTS } from '../translit.ts';
-import type { Course, Lang } from '../types.ts';
+import type { Course } from '../types.ts';
 import { isDay } from './dates.ts';
 import { MISTAKES_CAP, newAppState, newProfileProgress, REPORTS_CAP } from './engine.ts';
 import type {
@@ -46,7 +47,6 @@ function record<T>(v: unknown, item: (x: unknown, key: string) => T | undefined)
   return out;
 }
 
-const LANGS: readonly Lang[] = ['en', 'hi'];
 const COURSES: readonly Course[] = ['akshara', 'adult', 'kids'];
 const QUEST_KINDS: readonly QuestKind[] = ['xp', 'levels', 'perfect', 'review'];
 const REPORT_REASONS: readonly Report['reason'][] = [

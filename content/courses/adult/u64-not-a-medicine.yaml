@@ -37,7 +37,7 @@ items:
   - id: adult-u64-003
     type: translate
     sa: "रोगः"
-    en: ["an illness", "an disease", "an sickness", "the illness", "the disease", "the sickness", "illness", "disease", "sickness"]
+    en: ["an illness", "a disease", "a sickness", "the illness", "the disease", "the sickness", "illness", "disease", "sickness"]
     hi: ["रोग", "बीमारी"]
     word_order: free
     words:

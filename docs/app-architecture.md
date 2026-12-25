@@ -27,7 +27,7 @@ Contracts change only through the lead. If you need a change, describe it in you
 - **No git commands** that change state. The lead commits.
 - **Imports:** inside `src/lib/**`, use relative imports with the `.ts` extension, so Node's test runner can load them. In components and routes, use the `@/` alias.
 - **Tests:** `src/lib/**/*.test.ts` with `node:test`; run with `npm test`. Typecheck with `npm run typecheck`. Don't run `expo export` or `build:preview` during Wave 1 (shared `dist/`).
-- **Every user-facing string in English and Hindi.**
+- **Every user-facing string in every language of `src/lib/langs.ts`** (English, Hindi, Marathi). That list drives every language picker, and typecheck fails if a table lacks one of its languages.
 - **Accessibility:** `accessibilityRole` and `accessibilityLabel` on every pressable. Touch targets at least 44 px (56 px for kids). Color is never the only signal.
 - **Principles (PRD §5):** never lock learning (no hearts or energy), no dark patterns, kids get no leaderboards, no social features and no loss framing.
 
@@ -145,7 +145,8 @@ type LessonPlayerProps = {
 - Free word order is accepted when the item allows it.
 - म्/ं at a word end is treated as equivalent in typed Sanskrit.
 - Endings are never typos.
-- English/Hindi typing tolerates one typo in words of 5+ letters and says "watch your spelling".
+- Typing a translation tolerates one typo in words of 5+ letters and says "watch your spelling".
+- Marathi: spoken and written forms are one answer (माझं = माझे, कोठे = कुठे, सोबत = बरोबर).
 
 **Kids get no typing exercises.** Mistakes are re-queued at the end of the session; there are no hearts. "Why?" explanations come from `explain.ts`.
 
