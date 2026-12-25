@@ -122,7 +122,7 @@ items:
     type: translate
     sa: "प्रतिवर्षं वयं ग्रामं गच्छामः।"
     joined: "प्रतिवर्षं वयं ग्रामं गच्छामः।"
-    en: ["Every year we go to the village, every year.", "Every year we go to the village,.", "Every year we go to the village every year.", "Every year we go to the village.", "Every year we go to our village, every year.", "Every year we go to our village,.", "Every year we go to our village every year.", "Every year we go to our village.", "We go every year to the village, every year.", "We go every year to the village,.", "We go every year to the village every year.", "We go every year to the village.", "We go every year to our village, every year.", "We go every year to our village,.", "We go every year to our village every year.", "We go every year to our village.", "Each year we go to the village, every year.", "Each year we go to the village,.", "Each year we go to the village every year.", "Each year we go to the village.", "Each year we go to our village, every year.", "Each year we go to our village,.", "Each year we go to our village every year.", "Each year we go to our village."]
+    en: ["Every year we go to the village.", "Every year we go to our village.", "We go every year to the village.", "We go every year to our village.", "Each year we go to the village.", "Each year we go to our village."]
     hi: ["हर साल हम गाँव जाते हैं।", "प्रतिवर्ष हम गाँव जाते हैं।", "हर वर्ष हम गाँव जाते हैं।", "हम हर साल गाँव जाते हैं।", "हम प्रतिवर्ष गाँव जाते हैं।", "हम हर वर्ष गाँव जाते हैं।"]
     word_order: free
     words:

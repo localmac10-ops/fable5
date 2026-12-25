@@ -13,7 +13,7 @@ items:
   - id: adult-u52-001
     type: translate
     sa: "आश्रमः"
-    en: ["a hermitage", "a ashram", "the hermitage", "the ashram", "hermitage", "ashram"]
+    en: ["a hermitage", "an ashram", "the hermitage", "the ashram", "hermitage", "ashram"]
     hi: ["आश्रम"]
     word_order: free
     words:
@@ -84,7 +84,7 @@ items:
     type: translate
     sa: "राजन्, स्वागतम्!"
     joined: "राजन्, स्वागतम्!"
-    en: ["Welcome, O king!!", "Welcome, O king!", "Welcome, king!!", "Welcome, king!", "Welcome, your majesty!!", "Welcome, your majesty!", "Welcome O king!!", "Welcome O king!", "Welcome king!!", "Welcome king!", "Welcome your majesty!!", "Welcome your majesty!", "O king, welcome!", "O king welcome!", "King, welcome!", "King welcome!"]
+    en: ["Welcome, O king!", "Welcome, king!", "Welcome, your majesty!", "Welcome O king!", "Welcome king!", "Welcome your majesty!", "O king, welcome!", "O king welcome!", "King, welcome!", "King welcome!"]
     hi: ["हे राजा, स्वागत है!", "हे राजा, आपका स्वागत है!", "हे राजा स्वागत है!", "हे राजा आपका स्वागत है!", "हे राजन्, स्वागत है!", "हे राजन्, आपका स्वागत है!", "हे राजन् स्वागत है!", "हे राजन् आपका स्वागत है!", "राजन्, स्वागत है!", "राजन्, आपका स्वागत है!", "राजन् स्वागत है!", "राजन् आपका स्वागत है!", "हे राजा, स्वागत!", "हे राजा स्वागत!", "हे राजन्, स्वागत!", "हे राजन् स्वागत!", "राजन्, स्वागत!", "राजन् स्वागत!"]
     word_order: free
     words:
@@ -176,7 +176,7 @@ items:
     type: translate
     sa: "मुनयः आश्रमे वसन्ति।"
     joined: "मुनय आश्रमे वसन्ति।"
-    en: ["The sages live in the hermitage.", "The sages live in the ashram.", "The sages live in a hermitage.", "The sages live in a ashram.", "Sages live in the hermitage.", "Sages live in the ashram.", "Sages live in a hermitage.", "Sages live in a ashram."]
+    en: ["The sages live in the hermitage.", "The sages live in the ashram.", "The sages live in a hermitage.", "The sages live in an ashram.", "Sages live in the hermitage.", "Sages live in the ashram.", "Sages live in a hermitage.", "Sages live in an ashram."]
     hi: ["मुनि आश्रम में रहते हैं।"]
     word_order: free
     words:

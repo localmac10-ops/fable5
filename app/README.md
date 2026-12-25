@@ -14,7 +14,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
 ## What the app does
 
 - **Onboarding:**
-  - instruction language (English or Hindi);
+  - instruction language (English, Hindi or Marathi);
   - a learner for me, or for my child;
   - can you read Devanagari? (if not, you start on the Akṣara script path);
   - daily goal.
@@ -26,7 +26,7 @@ npm run build:preview  # one self-contained HTML file in dist-preview/ (shareabl
   - letters, sound contrasts and syllables;
   - pictures and match pairs;
   - building a translation with word tiles, in both directions;
-  - typing English or Hindi (one typo tolerated);
+  - typing English, Hindi or Marathi (one typo tolerated);
   - typing Sanskrit, on the on-screen Devanagari keyboard or in IAST/ITRANS/Harvard-Kyoto;
   - fill in the right ending;
   - taking a joined line apart into words, and choosing how two words join (from Section 5).

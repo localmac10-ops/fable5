@@ -26,7 +26,7 @@ items:
     type: picture_choice
     picture: "🍬"
     sa: "मिष्टान्नम्"
-    en: ["a sweet", "a sweets", "a sweet dish", "the sweet", "the sweets", "the sweet dish", "sweet", "sweets", "sweet dish"]
+    en: ["a sweet", "a sweet dish", "the sweet", "the sweets", "the sweet dish", "sweet", "sweets", "sweet dish"]
     hi: ["मिठाई", "मिष्टान्न"]
     words:
       - {w: मिष्टान्नम्, stem: mizwAnna, g: n, case: 1, num: 1, hint: {en: "sweet dish, sweets", hi: "मिठाई"}}

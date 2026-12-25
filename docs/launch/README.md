@@ -8,7 +8,7 @@ Decisions (October 2026): launch on the **web** first; get the **Android app rea
 | Cloud sync (Supabase project `shuka`, Mumbai) | Live: `supabase/migrations/` applied, app wired up |
 | Android app (`io.github.localmac10ops.shuka`, `app/eas.json`) | Config ready; first build runs on Expo's cloud builder |
 | Play listing (text en/hi, icon, feature graphic, screenshots) | [play-store.md](play-store.md), [play/](play/) |
-| Privacy policy | In the app at `/privacy` (English and Hindi) |
+| Privacy policy | In the app at `/privacy` (English, Hindi and Marathi) |
 | Volunteer outreach | [../outreach/](../outreach/README.md) |
 
 ## 1. Web (Vercel, free Hobby plan)

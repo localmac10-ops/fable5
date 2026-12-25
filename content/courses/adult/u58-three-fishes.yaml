@@ -56,7 +56,7 @@ items:
     type: translate
     sa: "श्वः धीवराः आगमिष्यन्ति।"
     joined: "श्वो धीवरा आगमिष्यन्ति।"
-    en: ["Tomorrow the fishermen will come tomorrow.", "Tomorrow the fishermen will come.", "Tomorrow, the fishermen will come tomorrow.", "Tomorrow, the fishermen will come.", "The fishermen will come tomorrow.", "The fishermen will come."]
+    en: ["Tomorrow the fishermen will come.", "Tomorrow, the fishermen will come.", "The fishermen will come tomorrow.", "The fishermen will come."]
     hi: ["कल मछुआरे आएँगे।", "मछुआरे कल आएँगे।"]
     word_order: free
     words:
