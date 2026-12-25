@@ -51,10 +51,10 @@ await browser.close();
 
 // Play Store feature graphic, 1024×500 (no transparency).
 {
-  const F = new URL('../../app/node_modules/@expo-google-fonts/mukta', import.meta.url).pathname;
+  const F = new URL('../../app/assets/fonts', import.meta.url).pathname;
   const html = `<html><head><style>
-    @font-face { font-family: Mukta; font-weight: 700; src: url(data:font/ttf;base64,${fs.readFileSync(`${F}/700Bold/Mukta_700Bold.ttf`, 'base64')}); }
-    @font-face { font-family: Mukta; font-weight: 400; src: url(data:font/ttf;base64,${fs.readFileSync(`${F}/400Regular/Mukta_400Regular.ttf`, 'base64')}); }
+    @font-face { font-family: Mukta; font-weight: 700; src: url(data:font/ttf;base64,${fs.readFileSync(`${F}/ShukaText-Bold.ttf`, 'base64')}); }
+    @font-face { font-family: Mukta; font-weight: 400; src: url(data:font/ttf;base64,${fs.readFileSync(`${F}/ShukaText-Regular.ttf`, 'base64')}); }
     body { margin: 0; } .t { position: absolute; left: 470px; font-family: Mukta; color: #23213A; }
   </style></head><body>
   <div style="position:relative;width:1024px;height:500px;overflow:hidden">

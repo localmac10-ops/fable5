@@ -45,7 +45,7 @@ Regenerate the icon and feature graphic with `node tools/brand/parrot.mjs <outDi
 >
 > FOR FAMILIES
 > • Several learners on one device, each with their own profile.
-> • Instructions in English, Hindi or Marathi.
+> • Instructions in English, Hindi, Marathi or Punjabi.
 > • Works offline. Optional cloud sync keeps progress across phone, tablet and web with a private sync code: no account and no email.
 >
 > HONEST NOTE

@@ -8,7 +8,7 @@
 |---|---|
 | Content | **110 units, 2,764 items, about 1,050 different words**: Akṣara script path 10 units (165 items); Sanskrit for Everyone 70 units in seven sections (2,138 items); Kids World 30 units (461 items). Every Sanskrit word is re-derived by the Pāṇinian grammar engine (0 errors). Two AI review passes fixed ~30 issues. |
 | Base lexicon | 50,000 lemmas from the Digital Corpus of Sanskrit plus the Cologne dictionaries; small reviewed supplements for modern words |
-| App | Onboarding, Learn path (levels, test-out, unit challenge, checkpoint), lesson player (13 exercise kinds), FSRS review, Words list, quests and badges, profile stats, settings, Kids World with stickers, parent gate and dashboard, multiple profiles, local persistence. English, Hindi and Marathi. |
+| App | Onboarding, Learn path (levels, test-out, unit challenge, checkpoint), lesson player (13 exercise kinds), FSRS review, Words list, quests and badges, profile stats, settings, Kids World with stickers, parent gate and dashboard, multiple profiles, local persistence. English, Hindi, Marathi and Punjabi. |
 | Quality | Unit tests for engines, answer checking and builders; content validator tests; browser end-to-end runs of every flow (see the PR) |
 
 ## Built by parallel agents
@@ -24,7 +24,7 @@
 ## Added on 2026-10-23
 
 - **Cloud sync (optional):** Supabase free tier. A household sync code, no account or email; progress from every device is merged. See [launch/README.md](launch/README.md#2-cloud-sync-supabase).
-- **Privacy policy:** in the app at `/privacy` (English, Hindi and Marathi).
+- **Privacy policy:** in the app at `/privacy` (English, Hindi, Marathi and Punjabi).
 - **Launch kit:** web hosting on Vercel, Android/Google Play config with EAS, the Play listing in English and Hindi, an original parrot icon set and screenshots. See [launch/](launch/README.md).
 - **Volunteer outreach drafts:** see [outreach/](outreach/README.md).
 
@@ -76,7 +76,10 @@
 ## Added on 2026-12-25
 
 - **Marathi, the third language of instruction:** every screen, all 110 units (sentences, word meanings, grammar points, stories, questions) and the answers a learner may type. The Sanskrit is the same, and progress carries over when a learner changes language.
-- **It is an AI translation that no native speaker has checked.** The app says so wherever Marathi is chosen.
+- **Punjabi, the fourth language of instruction,** in Gurmukhi, to the same extent. Everyday and careful spelling count as the same answer (ਵਿਚ = ਵਿੱਚ, ਉਸਦਾ = ਉਸ ਦਾ). Learners who choose it get reading help in Gurmukhi first.
+- **Both are AI translations that no native speaker has checked.** The app says so wherever one of them is chosen.
+- **One text font for every script:** Mukta with the Gurmukhi letters of its sister Mukta Mahee, joined by `tools/fonts.py`. Every word in the lessons was compared with the two source fonts: the letters and their places are the same.
+- **Reading help in Gurmukhi is easier to read:** a visible halant instead of rare letters under a letter (ਨਮਸ੍‌ਤੇ).
 - **The validator refuses an incomplete translation**, so a new lesson can't reach learners half in another language. The format is in [content/README.md](../content/README.md#further-languages).
 - **Small repairs to English answers:** wrong articles ("a alligator"), doubled "!!" and "every year … every year".
 

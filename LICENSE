@@ -31,4 +31,6 @@ separately:
 Third-party art and fonts used in the app:
   - app/src/components/art/pictures.ts   Fluent Emoji, (c) Microsoft Corporation, MIT
   - app/src/components/art/icons.ts      Lucide, (c) Lucide contributors, ISC
-  - Mukta (Ek Type) and Tiro Devanagari Sanskrit (Tiro Typeworks), SIL Open Font License 1.1
+  - app/assets/fonts/                    Shuka Text, made from Mukta and Mukta Mahee (Ek Type),
+                                         SIL Open Font License 1.1 (OFL.txt)
+  - Tiro Devanagari Sanskrit (Tiro Typeworks), SIL Open Font License 1.1

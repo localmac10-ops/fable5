@@ -13,7 +13,7 @@ import { DAILY_GOAL_OPTIONS, fmt, sT } from '@/components/screens/strings';
 import { Button, colors, font, IconText, Pic, radius, size } from '@/components/ui';
 import { LANG_NOTES, LANG_OPTIONS } from '@/lib/langs';
 import { useApp } from '@/lib/progress/store';
-import { HELP_SCRIPT_NAMES, HELP_SCRIPTS, type HelpScript, readingOf } from '@/lib/translit';
+import { HELP_SCRIPT_NAMES, HELP_SCRIPTS, helpFor, type HelpScript, readingOf } from '@/lib/translit';
 import type { Lang } from '@/lib/types';
 
 type Step = 'lang' | 'who' | 'name' | 'reads' | 'help' | 'goal' | 'child';
@@ -88,9 +88,13 @@ export default function Onboarding() {
             <H size={size.lg}>{t.obLangTitle}</H>
             <Segmented<Lang>
               label={t.obLangTitle}
+              columns={2}
               options={LANG_OPTIONS}
               value={lang}
-              onChange={setLang}
+              onChange={(l) => {
+                setLang(l);
+                setHelp(helpFor(l));
+              }}
             />
             {LANG_NOTES[lang] ? <IconText icon="info" small>{LANG_NOTES[lang]}</IconText> : null}
           </View>

@@ -100,7 +100,7 @@ export function AddChildForm({
       </View>
       <View style={{ gap: 8 }}>
         <T bold>{t.instructionLang}</T>
-        <Segmented options={LANG_OPTIONS} value={childLang} onChange={setChildLang} />
+        <Segmented columns={2} options={LANG_OPTIONS} value={childLang} onChange={setChildLang} />
         {LANG_NOTES[childLang] ? <Muted style={{ fontSize: size.sm }}>{LANG_NOTES[childLang]}</Muted> : null}
       </View>
       <Button label={t.create} onPress={submit} disabled={!ok} />
@@ -142,7 +142,7 @@ export function AddAdultFlow({
       {step === 1 ? (
         <View style={{ gap: 8 }}>
           <T bold style={{ fontSize: size.lg }}>{t.langQuestion}</T>
-          <Segmented options={LANG_OPTIONS} value={adultLang} onChange={setAdultLang} minHeight={56} />
+          <Segmented columns={2} options={LANG_OPTIONS} value={adultLang} onChange={setAdultLang} minHeight={56} />
           {LANG_NOTES[adultLang] ? <Muted style={{ fontSize: size.sm }}>{LANG_NOTES[adultLang]}</Muted> : null}
         </View>
       ) : null}

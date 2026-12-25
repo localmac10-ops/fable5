@@ -34,6 +34,7 @@ test('makeProfile: kid defaults (no romanization, Kids course)', () => {
   });
   assert.equal(makeProfile({ name: 'M', kind: 'kid', lang: 'en', course: 'adult' }, 'k2', 0).course, 'kids');
   assert.equal(makeProfile({ name: 'M', kind: 'kid', lang: 'en', romanize: true }, 'k3', 0).romanize, true, 'explicit wins');
+  assert.equal(makeProfile({ name: 'M', kind: 'kid', lang: 'pa' }, 'k4', 0).helpScript, 'gurmukhi', 'a Punjabi reader gets reading help in Gurmukhi');
 });
 
 test('makeProfile: adult defaults follow "reads Devanagari"', () => {

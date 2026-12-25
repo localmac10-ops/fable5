@@ -40,6 +40,7 @@ export default function Settings() {
           label={t.language}
           value={profile.lang}
           onChange={(lang) => updateProfile({ lang })}
+          columns={2}
           options={LANG_OPTIONS}
         />
         {LANG_NOTES[profile.lang] ? <IconText icon="info">{LANG_NOTES[profile.lang]}</IconText> : null}
