@@ -1,6 +1,7 @@
 // Pure AppState transitions for profiles, the parent PIN and per-profile progress.
 // store.tsx wraps these; they are unit-tested without React.
 
+import { helpFor } from '../translit.ts';
 import { newProfileProgress } from './engine.ts';
 import type { AppState, Profile, ProfileProgress } from './model.ts';
 
@@ -20,7 +21,7 @@ export function makeProfile(input: NewProfile, id: string, createdAt: number): P
     avatar: input.avatar ?? (kid ? '🐘' : '🦜'),
     lang: input.lang,
     romanize: input.romanize ?? !kid,
-    helpScript: input.helpScript ?? 'iast',
+    helpScript: input.helpScript ?? helpFor(input.lang),
     readsDevanagari,
     // Kid profiles are Kids World only.
     course: kid ? 'kids' : (input.course ?? (readsDevanagari ? 'adult' : 'akshara')),

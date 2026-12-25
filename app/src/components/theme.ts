@@ -42,11 +42,11 @@ export const width = { column: 560, path: 680, rail: 232 };
 export const WIDE = 900;
 
 /**
- * Mukta covers Devanagari and every Roman letter with marks (ā ṛ ṣ ṃ ḥ) in one design, so a word
- * never changes font half-way. Tiro Devanagari Sanskrit was drawn for Sanskrit and its conjuncts;
+ * Shuka Text is Mukta with the Gurmukhi of its sister font Mukta Mahee (tools/fonts.py): Devanagari,
+ * Gurmukhi and every Roman letter with marks (ā ṛ ṣ ṃ ḥ) in one design, so a line never changes font half-way. Tiro Devanagari Sanskrit was drawn for Sanskrit and its conjuncts;
  * it is used where a Sanskrit word or sentence is the thing being learned.
  */
-export const font = { regular: 'Mukta_400Regular', bold: 'Mukta_700Bold', sanskrit: 'TiroDevanagariSanskrit_400Regular' };
+export const font = { regular: 'ShukaText_Regular', bold: 'ShukaText_Bold', sanskrit: 'TiroDevanagariSanskrit_400Regular' };
 
 /** Line height that fits Devanagari marks above and below at any size. */
 export const leading = (fontSize: number) => Math.round(fontSize * (fontSize >= size.glyph ? 1.4 : 1.5));

@@ -10,7 +10,7 @@
 //   inside a long stem, with the ending exactly right, and never when the result is another
 //   form of the same word.
 //
-// English / Hindi / Marathi: case, punctuation and spacing are ignored; any accepted answer counts; one
+// The learner's language: case, punctuation and spacing are ignored; any accepted answer counts; one
 // typo is forgiven in each word of 5+ letters (verdict 'typo': correct, "watch your spelling").
 
 import { readings } from './translit.ts';
@@ -55,7 +55,7 @@ export function editDistance(a: string, b: string): number {
 
 const len = (s: string) => [...s].length;
 
-// ---------------------------------------------------------------- English / Hindi / Marathi
+// ---------------------------------------------------------------- the learner's language
 
 const CONTRACTIONS: [RegExp, string][] = [
   [/\bcan't\b/g, 'cannot'],
@@ -94,6 +94,26 @@ function marathiWord(w: string): string {
   return MARATHI_ALIASES[x] ?? x;
 }
 
+/**
+ * Punjabi: signs that careful and everyday spelling use differently (ਵਿੱਚ / ਵਿਚ, ਖ਼ਤ / ਖਤ, ਪੜ੍ਹਦਾ / ਪੜਦਾ, ਮੁੰਡਾ / ਮੁਂਡਾ),
+ * case words written apart or together (ਉਸ ਦਾ / ਉਸਦਾ), and pairs with one meaning (ਦੇਖ / ਵੇਖ, ਜਾਵੇਗਾ / ਜਾਏਗਾ).
+ */
+const PUNJABI: [RegExp, string][] = [
+  [/([ਖਗਜਫਲ])਼/g, '$1'],
+  [/ੱ|੍ਹ/g, ''],
+  [/ੰ/g, 'ਂ'],
+  [/ਠਂਢ/g, 'ਠਂਡ'],
+  [/(^|[^ਁ-ੴ])(ਉਸ|ਇਸ|ਕਿਸ|ਜਿਸ)(?=(ਦਾ|ਦੀ|ਦੇ|ਦੀਆਂ|ਨੂਂ|ਨੇ|ਤੋਂ|ਵਿਚ|ਨਾਲ|ਲਈ)([^ਁ-ੴ]|$))/g, '$1$2 '],
+  [/(^|[^ਁ-ੴ])ਵੇਖ/g, '$1ਦੇਖ'],
+  [/(^|[^ਁ-ੴ])ਬੀਮਾਰ/g, '$1ਬਿਮਾਰ'],
+  [/(^|[^ਁ-ੴ])ਨਾਮ(?![ਁ-ੴ])/g, '$1ਨਾਂ'],
+  [/([ਾੀੋੇਆ])ਏ(ਂ?)ਗ/g, '$1ਵੇ$2ਗ'],
+];
+
+/** Punjabi ਤੇ is short for both ਅਤੇ (and) and ਉੱਤੇ (on), which are not the same word. */
+const shortTe = (a: string, b: string) => a === 'ਤੇ' && (b === 'ਅਤੇ' || b === 'ਉਤੇ');
+const sameWord = (a: string, b: string) => a === b || shortTe(a, b) || shortTe(b, a);
+
 /** Normalizes an answer in the learner's language into comparable words. */
 export function langTokens(s: string): string[] {
   let x = s.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC'); // Rāma → Rama, Kṛṣṇa → Krsna
@@ -102,6 +122,7 @@ export function langTokens(s: string): string[] {
   x = x.replace(/[a-z]+/g, (w) => NAME_ALIASES[w] ?? w); // Ram / Raam / Rama → rama (also in "Ram's")
   x = x.replace(/ँ/g, 'ं'); // Hindi: candrabindu and anusvāra are interchangeable in typing (हूँ / हूं)
   x = x.replace(/[\u200c\u200d]/g, '').replace(/ऱ/g, 'र'); // Marathi: दुसऱ्या has two encodings (ऱ्य / र्‍य)
+  for (const [re, to] of PUNJABI) x = x.replace(re, to);
   return x.replace(LATIN_PUNCT, ' ').split(/\s+/).filter(Boolean).map(marathiWord);
 }
 
@@ -113,7 +134,7 @@ function compareLang(given: string[], accepted: string[]): Verdict {
   if (given.length !== accepted.length) return 'wrong';
   let typo = false;
   for (let i = 0; i < given.length; i++) {
-    if (given[i] === accepted[i]) continue;
+    if (sameWord(given[i], accepted[i])) continue;
     if (len(accepted[i]) >= 5 && editDistance(given[i], accepted[i]) <= 1) typo = true;
     else return 'wrong';
   }
@@ -288,7 +309,7 @@ export function sentenceTarget(item: SentenceItem): SanskritTarget {
 /**
  * Other sentences that are equally right for an item's prompt: items whose accepted
  * translations (in `lang`) include the prompt shown for `item` (its first translation). One
- * English/Hindi prompt can stand for several Sanskrit sentences that differ in gender or
+ * prompt can stand for several Sanskrit sentences that differ in gender or
  * politeness ("What is your name?" → भवतः / भवत्याः नाम किम्?). Sentences `item` already accepts are left out.
  */
 export function equivalentSanskrit(item: SentenceItem, allItems: Item[], lang: Lang): SentenceItem[] {

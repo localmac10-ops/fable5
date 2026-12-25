@@ -3,6 +3,8 @@
 
 import Sanscript from '@indic-transliteration/sanscript';
 
+import type { Lang } from './types.ts';
+
 export type RomanScheme = 'iast' | 'itrans' | 'hk';
 export type InputScheme = RomanScheme | 'devanagari';
 
@@ -87,6 +89,10 @@ export const HELP_SCRIPT_NAMES: Record<HelpScript, string> = {
   tamil: 'தமிழ்',
   telugu: 'తెలుగు',
 };
+
+/** The script to offer first: the one the lessons are written in, if the help has it. */
+const HELP_OF_LANG: Partial<Record<Lang, HelpScript>> = { pa: 'gurmukhi' };
+export const helpFor = (lang: Lang): HelpScript => HELP_OF_LANG[lang] ?? 'iast';
 
 /** Gurmukhi has no letters for these sounds; Punjabi writes them with the nearest ones. */
 const GURMUKHI_NEAREST: [RegExp, string][] = [

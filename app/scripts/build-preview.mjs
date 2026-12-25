@@ -20,12 +20,11 @@ const scripts = [...html.matchAll(/<script src="\/([^"]+)"[^>]*><\/script>/g)].m
 );
 if (scripts.length === 0) throw new Error('no scripts found in dist/index.html');
 
-const fontDir = path.join(dist, 'assets/node_modules/@expo-google-fonts');
-function fontFace(family, pkg, weight) {
-  const dir = path.join(fontDir, pkg, weight);
-  const file = fs.readdirSync(dir).find((f) => f.endsWith('.ttf'));
+function fontFace(family, folder, name) {
+  const dir = path.join(dist, 'assets', folder);
+  const file = fs.readdirSync(dir).find((f) => f.startsWith(name) && f.endsWith('.ttf'));
   const data = fs.readFileSync(path.join(dir, file)).toString('base64');
-  return `@font-face{font-family:"${family}_${weight}";src:url(data:font/ttf;base64,${data}) format("truetype")}`;
+  return `@font-face{font-family:"${family}";src:url(data:font/ttf;base64,${data}) format("truetype")}`;
 }
 
 const reset = html.match(/<style id="expo-reset">([\s\S]*?)<\/style>/)[1];
@@ -34,7 +33,7 @@ const reset = html.match(/<style id="expo-reset">([\s\S]*?)<\/style>/)[1];
 // app starts immediately with the embedded faces instead of fetching them.
 const page = `<title>Shuka</title>
 <style>${reset} html { box-sizing: border-box; } body { background: #ffffff; color-scheme: light; }</style>
-<style id="expo-generated-fonts">${fontFace('Mukta', 'mukta', '400Regular')}${fontFace('Mukta', 'mukta', '700Bold')}${fontFace('TiroDevanagariSanskrit', 'tiro-devanagari-sanskrit', '400Regular')}</style>
+<style id="expo-generated-fonts">${fontFace('ShukaText_Regular', 'assets/fonts', 'ShukaText-Regular')}${fontFace('ShukaText_Bold', 'assets/fonts', 'ShukaText-Bold')}${fontFace('TiroDevanagariSanskrit_400Regular', 'node_modules/@expo-google-fonts/tiro-devanagari-sanskrit/400Regular', 'TiroDevanagariSanskrit')}</style>
 <div id="root"></div>
 <script>try { history.replaceState(null, '', '/'); } catch (e) {}</script>
 ${scripts.map((s) => `<script>${s}</script>`).join('\n')}

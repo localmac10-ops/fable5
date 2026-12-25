@@ -184,8 +184,24 @@ test('Marathi: spoken and written forms, two words for one, and two encodings of
   assert.equal(checkTyped('मला संस्कृत वाचता येतं', sentence('adult-u70-016').mr).verdict, 'correct');
 });
 
+test('Punjabi: careful and everyday spelling are the same answer; other words are not', () => {
+  const ok = (given: string, accepted: string) => assert.equal(checkTyped(given, [accepted]).verdict, 'correct', `${given} = ${accepted}`);
+  ok('ਉਸਦਾ ਨਾਮ ਕੀ ਹੈ', 'ਉਸ ਦਾ ਨਾਂ ਕੀ ਹੈ?');
+  ok('ਮੁੰਡਾ ਘਰ ਵਿਚ ਪੜਦਾ ਹੈ', 'ਮੁੰਡਾ ਘਰ ਵਿੱਚ ਪੜ੍ਹਦਾ ਹੈ।');
+  ok('ਉਹ ਬਜਾਰ ਜਾਏਗਾ', 'ਉਹ ਬਜ਼ਾਰ ਜਾਵੇਗਾ।');
+  ok('ਮੈਂ ਵੇਖਦਾ ਹਾਂ', 'ਮੈਂ ਦੇਖਦਾ ਹਾਂ।');
+  ok("ਕਿਤਾਬ ਮੇਜ਼ 'ਤੇ ਹੈ", 'ਕਿਤਾਬ ਮੇਜ਼ ਉੱਤੇ ਹੈ।');
+  ok('ਰਾਮ ਤੇ ਸੀਤਾ', 'ਰਾਮ ਅਤੇ ਸੀਤਾ');
+  ok('\u0a36\u0a47\u0a30', '\u0a38\u0a3c\u0a47\u0a30'); // ਸ਼ in one piece and in two
+  const no = (given: string, accepted: string) => assert.equal(checkTyped(given, [accepted]).verdict, 'wrong', `${given} ≠ ${accepted}`);
+  no('ਕਿਤਾਬ ਮੇਜ਼ ਅਤੇ ਹੈ', 'ਕਿਤਾਬ ਮੇਜ਼ ਉੱਤੇ ਹੈ।');
+  no('ਸੇਰ', 'ਸ਼ੇਰ');
+  no('ਮੁੰਡਾ ਆਇਆ', 'ਕੁੜੀ ਆਈ');
+  assert.equal(checkTyped('ਜੋ ਰੋਜ ਪੜਦਾ ਹੈ ਉਹ ਵਿਦਵਾਨ ਬਣਦਾ ਹੈ', sentence('adult-u70-015').pa).verdict, 'correct');
+});
+
 const who = (id: string, sa: string, sa_iast: string, en: string[], hi: string[], words: SentenceItem['words'] = []): SentenceItem => ({
-  id, type: 'translate', sa, sa_iast, en, hi, mr: [], words, word_order: 'free', source: 'test', status: 'draft',
+  id, type: 'translate', sa, sa_iast, en, hi, mr: [], pa: [], words, word_order: 'free', source: 'test', status: 'draft',
 });
 
 test('equivalentSanskrit: other items whose accepted translations include the prompt', () => {
